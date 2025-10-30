@@ -1,0 +1,63 @@
+---
+date: 2025-10-30
+title: "Kalender und Kontakte in OpenCloud mit CalDAV und CardDAV"
+kicker: "OpenCloud · Kalender"
+description: "Wer seine Dateien aus der Hand großer Anbieter holt, hat Termine und Adressen oft noch dort liegen. Seit 2.3.0 kann OpenCloud den freien CalDAV- und CardDAV-Server Radicale hinter seiner eigenen Anmeldung betreiben, sodass jeder Benutzer einen persönlichen Kalender und ein Adressbuch bekommt. Seit 3.0.0 zeigt die Kontoseite die Zugangsdaten für Thunderbird, Apple Kalender und andere Programme, seit 3.6.0 führt ein eigener Eintrag im App-Switcher dorthin. Eine Kalenderansicht im Browser bringt OpenCloud nicht mit, und Radicale muss der Betreiber ausdrücklich einschalten."
+themen: [OpenCloud, Souveränität, Tech]
+image: images/posts/kalender.svg
+slug: kalender
+---
+
+Wer eine eigene Cloud betreibt, um unabhängig zu sein, merkt schnell, dass Dateien nur ein Teil davon sind. Der Zahnarzttermin, die Elternabende und die Telefonnummern der Kollegen liegen bei vielen weiter in einem Konto bei Google, Apple oder Microsoft. Der Wunsch, auch das auf den eigenen Server zu holen, kam früh. Die User Story [opencloud#206](https://github.com/opencloud-eu/opencloud/issues/206) formuliert ihn so: Als Benutzer will ich OpenCloud als Backend für Kalender und Kontakte nutzen, um von Big Tech unabhängig zu sein. 13 Daumen nach oben hat sie auf GitHub gesammelt.
+
+## Radicale statt Eigenbau
+
+Für Kalender und Adressbücher gibt es seit Langem offene Standards: CalDAV und CardDAV. Thunderbird, Apple Kalender und Kontakte auf Mac und iPhone, unter Android etwa DAVx⁵ und viele andere Programme sprechen sie. Einen eigenen Kalenderserver zu schreiben, hätte bedeutet, eine bewährte Lösung nachzubauen. Das Team hat sich deshalb für [Radicale](https://radicale.org) entschieden, einen kleinen quelloffenen CalDAV- und CardDAV-Server in Python. In der Diskussion zu opencloud#206 stand auch Baïkal zur Wahl. Den Ausschlag gab, dass sich Radicale bei Anmeldung und Erweiterungen flexibler einbinden lässt.
+
+Radicale speichert Termine, Aufgaben und Kontakte, OpenCloud kümmert sich um die Anmeldung und reicht Anfragen weiter. Dafür kann der Proxy von OpenCloud seit 2.3.0 an einzelne Routen zusätzliche Header anhängen ([opencloud#756](https://github.com/opencloud-eu/opencloud/pull/756)). Im mitgelieferten Beispiel leitet er die Pfade `/caldav/` und `/carddav/` sowie `/.well-known/caldav` und `/.well-known/carddav` an den Radicale-Container weiter und setzt dabei den Header `X-Remote-User` mit der ID des angemeldeten Benutzers. Radicale ist auf `type = http_x_remote_user` eingestellt und vertraut dieser Angabe. Eine zweite Benutzerverwaltung entsteht dadurch nicht: Wer sich bei OpenCloud anmelden darf, hat auch einen Kalender, und wer gesperrt wird, kommt auch an seine Termine nicht mehr heran.
+
+Beim ersten Zugriff legt Radicale für jeden Benutzer einen „Personal Calendar“ für Termine, Notizen und Aufgaben (`VEVENT`, `VJOURNAL`, `VTODO`) und ein „Personal Address Book“ an. Die meisten Programme finden beides daher ohne weitere Einrichtung.
+
+## Einschalten und verbinden
+
+Radicale läuft nicht von selbst mit. Mit 2.3.0 kam es als Baustein in das Deployment-Beispiel `opencloud_full` ([opencloud#773](https://github.com/opencloud-eu/opencloud/pull/773)), mit 3.6.0 liegt es im Beispiel [`opencloud-compose`](https://github.com/opencloud-eu/opencloud-compose). Dort ergänzt man in der `.env` die Variable `COMPOSE_FILE` um `radicale/radicale.yml`, zum Beispiel:
+
+```bash
+COMPOSE_FILE=docker-compose.yml:traefik/opencloud.yml:radicale/radicale.yml
+```
+
+Nach `docker compose up -d` startet ein zusätzlicher Container mit dem Image `opencloudeu/radicale`, und OpenCloud übernimmt die Routen. Seine Daten legt Radicale standardmäßig in einem Docker-Volume ab, mit `RADICALE_DATA_DIR` lässt sich stattdessen ein lokales Verzeichnis angeben. Die [Anleitung in der Doku](https://github.com/opencloud-eu/docs/blob/be5f0bc3313e40c0b54c03e4fe6bc925361ce236/docs/admin/configuration/radicale-integration.md) beschreibt die Schritte und nennt 2.3.0 als Mindestversion.
+
+Auf der Seite der Nutzer reicht ein App-Token. Nur wenige Kalenderprogramme beherrschen eine Anmeldung über OpenID Connect, deshalb melden sie sich mit Benutzername und einem App-Token als Passwort an. App-Tokens erzeugt man in den Kontoeinstellungen, der Proxy akzeptiert sie in der Grundeinstellung (`PROXY_ENABLE_APP_AUTH` ist standardmäßig `true`). Als Server-Adresse genügt die Adresse der OpenCloud selbst, etwa `https://cloud.example.com`. Über die `.well-known`-Pfade finden Thunderbird oder Apple Kalender Kalender und Adressbuch dann von allein.
+
+## Damit man es auch findet
+
+Damit Nutzer ihre Zugangsdaten nicht in der Doku suchen müssen, hat die Kontoseite seit 3.0.0 ein Feld „Calendar“ ([web#693](https://github.com/opencloud-eu/web/pull/693)). Es zeigt die Server-Adresse und den Benutzernamen, beide mit einem Knopf zum Kopieren, und den Hinweis, dass als Passwort ein App-Token dient. Ob Radicale eingerichtet ist, prüft die Oberfläche selbst: Sie ruft `/.well-known/caldav` auf und blendet das Feld nur ein, wenn die Anfrage bei `/caldav` ankommt.
+
+Gereicht hat das nicht. Auf der FrOSCon 2025 gehörte „Habt ihr einen Kalender?“ zu den häufigsten Fragen am Stand, und selbst ein Redakteur, der OpenCloud kannte, wusste nichts von der Funktion ([web#1119](https://github.com/opencloud-eu/web/issues/1119)). Das Feld stand ganz unten auf einer langen Kontoseite, und auf der öffentlichen Demo war Radicale nicht eingeschaltet.
+
+Mit 3.6.0 ist die Kontoseite in eigene Unterseiten mit einer Navigation links aufgeteilt ([web#1200](https://github.com/opencloud-eu/web/pull/1200)). Der Kalender hat dort eine eigene Seite, und der App-Switcher oben links bekommt einen Eintrag „Calendar“, der direkt dorthin führt. Ist Radicale nicht eingerichtet, sagt die Seite das und verlinkt die Anleitung zum Einschalten. So erfahren auch Nutzer einer Instanz ohne Kalender, dass es die Funktion gibt, und können ihren Admin darauf ansprechen.
+
+## Was es ist und was nicht
+
+Termine sieht und bearbeitet man in Thunderbird, Apple Kalender oder einer Android-App. Eine Kalender- oder Adressbuchansicht im Browser bringt OpenCloud nicht mit, die Seite im App-Switcher zeigt nur die Zugangsdaten. Die Weboberfläche von Radicale ist im Beispiel abgeschaltet. Wer sie etwa zum Import einer bestehenden Kalenderdatei braucht, findet in der Proxy-Konfiguration eine auskommentierte Route und muss in der Radicale-Konfiguration `type` unter `[web]` auf `internal` setzen.
+
+Kalender und Adressbücher gehören jeweils einem Benutzer und lassen sich nicht mit anderen teilen. Gemeinsame Team- oder Raumkalender sind damit nicht möglich. Im Beispiel `opencloud-compose` ist die Funktion ausgeschaltet, der Betreiber muss sie selbst einschalten.
+
+Für Organisationen gilt eine weitere Einschränkung. Laut Doku ist die Kalender- und Kontaktfunktion bis auf Weiteres für Nicht-Kunden gedacht. Sie ist nicht Teil der Business-Lizenz, es gibt keinen professionellen Support, gepflegt wird sie nach bestem Bemühen und ohne Gewähr.
+
+Wer zu Hause, im Verein oder im kleinen Büro eine eigene Cloud betreibt, braucht dafür einen zusätzlichen Container, eine Zeile in der `.env` und pro Gerät ein App-Token. Danach liegen Termine und Kontakte auf demselben Server wie die Dateien.
+
+## Quellen
+
+- [Calendar and Contacts Backend Integration (opencloud#206)](https://github.com/opencloud-eu/opencloud/issues/206), GitHub, 2026-12-04
+- [deployment: Adapt opencloud_full to include radicale (opencloud#773)](https://github.com/opencloud-eu/opencloud/pull/773), GitHub, 2026-12-04
+- [proxy(router): Allow to set some outgoing headers (opencloud#756)](https://github.com/opencloud-eu/opencloud/pull/756), GitHub, 2026-12-04
+- [feat: Added CalDAV URL to the Accountpage (web#693)](https://github.com/opencloud-eu/web/pull/693), GitHub, 2026-12-04
+- [Make Calendar feature easier to find in the interface (web#1119)](https://github.com/opencloud-eu/web/issues/1119), GitHub, 2026-12-04
+- [enhancement: redesign account page (web#1200)](https://github.com/opencloud-eu/web/pull/1200), GitHub, 2026-12-04
+- [Calendar and Contacts Integration with Radicale](https://github.com/opencloud-eu/docs/blob/be5f0bc3313e40c0b54c03e4fe6bc925361ce236/docs/admin/configuration/radicale-integration.md), OpenCloud Docs (Stand 2025-10-29), 2026-12-04
+- [opencloud-compose README](https://github.com/opencloud-eu/opencloud-compose/blob/f5df55fedc4d6b02ecd3b7dd9b87a0f8eba3702a/README.md), GitHub, 2026-12-04
+- [Releasenotes OpenCloud 2.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v2.3.0), GitHub, 2026-12-04
+- [Releasenotes OpenCloud 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
+- [Releasenotes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
