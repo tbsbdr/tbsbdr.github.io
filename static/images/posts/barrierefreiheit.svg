@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Eine Tab-Taste, daneben ein Formular mit Pflichtfeld-Sternchen und einem Knopf mit Fokusrahmen, rechts ein Schild mit Haken für bestandene Barrierefreiheitstests">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="200" y="150" width="140" height="100" rx="14" stroke="#3a4252" stroke-width="5"/>
+  <path d="M230 200 h70 M285 185 l15 15 l-15 15 M310 182 v36" stroke="#5fd0bc" stroke-width="6"/>
+  <rect x="420" y="70" width="340" height="260" rx="14" stroke="#3a4252" stroke-width="5"/>
+  <path d="M450 110 h110" stroke="#3a4252" stroke-width="10"/>
+  <path d="M584 98 v24 M574 104 l20 12 M594 104 l-20 12" stroke="#7fd67f" stroke-width="5"/>
+  <rect x="450" y="130" width="280" height="44" rx="8" stroke="#3a4252" stroke-width="5"/>
+  <path d="M450 210 h90" stroke="#3a4252" stroke-width="10"/>
+  <rect x="560" y="250" width="150" height="50" rx="10" stroke="#5fd0bc" stroke-width="6"/>
+  <rect x="548" y="238" width="174" height="74" rx="16" stroke="#5fd0bc" stroke-width="5" stroke-dasharray="10 12"/>
+  <path d="M600 275 h70" stroke="#5fd0bc" stroke-width="10"/>
+  <path d="M900 95 l90 32 v70 c0 60 -40 95 -90 115 c-50 -20 -90 -55 -90 -115 v-70 z" stroke="#7fd67f" stroke-width="6"/>
+  <path d="M860 205 l28 28 l52 -58" stroke="#7fd67f" stroke-width="6"/>
+</g>
+</svg>
