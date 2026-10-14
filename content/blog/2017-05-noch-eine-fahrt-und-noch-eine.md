@@ -1,0 +1,40 @@
+---
+date: 2017-05-21
+title: "Noch eine Fahrt, und noch eine"
+kicker: "Uber und die Push-Nachrichten"
+description: "Am Beispiel der Push-Nachrichten, mit denen Uber Fahrer zum Weiterarbeiten drängt, zeigt der Artikel, wie Gewohnheits-Design gegen die Nutzerabsicht wirkt."
+categories: [PM, Ethik]
+slug: noch-eine-fahrt-und-noch-eine
+---
+
+Wer als Fahrer für Uber in den Vereinigten Staaten Feierabend machen will und sich aus der App abmeldet, bekommt unter Umständen eine Nachricht, er sei nur noch zehn Dollar von einem Nettoverdienst von 330 Dollar entfernt, verbunden mit der Frage, ob er tatsächlich aufhören wolle. Die New York Times hat Anfang April beschrieben, wie das Unternehmen solche Botschaften einsetzt, um seine Fahrer, die formal Selbstständige sind, zu längeren Schichten zu bewegen. Nach dem Bericht wirken sie besonders gut, wenn sie scheinbar von einer Frau stammen, weil die meisten Fahrer Männer sind. Wer von Fahrgästen gut bewertet wird, erhält virtuelle Abzeichen für exzellente Konversation oder exzellenten Service.
+
+Christian Stöcker hat diese Beobachtungen am 21. Mai in seiner Kolumne auf SPIEGEL ONLINE in einen größeren Zusammenhang gestellt. Unter dem Titel „Werden Sie Teil der Maschine!“ beschreibt er eine Disziplin, die der Stanford-Psychologe B. J. Fogg Mitte der Neunzigerjahre begründet und Captology getauft hat, nach einer Abkürzung für computergestützte Überredungstechnik. Im Kern, schreibt Stöcker, sei sie die Anwendung hundert Jahre alter lerntheoretischer Prinzipien auf digitale Benutzeroberflächen. Erkenntnisse aus Experimenten mit Ratten und Tauben würden genutzt, damit Menschen mit höherer Wahrscheinlichkeit tun, was eine Software von ihnen erwartet. Die Abzeichen der Uber-Fahrer übersetzen nach seiner Darstellung eine Therapiemethode, die seit den späten Sechzigerjahren in der Psychiatrie eingesetzt wird, die sogenannte Token Economy.
+
+## Ein Lehrbuch für Produktteams
+
+Für Produktteams ist Stöckers Text unbequem, weil die Werkzeuge, die er beschreibt, in ihrer Branche nicht als Manipulation gelten, sondern als Handwerk. Nir Eyal, einer von Foggs Schülern, hat mit „Hooked“ ein Buch geschrieben, das erklärt, wie man Produkte baut, von denen Nutzer nicht mehr loskommen. Stöcker zitiert daraus den Satz, der das Prinzip zusammenfasst: „Damit eine Handlung eingeleitet werden kann, muss Tun einfacher sein als Denken.“ Die Beispiele kennt jeder, der in den vergangenen Jahren digitale Produkte benutzt hat. Bei Netflix beginnt die nächste Folge, wenn niemand eingreift. Ein Statusbalken meldet, bis zum vollständigen Profil fehlten nur noch 20 Prozent. Amazon zeigt, was andere Kunden außerdem gekauft haben. In Workshops über Wachstum und Nutzerbindung wird das Buch wie ein Lehrbuch behandelt.
+
+Gegen Stöckers Lesart lässt sich einwenden, dass jedes gute Produkt zur Gewohnheit wird. Eine Textverarbeitung, die man täglich öffnet, oder ein Kalender, ohne den man keinen Termin mehr findet, sind Gewohnheiten, ohne dass jemand manipuliert worden wäre. Der Einwand verfehlt allerdings, was Captology von gutem Design unterscheidet. Ein Kalender wird zur Gewohnheit, weil er einen Zweck des Nutzers erfüllt. Ein Autoplay, das die nächste Folge startet, während der Zuschauer schlafen gehen wollte, wirkt gegen den Zweck des Nutzers, weil es dessen Entscheidung durch eine Voreinstellung ersetzt, von der ein anderer profitiert. Der Uber-Fahrer, der aufhören will, ist das deutlichste Beispiel, denn hier richtet sich die Technik ausdrücklich gegen eine Absicht, die der Betroffene bereits gefasst hat.
+
+## Motivierung ist Macht
+
+Gerhard Wohland trennt in seinen „Denkwerkzeugen der Höchstleister“ zwei Begriffe, die im Alltag oft vermischt werden. Motivation entsteht nach seiner Definition von innen, durch Resonanz zwischen einer Fähigkeit und einem Problem. Motivierung kommt von außen, sie ist „die Anwendung von Macht“ (S. 152). Wer eine Handlung will, für die der andere keine Motivation hat, kann argumentieren, belohnen oder strafen. Auf diese Weise lässt sich nach Wohland „fast jede Handlung motivieren“. Wohland schreibt über Vorgesetzte und Mitarbeiter. Seine Unterscheidung beschreibt aber genau, was Captology leistet, wenn sie in ein Produkt eingebaut wird. Abzeichen, Fortschrittsbalken und Hinweise auf entgangenen Verdienst sind Belohnungen und Strafen in industrieller Form, ausgeliefert an Millionen Menschen, angepasst durch fortlaufende Tests und unsichtbar für die, auf die sie wirken.
+
+Stöcker zitiert aus einem Buch mit dem Titel „Evil by Design“ den Satz, die besten Beispiele seien wie bei einem guten Zaubertrick diejenigen, bei denen man nicht einmal bemerkt, dass man manipuliert wird. Das macht den Unterschied zum Argument. Wer argumentiert, setzt sich der Prüfung aus, wer eine Voreinstellung so gestaltet, dass niemand sie bemerkt, entzieht sich ihr. Captology ist deshalb keine neutrale Technik, deren Wert allein vom Zweck abhängt. Sie ist eine Technik der Macht. Wer sie in sein Produkt einbaut, übt Macht über seine Nutzer aus.
+
+## Was gemessen wird
+
+Wie weit diese Macht reicht, entscheidet in den meisten Produkten die Kennzahl, auf die optimiert wird. Stöcker hält fest, dass die Ziele der neuen Techniken in der Regel monetär sind. Engagement bringt Klicks, Daten und Absatz, für gesellschaftlichen Fortschritt werde eher nicht optimiert. Bei Plattformen, auf denen Nutzer politische Artikel teilen, ohne sie gelesen zu haben, sieht er darin ein Problem für die demokratische Öffentlichkeit, die sich an Orten bildet, an denen Denken als Hindernis für Engagement gilt.
+
+Wohlands Begriff der Qualität bietet einen Prüfstein, der über Plattformen hinaus taugt. Qualität ist für ihn der Gebrauchswert für den Käufer, „Qualität ist, was der Käufer bezahlt“ (S. 165). Alles andere sind interne Referenzen, mit denen sich ein Unternehmen selbst beschreibt. Verweildauer, tägliche Nutzung und Sitzungslänge sind solche internen Referenzen, solange der Nutzer nicht der Käufer ist. Bei einer werbefinanzierten Plattform zahlt der Werbekunde für die Aufmerksamkeit, die das Produkt dem Nutzer abnimmt. Ein Produkt, das auf diese Kennzahlen optimiert, misst seinen Erfolg an dem, was es seinen Nutzern nimmt, statt an dem, was es ihnen gibt.
+
+Auch mittelständische Anbieter von Geschäftssoftware übernehmen inzwischen die Werkzeuge aus diesem Kanon, von Fortschrittsbalken beim Einrichten bis zu Abzeichen für fleißige Anwender. Die Frage, ob eine solche Funktion dem Zweck des Nutzers dient oder einem Zweck, den er nicht teilt, lässt sich vor jeder Einführung stellen. Ein Onboarding, das einem neuen Anwender den kürzesten Weg zur ersten erledigten Aufgabe zeigt, besteht diese Prüfung, eine Belohnung dafür, dass jemand möglichst oft auf ein Dashboard schaut, dagegen nicht.
+
+Fogg selbst hat 2003 geschrieben, die Entwicklung von Überredungstechnologie sollte nicht dem Zufall oder dem Markt überlassen werden. Genau das sei geschehen, stellt Stöcker fest, ohne dass es jemand bemerkt habe. Fogg zeigt sich inzwischen beunruhigt, wenn er auf manche seiner früheren Studenten blickt. Er fragt, ob sie die Welt verbessern oder nur Geld verdienen wollen. Wer „Hooked“ als Lehrbuch verwendet, hat diese Frage für sein Produkt bereits beantwortet, auch wenn er sie nie gestellt hat.
+
+## Quellen
+
+- [Werden Sie Teil der Maschine!](https://www.spiegel.de/wissenschaft/technik/digitale-ueberredungstechnik-laesst-menschen-nach-ihrer-pfeife-tanzen-a-1148463.html), Christian Stöcker, SPIEGEL ONLINE, 2017-05-21
+- [How Uber Uses Psychological Tricks to Push Its Drivers’ Buttons](https://web.archive.org/web/20171231181706/https://www.nytimes.com/interactive/2017/04/02/technology/uber-drivers-psychological-tricks.html), Noam Scheiber, The New York Times, 2017-04-02 (Archivkopie)
+- [Denkwerkzeuge der Höchstleister](https://www.kulturkaufhaus.de/de/detail/ISBN-9783934900110/Wohland-Gerhard/Denkwerkzeuge-der-H%C3%B6chstleister) (Verlagsangaben zur 3. Auflage; Seitenzahlen im Text nach dieser Auflage), Gerhard Wohland und Matthias Wiemeyer, UniBuch Verlag, 2012-10-20

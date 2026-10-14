@@ -1,0 +1,25 @@
+{{ partial "header.html" . }}
+
+{{ if not .IsHome }}
+<h1>{{ .Title | markdownify }}</h1>
+{{ end }}
+
+{{ .Content }}
+
+{{ $pages := .Pages }}
+{{ if .IsHome }}{{ $pages = where .Site.RegularPages "Section" "in" .Site.Params.mainSections }}{{ end }}
+{{ $pager := .Paginate $pages }}
+
+<ul class="post-list">
+  {{ range $pager.Pages }}{{ partial "post-item.html" . }}{{ end }}
+</ul>
+
+{{ if gt $pager.TotalPages 1 }}
+<nav class="pager">
+  {{ with $pager.Prev }}<a href="{{ .URL }}">← Neuer</a>{{ end }}
+  <span>Seite {{ $pager.PageNumber }} von {{ $pager.TotalPages }}</span>
+  {{ with $pager.Next }}<a href="{{ .URL }}">Älter →</a>{{ end }}
+</nav>
+{{ end }}
+
+{{ partial "footer.html" . }}

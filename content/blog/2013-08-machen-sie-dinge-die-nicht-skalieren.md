@@ -1,0 +1,40 @@
+---
+date: 2013-08-17
+title: "Machen Sie Dinge, die nicht skalieren"
+kicker: "Paul Graham"
+description: "Paul Graham zeigt an Airbnb und Stripe, die ihre ersten Nutzer von Hand gewannen, warum Projekte anfangs nicht skalieren, sondern einen Kunden überzeugen."
+categories: [PM]
+slug: machen-sie-dinge-die-nicht-skalieren
+---
+
+Wenn ein Konzern ein neues digitales Angebot plant, steht die Frage nach der Skalierbarkeit meist auf den ersten Seiten des Konzepts. Die Plattform soll von Beginn an für mehrere Länder ausgelegt sein, die Anbindung an das Kundenstammsystem gilt als Voraussetzung für den Start und das Controlling verlangt einen Business Case, der zeigt, wie aus tausend Nutzern im ersten Jahr hunderttausend im dritten werden. Ob es diese ersten tausend Nutzer gibt und was sie mit dem Angebot anfangen, lässt sich zu diesem Zeitpunkt nicht wissen. Geplant wird trotzdem, als stünde es fest.
+
+Paul Graham, Mitgründer des Startup-Investors Y Combinator, hat im Juli einen Essay veröffentlicht, der diese Reihenfolge umdreht. Sein Titel „Do Things that Don't Scale“ fasst nach Grahams Angabe einen der häufigsten Ratschläge zusammen, die Y Combinator seinen Gründern gibt. Viele Gründer glauben, ein Startup hebe entweder von selbst ab oder gar nicht, je nachdem, ob das Produkt gut genug ist. Graham hält dagegen, dass Startups abheben, weil ihre Gründer sie zum Abheben bringen. Er vergleicht die Anfangsphase mit der Handkurbel, mit der Autos gestartet wurden, bevor es elektrische Anlasser gab.
+
+## Nutzer von Hand gewinnen
+
+Seine Beispiele haben eines gemeinsam: Sie beschreiben Arbeit, die niemand in einen Wachstumsplan schreiben würde. Die Gründer des Zahlungsdienstleisters Stripe warteten nicht darauf, dass Interessenten einen Link zur Beta-Version ausprobierten, sondern ließen sich in solchen Fällen den Laptop geben und richteten den Dienst an Ort und Stelle ein. Die Gründer von Airbnb zogen in New York von Tür zu Tür, um Gastgeber zu gewinnen und ihnen zu helfen, ihre Angebote zu verbessern, wobei sie die Wohnungen ihrer ersten Gastgeber selbst fotografierten. Der Formulardienst Wufoo schickte jedem neuen Nutzer eine handgeschriebene Dankeskarte, solange es irgend ging. Stripe wiederum lieferte seinen ersten Kunden scheinbar sofort verfügbare Händlerkonten, die die Gründer im Hintergrund von Hand bei herkömmlichen Anbietern beantragten.
+
+Graham begründet diese Mühe mit zwei Argumenten. Das erste betrifft das Wachstum. Wer hundert Nutzer hat und jede Woche zehn Prozent hinzugewinnt, kommt nach seiner Rechnung nach einem Jahr auf rund 14.000 und nach zwei Jahren auf zwei Millionen, weshalb die kleinen Zahlen am Anfang weniger bedeuten, als sie scheinen. Das zweite Argument wiegt schwerer, weil es das Produkt betrifft. Die Rückmeldungen aus dem direkten Kontakt mit den ersten Nutzern seien die besten, die ein Team je bekommen werde, da das erste Modell davon, was Nutzer brauchen, immer ungenau sei, auch wenn man selbst zu ihnen gehöre. Wer später so groß ist, dass er auf Fokusgruppen angewiesen ist, werde sich wünschen, den Nutzern wieder bei der Arbeit zusehen zu können.
+
+## Der Konzern misst das Neue am Alten
+
+Für Konzerne ist ein Gedanke des Essays besonders aufschlussreich, der auf den ersten Blick nur Investoren und Journalisten betrifft. Graham schreibt, unerfahrene Beobachter beurteilten junge Startups unbewusst nach den Maßstäben etablierter Unternehmen und kämen deshalb zu dem Schluss, aus etwas so Kleinem könne nichts werden. Die größte Gefahr sei allerdings, dass die Gründer ihr Startup selbst so beurteilten.
+
+In einem Konzern sitzt dieser Beobachter in jedem Lenkungsausschuss. Ein Innovationsprojekt, das nach sechs Monaten zweihundert aktive Nutzer vorweisen kann, die von einem dreiköpfigen Team betreut werden, sieht neben einem Kerngeschäft mit Millionenumsätzen lächerlich aus, auch wenn diese zweihundert Nutzer das Angebot jede Woche verwenden und weiterempfehlen. Wer das Projekt nach Umsatz pro Mitarbeiter oder Kosten pro Kunde bewertet, wird es einstellen, bevor es die Gelegenheit hatte zu zeigen, ob es wachsen kann. Ebenso kommt das Gegenteil vor, wenn ein Projekt, das ohne nachgewiesene Nutzer gestartet ist, wegen seines Budgets und der geplanten Reichweite weiterläuft, weil niemand einen Maßstab hat, an dem sich das Scheitern ablesen ließe.
+
+Graham warnt in diesem Zusammenhang vor zwei Strategien, die in Konzernen besonders beliebt sind. Die erste ist der große Start, bei dem ein Produkt mit möglichst viel Aufmerksamkeit in die Welt gesetzt wird. Er hält Starts für weitgehend bedeutungslos, weil sich kaum jemand an den Start erfolgreicher Unternehmen erinnert, wohl aber an gescheiterte Starts wie den des Segway oder von Google Wave. Die zweite ist die Partnerschaft mit einem großen Unternehmen, von der sich viele Gründer den Durchbruch versprechen und die sich nach seiner Beobachtung meist als viel Arbeit mit wenig Ertrag erweist. Ein Konzernprojekt, das mit einer Pressekonferenz auf einer Messe beginnt und dessen Reichweite über eine Kooperation mit einem Handelspartner kommen soll, setzt auf beide Strategien zugleich.
+
+## Ein einziger Kunde als Form
+
+Unter den Techniken, die Graham beschreibt, passt eine besonders gut zu Unternehmen, die ihr Geld mit anderen Unternehmen verdienen. Gründern von B2B-Startups empfiehlt er manchmal, sich einen einzigen Nutzer herauszusuchen und so zu tun, als seien sie Berater, die etwas nur für diesen einen Kunden bauen. Der erste Kunde dient dabei als Gussform, an die das Produkt so lange angepasst wird, bis es passt, wobei sich in der Regel herausstellt, dass andere Kunden dasselbe brauchen. Bei seiner eigenen Firma Viaweb haben die Gründer für Händler, die die Software nicht selbst nutzen wollten, die Onlineshops eigenhändig gebaut und dabei gelernt, wie sich die Software aus Sicht eines Händlers anfühlt.
+
+Ein Mittelständler oder ein Konzern hat hier gegenüber jedem Startup einen Vorteil, den er selten nutzt. Er kennt seine Kunden seit Jahren. Sein Vertrieb weiß, welcher Händler oder Betreiber offen für Neues ist, sodass niemand von Tür zu Tür ziehen muss. Ein Team, das ein neues digitales Angebot für Bestandskunden entwickeln soll, könnte mit einem einzigen dieser Kunden beginnen, Teile des Angebots im Hintergrund von Hand erledigen und erst dann automatisieren, wenn sich zeigt, welche Teile tatsächlich gebraucht werden. Graham beschreibt den Vorteil dieser Reihenfolge so, dass man nach der Automatisierung genau wisse, was zu bauen sei, weil man es vorher selbst getan habe. Beängstigender als ein Problem, das man noch von Hand löst, sei der weitaus häufigere Fall, dass etwas automatisch läuft, das noch niemandes Problem löst.
+
+Graham zieht in seinem Essay eine Grenze, die für Agenturen und Beratungen lehrreich ist. Beratung sei das klassische Beispiel für Arbeit, die nicht skaliert, wobei sie unbedenklich bleibe, solange man nicht dafür bezahlt werde. Wer nach Stunden abrechnet, wecke beim Kunden die Erwartung, alle seine Probleme zu lösen, während ein Produktunternehmen, das sich besonders um einen Kunden bemüht, Dankbarkeit erntet, auch wenn es nicht alles löst. Wer ein internes Innovationsprojekt als Auftrag an eine Agentur vergibt, kauft deshalb die Aufmerksamkeit für den ersten Kunden als Dienstleistung ein und verliert dabei den Teil, der das Produkt besser macht.
+
+Das Gegenargument liegt nahe, weil ein Konzern kein Startup ist und für einen Pilotkunden keine Shops von Hand baut. Es übersieht, dass Grahams Ratschlag nicht von der Größe des Unternehmens abhängt, sondern von der Lage des Produkts. Ein neues Angebot, für das es noch keine nachgewiesenen Nutzer gibt, ist in jedem Unternehmen ein Startup, gleichgültig, wer die Rechnungen bezahlt. Es braucht deshalb dieselbe Handarbeit am Anfang. Dazu gehört eine Organisation, die bereit ist, diese Handarbeit nicht als Ineffizienz zu verbuchen, sondern als den günstigsten Weg, herauszufinden, ob sich die spätere Automatisierung lohnt.
+
+## Quellen
+
+- [Do Things that Don't Scale](https://paulgraham.com/ds.html), Paul Graham, paulgraham.com, 2013-07

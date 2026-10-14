@@ -1,0 +1,45 @@
+---
+date: 2021-01-01
+title: "Empowerment auf Widerruf"
+kicker: "Cagans »Empowered«"
+description: "Marty Cagans Buch „Empowered“ zeigt: Von oben gewährtes Empowerment ohne formale Entscheidungsrechte bleibt eine jederzeit widerrufbare Anweisung."
+categories: [PM, Org]
+slug: empowerment-auf-widerruf
+---
+
+Ein Manager bei Netflix trifft eine Entscheidung, die Reed Hastings für miserabel hält. Hastings setzt sich mit ihm zusammen, lässt sich die Gründe erklären und stellt fest, dass die Entscheidung auf Grundlage der Informationen, die der Manager hatte, vernünftig war. Der Fehler lag eine Ebene höher, weil die Unternehmensleitung ihm den Kontext vorenthalten hatte, den er für eine bessere Wahl gebraucht hätte. Marty Cagan nennt diese Episode aus Hastings' Buch „No Rules Rules“ in einem Beitrag vom 21. Dezember seine liebste, weil sie zusammenfasst, wofür das Netflix-Motto „lead with context and not control“ steht. Wer sehen wolle, wie ein Unternehmen aussieht, das den „Empowerment-Regler“ auf zehn stellt, finde es in diesem Buch.
+
+Der Beitrag begleitet „Empowered“, das Buch, das Cagan zusammen mit Chris Jones geschrieben hat und dessen weltweites Erscheinen für Anfang Dezember angekündigt war. Der Ausgangspunkt ist eine Beobachtung, die Cagan im November bei der Ankündigung beschrieben hat: Es sei nicht schwer, Produktteams beizubringen, wie starke Produktteams arbeiten, nur dürften sie in vielen Unternehmen nicht so arbeiten. Deshalb richtet sich das neue Buch nicht an Produktmanager, sondern an deren Führungskräfte, an die Leiter von Produkt, Design und Entwicklung bis hinauf zur Unternehmensleitung. Es geht um Coaching, Personalauswahl, Produktvision, Teamschnitt, Produktstrategie und Teamziele, also um Stoff, der nach Cagans Worten leicht 400 Seiten füllt.
+
+## Der Lackmustest und sein Prüfer
+
+Wie Cagan sich das Ergebnis vorstellt, hat er im November in einem Text über Produktführung genauer beschrieben, als es Formeln wie „Kontext statt Kontrolle“ vermuten lassen. Die Führung leitet aus der Strategie ein oder zwei Probleme ab, die ein Team in einem Quartal lösen soll. Das Team schlägt Messgrößen für den Erfolg vor und bespricht sie mit der Führung. Den Lackmustest für Empowerment sieht Cagan darin, ob das Team selbst entscheiden kann, wie es die ihm zugewiesenen Probleme am besten löst. Es brauche starke Führungskräfte, die selbstsicher genug seien, die Menschen, die für sie arbeiten, tatsächlich zu befähigen.
+
+An diesem Satz lässt sich ablesen, worauf das ganze Modell ruht. Ob ein Team die Freiheit über den Lösungsweg bekommt, hängt von der Selbstsicherheit derjenigen ab, die ihm diese Freiheit gewähren oder vorenthalten. Den Test, ob Empowerment vorliegt, führt dieselbe Instanz durch, die es gewährt hat und es jederzeit zurücknehmen kann. Daran ändert auch der beste Kontext nichts, weil Kontext von oben nach unten fließt und dabei die Richtung behält, in der Macht fließt.
+
+Gerhard Wohland hat dieses Problem in den „Denkwerkzeugen der Höchstleister“ in zwei Sätzen gefasst. „Ein Rat ist nur möglich, wenn er ohne Risiko abgelehnt werden kann. Ein Mächtiger kann keinen Rat geben, das würde als Anweisung wirken.“ (S. 140) Für Wohland folgt daraus, dass Führung im engeren Sinn keine Macht haben darf. Für Cagans Modell folgt daraus etwas Unbequemeres: Wenn eine Bereichsleiterin, die über Budget, Beförderung und Fortbestand eines Teams entscheidet, ihrem Team Kontext liefert, hört das Team darin eine Präferenz. Ein Team, das die Präferenz ignoriert und sich irrt, trägt ein anderes Risiko als eine Führungskraft, die ihren Kontext unklar formuliert hat. Die Einladung zur Selbstständigkeit kommt deshalb mit derselben Autorität an wie jede andere Weisung. Viele Teams werden sie entsprechend behandeln, indem sie selbstständig genau das tun, was sie für erwartet halten.
+
+## Wer am Ende entscheidet
+
+Das Paradox ist kein Argument gegen das Buch. Cagan und Jones beschreiben mit großer Genauigkeit, was Führung tun muss, damit Teams Probleme lösen können, statt Funktionslisten abzuarbeiten. Ihre Kritik an einer Führung, die sich in Detailentscheidungen verliert, trifft auf viele Unternehmen im deutschsprachigen Raum mindestens so zu wie auf amerikanische. Was fehlt, ist die Frage, in welcher Form sich die gewährte Freiheit gegen die Führung behaupten kann, die sie gewährt hat. Haltung, Vertrauen und Selbstsicherheit sind Eigenschaften von Personen. Sie wechseln mit der Besetzung einer Stelle, mit der Quartalslage und mit der Laune nach einem schwierigen Kundengespräch.
+
+Stefan Kühl würde an dieser Stelle auf die Formalstruktur verweisen. Wo nicht festgelegt ist, wer über welche Frage entscheidet, entscheidet trotzdem jemand, allerdings nach informalen Regeln: wer den kürzeren Weg zur Geschäftsführung hat, wer am längsten im Haus ist, wer im entscheidenden Termin am lautesten argumentiert. In der Podcastfolge vom 28. Dezember, die er mit Andreas Hermwille aufgenommen hat, zerlegt Kühl Agilität in drei Maßnahmen, den Abbau von Hierarchie, die Auflösung von Silos und die Arbeit in kurzen Schritten mit offenem Ergebnis. Bei jeder fragen beide, was man sich mit ihr einhandelt. Empowerment ist die Führungsvariante der ersten Maßnahme und teilt ihr Risiko. Wird Hierarchie nur in der Kommunikation abgebaut, ohne dass sich die Zuständigkeiten ändern, entsteht keine Selbstorganisation, sondern eine Hierarchie, die niemand mehr ausspricht.
+
+Ein Produktteam im Mittelstand, das nach der Lektüre von „Empowered“ für befähigt erklärt wird, kann deshalb an wenigen Punkten prüfen, ob sich etwas geändert hat. Es kann fragen, ob es über die Reihenfolge seiner Arbeit entscheidet oder einen Vorschlag macht, den ein Gremium bestätigt, ob ein Vertriebsleiter eine zugesagte Kundenfunktion an ihm vorbei in die Planung schieben kann und ob die Teamziele, die es selbst mitformuliert hat, im Zielvereinbarungsgespräch noch dieselben sind. Solange diese Fragen nicht schriftlich beantwortet sind, bleibt Empowerment eine Absichtserklärung, deren Gültigkeit vom nächsten Konflikt abhängt.
+
+## Kompetenz als Führungsaufgabe
+
+Petra Wille setzt an einem anderen Punkt an, der im selben Monat sichtbar wurde. Mit dem PMwheel, das sie am 17. Dezember auf produktbezogen.de ausführlich vorgestellt hat, beschreibt sie die Tätigkeiten von Produktmanagern als Kompetenzfelder, an denen sich Selbsteinschätzung und Entwicklungsgespräche ausrichten lassen. Der Anstoß kam nach ihrer Darstellung 2016 von einem Kunden mit 25 Produktmanagern, der wollte, dass jeder von ihnen die Rolle besser versteht. Gerichtet ist das Werkzeug ausdrücklich auch an Heads of Product und Teamleads, die mit ihm Entwicklungsgespräche führen und Einstellungsentscheidungen treffen sollen.
+
+Darin liegt eine nüchterne Ergänzung zu Cagan. Entscheidungsrechte für ein Team sind nur so viel wert wie die Fähigkeit der Menschen, sie auszufüllen. Diese Fähigkeit entsteht nicht durch Ermutigung, sondern durch Entwicklung, die jemand verantwortet. Ein Kompetenzmodell, das in Entwicklungsgesprächen verwendet wird, ist ebenfalls ein Stück Formalstruktur: Es legt fest, woran gute Produktarbeit gemessen wird. Damit entzieht es diese Bewertung dem Eindruck, den jemand in der letzten Präsentation hinterlassen hat. In Unternehmen, in denen es für Produktmanager weder eine Karrierestufe noch ein beschriebenes Kompetenzprofil gibt, wäre das bereits mehr Veränderung als jede Empowerment-Rede auf der Weihnachtsfeier per Videokonferenz.
+
+Empowerment als Führungsaufgabe zu beschreiben, ist deshalb richtig, solange damit nicht gemeint ist, dass Führung durch bessere Haltung Kontrolle abgibt. Abgeben lässt sich Kontrolle nur dort, wo sie durch eine Regel ersetzt wird, auf die sich das Team auch gegen die eigene Führung berufen kann. Wer Teams befähigen will, muss bereit sein, eine Entscheidung zu verlieren.
+
+## Quellen
+
+- [Lead with Context not Control](https://www.svpg.com/lead-with-context-not-control/), Marty Cagan, SVPG, 2020-12-21
+- [Inspired and Empowered](https://www.svpg.com/inspired-and-empowered/) (Ankündigung von EMPOWERED, Erscheinen Anfang Dezember), Marty Cagan, SVPG, 2020-11-09
+- [Product Leadership Is Hard](https://www.svpg.com/product-leadership-is-hard/) (Teamziele und „litmus test for empowerment“), Marty Cagan, SVPG, 2020-11-19
+- [Denkwerkzeuge der Höchstleister](https://www.kulturkaufhaus.de/de/detail/ISBN-9783934900110/Wohland-Gerhard/Denkwerkzeuge-der-H%C3%B6chstleister) (Verlagsangaben zur 3. Auflage; Seitenzahlen im Text nach dieser Auflage), Gerhard Wohland und Matthias Wiemeyer, UniBuch Verlag, 2012-10-20
+- [#17 Agilität - Über die Vor- und Nachteile, wenn man Silos und Hierarchien abbaut](https://creators.spotify.com/pod/profile/wahnsinn/episodes/17-Agilitt---ber-die-Vor--und-Nachteile--wenn-man-Silos-und-Hierarchien-abbaut-eo8vjq), Stefan Kühl und Andreas Hermwille, Der ganz formale Wahnsinn, 2020-12-28
+- [Wie sich als Produktmanager weiterentwickeln? Das PMwheel könnte dein Kompass werden!](https://www.produktbezogen.de/als-produktmanager-weiterentwickeln-pmwheel/), Petra Wille, produktbezogen.de, 2020-12-17

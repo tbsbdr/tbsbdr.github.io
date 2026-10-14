@@ -1,0 +1,38 @@
+---
+date: 2018-12-23
+title: "Führen ohne Titel kann man lernen"
+kicker: "»Lateral Leadership«"
+description: "Tim Herbigs Buch „Lateral Leadership“ zeigt, wie Produktmanager mit Empathie und Eskalation Teams ohne Weisungsbefugnis, gestützt auf Ansehen, führen."
+categories: [PM, Org]
+slug: fuehren-ohne-titel-kann-man-lernen
+---
+
+Siebzig Seiten umfasst das Buch, das Tim Herbig Ende November als E-Book veröffentlicht hat. Es behandelt ein Problem, das in Stellenbeschreibungen für Produktmanager selten erwähnt wird, obwohl es den Arbeitsalltag bestimmt. Wer ein Produkt verantwortet, braucht die Mitarbeit von Entwicklern, Gestaltern, Vertrieb und Support, ohne einem von ihnen etwas anweisen zu können. „Lateral Leadership. A Practical Guide for Agile Product Managers“ ist bei Sense & Respond Press erschienen, einem kleinen Verlag, dessen Reihe Jeff Gothelf und Josh Seiden herausgeben. Geschrieben hat es jemand, der dieses Problem aus der Innensicht kennt: Herbig hat digitale Produkte bei XING, Gruner+Jahr und mehreren kleineren Startups mitgestaltet und organisiert das Hamburger Treffen ProductTank mit. Dass ein Praktiker aus dem deutschsprachigen Raum dieses Buch geschrieben hat, merkt man an der Nüchternheit, mit der es seinen Gegenstand behandelt.
+
+## Gleichrangig und trotzdem verantwortlich
+
+Herbigs Ausgangspunkt ist eine Verschiebung, die agile Arbeitsweisen mit sich bringen und die selten ausgesprochen wird. Agile Teams setzen Geschäft, Gestaltung und Technik auf eine Ebene, auf der sie als Gleichrangige zusammenarbeiten sollen. Für die Arbeit im Team ist das ein Gewinn, für die Rolle, die das Team auf ein Ziel ausrichten soll, eine Zumutung. Produktmanager, heißt es in der Beschreibung des Buchs, verfügen nicht über das Fachwissen ihrer neuen Kollegen und müssen ihren Auftrag trotzdem erfüllen, ohne das Sicherheitsnetz hierarchischer Macht. Herbig gliedert die Antwort darauf in die strategische Ausrichtung mit dem Team und die individuelle Ausrichtung mit einzelnen Teammitgliedern. Als Werkzeuge nennt er Empathie und Eskalation, beide ausdrücklich als hilfreich.
+
+Dass Eskalation in dieser Aufzählung auftaucht, ist bemerkenswert, weil sie in der agilen Literatur meist als Zeichen gescheiterter Zusammenarbeit gilt. Wer in einem mittelständischen Unternehmen eine Produktrolle innehat, weiß, dass es Konflikte gibt, die sich zwischen Gleichrangigen nicht lösen lassen, etwa wenn die Entwicklungsleitung andere Prioritäten setzt als die Produktverantwortung oder wenn ein Großkunde über den Vertrieb eine Funktion einfordert, die nicht in die Strategie passt. Eine Anleitung, die Eskalation als legitimes Werkzeug behandelt, nimmt diese Lage ernst, statt sie mit dem Bild des dienenden Anführers zu überdecken.
+
+## Eine alte Idee mit neuer Adresse
+
+Die Idee ist älter als die agile Bewegung. Die Beratungsfirma Metaplan hat 2002 beschrieben, was sie „Laterales Führen“ nennt, nämlich die Aufgabe, „Verständigung ohne Weisungskompetenz herbeizuführen“. Unter den Beispielen jenes Papiers steht eine Produktmanagerin, die einen neuen Artikel pünktlich auf den Markt bringen muss und dazu Produktentwicklung, Qualitätssicherung, Vertrieb und eine Werbeagentur braucht, während die Instanz, die Druck machen könnte, drei Ebenen über ihr sitzt. Stefan Kühl hat das Konzept 2016 in einer kurzen Handreichung zusammengefasst und auf drei Mechanismen zurückgeführt, Verständigung, Macht und Vertrauen. Ein Kapitel seines Bändchens trägt den Titel „Die Rückbindung an die Formalstruktur von Organisationen“. Laterales Führen findet danach nicht außerhalb der formalen Ordnung statt, sondern bleibt an sie zurückgebunden.
+
+Herbigs Eskalation ist die praktische Seite dieser Rückbindung. Wer einen Konflikt nach oben tragen kann, gewinnt in Verhandlungen zwischen Gleichrangigen an Gewicht, auch wenn er diese Möglichkeit selten nutzt. Wer es bei jeder Meinungsverschiedenheit tut, verbraucht das Vertrauen, auf das er im nächsten Konflikt angewiesen ist. Das Metaplan-Papier formuliert die Konsequenz in einem Satz, den man in agilen Schulungen kaum hört: „Macht gehört zur Organisation wie die Luft zum Leben.“ In der Beschreibung von Herbigs Buch kommt das Wort Macht nur als das vor, was Produktmanagern fehlt. Für eine Anleitung, die Produktleuten im Alltag helfen will, ist diese Zurückhaltung verständlich, weil sich Empathie leichter üben lässt als der Umgang mit Machtquellen. Wer das Buch liest, sollte allerdings wissen, dass hinter jeder gelungenen Ausrichtung eines Teams auch eine Verteilung von Einfluss steht.
+
+## Ansehen statt Anweisung
+
+Gerhard Wohland und Matthias Wiemeyer haben in ihren „Denkwerkzeugen der Höchstleister“ eine Definition von Führung vorgeschlagen, die Herbigs Ansatz von einer anderen Seite stützt: „Führung ist konstruktive Störung peripherer Selbstorganisation, nicht auf Basis von Macht, sondern von Ansehen.“ (S. 105) Ansehen entsteht nicht durch eine Stellenbeschreibung, sondern durch Arbeit, die andere als nützlich erfahren. Ein Produktmanager, der Kunden kennt, Zahlen aus dem Betrieb liefert und Entscheidungen begründet, statt sie zu verkünden, erwirbt diese Art von Ansehen. Ein Product Owner, dessen Tätigkeit sich darauf beschränkt, Tickets zu sortieren, erwirbt sie nicht, weil seine Arbeit für das Team keinen Unterschied macht, den es nicht auch selbst herstellen könnte.
+
+Das betrifft Unternehmen ebenso wie die Menschen in Produktrollen. Viele Organisationen haben in den vergangenen Jahren Produktmanager eingestellt oder Product Owner benannt, ohne zu klären, worauf deren Einfluss beruhen soll. Sie vertrauen darauf, dass sich Führung ohne Titel von selbst ergibt, wenn die richtige Person die Rolle übernimmt. Herbigs Buch zeigt, dass es sich um ein Handwerk handelt, das sich beschreiben und lernen lässt, mit Werkzeugen für die Ausrichtung auf ein gemeinsames Ziel, für Gespräche mit Einzelnen und für den Fall, dass beides nicht reicht.
+
+Damit schließt es eine Lücke, die zwischen der organisationssoziologischen Literatur und dem Alltag in Produktteams lange offen war. Kühl und Metaplan erklären, warum laterales Führen funktioniert und wo seine Grenzen liegen. Herbig beschreibt, was ein Produktmanager am Montagmorgen tun kann, wenn das Team auf ein Ziel ausgerichtet werden soll, über das niemand Weisungen erteilen darf. Beides zusammen ergibt ein vollständigeres Bild als jede der beiden Perspektiven allein. Für Produktleute, die sich in dieser Lage wiedererkennen, ist Herbigs schmales Buch der praktischere Einstieg.
+
+## Quellen
+
+- [Lateral Leadership: A Practical Guide for Agile Product Managers](https://www.goodreads.com/book/show/42085044-lateral-leadership) (Buchbeschreibung, Kindle-Ausgabe, 70 Seiten, „Published November 30, 2018“), Tim Herbig, Sense & Respond Press, 2018-11-30
+- [Lateral Leadership](https://web.archive.org/web/20180513024656/https://www.senseandrespondpress.com/lateral-leadership) (Verlagsankündigung mit Autorenangaben, Archivkopie vom 2018-05-13), Sense & Respond Press, 2018-05
+- [Laterales Führen](https://web.archive.org/web/20030405124321/http://www.metaplan.de:80/download/LateralesFuehrenWasIstDas.pdf), Metaplan, 2002-02-18
+- [Laterales Führen. Eine kurze organisationstheoretisch informierte Handreichung](https://web.archive.org/web/20161214085547/http://www.springer.com:80/de/book/9783658134280) (Verlagsseite mit Inhaltsverzeichnis, Archivkopie vom 2016-12-14), Stefan Kühl, Springer VS, 2016-07-11
+- [Denkwerkzeuge der Höchstleister](https://www.kulturkaufhaus.de/de/detail/ISBN-9783934900110/Wohland-Gerhard/Denkwerkzeuge-der-H%C3%B6chstleister) (Verlagsangaben zur 3. Auflage; Seitenzahlen im Text nach dieser Auflage), Gerhard Wohland und Matthias Wiemeyer, UniBuch Verlag, 2012-10-20
