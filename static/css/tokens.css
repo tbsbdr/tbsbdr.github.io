@@ -1,0 +1,71 @@
+/* tbaader.de Design-Tokens
+   Immer Darkmode. Palette "02 reduziert" mit Türkis-Akzent.
+   Schrift: Atkinson Hyperlegible Next (Fallback: Atkinson Hyperlegible). */
+
+:root {
+  color-scheme: dark;
+
+  /* Farben */
+  --color-bg: #07090f;            /* Seitenhintergrund, fast schwarz */
+  --color-surface: #0e121b;       /* Zitat, Footer, CTA-Kasten */
+  --color-surface-hover: #121826; /* Hover auf Links/Buttons ohne Füllung */
+  --color-text: #e6eaf0;          /* Fließtext, Überschriften (kein reines Weiß) */
+  --color-text-strong: #ffffff;   /* <strong> im Fließtext */
+  --color-text-soft: #c9cfd8;     /* Anreißer, Lead, Rolle */
+  --color-text-muted: #9aa3b2;    /* Datum, Hashtags, Meta, Unterzeile */
+  --color-accent: #5fd0bc;        /* Türkis: Dachzeile, Links im Text, Fokus, CTA */
+  --color-accent-hover: #7fe0cf;
+  --color-on-accent: #07090f;     /* Text auf Türkis */
+  --color-border: #232a38;        /* Trennlinien, Kartenrahmen */
+  --color-border-strong: #3a4252; /* Rahmen inaktiver Nav-/Sekundärbuttons */
+  --color-border-subtle: #1a2030; /* feine Listen-Trennlinien (Themenseite) */
+
+  /* Verlauf der alten Seite, gedämpft. Nur als Trennlinie unter dem Header. */
+  --gradient-rule: linear-gradient(90deg, #355ba8, #3f9384);
+  /* Original zum Vergleich: linear-gradient(90deg, #4a86f4, #5fd0bc) auf #111827 */
+
+  /* Schrift */
+  --font-sans: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --weight-regular: 400;
+  --weight-medium: 500;   /* Grundgewicht Fließtext */
+  --weight-bold: 800;     /* Überschriften, Titel, Buttons */
+
+  /* Schriftgrößen (rem, Basis 16px) */
+  --fs-xs: 0.9375rem;   /* 15 */
+  --fs-sm: 1rem;        /* 16 Meta, Hashtags */
+  --fs-meta: 1.0625rem; /* 17 Datum, Footer */
+  --fs-nav: 1.125rem;   /* 18 Navigation, Buttons */
+  --fs-kicker: 1.1875rem; /* 19 Dachzeile */
+  --fs-body: 1.3125rem; /* 21 Fließtext Artikel */
+  --fs-lead: 1.5rem;    /* 24 Anreißer, Zitat */
+  --fs-claim: 1.75rem;  /* 28 Claim, Logo */
+  --fs-h2: 1.875rem;    /* 30 */
+  --fs-list-title: 2.125rem; /* 34 Posttitel Startseite */
+  --fs-cta: 2.25rem;    /* 36 CTA-Überschrift */
+  --fs-h1: 3.25rem;     /* 52 */
+
+  --lh-tight: 1.1;
+  --lh-heading: 1.2;
+  --lh-lead: 1.45;
+  --lh-body: 1.65;
+
+  --tracking-heading: -0.01em;
+
+  /* Layout */
+  --container: 55rem;   /* 880px Seitenbreite */
+  --measure: 38rem;     /* Lesebreite Artikel */
+  --gutter: 1.5rem;
+
+  /* Radien: leicht rund */
+  --radius-sm: 4px;     /* Buttons, Nav, Links */
+  --radius-md: 6px;     /* Karten, Zitat, Footer, Foto, CTA-Kasten */
+
+  /* Linien */
+  --rule-header: 3px;
+  --rule: 2px;
+
+  /* Interaktion */
+  --touch-min: 3rem;    /* 48px Mindesthöhe Nav */
+  --touch-cta: 3.5rem;  /* 56px CTA */
+  --transition: .15s ease-out;
+}

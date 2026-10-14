@@ -1,0 +1,13 @@
+/* Ergänzungen zum Handoff (tokens.css und site.css bleiben 1:1 wie geliefert).
+   Lange deutsche Komposita („Anforderungsverwalter“, „Barrierefreiheitsstärkungsgesetz“)
+   und lange Linktexte sprengen bei 375 px die Breite. */
+h1, h2, .post-teaser__title, .topic__posts a, .post-nav__title {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+.prose a { overflow-wrap: anywhere; }
+
+/* Auf schmalen Bildschirmen auch Anreißer und Fließtext trennen. */
+@media (max-width: 40rem) {
+  .lead, .post-teaser__desc, .prose { hyphens: auto; overflow-wrap: break-word; }
+}
