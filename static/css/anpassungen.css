@@ -11,3 +11,22 @@ h1, h2, .post-teaser__title, .topic__posts a, .post-nav__title {
 @media (max-width: 40rem) {
   .lead, .post-teaser__desc, .prose { hyphens: auto; overflow-wrap: break-word; }
 }
+
+/* Abweichung vom Styleguide (Wunsch 2026-10-14):
+   Hover bei Titeln, Hashtags und Links ist nur eine Unterstreichung, ohne Hintergrund und
+   ohne dickere Linie. Active (Drücken) hat keinen eigenen Effekt. Nav-Buttons, Buttons und
+   die Vorheriger-Karte behalten ihren Hover-Hintergrund. */
+a:hover { text-decoration-thickness: 2px; }
+.plain:hover { background: none; text-decoration: underline; }
+.site-nav a:hover { text-decoration: none; }
+.site-nav a:not([aria-current]):hover { background: var(--color-surface-hover); }
+
+a:active, .plain:active { background: none; color: var(--color-text); }
+.tags a:active { color: var(--color-text-muted); }
+.prose a:active, .link-accent:active { color: var(--color-accent); }
+.btn--primary:active { background: var(--color-accent); color: var(--color-on-accent); }
+.btn--primary:hover:active { background: var(--color-accent-hover); }
+.btn:hover:active, .post-nav a:hover:active { background: var(--color-surface-hover); }
+
+/* Name oben links: weder Hover- noch Active-Effekt (Fokusrahmen bleibt für Tastatur). */
+.site-title:hover, .site-title:active { background: none; color: var(--color-text); text-decoration: none; }
