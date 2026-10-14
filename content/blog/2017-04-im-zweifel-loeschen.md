@@ -3,7 +3,7 @@ date: 2017-04-30
 title: "Im Zweifel löschen"
 kicker: "Netzwerkdurchsetzungsgesetz"
 description: "Anhand der Löschquoten von Facebook, Twitter und YouTube zeigt der Artikel, warum das NetzDG Plattformen über einseitige Bußgelder zum Löschen verleitet."
-categories: [Plattformen, Netzpolitik]
+themen: [Plattformen, Netzpolitik]
 slug: im-zweifel-loeschen
 ---
 

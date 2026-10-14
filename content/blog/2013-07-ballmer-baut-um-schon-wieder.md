@@ -3,7 +3,7 @@ date: 2013-07-27
 title: "Ballmer baut um – schon wieder"
 kicker: "»One Microsoft«"
 description: "Steve Ballmers Umbau zu „One Microsoft“ kehrt die Spartenreform von 2005 um und zeigt, wie Reorganisationen pendeln, ohne fehlende Strategie zu ersetzen."
-categories: [Org, Markt]
+themen: [Org, Markt]
 slug: ballmer-baut-um-schon-wieder
 ---
 

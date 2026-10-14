@@ -3,7 +3,7 @@ date: 2011-05-29
 title: "Wie Konzerne lernen, Nutzern zuzusehen"
 kicker: "HPI School of Design Thinking"
 description: "Am Beispiel der HPI School of Design Thinking mit Partnern wie Daimler zeigt sich, wie Konzerne durch Nutzerbeobachtung statt Lastenhefte entwickeln."
-categories: [PM, Methoden]
+themen: [PM, Methoden]
 slug: wie-konzerne-lernen-nutzern-zuzusehen
 ---
 

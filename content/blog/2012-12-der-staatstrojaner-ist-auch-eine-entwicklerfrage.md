@@ -3,7 +3,7 @@ date: 2012-12-30
 title: "Der Staatstrojaner ist auch eine Entwicklerfrage"
 kicker: "Chaos Communication Congress"
 description: "Der Chaos Communication Congress zeigt an NSA-Überwachung und dem Staatstrojaner von DigiTask, dass Entwicklungsentscheidungen über Missbrauch entscheiden."
-categories: [Tech, Ethik]
+themen: [Tech, Ethik]
 slug: der-staatstrojaner-ist-auch-eine-entwicklerfrage
 ---
 

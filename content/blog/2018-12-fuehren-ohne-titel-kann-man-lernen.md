@@ -3,7 +3,7 @@ date: 2018-12-23
 title: "Führen ohne Titel kann man lernen"
 kicker: "»Lateral Leadership«"
 description: "Tim Herbigs Buch „Lateral Leadership“ zeigt, wie Produktmanager mit Empathie und Eskalation Teams ohne Weisungsbefugnis, gestützt auf Ansehen, führen."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: fuehren-ohne-titel-kann-man-lernen
 ---
 

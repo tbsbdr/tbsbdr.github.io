@@ -3,7 +3,7 @@ date: 2024-05-11
 title: "Der Maintainer war allein"
 kicker: "xz-Hintertür"
 description: "Die xz-Hintertür zeigt am überlasteten Maintainer Lasse Collin, dass fehlende Organisation in Open-Source-Projekten Angriffe erleichtert."
-categories: [Open Source, Tech, Org]
+themen: [Open Source, Tech, Org]
 slug: der-maintainer-war-allein
 ---
 

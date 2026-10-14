@@ -3,7 +3,7 @@ date: 2022-05-28
 title: "Grüne Folien, rote Realität"
 kicker: "OKR-Theater"
 description: "Tim Herbigs Diagnose des OKR-Theaters und Wohlands Denkwerkzeuge zeigen: Zielsysteme unter hoher Dynamik erzeugen grüne Folien, nicht schlechte Umsetzung."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: gruene-folien-rote-realitaet
 ---
 

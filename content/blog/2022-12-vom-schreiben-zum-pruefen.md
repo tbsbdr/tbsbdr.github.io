@@ -3,7 +3,7 @@ date: 2022-12-17
 title: "Vom Schreiben zum Prüfen"
 kicker: "ChatGPT"
 description: "ChatGPTs rasante Verbreitung und der Streit bei Stack Overflow zeigen: Produktarbeit verschiebt sich vom Herstellen von Text zum Prüfen der Ergebnisse."
-categories: [KI, Tech, PM]
+themen: [KI, Tech, PM]
 slug: vom-schreiben-zum-pruefen
 ---
 

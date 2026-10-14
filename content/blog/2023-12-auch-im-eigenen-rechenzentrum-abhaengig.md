@@ -3,7 +3,7 @@ date: 2023-12-25
 title: "Auch im eigenen Rechenzentrum abhängig"
 kicker: "Broadcom und VMware"
 description: "Broadcoms Ende der VMware-Dauerlizenzen zeigt, dass auch der Betrieb im eigenen Rechenzentrum nicht vor Abhängigkeit von einem Softwarehersteller schützt."
-categories: [Markt, Souveränität]
+themen: [Markt, Souveränität]
 slug: auch-im-eigenen-rechenzentrum-abhaengig
 ---
 

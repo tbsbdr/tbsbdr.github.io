@@ -3,7 +3,7 @@ date: 2021-01-31
 title: "Warum Elastic die Lizenz ändern musste"
 kicker: "Elastic gegen Amazon"
 description: "Amazons Fork von Elasticsearch nach Elastics Lizenzwechsel zeigt, warum sich Elastic gegen einen Konzern wehren musste, der ihren Code und Namen verkaufte."
-categories: [Markt, Open Source]
+themen: [Markt, Open Source]
 slug: warum-elastic-die-lizenz-aendern-musste
 ---
 

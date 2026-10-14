@@ -3,7 +3,7 @@ date: 2025-11-30
 title: "Kostenersparnis 26 Prozent, Freiheit 5 Prozent"
 kicker: "Bitkom-Studie"
 description: "Laut Bitkom-Studie nennen 26 Prozent der Unternehmen Kostenersparnis als größten Open-Source-Vorteil, nur 5 Prozent den Ausweg aus der Herstellerbindung."
-categories: [Open Source, Souveränität, Org]
+themen: [Open Source, Souveränität, Org]
 slug: kostenersparnis-26-prozent-freiheit-5-prozent
 ---
 

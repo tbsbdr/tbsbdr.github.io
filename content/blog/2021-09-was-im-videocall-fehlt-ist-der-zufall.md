@@ -3,7 +3,7 @@ date: 2021-09-19
 title: "Was im Videocall fehlt, ist der Zufall"
 kicker: "Zoom-Müdigkeit"
 description: "Microsofts Nutzungsdaten und Stefan Kühls Analyse zeigen: Zoom-Müdigkeit entsteht aus fehlenden zufälligen Begegnungen, nicht aus schlechter Technik."
-categories: [Org, Remote, Tech]
+themen: [Org, Remote, Tech]
 slug: was-im-videocall-fehlt-ist-der-zufall
 ---
 

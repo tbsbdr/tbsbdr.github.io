@@ -3,7 +3,7 @@ date: 2024-03-31
 title: "Hersteller haften, Hobbyprojekte nicht"
 kicker: "Cyber Resilience Act"
 description: "Der Cyber Resilience Act macht Hersteller für Softwaresicherheit haftbar, nimmt aber nicht-kommerzielle Open-Source-Projekte von der Haftung aus."
-categories: [Tech, Regulierung, Open Source]
+themen: [Tech, Regulierung, Open Source]
 slug: hersteller-haften-hobbyprojekte-nicht
 ---
 

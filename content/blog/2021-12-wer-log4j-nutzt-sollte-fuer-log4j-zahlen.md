@@ -3,7 +3,7 @@ date: 2021-12-26
 title: "Wer Log4j nutzt, sollte für Log4j zahlen"
 kicker: "Log4Shell"
 description: "Die von sechs unbezahlten Freiwilligen gepflegte Bibliothek Log4j und die Lücke Log4Shell zeigen, warum Open-Source-Nutzer für deren Pflege zahlen müssen."
-categories: [Tech, Open Source, Souveränität]
+themen: [Tech, Open Source, Souveränität]
 slug: wer-log4j-nutzt-sollte-fuer-log4j-zahlen
 ---
 

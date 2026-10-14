@@ -3,7 +3,7 @@ date: 2012-10-21
 title: "Erst die Klage bringt Netflix die Untertitel"
 kicker: "WCAG wird ISO-Norm"
 description: "Dass die WCAG 2.0 als ISO-Norm gilt, ändert nichts: Erst eine Klage zwingt Netflix zu Untertiteln, private Anbieter bleiben hierzulande ohne Pflicht."
-categories: [a11y]
+themen: [a11y]
 slug: erst-die-klage-bringt-netflix-die-untertitel
 ---
 

@@ -3,7 +3,7 @@ date: 2014-01-01
 title: "Die Chefs gehen, die Hierarchie bleibt"
 kicker: "Holacracy bei Zappos"
 description: "Zappos ersetzt Manager durch das Regelwerk Holacracy mit Kreisen und Rollen, doch dessen Verfassung zeigt, dass Hierarchie nur unsichtbar wird."
-categories: [Org]
+themen: [Org]
 slug: die-chefs-gehen-die-hierarchie-bleibt
 ---
 

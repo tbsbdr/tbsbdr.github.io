@@ -3,7 +3,7 @@ date: 2018-11-25
 title: "Belohnt wird, was geliefert wird"
 kicker: "»Escaping the Build Trap«"
 description: "Melissa Perris Buch „Escaping the Build Trap“ erklärt, warum Unternehmen Output statt Outcome belohnen – eine Logik, die den Mittelstand genau trifft."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: belohnt-wird-was-geliefert-wird
 ---
 

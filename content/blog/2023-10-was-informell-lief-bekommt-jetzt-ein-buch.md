@@ -3,7 +3,7 @@ date: 2023-10-21
 title: "Was informell lief, bekommt jetzt ein Buch"
 kicker: "Product Ops"
 description: "Neue Bücher von Melissa Perri und Petra Wille zu Product Operations und Communities of Practice formalisieren, was in Produktteams bisher informal ablief."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: was-informell-lief-bekommt-jetzt-ein-buch
 ---
 

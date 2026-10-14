@@ -3,7 +3,7 @@ date: 2025-07-19
 title: "Vibe Coding macht keine Programmierer"
 kicker: "Vibe Coding"
 description: "David Heinemeier Hansson und Wohlands Unterscheidung von Wissen und Können erklären, warum Vibe Coding Software, aber keine Programmierkompetenz erzeugt."
-categories: [Tech, KI, Org]
+themen: [Tech, KI, Org]
 slug: vibe-coding-macht-keine-programmierer
 ---
 

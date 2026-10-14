@@ -3,7 +3,7 @@ date: 2016-03-25
 title: "Wie Untergebene ihre Vorgesetzten lenken"
 kicker: "Luhmanns »Der neue Chef«"
 description: "Anlass ist der Essayband „Der neue Chef“ von Niklas Luhmann über Ministerien, in denen Mitarbeiter Vorgesetzte durch Takt lenken und Hierarchien stützen."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: wie-untergebene-ihre-vorgesetzten-lenken
 ---
 

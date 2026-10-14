@@ -3,7 +3,7 @@ date: 2020-09-26
 title: "Hotfix ohne Freigabe"
 kicker: "Brauchbare Illegalität"
 description: "Stefan Kühls Buch „Brauchbare Illegalität“ zeigt an Hotfixes und Alleingängen in Produktteams, warum geduldete Regelbrüche Organisationen am Laufen halten."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: hotfix-ohne-freigabe
 ---
 

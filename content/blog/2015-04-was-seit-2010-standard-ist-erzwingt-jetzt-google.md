@@ -3,7 +3,7 @@ date: 2015-04-26
 title: "Was seit 2010 Standard ist, erzwingt jetzt Google"
 kicker: "Googles Mobile-Update"
 description: "Googles Mobile-Friendly-Update von 2015 zeigt an alten Websites, dass erst ein Rankingfaktor durchsetzt, was seit 2010 längst Standard war."
-categories: [Mobile, a11y, PM]
+themen: [Mobile, a11y, PM]
 slug: was-seit-2010-standard-ist-erzwingt-jetzt-google
 ---
 

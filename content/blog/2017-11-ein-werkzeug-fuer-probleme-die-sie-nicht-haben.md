@@ -3,7 +3,7 @@ date: 2017-12-02
 title: "Ein Werkzeug für Probleme, die Sie nicht haben"
 kicker: "Kubernetes"
 description: "Mit Amazons neuem Kubernetes-Dienst EKS zeigt der Artikel, warum Eigenbetrieb von Kubernetes-Clustern für die meisten Mittelständler Verschwendung ist."
-categories: [Tech, Cloud]
+themen: [Tech, Cloud]
 slug: ein-werkzeug-fuer-probleme-die-sie-nicht-haben
 ---
 

@@ -3,7 +3,7 @@ date: 2013-06-30
 title: "Das Problem ist nicht nur die NSA"
 kicker: "PRISM"
 description: "Die PRISM-Enthüllungen zeigen laut Christian Stöcker, dass nicht nur die NSA, sondern die Datensammlungen der Internetkonzerne selbst das Problem sind."
-categories: [Souveränität, Cloud]
+themen: [Souveränität, Cloud]
 slug: das-problem-ist-nicht-nur-die-nsa
 ---
 

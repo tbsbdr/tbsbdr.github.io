@@ -3,7 +3,7 @@ date: 2012-03-10
 title: "Halbfertig ist nicht minimal"
 kicker: "Minimum Viable Product"
 description: "Marty Cagan unterscheidet ein bloß funktionierendes Minimal Product vom echten MVP, das Kunden wirklich wollen, und warnt vor dem Etikett für Halbfertiges."
-categories: [PM]
+themen: [PM]
 slug: halbfertig-ist-nicht-minimal
 ---
 

@@ -1,0 +1,17 @@
+{{- /* Aktiver Menüpunkt: Blog gilt für Startseite, Archiv und Artikel, Themen für die Taxonomie-Seite. */ -}}
+{{- $current := "" -}}
+{{- if or .IsHome (eq .Section "blog") }}{{ $current = "blog" }}
+{{- else if eq .Type "themen" }}{{ $current = "themen" }}
+{{- else }}{{ range site.Menus.main }}{{ if $.IsMenuCurrent "main" . }}{{ $current = .Identifier }}{{ end }}{{ end }}
+{{- end }}
+<header class="site-header">
+  <div class="site-brand">
+    <a href="{{ "/" | relURL }}" class="site-title plain">{{ site.Title }}</a>
+    <span class="site-tagline">{{ site.Params.tagline }}</span>
+  </div>
+  <nav class="site-nav" aria-label="Hauptmenü">
+    {{- range site.Menus.main }}
+    <a href="{{ .URL }}" class="plain"{{ if eq .Identifier $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+  </nav>
+</header>

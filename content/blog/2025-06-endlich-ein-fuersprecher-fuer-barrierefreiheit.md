@@ -3,7 +3,7 @@ date: 2025-06-28
 title: "Endlich ein Fürsprecher für Barrierefreiheit"
 kicker: "BFSG ab 28. Juni"
 description: "Das Barrierefreiheitsstärkungsgesetz macht Barrierefreiheit ab 28. Juni 2025 zur Pflicht – und damit zum Fürsprecher, den sie bisher nicht hatte."
-categories: [a11y, PM]
+themen: [a11y, PM]
 slug: endlich-ein-fuersprecher-fuer-barrierefreiheit
 ---
 

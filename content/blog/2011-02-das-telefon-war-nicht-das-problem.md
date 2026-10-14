@@ -3,7 +3,7 @@ date: 2011-02-20
 title: "Das Telefon war nicht das Problem"
 kicker: "Nokias »Burning Platform«"
 description: "Stephen Elops „Burning Platform“-Memo und der Microsoft-Deal zeigen, dass Nokia am fehlenden Ökosystem scheitert, nicht an schlechteren Geräten."
-categories: [Mobile, Markt]
+themen: [Mobile, Markt]
 slug: das-telefon-war-nicht-das-problem
 ---
 

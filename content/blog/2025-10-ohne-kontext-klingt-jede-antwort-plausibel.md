@@ -3,7 +3,7 @@ date: 2025-11-01
 title: "Ohne Kontext klingt jede Antwort plausibel"
 kicker: "KI im Produktteam"
 description: "Teresa Torres und Petra Wille zeigen: Mit KI wird das Formulieren von unausgesprochenem Wissen zur Kernaufgabe, sonst wirken KI-Antworten nur plausibel."
-categories: [PM, KI]
+themen: [PM, KI]
 slug: ohne-kontext-klingt-jede-antwort-plausibel
 ---
 

@@ -3,7 +3,7 @@ date: 2016-11-20
 title: "Erstmals mehr Smartphone als PC"
 kicker: "Mobile überholt Desktop"
 description: "Anlass sind zwei Meldungen: StatCounter sieht erstmals mehr mobile als Desktopnutzung, die EU beschließt eine Richtlinie zur Barrierefreiheit von Websites."
-categories: [Mobile, a11y, PM]
+themen: [Mobile, a11y, PM]
 slug: erstmals-mehr-smartphone-als-pc
 ---
 

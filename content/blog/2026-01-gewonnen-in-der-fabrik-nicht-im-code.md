@@ -3,7 +3,7 @@ date: 2026-01-31
 title: "Gewonnen in der Fabrik, nicht im Code"
 kicker: "BYD überholt Tesla"
 description: "BYDs Rekordabsatz 2025 und Teslas Rückzug von Model S und X zeigen: Vertikale Integration entscheidet den Wettbewerb um Elektroautos, nicht die Software."
-categories: [Markt, Org]
+themen: [Markt, Org]
 slug: gewonnen-in-der-fabrik-nicht-im-code
 ---
 

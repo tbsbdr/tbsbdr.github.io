@@ -3,7 +3,7 @@ date: 2026-06-27
 title: "Alle nutzen KI, ein Drittel entscheidet besser"
 kicker: "Umfrage unter 309 Produktleuten"
 description: "Laut einer Umfrage unter 309 Produktverantwortlichen nutzen fast alle KI, doch nur ein Drittel trifft dadurch bessere Entscheidungen, so Melissa Perri."
-categories: [PM, KI, Org]
+themen: [PM, KI, Org]
 slug: alle-nutzen-ki-ein-drittel-entscheidet-besser
 ---
 

@@ -3,7 +3,7 @@ date: 2018-05-01
 title: "Messen, was wichtig ist – oder führen?"
 kicker: "John Doerrs OKR-Buch"
 description: "John Doerrs Buch über Googles OKRs zeigt: Key Results mit Quartalsfrist sind Steuerung, wo bei hoher Marktdynamik eher Führung durch Ansehen gefragt wäre."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: messen-was-wichtig-ist-oder-fuehren
 ---
 

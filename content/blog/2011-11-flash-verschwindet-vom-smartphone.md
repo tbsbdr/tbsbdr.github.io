@@ -3,7 +3,7 @@ date: 2011-11-13
 title: "Flash verschwindet vom Smartphone"
 kicker: "Adobe gibt auf"
 description: "Adobes Rückzug von Flash im mobilen Browser und Microsofts Plugin-Verzicht im Internet Explorer 10 bestätigen Jobs’ Prognose von 2010, dass HTML5 gewinnt."
-categories: [Mobile, Tech]
+themen: [Mobile, Tech]
 slug: flash-verschwindet-vom-smartphone
 ---
 

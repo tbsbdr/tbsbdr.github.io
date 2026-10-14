@@ -3,7 +3,7 @@ date: 2015-02-14
 title: "Wofür Pendler einen Milchshake kaufen"
 kicker: "Jobs to be Done"
 description: "Am Beispiel einer Kette, die Milchshakes an Pendler verkauft, zeigt die Jobs-to-be-Done-Theorie, warum Personas und User Stories Kaufgründe nicht erklären."
-categories: [PM]
+themen: [PM]
 slug: wofuer-pendler-einen-milchshake-kaufen
 ---
 

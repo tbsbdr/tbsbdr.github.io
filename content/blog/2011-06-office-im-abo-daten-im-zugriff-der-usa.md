@@ -3,7 +3,7 @@ date: 2011-07-02
 title: "Office im Abo, Daten im Zugriff der USA?"
 kicker: "Office 365"
 description: "Microsofts Office 365 macht aus dem Lizenzkauf ein Abonnement, dessen Kundenbindung durch Gordon Frazers Eingeständnis zum US-Datenzugriff zum Risiko wird."
-categories: [Markt, SaaS]
+themen: [Markt, SaaS]
 slug: office-im-abo-daten-im-zugriff-der-usa
 ---
 

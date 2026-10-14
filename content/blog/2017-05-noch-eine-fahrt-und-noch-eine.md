@@ -3,7 +3,7 @@ date: 2017-05-21
 title: "Noch eine Fahrt, und noch eine"
 kicker: "Uber und die Push-Nachrichten"
 description: "Am Beispiel der Push-Nachrichten, mit denen Uber Fahrer zum Weiterarbeiten drängt, zeigt der Artikel, wie Gewohnheits-Design gegen die Nutzerabsicht wirkt."
-categories: [PM, Ethik]
+themen: [PM, Ethik]
 slug: noch-eine-fahrt-und-noch-eine
 ---
 

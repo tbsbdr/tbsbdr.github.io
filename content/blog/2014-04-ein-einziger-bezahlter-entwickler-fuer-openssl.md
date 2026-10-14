@@ -3,7 +3,7 @@ date: 2014-04-26
 title: "Ein einziger bezahlter Entwickler für OpenSSL"
 kicker: "Heartbleed"
 description: "Die Heartbleed-Lücke in OpenSSL legt offen, dass ein einziger bezahlter Entwickler die Verschlüsselung weiter Teile des Internets pflegt."
-categories: [Tech, Souveränität]
+themen: [Tech, Souveränität]
 slug: ein-einziger-bezahlter-entwickler-fuer-openssl
 ---
 

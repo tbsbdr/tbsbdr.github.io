@@ -3,7 +3,7 @@ date: 2017-12-25
 title: "Vier Risiken – und das Lastenheft prüft eines"
 kicker: "Zweite Auflage von »Inspired«"
 description: "Zur zweiten Auflage von Inspired nennt Marty Cagan vier Risiken vor jedem Bau. Der Artikel zeigt, warum ein Lastenheft davon meist nur eines prüft."
-categories: [PM]
+themen: [PM]
 slug: vier-risiken-und-das-lastenheft-prueft-eines
 ---
 

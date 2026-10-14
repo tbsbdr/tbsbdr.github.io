@@ -3,7 +3,7 @@ date: 2015-08-02
 title: "Alter Wein in neuen Schläuchen?"
 kicker: "Product Kata"
 description: "Melissa Perris Scheitern mit einem ungenutzten Verkäuferportal illustriert die Product Kata, die laut Artikel Lean Startup und Build Trap nur neu benennt."
-categories: [PM]
+themen: [PM]
 slug: alter-wein-in-neuen-schlaeuchen
 ---
 

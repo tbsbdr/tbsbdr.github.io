@@ -3,7 +3,7 @@ date: 2023-07-01
 title: "Wenn Mitarbeiter gehen, bleiben die Dateien"
 kicker: "ownCloud Spaces"
 description: "ownCloud Infinite Scale 3.0 zeigt mit Spaces, wie Dateien an Projekte statt an Mitarbeiterkonten gebunden werden, ohne Wissensverlust beim Weggang."
-categories: [PM, Org, Souveränität]
+themen: [PM, Org, Souveränität]
 slug: wenn-mitarbeiter-gehen-bleiben-die-dateien
 ---
 

@@ -3,7 +3,7 @@ date: 2014-06-22
 title: "Erst die Teams, dann die Microservices"
 kicker: "Docker 1.0"
 description: "Docker 1.0 und der Microservices-Text von Lewis und Fowler zeigen anhand von Conways Gesetz, dass unabhängige Dienste unabhängige Teams voraussetzen."
-categories: [Tech, Org]
+themen: [Tech, Org]
 slug: erst-die-teams-dann-die-microservices
 ---
 

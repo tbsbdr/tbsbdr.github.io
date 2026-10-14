@@ -3,7 +3,7 @@ date: 2026-10-11
 title: "Billiger Code, teure Entscheidungen"
 kicker: "»Over my dead pencil«"
 description: "David Heinemeier Hanssons Ansage, Code den Agenten zu überlassen, verschiebt die Produktarbeit zur Frage, wer entscheidet und wie der Nachwuchs das lernt."
-categories: [PM, Org, Souveränität]
+themen: [PM, Org, Souveränität]
 slug: billiger-code-teure-entscheidungen
 ---
 

@@ -3,7 +3,7 @@ date: 2022-11-26
 title: "Warum Twitter trotz Musk die Öffentlichkeit behält"
 kicker: "Mastodon"
 description: "Trotz Millionen neuer Nutzer nach Musks Twitter-Übernahme bleibt Mastodon eine Nische, weil Netzwerkeffekte den Wechsel der Öffentlichkeit verhindern."
-categories: [Plattformen, Souveränität]
+themen: [Plattformen, Souveränität]
 slug: warum-twitter-trotz-musk-die-oeffentlichkeit-behaelt
 ---
 

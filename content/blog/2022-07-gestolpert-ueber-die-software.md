@@ -3,7 +3,7 @@ date: 2022-07-31
 title: "Gestolpert über die Software"
 kicker: "Rücktritt von Herbert Diess"
 description: "Der Rücktritt von VW-Chef Herbert Diess um die Softwaretochter Cariad zeigt mit Wohlands Modell: Kernkompetenz lässt sich nicht per Organisation einkaufen."
-categories: [Markt, Org]
+themen: [Markt, Org]
 slug: gestolpert-ueber-die-software
 ---
 

@@ -1,6 +1,0 @@
-<li class="post-item">
-  {{ with .Params.kicker }}<span class="kicker">{{ . }}</span>{{ end }}
-  <a class="post-title" href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
-  <time class="date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
-  {{ with .Description }}<p class="teaser">{{ . }}</p>{{ end }}
-</li>

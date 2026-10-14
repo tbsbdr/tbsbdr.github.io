@@ -3,7 +3,7 @@ date: 2018-06-02
 title: "Erst die Strafe macht den Datenschutz zur Chefsache"
 kicker: "DSGVO-Bußgelder"
 description: "Erst die Bußgelder der DSGVO, nicht die zweijährige Übergangsfrist, haben Datenschutz zur Chefsache gemacht – wie zuvor schon bei der Barrierefreiheit."
-categories: [Souveränität, PM]
+themen: [Souveränität, PM]
 slug: erst-die-strafe-macht-den-datenschutz-zur-chefsache
 ---
 

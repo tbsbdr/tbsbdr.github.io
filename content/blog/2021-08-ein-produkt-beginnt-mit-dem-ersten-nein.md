@@ -3,7 +3,7 @@ date: 2021-08-28
 title: "Ein Produkt beginnt mit dem ersten Nein"
 kicker: "Herding Filtertechnik"
 description: "Am Beispiel der Herding Filtertechnik zeigt sich: Ein Produkt entsteht erst, wenn jemand dem Auftragsgeschäft eine Grenze setzt und Wünsche ablehnen darf."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: ein-produkt-beginnt-mit-dem-ersten-nein
 ---
 

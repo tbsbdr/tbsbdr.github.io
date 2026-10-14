@@ -3,7 +3,7 @@ date: 2013-11-23
 title: "Geht auch im Mittelstand"
 kicker: "Product Discovery"
 description: "Marty Cagan zeigt, dass Produktentdeckung keine Startup-Methode ist, sondern sich auch im Mittelstand mit bestehenden Teams umsetzen lässt."
-categories: [PM]
+themen: [PM]
 slug: geht-auch-im-mittelstand
 ---
 

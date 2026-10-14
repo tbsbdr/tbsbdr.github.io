@@ -3,7 +3,7 @@ date: 2013-05-01
 title: "Flatrate mit Bremse – nur Entertain fährt frei"
 kicker: "Telekom-Tarife"
 description: "Die Telekom verkauft ab 2016 gedrosselte Festnetztarife als „Flatrate“ weiter und macht Netzneutralität zur Produktfrage, weil Entertain ausgenommen ist."
-categories: [Markt, Netzpolitik]
+themen: [Markt, Netzpolitik]
 slug: flatrate-mit-bremse-nur-entertain-faehrt-frei
 ---
 

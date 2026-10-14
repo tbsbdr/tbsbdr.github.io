@@ -3,7 +3,7 @@ date: 2023-03-12
 title: "Agil abgebaut, bürokratisch wieder aufgebaut"
 kicker: "Kühls »Schattenorganisation«"
 description: "Stefan Kühls Buch „Schattenorganisation“ und neue Product-Owner-Titel zeigen, wie agile Organisationen beim Hierarchieabbau neue Bürokratie erzeugen."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: agil-abgebaut-buerokratisch-wieder-aufgebaut
 ---
 

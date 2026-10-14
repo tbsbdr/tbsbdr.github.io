@@ -3,7 +3,7 @@ date: 2024-06-23
 title: "KI-Interviews: billig, schnell, oberflächlich"
 kicker: "Synthetische Nutzer"
 description: "Teresa Torres und die Nielsen Norman Group zeigen: Synthetische Nutzerinterviews bleiben oberflächlich und geben Kundenwissen an KI-Anbieter ab."
-categories: [PM, KI, Souveränität]
+themen: [PM, KI, Souveränität]
 slug: ki-interviews-billig-schnell-oberflaechlich
 ---
 

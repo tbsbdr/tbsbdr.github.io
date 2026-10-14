@@ -3,7 +3,7 @@ date: 2020-02-29
 title: "Eine Roadmap voller Features ist noch keine Strategie"
 kicker: "Produktstrategie"
 description: "Marty Cagans Serie über Produktstrategie zeigt an überladenen Roadmaps, dass Fokus und Verzicht fehlen, wo Mittelständler nur Feature-Listen verwalten."
-categories: [PM]
+themen: [PM]
 slug: eine-roadmap-voller-features-ist-noch-keine-strategie
 ---
 

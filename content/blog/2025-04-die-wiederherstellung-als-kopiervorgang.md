@@ -3,7 +3,7 @@ date: 2025-04-27
 title: "Die Wiederherstellung als Kopiervorgang"
 kicker: "OpenCloud in Graz"
 description: "Am Beispiel von OpenCloud zeigt sich: Liegen Metadaten im Dateisystem statt in der Datenbank, wird die Wiederherstellung einer Datei zum Kopiervorgang."
-categories: [PM, Open Source, Souveränität]
+themen: [PM, Open Source, Souveränität]
 slug: die-wiederherstellung-als-kopiervorgang
 ---
 

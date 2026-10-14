@@ -3,7 +3,7 @@ date: 2016-10-01
 title: "Kunden, Daten, Geschäft, Markt"
 kicker: "Was Produktmanager wissen müssen"
 description: "Anlass ist Marty Cagans Text „Behind Every Great Product“, etwa zum Umbau von Word 6.1 für den Mac. Produktwissen liegt im Mittelstand oft verstreut."
-categories: [PM]
+themen: [PM]
 slug: kunden-daten-geschaeft-markt
 ---
 

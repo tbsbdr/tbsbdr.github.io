@@ -3,7 +3,7 @@ date: 2025-08-24
 title: "Die Datenbank war die größte Störquelle"
 kicker: "OpenCloud auf der FrOSCon"
 description: "Ein FrOSCon-Vortrag zu OpenCloud zeigt an früheren Irrtümern, etwa der Datenbank als größter Störquelle, woran sich Stabilität wirklich erkennen lässt."
-categories: [Tech, PM, Open Source]
+themen: [Tech, PM, Open Source]
 slug: die-datenbank-war-die-groesste-stoerquelle
 ---
 

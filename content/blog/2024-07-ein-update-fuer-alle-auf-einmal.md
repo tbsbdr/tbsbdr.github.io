@@ -3,7 +3,7 @@ date: 2024-08-03
 title: "Ein Update für alle auf einmal"
 kicker: "CrowdStrike-Ausfall"
 description: "CrowdStrikes eigener Bericht zum Windows-Ausfall im Juli zeigt: Ursache war ein fehlender gestaffelter Rollout, kein Souveränitätsproblem."
-categories: [Tech, Souveränität]
+themen: [Tech, Souveränität]
 slug: ein-update-fuer-alle-auf-einmal
 ---
 

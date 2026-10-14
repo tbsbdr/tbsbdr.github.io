@@ -3,7 +3,7 @@ date: 2020-07-25
 title: "Privacy Shield gekippt: Was wird aus US-Clouds?"
 kicker: "Schrems II"
 description: "Das Schrems-II-Urteil des EuGH erklärt den Privacy Shield für ungültig und entzieht US-Clouds die Rechtsgrundlage für personenbezogene Daten aus Europa."
-categories: [Souveränität, Recht, Cloud]
+themen: [Souveränität, Recht, Cloud]
 slug: privacy-shield-gekippt-was-wird-aus-us-clouds
 ---
 

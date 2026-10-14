@@ -3,7 +3,7 @@ date: 2022-04-30
 title: "Wenn der Maintainer zur Gefahr wird"
 kicker: "Protestware"
 description: "Die Fälle node-ipc und colors/faker zeigen: Open-Source-Lieferketten hängen am Vertrauen in Maintainer, die Firmen wie Lieferanten absichern müssen."
-categories: [Tech, Open Source, Souveränität]
+themen: [Tech, Open Source, Souveränität]
 slug: wenn-der-maintainer-zur-gefahr-wird
 ---
 

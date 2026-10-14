@@ -3,7 +3,7 @@ date: 2012-01-28
 title: "Der Mittelstand kennt seine Probleme. Ihm fehlt das Geld"
 kicker: "»Schlep Blindness«"
 description: "Paul Grahams These von der „Schlep Blindness“ trifft den Mittelstand nicht: Laut KfW-Panel kennt er seine Probleme genau, nur fehlt das Budget."
-categories: [PM, Markt]
+themen: [PM, Markt]
 slug: der-mittelstand-kennt-seine-probleme-ihm-fehlt-das-geld
 ---
 

@@ -3,7 +3,7 @@ date: 2012-05-27
 title: "Warum die beste Folie gewinnt"
 kicker: "Kahneman im Lenkungsausschuss"
 description: "Daniel Kahnemans schnelles und langsames Denken erklärt, warum Lenkungsausschüsse eher der überzeugendsten Präsentation folgen als den vorliegenden Daten."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: warum-die-beste-folie-gewinnt
 ---
 

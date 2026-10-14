@@ -3,7 +3,7 @@ date: 2022-02-27
 title: "Wer die Produkt-Community bezahlt"
 kicker: "Pendo kauft Mind the Product"
 description: "Pendos Übernahme von Mind the Product ändert wenig: Die Produktmanagement-Community lebte schon vorher vom Sponsoring durch Tool-Anbieter wie Pendo."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: wer-die-produkt-community-bezahlt
 ---
 

@@ -3,7 +3,7 @@ date: 2023-05-29
 title: "Das Leak, das Europa Hoffnung macht"
 kicker: "Geleaktes Google-Memo"
 description: "Ein geleaktes Google-Memo und offene Modelle wie LLaMA zeigen: Quelloffene KI kann Abhängigkeit von US-Anbietern brechen und wird zur Souveränitätsfrage."
-categories: [KI, Souveränität, Open Source]
+themen: [KI, Souveränität, Open Source]
 slug: das-leak-das-europa-hoffnung-macht
 ---
 

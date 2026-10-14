@@ -3,7 +3,7 @@ date: 2014-03-29
 title: "Squads und Tribes lassen sich kopieren. Das Vertrauen nicht"
 kicker: "Spotify-Modell"
 description: "Henrik Knibergs Video zu Squads und Tribes zeigt, dass Spotifys Begriffe kopierbar sind, die Architektur und das Vertrauen dahinter aber nicht."
-categories: [Org]
+themen: [Org]
 slug: squads-und-tribes-lassen-sich-kopieren-das-vertrauen-nicht
 ---
 

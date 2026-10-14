@@ -3,7 +3,7 @@ date: 2016-05-29
 title: "Datenschutz als Verkaufsargument"
 kicker: "DSGVO"
 description: "Anlass ist die Datenschutz-Grundverordnung mit Pflicht zu datenschutzfreundlichen Voreinstellungen. Microsofts Treuhandmodell zeigt die teure Alternative."
-categories: [Souveränität, Tech, PM]
+themen: [Souveränität, Tech, PM]
 slug: datenschutz-als-verkaufsargument
 ---
 

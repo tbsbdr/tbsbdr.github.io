@@ -3,7 +3,7 @@ date: 2025-09-14
 title: "Kann man Kontext aus einem Buch lernen?"
 kicker: "»Real Progress«"
 description: "Tim Herbigs Buch „Real Progress“ will Kontextanpassung vermitteln – Wohlands Wissen-Können-Unterscheidung zeigt, warum das aus einem Buch kaum lernbar ist."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: kann-man-kontext-aus-einem-buch-lernen
 ---
 

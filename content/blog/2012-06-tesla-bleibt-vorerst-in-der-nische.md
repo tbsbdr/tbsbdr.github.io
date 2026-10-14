@@ -3,7 +3,7 @@ date: 2012-06-30
 title: "Tesla bleibt vorerst in der Nische"
 kicker: "Erste Auslieferungen"
 description: "Die ersten Auslieferungen von Teslas Model S zeigen ein beeindruckendes Auto, dessen Preis und geringe Stückzahlen es vorerst zum Nischenprodukt machen."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: tesla-bleibt-vorerst-in-der-nische
 ---
 

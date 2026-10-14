@@ -3,7 +3,7 @@ date: 2016-06-05
 title: "Wer nichts regelt, überlässt es den Lautesten"
 kicker: "Delegation Poker"
 description: "Anlass ist Jurgen Appelos Buch zu Delegation Boards und Delegation Poker. Unverteilte Rechte übernehmen sonst die Lautesten oder Bestvernetzten."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: wer-nichts-regelt-ueberlaesst-es-den-lautesten
 ---
 

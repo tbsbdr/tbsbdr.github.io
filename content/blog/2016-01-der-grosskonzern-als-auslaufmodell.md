@@ -3,7 +3,7 @@ date: 2016-01-30
 title: "Der Großkonzern als Auslaufmodell?"
 kicker: "»The Refragmentation«"
 description: "Anlass ist Paul Grahams Essay „The Refragmentation“ über den Zerfall der US-Großkonzerne. Vorbild für Produktarbeit sind sie trotzdem nicht."
-categories: [Org, Markt]
+themen: [Org, Markt]
 slug: der-grosskonzern-als-auslaufmodell
 ---
 

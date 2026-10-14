@@ -3,7 +3,7 @@ date: 2022-09-25
 title: "Der Preis ging an ein KI-Bild. Wertvoll bleibt das Auswählen"
 kicker: "Midjourney gewinnt Kunstpreis"
 description: "Am Fall des Midjourney-Kunstpreisträgers Jason Allen zeigt sich: Generative KI macht Bilder billig, während Auswahl und Urteilsvermögen wertvoller werden."
-categories: [KI, Tech, PM]
+themen: [KI, Tech, PM]
 slug: der-preis-ging-an-ein-ki-bild-wertvoll-bleibt-das-auswaehlen
 ---
 

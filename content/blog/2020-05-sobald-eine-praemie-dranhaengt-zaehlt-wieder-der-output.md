@@ -3,7 +3,7 @@ date: 2020-05-23
 title: "Sobald eine Prämie dranhängt, zählt wieder der Output"
 kicker: "Produktziele"
 description: "Hope Gurions Vorschlag für Produktziele zeigt an Bonusvereinbarungen, wie aus Outcome-Zielen wieder Output-Ziele werden, sobald eine Prämie daran hängt."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: sobald-eine-praemie-dranhaengt-zaehlt-wieder-der-output
 ---
 

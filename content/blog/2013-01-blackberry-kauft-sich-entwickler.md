@@ -3,7 +3,7 @@ date: 2013-02-02
 title: "BlackBerry kauft sich Entwickler"
 kicker: "BlackBerry 10"
 description: "BlackBerry 10 mit Z10 und Q10 überzeugt technisch, doch Portier-Prämien für Entwickler zeigen dasselbe Ökosystem-Problem, an dem schon Nokia scheiterte."
-categories: [Mobile, Markt]
+themen: [Mobile, Markt]
 slug: blackberry-kauft-sich-entwickler
 ---
 

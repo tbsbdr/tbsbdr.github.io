@@ -3,7 +3,7 @@ date: 2011-03-27
 title: "30 Prozent für Apple, die Leser gleich mit"
 kicker: "Apples Abo-Regeln"
 description: "Apples neue Abo-Regeln zwingen Verlage, Abos auch in der App zu 30 Prozent Provision anzubieten, und entziehen ihnen den direkten Zugang zu ihren Lesern."
-categories: [Mobile, Markt, PM]
+themen: [Mobile, Markt, PM]
 slug: 30-prozent-fuer-apple-die-leser-gleich-mit
 ---
 

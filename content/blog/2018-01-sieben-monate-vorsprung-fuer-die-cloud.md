@@ -3,7 +3,7 @@ date: 2018-01-28
 title: "Sieben Monate Vorsprung für die Cloud"
 kicker: "Meltdown"
 description: "Microsoft und Google kannten Meltdown sieben Monate vorab und patchten ihre Clouds sofort, während eigene Rechenzentren noch auf das BIOS-Update warten."
-categories: [Tech, Cloud]
+themen: [Tech, Cloud]
 slug: sieben-monate-vorsprung-fuer-die-cloud
 ---
 

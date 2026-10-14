@@ -3,7 +3,7 @@ date: 2017-02-18
 title: "Ohne Hierarchie herrscht ungewählte Macht"
 kicker: "Selbstorganisierte Teams"
 description: "Am Beispiel Spotifys widerlegt der Artikel die Idee hierarchiefreier Teams: Ohne feste Ansprechadresse bildet sich ungewählte statt gestalteter Macht."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: ohne-hierarchie-herrscht-ungewaehlte-macht
 ---
 

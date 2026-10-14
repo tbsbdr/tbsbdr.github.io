@@ -3,7 +3,7 @@ date: 2022-08-28
 title: "Ohne Regeln entscheiden die Informellen"
 kicker: "Strukturlosigkeit"
 description: "Ein Fall aus einem Automobilkonzern und Jo Freemans Tyranny of Structurelessness zeigen: Ohne Formalregeln entscheidet die informale Hierarchie."
-categories: [Org]
+themen: [Org]
 slug: ohne-regeln-entscheiden-die-informellen
 ---
 

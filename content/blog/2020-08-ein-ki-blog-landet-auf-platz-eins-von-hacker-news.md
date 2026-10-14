@@ -3,7 +3,7 @@ date: 2020-08-23
 title: "Ein KI-Blog landet auf Platz eins von Hacker News"
 kicker: "GPT-3"
 description: "Liam Porrs KI-Blog auf Platz eins von Hacker News und Stöckers Kolumne zeigen, wie niedrig die Messlatte menschlicher Texte für GPT-3 hängt."
-categories: [KI, Tech, PM]
+themen: [KI, Tech, PM]
 slug: ein-ki-blog-landet-auf-platz-eins-von-hacker-news
 ---
 

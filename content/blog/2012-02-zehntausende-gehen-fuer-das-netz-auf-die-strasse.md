@@ -3,7 +3,7 @@ date: 2012-02-26
 title: "Zehntausende gehen für das Netz auf die Straße"
 kicker: "Proteste gegen ACTA"
 description: "Die ACTA-Proteste mit Zehntausenden in über 60 Städten und der EU-Rückzug zum Gerichtshof zeigen, wie Netzpolitik zur Straßenbewegung wird."
-categories: [Tech, Netzpolitik]
+themen: [Tech, Netzpolitik]
 slug: zehntausende-gehen-fuer-das-netz-auf-die-strasse
 ---
 

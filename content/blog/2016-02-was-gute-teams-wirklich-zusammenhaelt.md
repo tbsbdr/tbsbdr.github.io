@@ -3,7 +3,7 @@ date: 2016-02-28
 title: "Was gute Teams wirklich zusammenhält"
 kicker: "Project Aristotle"
 description: "Anlass ist Charles Duhiggs Bericht über Googles Project Aristotle mit 180 Teams. Psychologische Sicherheit entschied über Erfolg, nicht die Besetzung."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: was-gute-teams-wirklich-zusammenhaelt
 ---
 

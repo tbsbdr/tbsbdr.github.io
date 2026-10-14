@@ -3,7 +3,7 @@ date: 2011-04-30
 title: "Die Cloud fällt aus, vorsorgen muss der Kunde"
 kicker: "Amazon-Ausfall"
 description: "Der tagelange Ausfall von Amazons US-East-Rechenzentrum zeigt an Netflix, dass Ausfallsicherheit in der Cloud Sache der Kunden bleibt, nicht des Anbieters."
-categories: [Tech, Cloud]
+themen: [Tech, Cloud]
 slug: die-cloud-faellt-aus-vorsorgen-muss-der-kunde
 ---
 

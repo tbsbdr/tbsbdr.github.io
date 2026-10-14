@@ -3,7 +3,7 @@ date: 2010-02-27
 title: "Projekte bauen keine Produkte"
 kicker: "Produktorganisation"
 description: "Marty Cagan zeigt, warum feste, dauerhaft verantwortliche Teams bessere Produkte liefern als Projektteams, die nach der Abnahme aufgelöst werden."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: projekte-bauen-keine-produkte
 ---
 

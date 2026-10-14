@@ -3,7 +3,7 @@ date: 2016-12-25
 title: "Wenn die Suchmaschine Antisemitismus vorschlägt"
 kicker: "Googles Autocomplete"
 description: "Anlass ist Stöckers Kolumne zu Cadwalladrs Recherche über antisemitische Vorschläge in Googles Autocomplete. Wer Klicks optimiert, haftet für die Wirkung."
-categories: [PM, Ethik, Tech]
+themen: [PM, Ethik, Tech]
 slug: wenn-die-suchmaschine-antisemitismus-vorschlaegt
 ---
 

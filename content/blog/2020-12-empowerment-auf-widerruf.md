@@ -3,7 +3,7 @@ date: 2021-01-01
 title: "Empowerment auf Widerruf"
 kicker: "Cagans »Empowered«"
 description: "Marty Cagans Buch „Empowered“ zeigt: Von oben gewährtes Empowerment ohne formale Entscheidungsrechte bleibt eine jederzeit widerrufbare Anweisung."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: empowerment-auf-widerruf
 ---
 

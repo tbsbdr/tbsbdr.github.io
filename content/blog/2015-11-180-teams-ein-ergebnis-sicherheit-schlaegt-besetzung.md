@@ -3,7 +3,7 @@ date: 2015-11-21
 title: "180 Teams, ein Ergebnis: Sicherheit schlägt Besetzung"
 kicker: "Googles Teamstudie"
 description: "Googles zweijährige Studie zu über 180 Teams zeigt, dass psychologische Sicherheit und klare Struktur den Erfolg stärker bestimmen als die Teambesetzung."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: 180-teams-ein-ergebnis-sicherheit-schlaegt-besetzung
 ---
 

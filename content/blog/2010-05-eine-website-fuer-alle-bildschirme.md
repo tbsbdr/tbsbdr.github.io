@@ -3,7 +3,7 @@ date: 2010-06-05
 title: "Eine Website für alle Bildschirme"
 kicker: "Responsive Webdesign"
 description: "Ethan Marcottes Technik aus flexiblem Raster, skalierenden Bildern und Media Queries macht separate Mobilseiten überflüssig, kurz vor dem iPad-Start hier."
-categories: [Mobile, PM]
+themen: [Mobile, PM]
 slug: eine-website-fuer-alle-bildschirme
 ---
 

@@ -3,7 +3,7 @@ date: 2017-01-29
 title: "»Kalter Kaffee«, der trotzdem schmeckt"
 kicker: "Agiles Manifest"
 description: "Stefan Kühl nennt die agile Organisation kalten Kaffee, weil ähnliche Konzepte Jahrzehnte alt sind. Die Praxis des Agilen Manifests bleibt dennoch bewährt."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: kalter-kaffee-der-trotzdem-schmeckt
 ---
 

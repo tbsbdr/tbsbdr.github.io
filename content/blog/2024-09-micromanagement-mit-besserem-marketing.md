@@ -3,7 +3,7 @@ date: 2024-09-21
 title: "Micromanagement mit besserem Marketing"
 kicker: "»Founder Mode«"
 description: "Paul Grahams Founder Mode beschreibt am Beispiel von Airbnb-Gründer Chesky Durchgriffe, die sich von Micromanagement kaum unterscheiden."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: micromanagement-mit-besserem-marketing
 ---
 

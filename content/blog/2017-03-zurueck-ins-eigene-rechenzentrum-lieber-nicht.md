@@ -3,7 +3,7 @@ date: 2017-03-25
 title: "Zurück ins eigene Rechenzentrum? Lieber nicht"
 kicker: "S3-Ausfall bei Amazon"
 description: "Ein Tippfehler legte im Februar 2017 Teile von Amazons S3-Speicherdienst lahm. Der Artikel zeigt, warum das kein Grund für ein eigenes Rechenzentrum ist."
-categories: [Tech, Cloud]
+themen: [Tech, Cloud]
 slug: zurueck-ins-eigene-rechenzentrum-lieber-nicht
 ---
 

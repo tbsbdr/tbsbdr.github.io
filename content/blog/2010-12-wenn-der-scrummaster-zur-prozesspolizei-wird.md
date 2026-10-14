@@ -3,7 +3,7 @@ date: 2010-12-26
 title: "Wenn der ScrumMaster zur »Prozesspolizei« wird"
 kicker: "Agile Rollen"
 description: "Marty Cagan beschreibt ScrumMaster, die zur „Prozesspolizei“ werden, und zeigt, wie das Befolgen von Regeln zum Selbstzweck wird und Urteilskraft ersetzt."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: wenn-der-scrummaster-zur-prozesspolizei-wird
 ---
 

@@ -3,7 +3,7 @@ date: 2015-10-31
 title: "Die US-Cloud wird zur Roadmap-Frage"
 kicker: "EuGH kippt Safe Harbor"
 description: "Das EuGH-Urteil im Fall Schrems gegen Facebook kippt Safe Harbor und macht laut Artikel die Wahl US-amerikanischer Cloud-Dienste zur Roadmap-Entscheidung."
-categories: [Souveränität, Cloud]
+themen: [Souveränität, Cloud]
 slug: die-us-cloud-wird-zur-roadmap-frage
 ---
 

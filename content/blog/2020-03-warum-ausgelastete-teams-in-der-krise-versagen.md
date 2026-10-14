@@ -3,7 +3,7 @@ date: 2020-03-28
 title: "Warum ausgelastete Teams in der Krise versagen"
 kicker: "Corona-Krise"
 description: "Stefan Kühls Texte über organisatorische Puffer zeigen mit Wohlands „roter Feuerwehr“, warum voll ausgelastete Teams im Lockdown nicht reagieren können."
-categories: [Org, Remote]
+themen: [Org, Remote]
 slug: warum-ausgelastete-teams-in-der-krise-versagen
 ---
 

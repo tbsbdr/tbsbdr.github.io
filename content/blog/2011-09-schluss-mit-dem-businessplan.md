@@ -3,7 +3,7 @@ date: 2011-09-24
 title: "Schluss mit dem Businessplan"
 kicker: "Lean Startup"
 description: "Eric Ries ersetzt den Businessplan durch den Kreislauf Build-Measure-Learn und zeigt am Beispiel IMVU, warum validiertes Lernen besser wirkt als Planung."
-categories: [PM]
+themen: [PM]
 slug: schluss-mit-dem-businessplan
 ---
 

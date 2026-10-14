@@ -3,7 +3,7 @@ date: 2013-08-17
 title: "Machen Sie Dinge, die nicht skalieren"
 kicker: "Paul Graham"
 description: "Paul Graham zeigt an Airbnb und Stripe, die ihre ersten Nutzer von Hand gewannen, warum Projekte anfangs nicht skalieren, sondern einen Kunden überzeugen."
-categories: [PM]
+themen: [PM]
 slug: machen-sie-dinge-die-nicht-skalieren
 ---
 

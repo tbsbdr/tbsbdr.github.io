@@ -3,7 +3,7 @@ date: 2011-01-30
 title: "Sieben Stufen zwischen Befehl und Freiheit"
 kicker: "Delegation"
 description: "Jurgen Appelo zeigt mit sieben Stufen zwischen Anweisung und Freiheit, warum Delegation kein Entweder-oder ist, sondern Teams klare Grenzen braucht."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: sieben-stufen-zwischen-befehl-und-freiheit
 ---
 

@@ -3,7 +3,7 @@ date: 2012-12-01
 title: "Amazon wird vom Partner zum Konkurrenten"
 kicker: "Redshift und SAP"
 description: "Mit dem Data Warehouse Redshift und zertifizierter SAP-Software greift Amazon nach der Unternehmens-IT und wird für Partner zugleich Konkurrent."
-categories: [Cloud, Markt]
+themen: [Cloud, Markt]
 slug: amazon-wird-vom-partner-zum-konkurrenten
 ---
 

@@ -3,7 +3,7 @@ date: 2018-02-17
 title: "Jede Kennzahl braucht ihren Aufpasser"
 kicker: "Zielmetriken"
 description: "Facebooks Kurswechsel und YouTubes Empfehlungsalgorithmus zeigen, warum jede Zielmetrik eine Gegenmetrik braucht, die den Schaden an Nutzern begrenzt."
-categories: [PM, Ethik]
+themen: [PM, Ethik]
 slug: jede-kennzahl-braucht-ihren-aufpasser
 ---
 

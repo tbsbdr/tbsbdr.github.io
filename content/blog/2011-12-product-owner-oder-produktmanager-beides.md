@@ -3,7 +3,7 @@ date: 2011-12-24
 title: "Product Owner oder Produktmanager? Beides!"
 kicker: "Rollenstreit"
 description: "Marty Cagan erklärt, warum die Trennung von Produktmanager und Product Owner schwache Produkte hervorbringt, weil beide Rollen zusammengehören."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: product-owner-oder-produktmanager-beides
 ---
 

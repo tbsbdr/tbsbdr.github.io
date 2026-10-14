@@ -3,7 +3,7 @@ date: 2022-06-18
 title: "Getrennter Datenraum schlägt Nutzerschulung"
 kicker: "Teams und Schrems II"
 description: "Eine ownCloud-Integration in Microsoft Teams zeigt: Nach Schrems II schützt ein getrennter Datenraum sensible Daten besser als Nutzerregeln."
-categories: [Souveränität, Plattformen, PM]
+themen: [Souveränität, Plattformen, PM]
 slug: getrennter-datenraum-schlaegt-nutzerschulung
 ---
 

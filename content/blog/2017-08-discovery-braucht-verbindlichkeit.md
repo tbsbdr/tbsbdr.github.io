@@ -3,7 +3,7 @@ date: 2017-08-27
 title: "Discovery braucht Verbindlichkeit"
 kicker: "Dual Track"
 description: "Marty Cagan verteidigt sein Dual-Track-Modell gegen starre Prozesse. Der Artikel zeigt, warum Discovery ohne verbindlichen Prozess folgenlos bleibt."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: discovery-braucht-verbindlichkeit
 ---
 

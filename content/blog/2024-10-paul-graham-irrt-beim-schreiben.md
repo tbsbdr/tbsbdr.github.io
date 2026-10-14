@@ -3,7 +3,7 @@ date: 2024-10-27
 title: "Paul Graham irrt beim Schreiben"
 kicker: "Paul Graham über das Schreiben"
 description: "Gegen Paul Grahams These vom Schreibverlust zeigt der Text an Tickets und Produkttexten, dass KI nur formuliert, während das Urteil beim Menschen bleibt."
-categories: [KI, PM]
+themen: [KI, PM]
 slug: paul-graham-irrt-beim-schreiben
 ---
 

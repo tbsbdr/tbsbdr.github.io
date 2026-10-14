@@ -3,7 +3,7 @@ date: 2022-10-29
 title: "Rechnet sich das auch für Sie?"
 kicker: "37signals verlässt die Cloud"
 description: "Heinemeier Hanssons Cloud-Ausstieg bei 37signals lohnt sich nur bei stabiler Last und eigenem Betriebsteam, für Mittelständler bleibt sie meist günstiger."
-categories: [Tech, Markt, Souveränität]
+themen: [Tech, Markt, Souveränität]
 slug: rechnet-sich-das-auch-fuer-sie
 ---
 

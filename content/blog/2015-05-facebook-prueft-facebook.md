@@ -3,7 +3,7 @@ date: 2015-05-24
 title: "Facebook prüft Facebook"
 kicker: "Studie in »Science«"
 description: "Eine Studie Facebook-eigener Forscher in Science zur Filterblase zeigt, warum ein Unternehmen sich nicht glaubwürdig selbst freisprechen kann."
-categories: [Plattformen, PM]
+themen: [Plattformen, PM]
 slug: facebook-prueft-facebook
 ---
 

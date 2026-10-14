@@ -3,7 +3,7 @@ date: 2020-04-25
 title: "Ausprobieren statt Vertriebstermin"
 kicker: "Zoom im Lockdown"
 description: "Zooms Wachstum im Lockdown zeigt: Software verkauft sich über das Produkt selbst, sobald Nutzer es ohne Termin und Formular ausprobieren können."
-categories: [PM, Markt]
+themen: [PM, Markt]
 slug: ausprobieren-statt-vertriebstermin
 ---
 

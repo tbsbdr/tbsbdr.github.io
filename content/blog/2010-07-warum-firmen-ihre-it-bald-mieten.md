@@ -3,7 +3,7 @@ date: 2010-07-31
 title: "Warum Firmen ihre IT bald mieten"
 kicker: "Cloud-Computing"
 description: "AWS-Hochleistungsrechnen, OpenStack von Rackspace und NASA sowie Googles zertifizierte Apps zeigen, warum Firmen IT künftig eher mieten als selbst bauen."
-categories: [Tech, Markt]
+themen: [Tech, Markt]
 slug: warum-firmen-ihre-it-bald-mieten
 ---
 

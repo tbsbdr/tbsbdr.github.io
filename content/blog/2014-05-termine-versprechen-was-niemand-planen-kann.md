@@ -3,7 +3,7 @@ date: 2014-05-25
 title: "Termine versprechen, was niemand planen kann"
 kicker: "Roadmaps"
 description: "Teresa Torres und Melissa Perri zeigen anhand gescheiterter Funktionspläne, warum Roadmaps Probleme und Ziele statt Features und Termine festlegen sollten."
-categories: [PM]
+themen: [PM]
 slug: termine-versprechen-was-niemand-planen-kann
 ---
 

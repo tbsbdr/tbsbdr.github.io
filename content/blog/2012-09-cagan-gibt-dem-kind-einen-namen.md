@@ -3,7 +3,7 @@ date: 2012-09-30
 title: "Cagan gibt dem Kind einen Namen"
 kicker: "Dual-Track Scrum"
 description: "Marty Cagan benennt mit „Dual-Track Scrum“, was gute Teams längst tun: Discovery und Delivery laufen parallel, weil Scrum allein kein Prüfverfahren kennt."
-categories: [PM]
+themen: [PM]
 slug: cagan-gibt-dem-kind-einen-namen
 ---
 
