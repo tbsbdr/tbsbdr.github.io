@@ -1,0 +1,41 @@
+---
+date: 2017-12-25
+title: "Vier Risiken – und das Lastenheft prüft eines"
+kicker: "Zweite Auflage von »Inspired«"
+description: "Zur zweiten Auflage von Inspired nennt Marty Cagan vier Risiken vor jedem Bau. Der Artikel zeigt, warum ein Lastenheft davon meist nur eines prüft."
+categories: [PM]
+slug: vier-risiken-und-das-lastenheft-prueft-eines
+---
+
+Es kommt selten vor, dass ein Autor seinem erfolgreichsten Buch öffentlich widerspricht. Marty Cagan tut es in einem Beitrag vom 4. Dezember, mit dem er die zweite Auflage von „Inspired“ begleitet, die in diesem Monat bei Wiley erscheint. In der ersten Auflage, die vor fast zehn Jahren erschien, hatte er erfolgreiche Produkte als wertvoll, benutzbar und machbar beschrieben, wobei „wertvoll“ den Wert für den Kunden ebenso meinte wie den Wert für das Unternehmen. Diese drei Eigenschaften seien leicht zu merken, schreibt Cagan nun. Über die Jahre sei er aber zu der Überzeugung gekommen, dass sie ernste Risiken verdeckten und es Produktmanagern zu leicht machten, sich auf den Kundennutzen zu konzentrieren und den Nutzen für das eigene Geschäft zu übersehen.
+
+Die neue Auflage nennt deshalb vier Risiken. Das Wertrisiko fragt, ob Kunden das Produkt kaufen oder Nutzer sich dafür entscheiden. Das Risiko der Benutzbarkeit fragt, ob Nutzer verstehen, wie es funktioniert. Das Machbarkeitsrisiko fragt, ob die Entwicklung bauen kann, was gebraucht wird, mit der vorhandenen Zeit, den vorhandenen Fähigkeiten und der vorhandenen Technik. Das Risiko der geschäftlichen Tragfähigkeit schließlich fragt, ob die Lösung auch für das Unternehmen funktioniert, also für Vertrieb und Vertriebswege, für Verträge mit Partnern, für rechtliche Vorgaben, für die Kosten der Kundengewinnung, für die Monetarisierung und für das Markenversprechen. Jedes Risiko hat bei Cagan einen Eigentümer. Die Produktmanagerin verantwortet Wert und Tragfähigkeit, der Designer die Benutzbarkeit, die leitende Entwicklerin die Machbarkeit.
+
+## Was ein Lastenheft prüft
+
+Wer diese Liste neben die übliche Vorbereitung eines Vorhabens im Mittelstand legt, sieht schnell, welches der vier Risiken dort gründlich geprüft wird. Ein Lastenheft beschreibt, was gebaut werden soll, ein Pflichtenheft beschreibt, wie. Schätzungen, Machbarkeitsstudien und Architekturentwürfe beantworten mit erheblichem Aufwand die Frage, ob sich das Gewünschte in Zeit und Budget umsetzen lässt. Ob ein Kunde dafür bezahlen wird, ob er es bedienen kann und ob es zum Vertrieb und zur Preisgestaltung des eigenen Hauses passt, zeigt sich in diesem Ablauf erst nach der Abnahme. Drei der vier Risiken werden also getragen, ohne dass jemand entschieden hätte, sie zu tragen.
+
+Gerhard Wohland bietet für diesen Unterschied eine Unterscheidung an, die in Gesprächen über gescheiterte Produkte häufig fehlt. In den „Denkwerkzeugen der Höchstleister“ trennt er Risiko und Gefahr nicht nach der Höhe eines Schadens, sondern nach seiner Zurechnung. Risiko ist die Wirkung, die einer eigenen Entscheidung zugerechnet wird. Gefahr ist das, was der Umwelt zugerechnet wird, einem Ereignis ohne Entscheidung oder der Entscheidung anderer (S. 168). Wohlands Beispiel ist das Auto: „Der Fahrer eines Autos geht Risiken ein. Der Beifahrer setzt sich einer Gefahr aus.“ (S. 168) Ein Produkt, das am Markt nicht ankommt, wird im Rückblick oft als Gefahr behandelt. Der Markt sei noch nicht so weit gewesen, der Wettbewerber zu früh, der Kunde zu konservativ. Cagans Liste macht aus diesen Gefahren Risiken, weil sie verlangt, vor dem Bau zu entscheiden, wie man ihnen begegnet. Zugleich benennt sie für jedes Risiko eine Person, der die Folgen dieser Entscheidung zugerechnet werden.
+
+## Irrtümer, die wenig kosten
+
+Was daraus für die tägliche Arbeit folgt, beschreibt Cagan in drei Punkten, mit denen sich starke Produktteams nach seiner Beobachtung über Lean und Agile hinausbewegt haben. Sie gehen die großen Risiken früh an, vor allem das Wertrisiko und das geschäftliche Risiko. Sie entwickeln Lösungen gemeinsam, Entwicklung, Design und Produktmanagement nebeneinander. Außerdem konzentrieren sie sich auf Probleme statt auf Funktionen und Roadmaps, weil es um Ergebnisse geht. Das Buch beschreibt Techniken, mit denen sich die Risiken prüfen lassen, bevor ein Team Wochen in die Umsetzung steckt.
+
+Wohlands Begriffe erklären, warum dieses Vorgehen wirtschaftlich ist. Entscheidungen sind bei ihm nur möglich und nötig, wenn Wissen fehlt und trotzdem gehandelt werden muss. Weil sie immer falsch sein können, erzeugen sie Verantwortung (S. 103). Aus einem Fehler, der Abweichung von einem bekannten Soll, lernt man nach Wohland nichts. Aus einem Irrtum dagegen, einer Annahme, die sich als falsch herausstellt, entsteht neues Wissen: „Nur Irrtümer erzeugen neues Wissen.“ (S. 104) Produktentdeckung im Sinne Cagans ist der Versuch, Irrtümer früh und billig zu erzeugen, mit einem Prototyp statt mit einem Release, mit einem Gespräch statt mit einer Markteinführung. Das Wertrisiko hat dabei eine Sonderstellung, die Cagan selbst betont, wenn er es als in der Regel schwierigstes bezeichnet. Wohland würde zustimmen: „Das einzige objektive Kriterium bleibt am Ende die bezahlte Rechnung.“ (S. 55) Ob jemand zahlen wird, lässt sich weder schätzen noch im Lastenheft festlegen. Es lässt sich nur prüfen.
+
+Dass Cagan das Risiko der Tragfähigkeit eigens herauslöst, ist für den Mittelstand vielleicht die wichtigste Änderung des Buchs. Wohland nennt den konkurrenzfähigen Gewinn den einen Zweck, der in jedem Unternehmen vorhanden ist (S. 151). Ein Produkt, das Kunden lieben, das aber nicht in die Vertriebswege des Hauses passt oder dessen Kundengewinnung mehr kostet, als es einbringt, verfehlt diesen Zweck so sicher wie ein Produkt, das niemand will. Dass Cagan sein Buch nun ausdrücklich auch auf wachsende und große Unternehmen ausrichtet, wie er in seiner Ankündigung vom 28. Oktober schreibt, macht diese Erweiterung folgerichtig.
+
+## Eine Liste, die keine Methode ist
+
+Aus Wohlands Richtung lässt sich allerdings ein Einwand erheben. Er misstraut Methoden, weil sie Erfolge wiederholbar machen wollen, indem sie Urteilskraft durch Regeln ersetzen: „Wenn die Methode klug ist, kann der Benutzer dumm sein.“ (S. 151) Eine Liste mit vier Risiken könnte in einem Unternehmen, das Stage-Gate-Prozesse liebt, rasch zum Formular werden, auf dem jemand vier Haken setzt, bevor das Budget freigegeben wird.
+
+Die vier Risiken sind aber keine Regelkette, aus der sich eine Handlung ableiten ließe. Sie sind Unterscheidungen, für Wohland eines der wichtigsten Denkwerkzeuge. Werkzeuge, schreibt er, sagen nicht, was zu tun ist, sie brauchen eine Idee, um nützlich zu sein (S. 98). Die Frage, ob Kunden ein Produkt kaufen werden, schreibt niemandem vor, wie er das herausfindet. Sie sorgt lediglich dafür, dass sie gestellt wird. In diesem Sinn ist die Liste eine Prüfliste wie die eines Piloten vor dem Start. Sie macht den Piloten nicht überflüssig, sie verhindert, dass er unter Zeitdruck das Offensichtliche übersieht.
+
+Für Produktteams, die sich im Mittelstand zwischen Lastenheft, Vertriebszusagen und Lenkungskreis bewegen, ist diese Liste mehr als ein Kapitel in einem amerikanischen Buch. Sie gibt ihnen eine Sprache, in der sich vor jedem Bau fragen lässt, welches der vier Risiken bisher niemand geprüft hat und wer die Folgen trägt, wenn es eintritt. Wer diese Frage stellt, wird in vielen Häusern feststellen, dass drei der vier Antworten fehlen. Dass „Inspired“ in seiner neuen Fassung genau diese Lücke benennt, macht das Buch zu dem Text, an dem sich Produktarbeit in den kommenden Jahren messen lassen muss.
+
+## Quellen
+
+- [The Four Big Risks](https://www.svpg.com/four-big-risks/), Marty Cagan, SVPG, 2017-12-04
+- [INSPIRED V2](https://www.svpg.com/inspired-v2/), Marty Cagan, SVPG, 2017-10-28
+- [Inspired: How to Create Tech Products Customers Love, 2nd Edition](https://www.wiley.com/en-us/INSPIRED%3A+How+to+Create+Tech+Products+Customers+Love%2C+2nd+Edition-p-9781119387503), Marty Cagan, Wiley, 2017-12
+- [Denkwerkzeuge der Höchstleister](https://www.kulturkaufhaus.de/de/detail/ISBN-9783934900110/Wohland-Gerhard/Denkwerkzeuge-der-H%C3%B6chstleister) (Verlagsangaben zur 3. Auflage; Seitenzahlen im Text nach dieser Auflage), Gerhard Wohland und Matthias Wiemeyer, UniBuch Verlag, 2012-10-20

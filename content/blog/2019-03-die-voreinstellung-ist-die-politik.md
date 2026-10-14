@@ -1,0 +1,42 @@
+---
+date: 2019-03-31
+title: "Die Voreinstellung ist die Politik"
+kicker: "Privatsphäre-Defaults"
+description: "Zuckerbergs Kehrtwende und Facebooks frühere Privatsphäre-Defaults zeigen: Voreinstellungen schreiben ein Menschenbild fest und sind damit Produktpolitik."
+categories: [Plattformen, Produktethik]
+slug: die-voreinstellung-ist-die-politik
+---
+
+„Zwei Identitäten zu haben ist ein Beispiel für einen Mangel an Integrität.“ Mark Zuckerberg hat diesen Satz 2010 dem Buchautor David Kirkpatrick gesagt, als er Mitte zwanzig war. Christian Stöcker hat ihn am 10. März in seiner Kolumne auf SPIEGEL ONLINE wieder hervorgeholt und ihm einen Namen gegeben, der eine gewisse Ironie enthält: „Zuckerbergs Theorem“. Anlass ist ein Text, den Zuckerberg vier Tage zuvor veröffentlicht hat und in dem er eine Zukunft privater, verschlüsselter Kommunikation ankündigt. Er räumt dort ein, „we don't currently have a strong reputation for building privacy protective services“ und habe sich bisher auf Werkzeuge für offeneres Teilen konzentriert.
+
+Stöcker interessiert an diesem Eingeständnis weniger die Frage, ob Zuckerberg es ernst meint, als die Frage, wie es zu dem Ruf gekommen ist, den Zuckerberg nun beklagt. Seine Antwort setzt bei dem Satz von 2010 an. Dass jemand mit Mitte zwanzig eine unausgereifte Vorstellung von menschlicher Identität hat, sei normal, schreibt er mit Verweis auf Erving Goffman, der bereits 1956 beschrieben hat, dass Menschen je nach Publikum unterschiedliche Rollen spielen. „Nicht so günstig ist, wenn ihre improvisierten Theorien über die menschliche Natur zur Basis von Design-Entscheidungen werden, die Hunderte Millionen Menschen betreffen.“
+
+## Was ein Default entscheidet
+
+Wie diese Designentscheidungen aussahen, zeigt eine Grafik, die der IBM-Mitarbeiter Matt McKeon im Frühjahr 2010 unter dem Titel „The Evolution of Privacy on Facebook“ veröffentlicht hat. Sie bildet ab, welche Teile eines Profils von 2005 bis 2010 standardmäßig für wen sichtbar waren, vom Namen über Fotos und Beiträge bis zur Freundesliste. Was anfangs nur Freunde und das eigene Netzwerk einer Hochschule sehen konnten, war im Jahr 2010 in weiten Teilen öffentlich. McKeon selbst hat seine Grafik nicht als Aufruf zum Austritt verstanden, sondern als Aufforderung, die eigenen Einstellungen zu prüfen. Das setzt voraus, dass Nutzer es tun.
+
+Genau hier liegt die politische Wirkung einer Voreinstellung. Ein Default ist die Entscheidung, die für alle getroffen wird, die selbst keine treffen. Wie groß diese Gruppe ist, hat die EU-Kommission im vergangenen Juli in ihrer Android-Entscheidung an einem anderen Beispiel beschrieben. Nutzer, die eine Such- oder Browser-App vorinstalliert finden, blieben in der Regel dabei. Auf Android-Geräten, auf denen Google Search und Chrome vorinstalliert waren, liefen 2016 mehr als 95 Prozent aller Suchanfragen über Google, auf Windows-Mobile-Geräten, auf denen das nicht der Fall war, weniger als 25 Prozent. Die Kommission nennt das einen Status-quo-Effekt. Wer festlegt, was beim ersten Start gilt, legt damit für die große Mehrheit fest, was dauerhaft gilt.
+
+Stöcker beschreibt die Folgen der Facebook-Voreinstellungen in einer Kette, die von der Privatsphäre bis zur Politik reicht. Die Verfügbarkeit privater Informationen, Neigungen und Interessen habe zusammen mit Sortieralgorithmen das Targeting, die kommunikative Zersplitterung und die Radikalisierung der vergangenen Jahre erst ermöglicht. Die Illusion des Authentischen, also die Vorstellung, auf Facebook spreche jeder unter seinem echten Namen mit seiner einen Identität, habe Propaganda, Desinformation und Manipulation erleichtert. Das Theorem von 2010 müsse tief in der Unternehmenskultur verwurzelt sein, sonst ließe sich nicht erklären, dass Facebook Telefonnummern, die Nutzer für einen Sicherheitsmechanismus angegeben hatten, für andere Zwecke verwendet.
+
+## Das Menschenbild in der Konfiguration
+
+Der Gedanke reicht über Facebook hinaus. In jeder Software steckt eine Annahme darüber, wie ihre Nutzer sind und was sie wollen. Die meisten dieser Annahmen werden nie ausgesprochen, sie stehen in der Konfiguration. Ob ein neues Dokument für alle Kollegen sichtbar ist oder nur für die Person, die es angelegt hat, ob eine App beim ersten Start den Standort abfragt, ob Benachrichtigungen per E-Mail eingeschaltet sind, ob Nutzungsdaten an den Hersteller gehen: Jede dieser Einstellungen beruht auf einer Theorie über Menschen, die irgendjemand im Produktteam für plausibel gehalten hat, oft ohne sie als Theorie zu erkennen.
+
+In vielen Unternehmen entstehen solche Voreinstellungen an einer Stelle, an der niemand eine Grundsatzentscheidung vermutet. Ein Entwickler setzt einen Schalter beim Bau einer Funktion auf den Wert, der die Funktion am besten vorführt. Eine Produktmanagerin übernimmt den Wert, weil er im Test gut ankam und die Kennzahlen für Aktivierung steigen, wenn mehr Inhalte sichtbar sind. Der Vertrieb wünscht sich, dass Daten standardmäßig geteilt werden, weil das die Zusammenarbeit im Werkzeug belebt. Keiner dieser Schritte ist böswillig. Zusammen ergeben sie ein Menschenbild, das niemand beschlossen hat und das trotzdem für jeden Nutzer gilt, der die Einstellungsseite nie öffnet.
+
+Der europäische Gesetzgeber hat diesen Mechanismus erkannt. Artikel 25 der Datenschutz-Grundverordnung, die seit Mai vergangenen Jahres angewendet wird, verlangt Datenschutz „durch datenschutzfreundliche Voreinstellungen“. Personenbezogene Daten dürfen danach durch Voreinstellungen nicht ohne Eingreifen der betroffenen Person einer unbestimmten Zahl von Menschen zugänglich gemacht werden. Liest man diesen Satz neben McKeons Grafik, wirkt er wie eine nachträgliche Antwort auf die Jahre, in denen Facebooks Profile Schritt für Schritt öffentlich wurden. In der Praxis wird Artikel 25 bisher vor allem als Prüfpunkt für Juristen behandelt, nicht als Entwurfsprinzip für Produktteams.
+
+## Ein Theorem wird ausgetauscht
+
+Zuckerbergs neuer Text ersetzt das alte Theorem durch ein neues. Privatsphäre, schreibt er nun, gebe Menschen die Freiheit, sie selbst zu sein. Das ist die Gegenposition zu dem Satz von 2010. Sie klingt nach Goffman. Stöcker misstraut dem Wandel aus einem naheliegenden Grund. Wäre es Zuckerberg ernst, müsste Facebook in seiner jetzigen Form schließen, was bei einer der wertvollsten Aktiengesellschaften der Welt nicht geschehen wird. Er vermutet hinter dem Kurswechsel eher einen Blick nach China, wo WeChat bereits vorführt, wie aus einem Messenger eine Plattform für Bezahlung, Handel und Dienstleistungen wird.
+
+Ob das Motiv Einsicht oder Wettbewerb ist, ändert wenig an der Lehre, die sich aus dem Fall ziehen lässt. Das Menschenbild eines Gründers wirkt nicht über seine Reden, sondern über die Werte, die beim ersten Start eines Produkts gesetzt sind. Wer diese Werte festlegt, betreibt Produktpolitik, ob er das so nennt oder nicht. Produktteams, die das ernst nehmen, werden bei jeder neuen Einstellung festhalten, welche Annahme über Menschen in ihrem Standardwert steckt, wer sie getroffen hat und ob sie sich auch dann vertreten lässt, wenn sie für alle gilt, die nie nachsehen. In kaum einer Definition of Done steht dieser Schritt bisher.
+
+## Quellen
+
+- [Zuckerbergs Theorem](https://www.spiegel.de/wissenschaft/medizin/facebook-warum-kehrt-mark-zuckerberg-von-seinem-theorem-ab-a-1256929.html), Christian Stöcker, SPIEGEL ONLINE, 2019-03-10
+- [A Privacy-Focused Vision for Social Networking](http://web.archive.org/web/20190308004704/https://www.facebook.com/notes/mark-zuckerberg/a-privacy-focused-vision-for-social-networking/10156700570096634/) (Archivkopie vom 2019-03-08), Mark Zuckerberg, Facebook, 2019-03-06
+- [The Evolution of Privacy on Facebook](https://mattmckeon.com/facebook-privacy/) (älteste Archivkopie vom 2010-05-09), Matt McKeon, 2010-05
+- [Antitrust: Commission fines Google €4.34 billion for illegal practices regarding Android mobile devices to strengthen dominance of Google's search engine](https://ec.europa.eu/commission/presscorner/detail/en/IP_18_4581), Europäische Kommission, 2018-07-18
+- [Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 (Datenschutz-Grundverordnung)](http://web.archive.org/web/20190209124535/https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32016R0679) (Artikel 25, Archivkopie vom 2019-02-09), Amtsblatt der Europäischen Union, 2016-05-04

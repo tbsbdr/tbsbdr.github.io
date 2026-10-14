@@ -1,0 +1,41 @@
+---
+date: 2022-03-27
+title: "Ein Neubau braucht mehr als neue Technik"
+kicker: "ownCloud Infinite Scale"
+description: "Am Beispiel von ownCloud Infinite Scale zeigt sich: Ein Neubau besteht nur, wenn er neue Funktionen wie Spaces bringt, statt nur die Technik zu tauschen."
+categories: [Tech, PM, Open Source]
+slug: ein-neubau-braucht-mehr-als-neue-technik
+---
+
+Im April 2000 hat Joel Spolsky einen Text veröffentlicht, der seither in Debatten über die Neuentwicklung von Software regelmäßig zitiert wird. Netscape, das beschlossen hatte, seinen Browser von Grund auf neu zu schreiben, war darüber fast drei Jahre lang ohne neue Hauptversion geblieben, während der Marktanteil verfiel. Spolsky nannte das den schlimmsten strategischen Fehler, den ein Softwareunternehmen begehen kann. Sein Argument ist bis heute schwer zu widerlegen. Alter Code wirkt unordentlich, weil es schwerer ist, Code zu lesen, als ihn zu schreiben. Die unansehnlichen Stellen sind meist Fehlerbehebungen, in denen Jahre an Erfahrung mit realen Installationen stecken. Wer sie wegwirft, wirft dieses Wissen mit weg. Architekturprobleme lassen sich nach Spolsky durch sorgfältiges Umbauen lösen, ohne den Code aufzugeben.
+
+Wer heute einen Neubau verteidigt, muss sich an diesem Text messen lassen. Bei den Chemnitzer Linux-Tagen, die in diesem Jahr vollständig im Netz stattfanden, ging es am 13. März in einem Vortrag um ein Open-Source-Projekt, das nach zehn Jahren genau diesen Schritt geht. ownCloud ist seit rund zehn Jahren als Open-Source-Software für die private Dateicloud bekannt, gebaut in PHP, mit Clients für Desktop und Mobilgeräte und einer großen Zahl von Erweiterungen. Unter dem Namen ownCloud Infinite Scale entsteht seit einiger Zeit eine neue Generation, in enger Zusammenarbeit mit dem CERN als Entwicklungspartner, in Go geschrieben und als technische Vorschau verfügbar. Die allgemeine Verfügbarkeit ist für den Lauf des Jahres angekündigt.
+
+## Wo Refactoring an seine Grenze kommt
+
+Die Folien des Vortrags nennen als ersten Grund für den radikalen Neuanfang, architektonische Schwächen zu überwinden. Konkret wird das an einer Entscheidung, die tiefer reicht als die Wahl der Programmiersprache. Die klassische Architektur verteilt die Information über eine Datei auf zwei Orte, das Dateisystem für den Inhalt und eine Datenbank für Metadaten, also Zusatzinformationen wie Zugriffsrechte. Laufen beide auseinander, entsteht ein Zustand, den die Folien als „Split-Brain“-Problem bezeichnen: Die Datenbank weiß etwas anderes über eine Datei als der Speicher, auf dem sie liegt. Infinite Scale verzichtet deshalb auf eine zentrale Datenbank und legt Metadaten in erweiterten Dateiattributen direkt am Speicher ab, damit Daten so eng wie möglich zusammengehalten werden.
+
+Spolskys Unterscheidung hilft, diesen Fall einzuordnen. Schlecht faktorisierter Code lässt sich Schritt für Schritt umbauen, weil der Umbau das Verhalten der Software nicht verändern soll. Die Frage, wo der Zustand eines Systems liegt, ist dagegen keine Frage der Code-Struktur, sondern des Datenmodells, auf dem jede bestehende Installation beruht. Ein schrittweiser Umbau müsste über Jahre zwei Modelle gleichzeitig unterstützen und bei jedem Kunden eine Migration durchführen, deren Fehlerfälle sich kaum vorhersehen lassen. An dieser Stelle verliert das Argument für das Refactoring seine Kraft, weil die Schwäche nicht im Code steckt, sondern in einer Grundsatzentscheidung, die der Code nur ausführt.
+
+## Was Nutzer von einem Neubau haben
+
+Das reicht allerdings nicht als Rechtfertigung. Ein Neubau, der dasselbe Produkt mit robusterer Datenhaltung nachbaut, verlangt von den Nutzern Geduld und eine Migration, ohne ihnen etwas zu bieten, das sie bemerken. Für sie ist es gleichgültig, ob eine Dateifreigabe in einer Datenbank oder in einem Dateiattribut steht, solange sie funktioniert. Die Rechnung geht erst auf, wenn der Neubau etwas ermöglicht, das im alten Produkt nicht möglich war.
+
+Im Fall von Infinite Scale sind das vor allem zwei Dinge. Das erste sind Spaces, eine neue Organisationseinheit, die einen eigenen Teilbaum von Dateien kapselt. Technisch begründen die Folien sie mit der Skalierung, weil ein einziger, durchgehender Dateibaum nicht beliebig wächst, während Indizierung und Suche je Space parallel laufen können. Für Nutzer bedeutet das eine andere Art, Dateien zu ordnen: nicht mehr nur im persönlichen Ordner einer Person, die sie mit anderen teilt, sondern in Bereichen, die einem Projekt oder einer Gruppe gehören. Das ist eine Produktentscheidung und keine Frage der Programmiersprache.
+
+Das zweite ist eine neue Weboberfläche, die nicht als Dateimanager, sondern als Rahmen für Anwendungen konzipiert ist, mit einem offenen Designsystem für Entwickler von Erweiterungen und mit dem Anspruch, barrierefrei zu sein. Der Vortrag hat einen erheblichen Teil seiner Zeit darauf verwendet, wie diese Oberfläche entsteht: mit Usability-Tests, für die vier bis sechs Testpersonen genügen, mit einer Einstufung der gefundenen Probleme nach Schwere, mit Skizzen, die etwa zehnmal schneller entstehen als ein Feindesign, sowie mit der Regel, bekannte Bedienmuster zu übernehmen, statt das Rad neu zu erfinden. Ein Neubau, der seine Oberfläche nach diesem Verfahren entwickelt, unterscheidet sich von einem, der die alte Oberfläche in neuer Technik nachbildet.
+
+## Spolskys Ausweg im Kleinen
+
+Bemerkenswert ist, wie das Projekt dem Risiko begegnet, das Spolsky beschreibt. Die neue Weboberfläche funktioniert mit Infinite Scale und mit dem bestehenden ownCloud, wo Nutzer zwischen klassischer und neuer Oberfläche wechseln können. Nach den Folien setzen CERN und das Team selbst die neue Oberfläche bereits produktiv ein, obwohl die Betaphase erst im Mai beginnen soll. Spolsky hatte Microsoft zugutegehalten, dass es beim gescheiterten Neubau von Word nie aufgehört hatte, am alten Code zu arbeiten, weshalb es weiter etwas ausliefern konnte. Eine Oberfläche, die vor dem neuen Server auf dem alten läuft, folgt demselben Gedanken. Der Neubau erreicht die Nutzer in Stücken, bevor er als Ganzes fertig ist.
+
+Dazu kommt eine Entscheidung, die die Folien unter dem Stichwort „Kollaboration statt Eigengewächs“ führen. Infinite Scale baut auf Reva auf, einer Komponente des CS3-Projekts, das mit dem European Science Mesh verbunden ist. Mit der LibreGraph-Initiative, die ownCloud im November mit Kopano gestartet hat, setzt es auf eine offene Schnittstelle, die mit Microsofts Graph API kompatibel ist. Wer neu baut, kann bei dieser Gelegenheit entscheiden, welche Teile er selbst besitzen muss und welche er mit anderen teilt. Das senkt die Last, die ein einzelnes Unternehmen tragen muss, während Kunden weniger abhängig von einem einzigen Hersteller werden.
+
+Spolskys Warnung bleibt trotzdem berechtigt, weil die meisten Neubauten nicht an der Technik scheitern, sondern an der Zeit, in der das alte Produkt stillsteht und das neue noch nicht trägt. Ein Neubau ist deshalb nur dann die ehrlichere Entscheidung, wenn er mehr verspricht als saubereren Code. Vor dem ersten Commit hilft deshalb weniger der Vergleich zweier Architekturen als die Überlegung, was Nutzer mit dem neuen Produkt tun können, das ihnen das alte nicht erlaubt hätte. Wer darauf keine Antwort hat, sollte refaktorieren.
+
+## Quellen
+
+- [ownCloud Infinite Scale – die neue Private Cloud für Dich](https://chemnitzer.linux-tage.de/2022/de/programm/beitrag/194) (Programmseite mit Abstract, Sonntag 15:00, Raum V2), Chemnitzer Linux-Tage 2022, 2022-03-13
+- [ownCloud Infinite Scale](https://chemnitzer.linux-tage.de/2022/media/programm/folien/194.html) (Folien „die neue Private Cloud für Dich“, Klaas Freitag und Tobias Baader: Motivation, keine zentrale Datenbank, Split-Brain, Spaces, ownCloud Web, Usability-Vorgehen, Zeitplan), Chemnitzer Linux-Tage 2022, 2022-03-13
+- [Things You Should Never Do, Part I](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/), Joel Spolsky, Joel on Software, 2000-04-06
+- [LibreGraph: An open cloud API for privacy and sovereignty](https://owncloud.com/de/news/libregraph-initiative-kopano/) (Seitentitel; Überschrift „Kopano and ownCloud launch the LibreGraph initiative“), ownCloud, 2021-11-10

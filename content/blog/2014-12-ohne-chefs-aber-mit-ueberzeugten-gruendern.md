@@ -1,0 +1,41 @@
+---
+date: 2014-12-27
+title: "Ohne Chefs, aber mit überzeugten Gründern"
+kicker: "»Reinventing Organizations«"
+description: "Frederic Lalouxs Fallbeispiele und seine Bewusstseins-Farbskala zeigen, dass seine Organisationsmodelle an überzeugte Gründer gebunden bleiben."
+categories: [Org]
+slug: ohne-chefs-aber-mit-ueberzeugten-gruendern
+---
+
+Auf Seite 237 seines Buches gibt Frederic Laloux einen Rat, der zu den ehrlichsten Stellen des Textes gehört und zugleich zu den ernüchterndsten. Ob ein mittlerer Manager in seiner Abteilung die neuen Praktiken einführen könne, werde er oft gefragt, schreibt Laloux. Seine Antwort lautet, die Leute sollten ihre Energie nicht darauf verschwenden. Versuche, solche Praktiken in Teilen einer Organisation einzuführen, trügen bestenfalls für kurze Zeit Früchte, danach setze sich die Pyramide wieder durch. Ihm sei kein einziges Beispiel einer Einheit, eines Werks oder einer Abteilung begegnet, das über längere Zeit anders gezeigt hätte.
+
+Das Buch, aus dem dieser Satz stammt, hat sich in diesem Jahr ungewöhnlich schnell verbreitet. *Reinventing Organizations* ist Anfang 2014 im Selbstverlag erschienen, ohne Buchhandel und ohne Werbebudget. Neben dem festen Preis von 9,95 Dollar bietet Laloux das Buch zum Herunterladen an, wobei Leser nach der Lektüre zahlen sollen, was es ihnen wert war. Im September berichtete Laloux auf der Website des Buches, die Marke von zehntausend verkauften Exemplaren sei nahe, Organisationen mit zwei bis sechzigtausend Mitarbeitern hätten sich bei ihm gemeldet, weil sie den beschriebenen Weg gehen wollten. Eine deutsche Übersetzung ist für das Frühjahr 2015 angekündigt.
+
+## Zwölf Pioniere und eine Farbskala
+
+Laloux hat zwei Jahre lang Organisationen untersucht, die nach seinem Eindruck bereits nach einem neuen Modell arbeiten. Zwölf davon stellt er ausführlich vor, darunter den niederländischen Pflegedienst Buurtzorg mit 7.000 Mitarbeitern, die französische Gießerei FAVI, den amerikanischen Tomatenverarbeiter Morning Star, den Outdoor-Ausrüster Patagonia sowie aus Deutschland die Klinikgruppe Heiligenfeld und die Berliner Schule ESBZ. Gemeinsam ist ihnen, was Laloux drei Durchbrüche nennt: Selbstführung statt Hierarchie, eine Kultur, in der Menschen sich als Ganzes einbringen können, außerdem einen evolutionären Sinn, auf den die Organisation hört, statt ihn mit Strategieplänen festzulegen.
+
+Gerahmt wird diese Empirie von einem Entwicklungsmodell. Laloux ordnet Organisationsformen Stufen menschlichen Bewusstseins zu und gibt jeder Stufe eine Farbe: Rot steht für die Organisation als Wolfsrudel, Bernstein für die Organisation als Armee, Orange für die Organisation als Maschine, Grün für die Organisation als Familie. Türkis, im Englischen Teal, bezeichnet die neue Form. Die Abfolge ist als Fortschritt angelegt. Jede Stufe löst Probleme der vorigen und bringt ihre eigenen Grenzen mit, die nächste ist reifer.
+
+## Was die Auswahl verschweigt
+
+Die Fallbeschreibungen gehören zum Besten, was über diese Unternehmen auf Englisch zu lesen ist. Wie Buurtzorg mit kleinen, selbstständigen Pflegeteams und wenigen Coaches eine Organisation von mehreren tausend Menschen führt oder wie bei AES jeder Mitarbeiter Entscheidungen treffen konnte, sofern er vorher die Betroffenen um Rat gefragt hatte, ist anschaulich und genau geschildert. Problematisch wird das Buch dort, wo aus diesen Beispielen ein allgemeines Modell werden soll.
+
+Laloux hat Organisationen gesucht, die seinen Kriterien entsprachen: mindestens hundert Mitarbeiter, mindestens fünf Jahre Praxis nach den neuen Prinzipien. Gefunden hat er Organisationen, die funktionieren. In einer Fußnote räumt er ein, dass möglicherweise nur besonders erfolgreiche Organisationen seine Aufmerksamkeit erregt haben. Einer anderen Untersuchung, die werteorientierten Unternehmen eine überlegene Rendite bescheinigte, hält er an anderer Stelle eine offensichtliche Verzerrung durch Auswahl vor, weil nur außergewöhnliche Unternehmen in die Stichprobe kamen. Derselbe Einwand trifft sein eigenes Buch. Wie viele Unternehmen mit ähnlichen Praktiken gescheitert sind, ohne je in eine Untersuchung zu gelangen, erfährt der Leser nicht.
+
+Die Farbskala verschärft das Problem, statt es zu lösen. Wenn eine Organisation scheitert, lässt sich das in Laloux' Modell damit erklären, dass ihre Führung nicht auf der richtigen Stufe stand. Wenn sie Erfolg hat, bestätigt das die Überlegenheit der Stufe. Eine Theorie, die beide Ausgänge erklärt, erklärt keinen. Die Zuordnung zu Farben ersetzt dann die Frage, unter welchen Bedingungen eine bestimmte Praxis in einer bestimmten Organisation funktioniert, durch ein Urteil über das Bewusstsein der Beteiligten.
+
+## Eine Organisation ohne Chefs, die vom Chef abhängt
+
+Am deutlichsten wird die Grenze des Buches bei den Bedingungen, die Laloux für notwendig hält. Es gebe genau zwei, schreibt er: Die Unternehmensspitze müsse das türkise Weltbild verinnerlicht haben, die Eigentümer ebenso. Branche, Größe und Kultur spielten dagegen kaum eine Rolle. Zwei seiner zwölf Pioniere belegen das auf unglückliche Weise. Das niederländische IT-Beratungshaus BSO/Origin wuchs unter seinem Gründer Eckart Wintzen auf 10.000 Mitarbeiter in selbstständigen Einheiten und kehrte nach der Übernahme durch Philips binnen Monaten zu herkömmlichem Management zurück. Beim Energiekonzern AES zeigte sich bereits 1992, wie brüchig die Unterstützung des Boards war, als der Aktienkurs nach gefälschten Messwerten in einem Kraftwerk um 40 Prozent einbrach. Unter neuer Führung kehrte auch AES später zu herkömmlichem Management zurück.
+
+Laloux liest diese Fälle als Bestätigung seiner These. In gewissem Sinn sind sie das auch. Sie zeigen aber auch, dass die beschriebenen Organisationen ohne Chefs in hohem Maß von einem Chef abhängen, der die Selbstführung gewährt, verteidigt und gegen Eigentümer durchsetzt. Was unter einem überzeugten Gründer funktioniert, verschwindet mit ihm. Dass Laloux für Menschen ohne diese Rückendeckung keinen Weg sieht und den Aufstieg auf eine höhere Bewusstseinsstufe als komplexen, geheimnisvollen, spirituellen Vorgang beschreibt, der sich niemandem von außen auferlegen lässt, ist folgerichtig. Für die meisten Organisationen im deutschsprachigen Raum, in denen Veränderung von Bereichsleitern, Projektgruppen und Beratern ausgeht, enthält das Buch damit eine Beschreibung des Ziels und den Hinweis, dass sie es aus eigener Kraft nicht erreichen werden.
+
+Das ist kein Grund, das Buch nicht zu lesen. Die Praktiken, die Laloux sammelt, vom Beratungsprozess bei Entscheidungen bis zu selbstorganisierten Pflegeteams, sind konkreter als vieles, was unter dem Stichwort Agilität verkauft wird. Zappos hat zur Jahreswende angekündigt, Manager und Titel abzuschaffen. Laloux hat die Medien im Januar dafür kritisiert, dass sie daraus nur das Ende jeder Ordnung herauslasen. Ob aus solchen Versuchen eine neue Organisationsform wird oder eine Hierarchie, die man nicht mehr sieht, lässt sich nicht an der Farbe des Weltbilds ablesen, das ihre Gründer haben. Dafür braucht es eine Beschreibung dessen, was in diesen Organisationen tatsächlich geschieht, wenn der Gründer geht. Die liefert das Buch nicht.
+
+## Quellen
+
+- [Reinventing Organizations: A Guide to Creating Organizations Inspired by the Next Stage of Human Consciousness](https://web.archive.org/web/20140308075450/http://www.reinventingorganizations.com:80/uploads/2/1/9/8/21988088/20140131_ro_screen.pdf) (PDF der Erstausgabe, S. 5 f., 56 ff., 237 f., 251 f., 335, 344), Frederic Laloux, Nelson Parker, 2014-01-31 (archiviert 2014-03-08)
+- [What a ride!](https://web.archive.org/web/20141207080137/http://www.reinventingorganizations.com:80/blog/what-a-ride), Frederic Laloux, Reinventing Organizations (Blog), 2014-09-19
+- [Say “no more hierarchy” and everybody gets the wrong idea](https://web.archive.org/web/20141020222942/http://www.reinventingorganizations.com:80/blog/-say-no-more-hierarchy-and-everything-gets-the-wrong-idea), Frederic Laloux, Reinventing Organizations (Blog), 2014-01-16
+- [Download & Pay What Feels Right](https://web.archive.org/web/20140303160200/http://www.reinventingorganizations.com:80/pay-what-feels-right.html), Frederic Laloux, Reinventing Organizations, archiviert 2014-03-03

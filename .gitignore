@@ -1,4 +1,7 @@
 .DS_Store
-/node_modules
-/public
-/resources
+/public/
+/resources/_gen/
+.hugo_build.lock
+/.playwright-mcp/
+/design/*.zip
+/design/tbaader-handoff/assets/portrait-original-2000.jpg
