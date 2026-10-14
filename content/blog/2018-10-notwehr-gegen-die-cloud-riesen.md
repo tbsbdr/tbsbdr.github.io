@@ -3,7 +3,7 @@ date: 2018-10-28
 title: "Notwehr gegen die Cloud-Riesen"
 kicker: "Lizenzwechsel bei MongoDB"
 description: "MongoDBs neue Lizenz und ähnliche Schritte von Redis zeigen, wie sich Open-Source-Firmen gegen Cloud-Anbieter wehren, die ihren Code weiterverkaufen."
-categories: [Markt, Souveränität, Open Source]
+themen: [Markt, Souveränität, Open Source]
 slug: notwehr-gegen-die-cloud-riesen
 ---
 

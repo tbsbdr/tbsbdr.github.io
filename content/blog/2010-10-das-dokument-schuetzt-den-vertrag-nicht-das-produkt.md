@@ -3,7 +3,7 @@ date: 2010-10-16
 title: "Das Dokument schützt den Vertrag, nicht das Produkt"
 kicker: "Lasten- und Pflichtenheft"
 description: "Marty Cagan erklärt, warum Lasten- und Pflichtenhefte bloße Annahmen in bindende Vertragsklauseln verwandeln und so Verträge statt Produkte absichern."
-categories: [PM]
+themen: [PM]
 slug: das-dokument-schuetzt-den-vertrag-nicht-das-produkt
 ---
 

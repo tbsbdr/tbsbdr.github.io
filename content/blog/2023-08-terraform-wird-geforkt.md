@@ -3,7 +3,7 @@ date: 2023-08-26
 title: "Terraform wird geforkt"
 kicker: "Terraform"
 description: "HashiCorps Lizenzwechsel bei Terraform und der Fork OpenTF zeigen, warum Open-Source-Hersteller sich gegen Trittbrettfahrer schützen müssen."
-categories: [Open Source, Markt]
+themen: [Open Source, Markt]
 slug: terraform-wird-geforkt
 ---
 

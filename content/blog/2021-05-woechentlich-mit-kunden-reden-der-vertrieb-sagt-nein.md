@@ -3,7 +3,7 @@ date: 2021-05-30
 title: "Wöchentlich mit Kunden reden? Der Vertrieb sagt Nein"
 kicker: "Continuous Discovery"
 description: "Teresa Torres' Buch über wöchentlichen Kundenkontakt zeigt, warum Continuous Discovery im B2B-Mittelstand am Kundenzugang des Vertriebs scheitert."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: woechentlich-mit-kunden-reden-der-vertrieb-sagt-nein
 ---
 

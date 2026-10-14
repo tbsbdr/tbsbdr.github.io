@@ -3,7 +3,7 @@ date: 2020-06-27
 title: "Der Staat kann Open Source – wenn er sich festlegt"
 kicker: "Corona-Warn-App"
 description: "Die offen entwickelte Corona-Warn-App zeigt im Vergleich zu Gaia-X, dass der Staat Open Source liefern kann, wenn er sich auf ein Produkt festlegt."
-categories: [Souveränität, Open Source]
+themen: [Souveränität, Open Source]
 slug: der-staat-kann-open-source-wenn-er-sich-festlegt
 ---
 

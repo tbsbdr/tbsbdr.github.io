@@ -3,7 +3,7 @@ date: 2014-11-01
 title: "HTML5 ist fertig – vier Jahre nach dem Streit um Flash"
 kicker: "W3C-Empfehlung"
 description: "Die W3C-Recommendation für HTML5 bestätigt, vier Jahre nach dem Flash-Streit zwischen Apple und Adobe, den Sieg offener Standards über Plugins."
-categories: [Mobile, Tech]
+themen: [Mobile, Tech]
 slug: html5-ist-fertig-vier-jahre-nach-dem-streit-um-flash
 ---
 

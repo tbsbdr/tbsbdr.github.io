@@ -3,7 +3,7 @@ date: 2013-10-03
 title: "Apple ändert das Design – und alle Apps müssen nachziehen"
 kicker: "iOS 7"
 description: "Apples radikales iOS-7-Redesign zwingt App-Betreiber zum ungeplanten Relaunch, weil der Plattformbetreiber bestimmt, woran Nutzer jede App künftig messen."
-categories: [Mobile, PM]
+themen: [Mobile, PM]
 slug: apple-aendert-das-design-und-alle-apps-muessen-nachziehen
 ---
 

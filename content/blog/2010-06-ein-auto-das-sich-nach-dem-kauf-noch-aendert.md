@@ -3,7 +3,7 @@ date: 2010-07-03
 title: "Ein Auto, das sich nach dem Kauf noch ändert"
 kicker: "Tesla an der Nasdaq"
 description: "Teslas Börsenprospekt zum Nasdaq-Gang zeigt, wie Software und eigener Vertrieb das Auto zum Produkt machen, das sich nach dem Kauf noch wandelt."
-categories: [Markt, Tech, PM]
+themen: [Markt, Tech, PM]
 slug: ein-auto-das-sich-nach-dem-kauf-noch-aendert
 ---
 

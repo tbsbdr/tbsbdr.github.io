@@ -3,7 +3,7 @@ date: 2019-05-25
 title: "Offener Code, verschlossene Dienste"
 kicker: "Huawei"
 description: "Googles Entzug der Android-Dienste für Huawei nach US-Sanktionen zeigt: Offener Android-Code schützt Hersteller nicht vor dem Verlust der Plattformdienste."
-categories: [Mobile, Souveränität]
+themen: [Mobile, Souveränität]
 slug: offener-code-verschlossene-dienste
 ---
 

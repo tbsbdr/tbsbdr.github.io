@@ -3,7 +3,7 @@ date: 2014-02-01
 title: "Die Wanze im Server"
 kicker: "ANT-Katalog der NSA"
 description: "Der ANT-Katalog der NSA und Appelbaums 30C3-Vortrag zeigen manipulierte Hardware, wodurch Prüfbarkeit zum neuen Einkaufskriterium wird."
-categories: [Souveränität, Tech]
+themen: [Souveränität, Tech]
 slug: die-wanze-im-server
 ---
 

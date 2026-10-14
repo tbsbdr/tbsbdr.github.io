@@ -3,7 +3,7 @@ date: 2010-08-21
 title: "Die besten Entwickler gehen zuerst"
 kicker: "Lehren aus Yahoo"
 description: "Paul Grahams Rückblick auf Yahoo zeigt, wie Programmierung als reine Auftragsumsetzung gute Entwickler vertreibt, ein Muster aus deutschen IT-Abteilungen."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: die-besten-entwickler-gehen-zuerst
 ---
 

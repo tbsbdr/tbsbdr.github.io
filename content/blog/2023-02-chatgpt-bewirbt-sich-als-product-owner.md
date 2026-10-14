@@ -3,7 +3,7 @@ date: 2023-02-26
 title: "ChatGPT bewirbt sich als Product Owner"
 kicker: "Experiment"
 description: "Ein ChatGPT-Interview als Product Owner zeigt: Sprachmodelle liefern plausible Texte wie Stories, Urteilskraft über Kundenprobleme bleibt Menschensache."
-categories: [PM, KI]
+themen: [PM, KI]
 slug: chatgpt-bewirbt-sich-als-product-owner
 ---
 

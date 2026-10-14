@@ -3,7 +3,7 @@ date: 2019-01-27
 title: "Amazon kopiert die Schnittstelle, nicht den Code"
 kicker: "Amazons DocumentDB"
 description: "Amazons DocumentDB kopiert MongoDBs Schnittstelle, nicht ihren Code, und zeigt: Offene Lizenzen schützen nur den Code, nicht die Abhängigkeit vom Betrieb."
-categories: [Tech, Souveränität]
+themen: [Tech, Souveränität]
 slug: amazon-kopiert-die-schnittstelle-nicht-den-code
 ---
 

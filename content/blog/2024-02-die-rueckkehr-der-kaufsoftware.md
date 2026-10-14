@@ -3,7 +3,7 @@ date: 2024-02-24
 title: "Die Rückkehr der Kaufsoftware"
 kicker: "Campfire zum Kaufen"
 description: "Atlassians Support-Ende für Server-Software und der Verkauf von Campfire als Kaufprodukt zeigen eine Gegenbewegung zum Software-Abonnement."
-categories: [Markt, Souveränität]
+themen: [Markt, Souveränität]
 slug: die-rueckkehr-der-kaufsoftware
 ---
 

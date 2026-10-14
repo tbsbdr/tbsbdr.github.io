@@ -3,7 +3,7 @@ date: 2017-07-01
 title: "Die Hintertür zur Produktverantwortung"
 kicker: "Product Owner im Mittelstand"
 description: "Melissa Perri trennt Product Owner von Product Manager. Der Artikel zeigt, warum die Rolle im Mittelstand oft der einzige Weg zur Produktverantwortung ist."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: die-hintertuer-zur-produktverantwortung
 ---
 

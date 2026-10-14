@@ -3,7 +3,7 @@ date: 2014-03-01
 title: "Was Facebook für 19 Milliarden wirklich kauft"
 kicker: "WhatsApp-Übernahme"
 description: "Facebooks 19-Milliarden-Dollar-Kauf von WhatsApp zeigt, dass es um Nutzerverbindungen geht, die sich mit einem besseren Produkt kaum angreifen lassen."
-categories: [Markt, Mobile, PM]
+themen: [Markt, Mobile, PM]
 slug: was-facebook-fuer-19-milliarden-wirklich-kauft
 ---
 

@@ -3,7 +3,7 @@ date: 2016-10-29
 title: "Warum Selbstorganisation am Markt beginnt"
 kicker: "Zentrum und Peripherie"
 description: "Anlass ist Mark Poppenborgs Text zum Start des intrinsify-Podcasts mit Wohlands Begriffen Zentrum und Peripherie. Steuerung kollabiert an der Marktnähe."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: warum-selbstorganisation-am-markt-beginnt
 ---
 

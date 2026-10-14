@@ -3,7 +3,7 @@ date: 2026-09-13
 title: "Fremde Maßstäbe im eigenen Produkt"
 kicker: "Evals"
 description: "Teresa Torres zeigt an Beispielen, wie Teams KI-Ergebnisse mit Evals prüfen. Wer Kriterien nicht festlegt, übernimmt die Maßstäbe der Modellanbieter."
-categories: [PM, KI, Org]
+themen: [PM, KI, Org]
 slug: fremde-massstaebe-im-eigenen-produkt
 ---
 

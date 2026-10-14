@@ -3,7 +3,7 @@ date: 2025-02-01
 title: "Der Vorsprung hält ein paar Monate"
 kicker: "DeepSeek R1"
 description: "DeepSeek veröffentlicht R1 mit offenen Gewichten unter MIT-Lizenz und zeigt: Ein KI-Vorsprung lässt sich schnell nachbauen – ein Vorteil für Europa."
-categories: [Tech, KI, Markt, Souveränität]
+themen: [Tech, KI, Markt, Souveränität]
 slug: der-vorsprung-haelt-ein-paar-monate
 ---
 

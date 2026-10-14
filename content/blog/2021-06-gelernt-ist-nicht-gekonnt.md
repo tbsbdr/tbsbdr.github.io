@@ -3,7 +3,7 @@ date: 2021-06-27
 title: "Gelernt ist nicht gekonnt"
 kicker: "Zertifikate"
 description: "Marty Cagans Kritik an CSPO-Zertifikaten zeigt mit Wohlands Trennung von Wissen und Können, warum Schulungen keine starken Produktmanager hervorbringen."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: gelernt-ist-nicht-gekonnt
 ---
 

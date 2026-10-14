@@ -3,7 +3,7 @@ date: 2013-03-02
 title: "Yahoo holt alle ins Büro – Belege gibt es keine"
 kicker: "Mayers Memo"
 description: "Marissa Mayers Memo gegen Homeoffice bei Yahoo liefert keine Belege für Produktivität, zeigt aber, dass die Führung Sichtbarkeit statt Ergebnisse will."
-categories: [Org]
+themen: [Org]
 slug: yahoo-holt-alle-ins-buero-belege-gibt-es-keine
 ---
 

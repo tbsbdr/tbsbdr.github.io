@@ -3,7 +3,7 @@ date: 2022-01-29
 title: "Tastatur, Fokus, Kontrast – der Rest kommt später"
 kicker: "Barrierefreie Oberflächen"
 description: "Ein Vortrag zur barrierefreien ownCloud-Oberfläche und WebAIM-Zahlen zeigen: Tastatur, Fokus und Kontrast bringen mehr als ein vollständiges WCAG-Audit."
-categories: [a11y, UX, Open Source]
+themen: [a11y, UX, Open Source]
 slug: tastatur-fokus-kontrast-der-rest-kommt-spaeter
 ---
 

@@ -3,7 +3,7 @@ date: 2025-03-29
 title: "Wie unschuldig ist Purpose?"
 kicker: "Kühls »Führung und Gefolgschaft«"
 description: "Stefan Kühls Buch zeigt, dass Purpose- und Gemeinschaftsrhetorik dieselben Denkmuster wie die NS-Führungslehre nutzt, ohne ideologische Kontinuität."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: wie-unschuldig-ist-purpose
 ---
 

@@ -3,7 +3,7 @@ date: 2021-05-01
 title: "Ein Drittel der Belegschaft geht"
 kicker: "Politikverbot bei Basecamp"
 description: "Jason Frieds Politikverbot bei Basecamp und der Abgang eines Drittels der Belegschaft zeigen: Eine Firma muss nicht für die ganze Person zuständig sein."
-categories: [Org]
+themen: [Org]
 slug: ein-drittel-der-belegschaft-geht
 ---
 

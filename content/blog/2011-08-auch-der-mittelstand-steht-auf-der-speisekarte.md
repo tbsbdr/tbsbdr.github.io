@@ -3,7 +3,7 @@ date: 2011-09-03
 title: "Auch der Mittelstand steht auf der Speisekarte"
 kicker: "Andreessens These"
 description: "Marc Andreessens These vom softwarefressenden Markt trifft an Borders und Netflix auch den Mittelstand, der Software meist als Kostenstelle behandelt."
-categories: [Markt, Tech]
+themen: [Markt, Tech]
 slug: auch-der-mittelstand-steht-auf-der-speisekarte
 ---
 

@@ -3,7 +3,7 @@ date: 2023-04-30
 title: "Flacher, aber nicht dezentraler"
 kicker: "Meta streicht Ebenen"
 description: "Metas Abbau von Führungsebenen zeigt mit Stefan Kühls Organisationstheorie: Flachere Hierarchien bündeln Entscheidungen oben statt sie zu dezentralisieren."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: flacher-aber-nicht-dezentraler
 ---
 

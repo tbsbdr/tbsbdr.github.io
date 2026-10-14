@@ -3,7 +3,7 @@ date: 2017-09-24
 title: "Mit Steuergeld bezahlt, also frei"
 kicker: "Wahlsoftware PC-Wahl"
 description: "Sicherheitslücken in der Wahlsoftware PC-Wahl, vom CCC vor der Bundestagswahl 2017 gefunden, zeigen, warum öffentliche Software frei lizenziert sein muss."
-categories: [Souveränität, Open Source]
+themen: [Souveränität, Open Source]
 slug: mit-steuergeld-bezahlt-also-frei
 ---
 

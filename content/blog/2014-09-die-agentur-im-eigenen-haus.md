@@ -3,7 +3,7 @@ date: 2014-09-28
 title: "Die Agentur im eigenen Haus"
 kicker: "Internal Agency Model"
 description: "Marty Cagans Kritik am Internal Agency Model zeigt an getrennt arbeitenden Designteams, dass Abteilungsübergaben wie ein Wasserfallprozess wirken."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: die-agentur-im-eigenen-haus
 ---
 

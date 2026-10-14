@@ -3,7 +3,7 @@ date: 2018-07-29
 title: "Das Projektbüro ist zurück – mit agilem Vokabular"
 kicker: "SAFe"
 description: "Marty Cagans Kritik an SAFe zeigt, wie das Framework mit agilem Vokabular Programmbüros zurückbringt, die Entscheidungen der Teams übernehmen."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: das-projektbuero-ist-zurueck-mit-agilem-vokabular
 ---
 

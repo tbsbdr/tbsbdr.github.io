@@ -3,7 +3,7 @@ date: 2015-10-03
 title: "Regelbruch als Organisationsalltag"
 kicker: "VW-Abgasskandal"
 description: "Am VW-Abgasbetrug zeigt Soziologe Stefan Kühl mit dem Begriff brauchbarer Illegalität, dass Regelabweichung Organisationsalltag statt Einzelversagen ist."
-categories: [Org, PM, Markt]
+themen: [Org, PM, Markt]
 slug: regelbruch-als-organisationsalltag
 ---
 

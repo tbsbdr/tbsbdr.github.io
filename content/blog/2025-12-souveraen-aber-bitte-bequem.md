@@ -3,7 +3,7 @@ date: 2025-12-28
 title: "Souverän, aber bitte bequem"
 kicker: "Self-Hosting"
 description: "Am Beispiel von Schleswig-Holsteins LibreOffice-Umstieg zeigt sich: Self-Hosting setzt sich erst durch ohne Abstriche bei der Bedienbarkeit."
-categories: [Souveränität, UX, PM]
+themen: [Souveränität, UX, PM]
 slug: souveraen-aber-bitte-bequem
 ---
 

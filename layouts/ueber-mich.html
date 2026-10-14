@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{- $p := site.Params -}}
+<main class="about">
+  <section class="profile">
+    <img src="{{ "images/portrait.jpg" | relURL }}" alt="Porträt {{ site.Title }}" width="192" height="192">
+    <div class="profile__text">
+      <h1>{{ site.Title }}</h1>
+      {{ with .Params.role }}<p class="profile__role">{{ . }}</p>{{ end }}
+      {{ with .Params.claim }}<p class="claim" lang="en">{{ . | markdownify }}</p>{{ end }}
+      {{ with .Params.facts }}
+      <ul class="facts">
+        {{ range . }}<li>{{ partial "icon.html" .icon }}{{ .text }}</li>{{ end }}
+      </ul>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="cta-box" id="kontakt" aria-labelledby="kontakt-titel">
+    <h2 id="kontakt-titel" lang="en">Let's connect</h2>
+    <div class="cta-box__actions">
+      {{ with $p.email }}<a href="mailto:{{ . }}" class="btn btn--primary">E-Mail schreiben <span aria-hidden="true">→</span></a>{{ end }}
+      {{ with $p.linkedin }}<a href="{{ . }}" class="btn">LinkedIn</a>{{ end }}
+      {{ with $p.github }}<a href="{{ . }}" class="btn">GitHub</a>{{ end }}
+      {{ with $p.mastodon }}<a href="{{ . }}" class="btn" rel="me">Mastodon</a>{{ end }}
+    </div>
+  </section>
+</main>
+{{ end }}

@@ -3,7 +3,7 @@ date: 2018-08-25
 title: "Das Organigramm ist Material, kein Hindernis"
 kicker: "Luhmann"
 description: "Laut Luhmanns früher Organisationssoziologie sind Organigramme und Fristen kein Hindernis, sondern das Material, mit dem sich Organisation gestalten lässt."
-categories: [Org]
+themen: [Org]
 slug: das-organigramm-ist-material-kein-hindernis
 ---
 

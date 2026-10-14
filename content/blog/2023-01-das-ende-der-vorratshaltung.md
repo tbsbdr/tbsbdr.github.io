@@ -3,7 +3,7 @@ date: 2023-01-29
 title: "Das Ende der Vorratshaltung"
 kicker: "Entlassungswellen"
 description: "Google, Microsoft und Meta entlassen Personal, das sie in der Nullzinsphase auf Vorrat eingestellt hatten – eine überfällige Korrektur, keine Panik."
-categories: [Markt, Org]
+themen: [Markt, Org]
 slug: das-ende-der-vorratshaltung
 ---
 

@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- $posts := where site.RegularPages "Section" "in" site.Params.mainSections -}}
+<main>
+  <ul class="post-list">
+    {{ range first site.Params.homePosts $posts }}{{ partial "post-teaser.html" . }}{{ end }}
+  </ul>
+  {{ with site.GetPage "/blog" }}
+  <div class="more"><a href="{{ .RelPermalink }}" class="btn">Alle {{ len $posts }} Posts →</a></div>
+  {{ end }}
+</main>
+{{ end }}

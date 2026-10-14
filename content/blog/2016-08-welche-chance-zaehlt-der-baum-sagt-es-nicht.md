@@ -3,7 +3,7 @@ date: 2016-08-27
 title: "Welche Chance zählt? Der Baum sagt es nicht"
 kicker: "Opportunity Solution Tree"
 description: "Anlass ist Teresa Torres' Opportunity-Solution-Tree für Discovery mit vier Ebenen. Welche Chance strategisch zählt, klärt das Werkzeug selbst nicht."
-categories: [PM]
+themen: [PM]
 slug: welche-chance-zaehlt-der-baum-sagt-es-nicht
 ---
 

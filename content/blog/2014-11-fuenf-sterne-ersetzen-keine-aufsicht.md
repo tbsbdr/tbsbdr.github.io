@@ -3,7 +3,7 @@ date: 2014-11-29
 title: "Fünf Sterne ersetzen keine Aufsicht"
 kicker: "Uber und Airbnb"
 description: "Christian Stöckers Kolumne zu Uber und Airbnb zeigt an Fahrer-Bewertungen, dass Plattformen damit Regeln setzen, ohne für Sicherheit zu haften."
-categories: [PM, Markt]
+themen: [PM, Markt]
 slug: fuenf-sterne-ersetzen-keine-aufsicht
 ---
 

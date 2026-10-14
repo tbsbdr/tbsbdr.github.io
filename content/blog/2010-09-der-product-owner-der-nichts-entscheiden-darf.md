@@ -3,7 +3,7 @@ date: 2010-09-26
 title: "Der Product Owner, der nichts entscheiden darf"
 kicker: "Scrum im Konzern"
 description: "Am Product Owner laut Scrum Guide zeigt sich, dass Zertifikate und neue Rollentitel wenig bringen, wenn Gremien weiter über Prioritäten entscheiden."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: der-product-owner-der-nichts-entscheiden-darf
 ---
 

@@ -3,7 +3,7 @@ date: 2016-07-31
 title: "Macht, Verständigung, Vertrauen – führen ohne Weisung"
 kicker: "Laterales Führen"
 description: "Anlass sind Kühls „Laterales Führen“ und Cagans Text „Vision vs. Strategy“. Macht, Verständigung und Vertrauen erklären Einfluss ohne Weisungsbefugnis."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: macht-verstaendigung-vertrauen-fuehren-ohne-weisung
 ---
 

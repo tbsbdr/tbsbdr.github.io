@@ -3,7 +3,7 @@ date: 2013-05-26
 title: "Adobe vermietet nur noch"
 kicker: "Creative Cloud"
 description: "Adobe stellt seine Kreativsoftware auf Miete um: Wer die Creative Cloud kündigt, verliert Zugang zu Programmen und eigenen Dateien wie bei Office 365."
-categories: [Markt, SaaS]
+themen: [Markt, SaaS]
 slug: adobe-vermietet-nur-noch
 ---
 

@@ -3,7 +3,7 @@ date: 2020-11-28
 title: "Der Scrum Guide tauscht die Begriffe aus"
 kicker: "Scrum Guide 2020"
 description: "Der überarbeitete Scrum Guide 2020 ersetzt Rollen durch Accountabilities und ein gemeinsames Ziel, ändert aber nichts an den Entscheidungsrechten."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: der-scrum-guide-tauscht-die-begriffe-aus
 ---
 

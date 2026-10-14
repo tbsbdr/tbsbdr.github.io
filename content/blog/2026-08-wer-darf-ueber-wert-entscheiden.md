@@ -3,7 +3,7 @@ date: 2026-08-30
 title: "Wer darf über Wert entscheiden?"
 kicker: "WSJF am Ende"
 description: "Wenn KI jede Aufgabe fast gleich billig macht, versagen Formeln wie WSJF. Entscheidend wird, wer über Wert entscheiden darf, nicht der Rollentitel."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: wer-darf-ueber-wert-entscheiden
 ---
 

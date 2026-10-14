@@ -3,7 +3,7 @@ date: 2018-06-30
 title: "Barrierefreiheit kommt über die Ausschreibung"
 kicker: "WCAG 2.1"
 description: "EU-Richtlinie und neue WCAG 2.1 machen Barrierefreiheit zunächst nur für Lieferanten öffentlicher Auftraggeber zur Vertragspflicht, mit Fristen ab 2019."
-categories: [a11y, Mobile]
+themen: [a11y, Mobile]
 slug: barrierefreiheit-kommt-ueber-die-ausschreibung
 ---
 

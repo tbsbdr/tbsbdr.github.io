@@ -3,7 +3,7 @@ date: 2015-07-25
 title: "Wer die Nutzer hat, hat die Macht"
 kicker: "Aggregation Theory"
 description: "Ben Thompsons Aggregation Theory erklärt an Google, Facebook und Uber, warum Plattformen, die Nutzer bündeln, ihre Anbieter zwangsläufig abhängig machen."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: wer-die-nutzer-hat-hat-die-macht
 ---
 

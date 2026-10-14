@@ -3,7 +3,7 @@ date: 2015-03-29
 title: "Selbstorganisation oder Abfindung"
 kicker: "Zappos"
 description: "Tony Hsiehs Rundmail an die Zappos-Belegschaft mit Kündigungsfrist und Abfindung zeigt, dass angeordnete Selbstorganisation die Hierarchie nur verlagert."
-categories: [Org]
+themen: [Org]
 slug: selbstorganisation-oder-abfindung
 ---
 

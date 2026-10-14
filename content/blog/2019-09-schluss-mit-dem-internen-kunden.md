@@ -3,7 +3,7 @@ date: 2019-09-21
 title: "Schluss mit dem internen Kunden"
 kicker: "»Team Topologies«"
 description: "Das Buch „Team Topologies“ zeigt an Plattformteams, warum asymmetrische Schnittstellen Service-Kataloge erzeugen, symmetrische dagegen Steuerung erübrigen."
-categories: [Org, Tech]
+themen: [Org, Tech]
 slug: schluss-mit-dem-internen-kunden
 ---
 

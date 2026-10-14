@@ -3,7 +3,7 @@ date: 2015-12-13
 title: "Söldner liefern, was bestellt ist"
 kicker: "Missionare und Söldner"
 description: "Marty Cagan erklärt am Gegensatz von Missionars- und Söldnerteams, warum Führung, Auslagerung und Prozesse wie SAFe nur Bestelltes statt Lösungen liefern."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: soeldner-liefern-was-bestellt-ist
 ---
 

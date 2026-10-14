@@ -3,7 +3,7 @@ date: 2015-06-27
 title: "Die Werbebranche hat sich das selbst eingebrockt"
 kicker: "Content-Blocker in Safari"
 description: "Apples Content-Blocker für Safari zeigen am Streit um Adblock Plus, dass die Werbebranche ihr eigenes Nutzerproblem selbst verursacht hat."
-categories: [Mobile, Plattformen]
+themen: [Mobile, Plattformen]
 slug: die-werbebranche-hat-sich-das-selbst-eingebrockt
 ---
 

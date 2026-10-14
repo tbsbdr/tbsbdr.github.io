@@ -3,7 +3,7 @@ date: 2022-03-27
 title: "Ein Neubau braucht mehr als neue Technik"
 kicker: "ownCloud Infinite Scale"
 description: "Am Beispiel von ownCloud Infinite Scale zeigt sich: Ein Neubau besteht nur, wenn er neue Funktionen wie Spaces bringt, statt nur die Technik zu tauschen."
-categories: [Tech, PM, Open Source]
+themen: [Tech, PM, Open Source]
 slug: ein-neubau-braucht-mehr-als-neue-technik
 ---
 

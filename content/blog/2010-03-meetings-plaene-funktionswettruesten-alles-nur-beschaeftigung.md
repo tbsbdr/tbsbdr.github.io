@@ -3,7 +3,7 @@ date: 2010-03-28
 title: "Meetings, Pläne, Funktionswettrüsten – alles nur Beschäftigung?"
 kicker: "Das Buch »Rework«"
 description: "Das Buch „Rework“ von Fried und Hansson entlarvt Pläne, Meetings und Funktionswettrüsten als Arbeit, die nur Kontrolle vortäuscht, nicht Ergebnisse bringt."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: meetings-plaene-funktionswettruesten-alles-nur-beschaeftigung
 ---
 

@@ -3,7 +3,7 @@ date: 2019-07-28
 title: "Erst zuschneiden, dann bauen"
 kicker: "Shape Up"
 description: "Basecamps Buch „Shape Up“ trennt das Zuschneiden von Vorhaben vom Abarbeiten eines Backlogs und zeigt, was Produktarbeit von Backlog-Pflege unterscheidet."
-categories: [PM]
+themen: [PM]
 slug: erst-zuschneiden-dann-bauen
 ---
 

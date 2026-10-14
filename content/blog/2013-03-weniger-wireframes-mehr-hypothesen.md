@@ -3,7 +3,7 @@ date: 2013-03-29
 title: "Weniger Wireframes, mehr Hypothesen"
 kicker: "Lean UX"
 description: "Jeff Gothelfs Buch „Lean UX“ ersetzt Wireframes und Spezifikationen durch Hypothesen und Prototypen im Team und schließt die Lücke zu Lean Startup."
-categories: [PM, Design]
+themen: [PM, Design]
 slug: weniger-wireframes-mehr-hypothesen
 ---
 

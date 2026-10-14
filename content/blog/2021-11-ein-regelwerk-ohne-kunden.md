@@ -3,7 +3,7 @@ date: 2021-11-21
 title: "Ein Regelwerk ohne Kunden"
 kicker: "Scaleway verlässt Gaia-X"
 description: "Scaleways Austritt aus Gaia-X zeigt: Das Projekt scheitert nicht an Hyperscalern, sondern daran, dass es ein Regelwerk ohne eigene Kunden ist."
-categories: [Markt, Souveränität, Org]
+themen: [Markt, Souveränität, Org]
 slug: ein-regelwerk-ohne-kunden
 ---
 

@@ -3,7 +3,7 @@ date: 2021-02-27
 title: "Hundert Seiten Rollen statt eines Chefs"
 kicker: "Holacracy"
 description: "Stefan Kühls Analyse von Holacracy zeigt an hundertseitigen Rollenlisten: Selbstorganisation erzeugt mehr Formalstruktur, als die Hierarchie je brauchte."
-categories: [Org]
+themen: [Org]
 slug: hundert-seiten-rollen-statt-eines-chefs
 ---
 

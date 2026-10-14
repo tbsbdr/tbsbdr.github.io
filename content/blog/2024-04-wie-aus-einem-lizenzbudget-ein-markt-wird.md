@@ -3,7 +3,7 @@ date: 2024-04-13
 title: "Wie aus einem Lizenzbudget ein Markt wird"
 kicker: "Schleswig-Holstein und LibreOffice"
 description: "Schleswig-Holsteins Wechsel zu LibreOffice erzeugt laut Wohlands Markttheorie nur dann einen echten Markt, wenn die Software frei lizenziert wird."
-categories: [Souveränität, Verwaltung, Open Source]
+themen: [Souveränität, Verwaltung, Open Source]
 slug: wie-aus-einem-lizenzbudget-ein-markt-wird
 ---
 

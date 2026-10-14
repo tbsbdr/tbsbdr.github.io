@@ -3,7 +3,7 @@ date: 2020-01-25
 title: "Discovery ist im Mittelstand angekommen"
 kicker: "Zehn Jahre Produktmanagement"
 description: "Melissa Perris Rückblick auf zehn Jahre Produktmanagement zeigt an MTP Hamburg, dass Discovery und Outcome-Denken auch den Mittelstand erreicht haben."
-categories: [PM]
+themen: [PM]
 slug: discovery-ist-im-mittelstand-angekommen
 ---
 

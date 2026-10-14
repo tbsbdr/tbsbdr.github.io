@@ -3,7 +3,7 @@ date: 2026-07-25
 title: "Wenn Bauen nichts mehr kostet, wird Nein wichtig"
 kicker: "Basecamp 5"
 description: "Mit Basecamp 5 zeigt 37signals, dass KI das Bauen fast kostenlos macht. Fried und Hansson warnen: Ohne Knappheit als Bremse wird das Nein zur Kernaufgabe."
-categories: [PM, KI]
+themen: [PM, KI]
 slug: wenn-bauen-nichts-mehr-kostet-wird-nein-wichtig
 ---
 

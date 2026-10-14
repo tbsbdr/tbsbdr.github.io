@@ -3,7 +3,7 @@ date: 2024-02-03
 title: "Das Theater inszeniert die Organisation"
 kicker: "Product-Owner-Rollen"
 description: "Nach Cagans Kritik an Product-Owner-Rollen zeigt der Text, dass nicht die Personen, sondern die Organisationsstruktur das Rollentheater erzeugt."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: das-theater-inszeniert-die-organisation
 ---
 

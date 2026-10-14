@@ -3,7 +3,7 @@ date: 2024-12-28
 title: "Am Ende ist immer die Umsetzung schuld"
 kicker: "Ende von Agile?"
 description: "Am Harzburger Modell zeigt Stefan Kühls Analyse, warum die Debatte um das Ende von Agile mit dem Vorwurf schlechter Umsetzung endet, nicht am Konzept."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: am-ende-ist-immer-die-umsetzung-schuld
 ---
 

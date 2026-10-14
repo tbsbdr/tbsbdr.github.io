@@ -3,7 +3,7 @@ date: 2023-12-02
 title: "Die Mission verliert gegen die Organisation"
 kicker: "Machtkampf bei OpenAI"
 description: "Sam Altmans Absetzung und Rückkehr bei OpenAI zeigt: Ein gemeinnütziges Board setzt seine Mission nicht durch, wenn Belegschaft und Investor entscheiden."
-categories: [Org, KI]
+themen: [Org, KI]
 slug: die-mission-verliert-gegen-die-organisation
 ---
 

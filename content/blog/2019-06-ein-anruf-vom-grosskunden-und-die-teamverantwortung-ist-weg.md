@@ -3,7 +3,7 @@ date: 2019-06-30
 title: "Ein Anruf vom Großkunden, und die Teamverantwortung ist weg"
 kicker: "Empowerment"
 description: "Marty Cagans Empowerment-Vortrag zeigt: Ohne formale Entscheidungsrechte bleibt Teamverantwortung eine Erlaubnis, die beim ersten Großkundenanruf endet."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: ein-anruf-vom-grosskunden-und-die-teamverantwortung-ist-weg
 ---
 

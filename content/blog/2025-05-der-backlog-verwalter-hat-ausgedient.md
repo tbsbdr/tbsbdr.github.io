@@ -3,7 +3,7 @@ date: 2025-05-29
 title: "Der Backlog-Verwalter hat ausgedient"
 kicker: "Cagan über Product Creators"
 description: "Marty Cagans These vom Ende des Backlog-Verwalters lässt sich mit Wohlands Rot-Blau-Modell schärfen: KI übernimmt nur die verwaltenden Anteile der Rolle."
-categories: [PM, KI]
+themen: [PM, KI]
 slug: der-backlog-verwalter-hat-ausgedient
 ---
 

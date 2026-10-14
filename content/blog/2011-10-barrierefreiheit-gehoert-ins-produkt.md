@@ -3,7 +3,7 @@ date: 2011-10-23
 title: "Barrierefreiheit gehört ins Produkt"
 kicker: "BITV 2.0 und Explore by Touch"
 description: "Die BITV 2.0 für Bundesbehörden und Googles Explore-by-Touch in Android 4.0 zeigen: Barrierefreiheit ist Produkteigenschaft, keine reine Behördenpflicht."
-categories: [a11y, PM]
+themen: [a11y, PM]
 slug: barrierefreiheit-gehoert-ins-produkt
 ---
 

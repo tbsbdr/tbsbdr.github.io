@@ -3,7 +3,7 @@ date: 2012-08-25
 title: "Doppelt so schnell ohne HTML5 – ist das offene Web am Ende?"
 kicker: "Facebooks iOS-App"
 description: "Facebooks native Neuentwicklung der iOS-App lädt den Newsfeed doppelt so schnell und zeigt Grenzen von HTML5, ohne das offene Web auf Handys zu verlieren."
-categories: [Mobile, Tech]
+themen: [Mobile, Tech]
 slug: doppelt-so-schnell-ohne-html5-ist-das-offene-web-am-ende
 ---
 

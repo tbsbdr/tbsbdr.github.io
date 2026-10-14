@@ -3,7 +3,7 @@ date: 2017-07-29
 title: "Was man weglässt, ist die Strategie"
 kicker: "Strategie"
 description: "Am Beispiel von Microsofts Monopol-Kater zeigt der Artikel, dass nur eine Strategie, die Optionen ausschließt, im Alltag Orientierung gibt."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: was-man-weglaesst-ist-die-strategie
 ---
 

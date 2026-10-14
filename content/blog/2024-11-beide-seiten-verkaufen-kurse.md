@@ -3,7 +3,7 @@ date: 2024-11-30
 title: "Beide Seiten verkaufen Kurse"
 kicker: "Streit um den Product Owner"
 description: "Im Streit um die Product-Owner-Rolle zwischen Melissa Perri und SAFe-Verfechtern verkaufen beide Seiten vor allem eigene Zertifikate und Kurse."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: beide-seiten-verkaufen-kurse
 ---
 

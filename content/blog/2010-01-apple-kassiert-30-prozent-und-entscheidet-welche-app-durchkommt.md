@@ -3,7 +3,7 @@ date: 2010-01-31
 title: "Apple kassiert 30 Prozent und entscheidet, welche App durchkommt"
 kicker: "iPad und App Store"
 description: "Apples App Store mit Prüfpflicht und 30 Prozent Provision macht aus dem offenen Web eine Kette geschlossener Plattformen, zeigen iPad und der Kindle-Fall."
-categories: [Mobile, Tech, PM]
+themen: [Mobile, Tech, PM]
 slug: apple-kassiert-30-prozent-und-entscheidet-welche-app-durchkommt
 ---
 

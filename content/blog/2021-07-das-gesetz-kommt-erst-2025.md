@@ -3,7 +3,7 @@ date: 2021-07-31
 title: "Das Gesetz kommt erst 2025"
 kicker: "Barrierefreiheitsstärkungsgesetz"
 description: "Das Barrierefreiheitsstärkungsgesetz greift erst ab 2025 und nur im B2C-Geschäft – Barrierefreiheit muss sich weiter als Produktqualität verkaufen."
-categories: [a11y, Markt, PM]
+themen: [a11y, Markt, PM]
 slug: das-gesetz-kommt-erst-2025
 ---
 

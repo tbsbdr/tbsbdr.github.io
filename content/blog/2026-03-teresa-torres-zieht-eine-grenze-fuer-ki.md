@@ -3,7 +3,7 @@ date: 2026-03-29
 title: "Teresa Torres zieht eine Grenze für KI"
 kicker: "Interviews mit KI auswerten"
 description: "Teresa Torres baut ein KI-Werkzeug zur Interviewauswertung, hält aber fest: Simulierte Kunden ersetzen keine echten Gespräche in der Discovery."
-categories: [PM, KI]
+themen: [PM, KI]
 slug: teresa-torres-zieht-eine-grenze-fuer-ki
 ---
 

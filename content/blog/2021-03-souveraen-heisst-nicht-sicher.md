@@ -3,7 +3,7 @@ date: 2021-03-28
 title: "Souverän heißt nicht sicher"
 kicker: "Exchange-Lücke und OVH-Brand"
 description: "Die Exchange-Lücken und der Brand im OVH-Rechenzentrum zeigen: Digitale Souveränität macht keinen Server sicherer, sondern verlangt eigene Betriebsarbeit."
-categories: [Tech, Souveränität]
+themen: [Tech, Souveränität]
 slug: souveraen-heisst-nicht-sicher
 ---
 

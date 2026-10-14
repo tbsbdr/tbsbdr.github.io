@@ -3,7 +3,7 @@ date: 2018-09-22
 title: "Nur ein Hype? Die Rechenkurven sagen etwas anderes"
 kicker: "KI-Debatte"
 description: "Gegen Stefan Kühls Mahnung zum Realismus zeigen Rechenkurven und Beispiele wie Googles Duplex, dass KI-Fortschritt schneller verläuft als frühere Zyklen."
-categories: [Tech, KI, Org]
+themen: [Tech, KI, Org]
 slug: nur-ein-hype-die-rechenkurven-sagen-etwas-anderes
 ---
 

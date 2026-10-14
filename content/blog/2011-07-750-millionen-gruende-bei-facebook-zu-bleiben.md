@@ -3,7 +3,7 @@ date: 2011-07-16
 title: "750 Millionen Gründe, bei Facebook zu bleiben"
 kicker: "Facebook gegen Google+"
 description: "Trotz des Kreise-Konzepts zeigt der Vergleich mit Facebooks 750 Millionen Nutzern, dass Netzwerkeffekte Plattformen schützen, die kein Produkt schlägt."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: 750-millionen-gruende-bei-facebook-zu-bleiben
 ---
 

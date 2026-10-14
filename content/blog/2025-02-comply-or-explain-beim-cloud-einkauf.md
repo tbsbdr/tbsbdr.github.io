@@ -3,7 +3,7 @@ date: 2025-02-15
 title: "»Comply or explain« beim Cloud-Einkauf"
 kicker: "EuroStack-Bericht"
 description: "Der EuroStack-Bericht fordert „comply or explain“ bei der Cloud-Beschaffung – daran zeigt sich, ob aus der Souveränitätsdebatte echte Nachfrage wird."
-categories: [Souveränität, Markt]
+themen: [Souveränität, Markt]
 slug: comply-or-explain-beim-cloud-einkauf
 ---
 

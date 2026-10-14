@@ -3,7 +3,7 @@ date: 2010-05-01
 title: "Steve Jobs zieht den Stecker"
 kicker: "Streit um Flash"
 description: "Steve Jobs begründet den Verzicht auf Flash bei iPhone und iPad mit Offenheit und Akkuverbrauch, während auch Google und Microsoft auf HTML5 umschwenken."
-categories: [Mobile, Tech]
+themen: [Mobile, Tech]
 slug: steve-jobs-zieht-den-stecker
 ---
 

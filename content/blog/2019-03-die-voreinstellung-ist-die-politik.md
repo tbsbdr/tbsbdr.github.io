@@ -3,7 +3,7 @@ date: 2019-03-31
 title: "Die Voreinstellung ist die Politik"
 kicker: "Privatsphäre-Defaults"
 description: "Zuckerbergs Kehrtwende und Facebooks frühere Privatsphäre-Defaults zeigen: Voreinstellungen schreiben ein Menschenbild fest und sind damit Produktpolitik."
-categories: [Plattformen, Produktethik]
+themen: [Plattformen, Produktethik]
 slug: die-voreinstellung-ist-die-politik
 ---
 

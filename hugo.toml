@@ -2,37 +2,58 @@ baseURL = 'https://tbaader.de/'
 defaultContentLanguage = 'de'
 locale = 'de-DE'
 title = 'Tobias Baader'
-theme = 'hugo-xmin'
 enableRobotsTXT = true
 
-[pagination]
-  pagerSize = 30
-
 [params]
+  tagline = 'Produkt, Open Source, Organisation und Chaos'
   description = 'Tobias Baader schreibt über Produktmanagement, Organisation, Open Source und digitale Souveränität.'
   author = 'Tobias Baader'
   image = 'images/og-image.png'
   mainSections = ['blog']
-  footer = '© 2010–{Year} Tobias Baader · [Über mich](/about/) · [RSS](/index.xml)'
+  homePosts = 50
+  since = 2010
+
+  # Kontakt. Leere Werte werden nicht angezeigt.
+  github = 'https://github.com/tbsbdr'
+  email = ''     # TODO: E-Mail-Adresse
+  linkedin = ''  # TODO: LinkedIn-URL
+  mastodon = ''  # TODO: Mastodon-URL (wird mit rel="me" verlinkt)
+
+  # Klarnamen für Themen-Abkürzungen auf /themen/. Themen ohne Eintrag zeigen nur die Anzahl.
+  [params.themenNamen]
+    PM = 'Produktmanagement'
+    Org = 'Organisation'
+    KI = 'Künstliche Intelligenz'
+    'Souveränität' = 'Digitale Souveränität'
+    Tech = 'Technologie'
+    a11y = 'Barrierefreiheit'
+    UX = 'User Experience'
+
+# Einzelseiten pro Thema werden nicht gerendert, die Hashtags springen auf /themen/#thema.
+[outputs]
+  term = []
 
 [permalinks.page]
   blog = '/:year/:month/:slug/'
 
 [taxonomies]
-  category = 'categories'
+  thema = 'themen'
 
 [menus]
   [[menus.main]]
+    identifier = 'blog'
     name = 'Blog'
     pageRef = '/'
     weight = 1
   [[menus.main]]
+    identifier = 'themen'
     name = 'Themen'
-    pageRef = '/categories'
+    pageRef = '/themen'
     weight = 2
   [[menus.main]]
+    identifier = 'ueber-mich'
     name = 'Über mich'
-    pageRef = '/about'
+    pageRef = '/ueber-mich'
     weight = 3
 
 [markup.goldmark.renderer]

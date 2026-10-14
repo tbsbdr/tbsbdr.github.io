@@ -3,7 +3,7 @@ date: 2026-02-22
 title: "Wenn der Agent den Nutzer ersetzt, was kostet dann die Lizenz?"
 kicker: "Kurssturz der Softwareaktien"
 description: "Der Kurssturz der Softwareaktien zeigt: KI-Agenten entwerten das Preismodell pro Nutzer. Hersteller brauchen eine Wertmetrik statt Lizenzplätzen."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: wenn-der-agent-den-nutzer-ersetzt-was-kostet-dann-die-lizenz
 ---
 

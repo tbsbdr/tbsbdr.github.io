@@ -3,7 +3,7 @@ date: 2017-10-29
 title: "Go lernen ohne eine einzige menschliche Partie"
 kicker: "AlphaGo Zero"
 description: "AlphaGo Zero lernte Go im Oktober 2017 ganz ohne menschliche Partien. Der Artikel erklärt, warum das verschiebt, was sich künftig automatisieren lässt."
-categories: [Tech, KI, PM]
+themen: [Tech, KI, PM]
 slug: go-lernen-ohne-eine-einzige-menschliche-partie
 ---
 

@@ -3,7 +3,7 @@ date: 2012-07-21
 title: "Gebt den Entwicklern das Backlog"
 kicker: "Rollenbesetzung"
 description: "Marty Cagan empfiehlt, technische Leiter zum Product Owner zu machen, weil technisches Verständnis bei Plattformprodukten die Entscheidungen verbessert."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: gebt-den-entwicklern-das-backlog
 ---
 

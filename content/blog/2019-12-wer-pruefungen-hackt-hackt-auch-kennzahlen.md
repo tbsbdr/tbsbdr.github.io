@@ -3,7 +3,7 @@ date: 2019-12-15
 title: "Wer Prüfungen hackt, hackt auch Kennzahlen"
 kicker: "Paul Graham"
 description: "Paul Grahams Essay übers Hacken von Prüfungen erklärt, warum auch Kennzahlen gehackt werden, sobald sie zugleich Lernsignal und Beurteilungsmaßstab sind."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: wer-pruefungen-hackt-hackt-auch-kennzahlen
 ---
 

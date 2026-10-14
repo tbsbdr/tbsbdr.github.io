@@ -3,7 +3,7 @@ date: 2020-10-25
 title: "Jira darf Schale sein, die Daten nicht"
 kicker: "Atlassian beendet Server-Lizenzen"
 description: "Atlassians Ende der Jira-Server-Lizenzen zeigt mit Wohlands Kern-Schale-Unterscheidung: Das Werkzeug darf Schale sein, wenn die Datenhoheit bleibt."
-categories: [Markt, Souveränität, PM]
+themen: [Markt, Souveränität, PM]
 slug: jira-darf-schale-sein-die-daten-nicht
 ---
 

@@ -3,7 +3,7 @@ date: 2015-01-31
 title: "Was passiert, wenn die Kurve steil wird?"
 kicker: "Künstliche Intelligenz"
 description: "Tim Urbans zweiteiliger Blogtext über KI-Stufen und Rechenleistung zeigt, warum exponentieller Fortschritt lineare Roadmaps plötzlich überholen kann."
-categories: [Tech, KI, PM]
+themen: [Tech, KI, PM]
 slug: was-passiert-wenn-die-kurve-steil-wird
 ---
 

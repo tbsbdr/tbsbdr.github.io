@@ -1,0 +1,11 @@
+{{- $p := site.Params -}}
+<footer class="site-footer">
+  <nav aria-label="Footer">
+    {{- with $p.github }}<a href="{{ . }}">GitHub</a>{{ end }}
+    {{- with $p.linkedin }}<a href="{{ . }}">LinkedIn</a>{{ end }}
+    {{- with $p.mastodon }}<a href="{{ . }}" rel="me">Mastodon</a>{{ end }}
+    <a href="{{ "/ueber-mich/#kontakt" | relURL }}">Kontakt</a>
+    {{- with site.GetPage "/datenschutz" }}<a href="{{ .RelPermalink }}">Datenschutz</a>{{ end }}
+  </nav>
+  <small>{{ $p.since }}–{{ now.Year }}</small>
+</footer>

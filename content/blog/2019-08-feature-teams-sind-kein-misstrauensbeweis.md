@@ -3,7 +3,7 @@ date: 2019-08-31
 title: "Feature-Teams sind kein Misstrauensbeweis"
 kicker: "Produkt- oder Feature-Teams"
 description: "Marty Cagans Unterscheidung von Produkt- und Feature-Teams zeigt: Bei vertriebsgetriebenen Firmen folgen Feature-Teams aus Verträgen, nicht aus Misstrauen."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: feature-teams-sind-kein-misstrauensbeweis
 ---
 

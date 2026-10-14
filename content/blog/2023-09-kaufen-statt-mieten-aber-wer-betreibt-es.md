@@ -3,7 +3,7 @@ date: 2023-09-30
 title: "Kaufen statt mieten – aber wer betreibt es?"
 kicker: "ONCE von 37signals"
 description: "37signals verkauft mit ONCE Software zum Kauf statt im Abo, verlagert damit aber Betriebsaufwand auf Kunden, denen die IT-Kapazität dafür oft fehlt."
-categories: [Markt, Souveränität]
+themen: [Markt, Souveränität]
 slug: kaufen-statt-mieten-aber-wer-betreibt-es
 ---
 

@@ -3,7 +3,7 @@ date: 2012-04-14
 title: "13 Leute, eine Milliarde Dollar"
 kicker: "Facebook kauft Instagram"
 description: "Facebooks Milliardenkauf von Instagram, dessen 13-köpfiges Team auch die Android-App baute, zeigt gegen Kodaks Pleite, dass Teamgröße Produktsache ist."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: 13-leute-eine-milliarde-dollar
 ---
 

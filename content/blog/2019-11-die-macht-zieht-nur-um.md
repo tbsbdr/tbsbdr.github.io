@@ -3,7 +3,7 @@ date: 2019-11-30
 title: "Die Macht zieht nur um"
 kicker: "Abbau von Hierarchie"
 description: "Stefan Kühls Podcast und eine Metaplan-Analyse zeigen: Abgebaute Hierarchie verschwindet nicht, sondern wandert in informelle, unsichtbare Machtzentren."
-categories: [Org]
+themen: [Org]
 slug: die-macht-zieht-nur-um
 ---
 

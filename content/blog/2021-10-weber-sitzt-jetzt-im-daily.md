@@ -3,7 +3,7 @@ date: 2021-10-31
 title: "Weber sitzt jetzt im Daily"
 kicker: "»Postbürokratisches Organisieren«"
 description: "Der Sammelband „Postbürokratisches Organisieren“ zeigt, dass agile Regeln für Besprechungen Webers Bürokratie fortsetzen, nur ohne deren Aktenführung."
-categories: [Org, PM]
+themen: [Org, PM]
 slug: weber-sitzt-jetzt-im-daily
 ---
 

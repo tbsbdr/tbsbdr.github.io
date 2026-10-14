@@ -3,7 +3,7 @@ date: 2018-03-31
 title: "Der Mittelstand bleibt in der Cloud – trotz CLOUD Act"
 kicker: "CLOUD Act"
 description: "Der CLOUD Act zwingt US-Anbieter, auch europäische Kundendaten herauszugeben, doch Zahlen seit Safe Harbor zeigen: Mittelständler bleiben bei der Cloud."
-categories: [Souveränität, Markt]
+themen: [Souveränität, Markt]
 slug: der-mittelstand-bleibt-in-der-cloud-trotz-cloud-act
 ---
 

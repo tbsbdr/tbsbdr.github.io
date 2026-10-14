@@ -3,7 +3,7 @@ date: 2019-02-24
 title: "Warum Teams folgen"
 kicker: "Laterale Führung"
 description: "Tim Herbigs Werkzeuge für laterale Führung erklären nicht, warum Teams folgen – das entscheidet laut Wohland Ansehen durch Können, nicht Technik."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: warum-teams-folgen
 ---
 

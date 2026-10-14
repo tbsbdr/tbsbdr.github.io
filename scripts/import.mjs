@@ -15,12 +15,12 @@ const felder = {
   dachzeile: "kicker",
   beschreibung: "description",
   datum: "date",
-  bereich: "categories",
+  bereich: "themen",
 };
 
 fs.rmSync(ziel, { recursive: true, force: true });
 fs.mkdirSync(ziel, { recursive: true });
-fs.writeFileSync(path.join(ziel, "_index.md"), "---\ntitle: Blog\n---\n");
+fs.writeFileSync(path.join(ziel, "_index.md"), "---\ntitle: Alle Posts\ndescription: Alle Posts von Tobias Baader seit 2010, nach Jahren sortiert.\n---\n");
 
 let anzahl = 0;
 for (const jahr of fs.readdirSync(archiv).filter((d) => /^\d{4}$/.test(d)).sort()) {

@@ -1,17 +1,24 @@
-{{ partial "header.html" . }}
-<div class="article-meta">
-{{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
-<h1><span class="title">{{ .Title | markdownify }}</span></h1>
-{{ if and (eq .Section "blog") (gt .Params.date 0) }}
-<p class="meta">
-  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
-  {{ with .GetTerms "categories" }} · {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
-</p>
+{{ define "main" }}
+<article class="article">
+  {{ if eq .Section "blog" }}
+  <div class="meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+    <span>{{ .ReadingTime }} Min. Lesezeit</span>
+    {{- partial "tags.html" . }}
+  </div>
+  {{ with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
+  {{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  <div class="prose">
+    {{ .Content }}
+  </div>
+  {{ if eq .Section "blog" }}
+  {{ with .PrevInSection }}
+  <nav class="post-nav" aria-label="Weitere Artikel">
+    <a href="{{ .RelPermalink }}"><span class="post-nav__label">← Vorheriger</span><span class="post-nav__title">{{ .Title }}</span></a>
+  </nav>
+  {{ end }}
+  {{ end }}
+</article>
 {{ end }}
-</div>
-
-<main>
-{{ .Content }}
-</main>
-
-{{ partial "footer.html" . }}

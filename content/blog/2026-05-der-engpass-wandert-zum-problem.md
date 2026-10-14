@@ -3,7 +3,7 @@ date: 2026-05-30
 title: "Der Engpass wandert zum Problem"
 kicker: "Programmieren mit KI"
 description: "Wenn KI das Programmieren übernimmt, verschiebt sich der Engpass der Produktarbeit zur Wahl des richtigen Problems, zeigt Wohlands Rot-Blau-Modell."
-categories: [PM, KI]
+themen: [PM, KI]
 slug: der-engpass-wandert-zum-problem
 ---
 

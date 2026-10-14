@@ -3,7 +3,7 @@ date: 2019-11-02
 title: "Keine Cloud, sondern ein Regelwerk – reicht das?"
 kicker: "Gaia-X"
 description: "Die Vorstellung von Gaia-X zeigt: Es ist keine eigene Cloud, sondern ein Regelwerk, das nur mit offenen Schnittstellen echte Anbietermärkte erzeugt."
-categories: [Souveränität, Markt]
+themen: [Souveränität, Markt]
 slug: keine-cloud-sondern-ein-regelwerk-reicht-das
 ---
 

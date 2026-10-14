@@ -3,7 +3,7 @@ date: 2024-08-24
 title: "Ziele steuern nicht, sie rechtfertigen"
 kicker: "OKR unter Dynamik"
 description: "Am Beispiel von OKR zeigt der Text mit Luhmann und Kühl, dass Ziele unter hoher Marktdynamik nicht steuern, aber gegenüber der Umwelt rechtfertigen."
-categories: [PM, Org]
+themen: [PM, Org]
 slug: ziele-steuern-nicht-sie-rechtfertigen
 ---
 

@@ -3,7 +3,7 @@ date: 2014-08-02
 title: "689.000 Versuchspersonen, keiner hat gefragt"
 kicker: "Facebooks Gefühlsexperiment"
 description: "Facebooks Stimmungsexperiment an 689.000 Nutzern zeigt laut Teresa Torres, dass Datenethik ins Produktteam gehört, nicht in die Rechtsabteilung."
-categories: [PM, Ethik]
+themen: [PM, Ethik]
 slug: 689-000-versuchspersonen-keiner-hat-gefragt
 ---
 

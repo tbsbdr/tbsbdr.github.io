@@ -3,7 +3,7 @@ date: 2019-04-20
 title: "Barrierefreiheit wird Pflicht – auch für Banken und Shops"
 kicker: "European Accessibility Act"
 description: "Der European Accessibility Act macht Barrierefreiheit erstmals für Banken, Onlinehandel und E-Books zur Pflicht, nachdem Empfehlungen wenig bewirkten."
-categories: [a11y, Markt]
+themen: [a11y, Markt]
 slug: barrierefreiheit-wird-pflicht-auch-fuer-banken-und-shops
 ---
 

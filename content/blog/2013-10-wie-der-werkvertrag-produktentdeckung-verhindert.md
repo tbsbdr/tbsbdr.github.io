@@ -3,7 +3,7 @@ date: 2013-10-26
 title: "Wie der Werkvertrag Produktentdeckung verhindert"
 kicker: "Paragraf 631 BGB"
 description: "Marty Cagan erklärt Anforderungen für überholt, weil Festpreisverträge nach Paragraf 631 BGB Lastenhefte erzwingen, die Produktentdeckung verhindern."
-categories: [PM]
+themen: [PM]
 slug: wie-der-werkvertrag-produktentdeckung-verhindert
 ---
 

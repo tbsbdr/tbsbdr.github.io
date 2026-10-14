@@ -3,7 +3,7 @@ date: 2014-08-24
 title: "Geliefert ist nicht gewonnen"
 kicker: "Build Trap"
 description: "Melissa Perris Build-Trap-Text zeigt, dass nur Produktfirmen Output gegen Outcome tauschen können, Dienstleister bleiben an ihren Vertrag gebunden."
-categories: [PM]
+themen: [PM]
 slug: geliefert-ist-nicht-gewonnen
 ---
 

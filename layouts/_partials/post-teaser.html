@@ -1,0 +1,9 @@
+<li class="post-teaser">
+  {{ with .Params.kicker }}<span class="kicker">{{ . }}</span>{{ end }}
+  <a href="{{ .RelPermalink }}" class="post-teaser__title plain">{{ .Title }}</a>
+  {{ with .Description }}<p class="post-teaser__desc">{{ . }}</p>{{ end }}
+  <div class="meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+    {{- partial "tags.html" . }}
+  </div>
+</li>

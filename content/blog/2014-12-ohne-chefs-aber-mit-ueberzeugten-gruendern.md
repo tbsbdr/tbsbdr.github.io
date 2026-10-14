@@ -3,7 +3,7 @@ date: 2014-12-27
 title: "Ohne Chefs, aber mit überzeugten Gründern"
 kicker: "»Reinventing Organizations«"
 description: "Frederic Lalouxs Fallbeispiele und seine Bewusstseins-Farbskala zeigen, dass seine Organisationsmodelle an überzeugte Gründer gebunden bleiben."
-categories: [Org]
+themen: [Org]
 slug: ohne-chefs-aber-mit-ueberzeugten-gruendern
 ---
 

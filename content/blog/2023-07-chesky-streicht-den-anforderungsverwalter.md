@@ -3,7 +3,7 @@ date: 2023-07-30
 title: "Chesky streicht den Anforderungsverwalter"
 kicker: "Umbau bei Airbnb"
 description: "Airbnb-Chef Brian Cheskys Umbau der Produktorganisation schafft nicht den Produktmanager ab, sondern nur dessen Spielart als reinen Anforderungsverwalter."
-categories: [PM]
+themen: [PM]
 slug: chesky-streicht-den-anforderungsverwalter
 ---
 

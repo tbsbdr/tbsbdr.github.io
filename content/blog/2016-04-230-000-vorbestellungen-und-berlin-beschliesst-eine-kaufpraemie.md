@@ -3,7 +3,7 @@ date: 2016-04-30
 title: "230.000 Vorbestellungen – und Berlin beschließt eine Kaufprämie"
 kicker: "Teslas Model 3"
 description: "Anlass sind über 230.000 Vorbestellungen für Teslas Model 3, während Berlin eine Kaufprämie für E-Autos beschließt. Tesla hat eine begehrte Marke."
-categories: [Markt, PM]
+themen: [Markt, PM]
 slug: 230-000-vorbestellungen-und-berlin-beschliesst-eine-kaufpraemie
 ---
 

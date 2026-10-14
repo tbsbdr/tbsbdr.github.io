@@ -3,7 +3,7 @@ date: 2010-12-04
 title: "Die Macht jenseits des Organigramms"
 kicker: "WikiLeaks-Depeschen"
 description: "Durch WikiLeaks veröffentlichte US-Depeschen zu Merkel und Westerwelle zeigen, dass die wichtigsten Entscheidungen oft außerhalb des Organigramms fallen."
-categories: [Org]
+themen: [Org]
 slug: die-macht-jenseits-des-organigramms
 ---
 

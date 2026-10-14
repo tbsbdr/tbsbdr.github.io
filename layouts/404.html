@@ -1,6 +1,7 @@
-{{ partial "header.html" . }}
-
-<h1>Seite nicht gefunden</h1>
-<p>Diese Adresse gibt es (nicht mehr). Zurück zur <a href="{{ "/" | relURL }}">Startseite</a>.</p>
-
-{{ partial "footer.html" . }}
+{{ define "main" }}
+<main>
+  <h1 class="page-title">Seite nicht gefunden</h1>
+  <p class="lead">Diese Adresse gibt es nicht oder nicht mehr.</p>
+  <a href="{{ "/" | relURL }}" class="btn">Zur Startseite →</a>
+</main>
+{{ end }}
