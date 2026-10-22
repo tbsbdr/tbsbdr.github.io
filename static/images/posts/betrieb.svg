@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Ankündigungsbanner über einem Fenster und Balken einer Metrik">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="260" y="50" width="520" height="300" rx="14" stroke="#3a4252" stroke-width="5"/>
+  <rect x="285" y="75" width="470" height="50" rx="8" fill="#5b8def" fill-opacity="0.15" stroke="#5b8def" stroke-width="5"/>
+  <path d="M310 100 h20 M350 100 h280" stroke="#5b8def" stroke-width="8"/>
+  <path d="M300 300 v-60 M350 300 v-100 M400 300 v-80 M450 300 v-130 M500 300 v-90" stroke="#3a4252" stroke-width="22"/>
+  <path d="M290 230 l60 -40 l50 25 l50 -60 l50 20" stroke="#5fd0bc" stroke-width="5"/>
+  <path d="M600 180 h130 M600 225 h100 M600 270 h120" stroke="#3a4252" stroke-width="10"/>
+  <circle cx="880" cy="200" r="60" stroke="#5b8def" stroke-width="6"/>
+  <path d="M880 160 v40 l28 18" stroke="#5b8def" stroke-width="6"/>
+</g>
+</svg>
