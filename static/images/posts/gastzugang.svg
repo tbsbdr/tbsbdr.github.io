@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Briefumschlag mit Link führt zu einer Person mit Namensschild">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="250" y="110" width="260" height="180" rx="12" stroke="#9b8cff" stroke-width="6"/>
+  <path d="M250 122 l130 98 l130 -98" stroke="#9b8cff" stroke-width="6"/>
+  <path d="M560 200 h120" stroke="#3a4252" stroke-width="6" stroke-dasharray="2 18"/>
+  <circle cx="820" cy="150" r="50" stroke="#5fd0bc" stroke-width="6"/>
+  <path d="M730 320 c0 -70 40 -105 90 -105 s90 35 90 105" stroke="#5fd0bc" stroke-width="6"/>
+  <rect x="880" y="240" width="150" height="56" rx="10" fill="#0e121b" stroke="#9b8cff" stroke-width="5"/>
+  <path d="M905 268 h100" stroke="#9b8cff" stroke-width="10"/>
+</g>
+</svg>
