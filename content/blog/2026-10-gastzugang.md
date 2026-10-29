@@ -1,0 +1,80 @@
+---
+date: 2026-10-29
+title: "Externe einladen, ohne ihnen ein Konto aufzuzwingen"
+kicker: "OpenCloud · Gastzugang"
+description: "Bisher blieb bei der Zusammenarbeit mit Externen die Wahl zwischen einem anonymen öffentlichen Link und einem vollen Konto. OpenCloud 9.0.0 bringt den Gastzugang: Man gibt im Teilen-Dialog eine E-Mail-Adresse ein, der Gast bekommt einen persönlichen Link, der 30 Minuten gilt und nur einmal funktioniert, und arbeitet danach 24 Stunden im Browser, ohne Passwort. Jeder Zugriff ist einer E-Mail-Adresse zugeordnet und lässt sich jederzeit widerrufen. Die Funktion ist standardmäßig ausgeschaltet und wird mit `OC_ENABLE_GUEST_LINKS=true` aktiviert."
+themen: [OpenCloud, UX, Souveränität]
+image: images/posts/gastzugang.svg
+slug: gastzugang
+---
+
+Ein Architekturbüro schickt Pläne an den Statiker, eine Kanzlei tauscht Entwürfe mit der Gegenseite aus, eine Behörde sammelt Unterlagen von einem Gutachter ein. In all diesen Fällen sitzt die andere Seite nicht im eigenen Verzeichnis, und trotzdem soll sie über Wochen an denselben Dateien arbeiten. Bisher gab es dafür zwei Wege, die beide nicht recht passten.
+
+Der öffentliche Link ist schnell erstellt, aber er ist anonym. Wer ihn hat, kommt hinein, egal ob es der Statiker ist, seine Kollegin, an die er die Mail weitergeleitet hat, oder jemand, der den Link in einem Chatverlauf gefunden hat. Ein Passwort auf dem Link ändert daran wenig, denn es gilt für alle, die den Link kennen, und lässt sich ebenso weitergeben. Fragt später jemand, wer die Pläne geöffnet hat, gibt es keine Antwort.
+
+Das volle Konto beantwortet diese Frage, verlangt aber viel. Die IT muss es anlegen, der Externe braucht ein weiteres Passwort, das er vergisst und zurücksetzen lassen muss, im Verzeichnis landen Profildaten einer Person, die nicht zur Organisation gehört, und nach dem Projekt muss jemand daran denken, das Konto wieder zu löschen. Für eine Zusammenarbeit über einige Wochen ist das zu viel, weshalb in der Praxis doch der öffentliche Link gewählt wird.
+
+## Der Gast liegt dazwischen
+
+Mit OpenCloud 9.0.0 gibt es einen dritten Weg. Im Teilen-Dialog gibt man die E-Mail-Adresse der externen Person ein, wählt den Eintrag mit dem Zusatz „(Guest)“ und eine Rolle, von „Can view“ bis „Can edit“, und teilt. Der Gast erhält eine E-Mail mit einem persönlichen Link, öffnet ihn im Browser und sieht die freigegebene Datei oder den Ordner. Ein Konto legt dabei niemand an, ein Passwort gibt es nicht.
+
+Sicher ist der Zugang trotzdem, weil der Besitz des Postfachs als Nachweis dient. Wer den Link öffnen kann, hat die Mail an diese Adresse empfangen. Gespeichert wird von der Person nur die E-Mail-Adresse, die in OpenCloud zugleich ihre Kennung ist. Im Teilen-Dialog steht sie in der Liste derer, die Zugriff haben, mit Rolle und, falls gesetzt, Ablaufdatum. Im Aktivitätsprotokoll erscheint der Gast mit seiner Adresse, sodass sich nachvollziehen lässt, wer eine Datei bearbeitet hat. Gehört eine eingegebene Adresse bereits zu einem internen Konto, schlägt OpenCloud dieses Konto vor statt eines Gastes.
+
+Die Versionshinweise zu 9.0.0 stellen die drei Wege nebeneinander. Der öffentliche Link eignet sich für einmaliges Verschicken oder Einsammeln von Dateien und identifiziert niemanden. Das Konto ist für die tägliche Arbeit des eigenen Teams gedacht. Der Gastzugang ist für die laufende Zusammenarbeit mit einem namentlich bekannten externen Partner gebaut und braucht dafür nur eine E-Mail-Adresse.
+
+## Woher die Idee kommt
+
+Den Anstoß für den Entwurf gab ein Artikel von Schlomo Schapiro, „Static Website Authentication with Magic Link Made Easy“ vom Mai 2025. Darin beschreibt er, wie er das Programm einer Konferenz nur für die angemeldeten Teilnehmer zugänglich machte. Von ihnen kannte er nur die E-Mail-Adresse aus der Anmeldung, und genau diese machte er zum Schlüssel: Wer Zugang will, bekommt einen Link per Mail, der etwa 15 Minuten gilt. Ein Klick darauf setzt ein signiertes Cookie, das JavaScript nicht lesen kann, und damit bleibt die Sitzung bestehen. Passwörter gibt es nicht, eine Datenbank auch nicht, und außer der E-Mail-Adresse wird nichts erhoben. Schapiro schreibt, der Abschied vom Passwort sei viel einfacher gewesen, als er selbst befürchtet hatte.
+
+Übernommen hat OpenCloud den Kern: die E-Mail-Adresse als einzige Angabe zur Person, ein kurzlebiger Link im Postfach als Nachweis, danach eine Sitzung in einem signierten, für Skripte unlesbaren Cookie. An drei Stellen verlangt die Zusammenarbeit an Dateien mehr als ein Konferenzprogramm, und dort geht die Umsetzung weiter.
+
+Erstens soll der Server wissen, wer der Gast ist. Schapiros Sitzung enthält bewusst nur die Aussage „angemeldet“, weil für ein Programmheft nicht zählt, wer es liest. Beim Gastzugang dagegen trägt die Sitzung die Freigabe, zu der sie gehört, und hinter der Freigabe steht die E-Mail-Adresse. Genau das macht den Unterschied zum öffentlichen Link aus.
+
+Zweitens ist jeder Link nur einmal gültig. Schapiro nimmt in Kauf, dass ein weitergeleiteter Link auch beim Empfänger funktioniert, und begründet das mit den moderaten Anforderungen an ein Konferenzprogramm. Bei Verträgen oder Bauplänen genügt das nicht. In OpenCloud verliert ein Link mit dem ersten Klick seine Gültigkeit und läuft nach 30 Minuten ab, wenn ihn niemand benutzt hat. Wer einen benutzten Link an jemand anderen weitergibt, gibt damit keinen Zugang weiter.
+
+Drittens muss die Sitzung enden und sich verlängern lassen, ohne dass der Gast jeden Tag von vorn beginnt. Dafür gibt es eine PIN, die der nächste Abschnitt beschreibt.
+
+Die Daten bleiben dabei so knapp wie bei Schapiro. Der Dienst `auth-guest` speichert pro Freigabe einen Datensatz, der von Link, PIN und Browser-Nonce nur Hashwerte enthält, die PIN als argon2id-Hash. Wird die Freigabe entfernt oder läuft sie ab, löscht der Dienst den Datensatz.
+
+## Wie lange ein Zugang gilt
+
+Im Alltag des Gastes laufen drei Zeiten. Der Link aus der Einladung gilt 30 Minuten und nur einmal; diese Dauer ist im Code fest eingestellt und nicht konfigurierbar. Öffnet der Gast ihn, beginnt eine Sitzung von 24 Stunden, die Admins über `AUTH_GUEST_JWT_TTL` anpassen können. Solange sie läuft, kommt der Gast im selben Browser auch über den bereits benutzten Link wieder hinein.
+
+Eine Viertelstunde vor dem Ende der Sitzung blendet die Weboberfläche einen Hinweis ein. Fordert der Gast eine PIN an, erhält er eine sechsstellige Zahl per Mail, gibt sie ein und arbeitet ohne Unterbrechung weiter. Die PIN gilt standardmäßig 30 Minuten (`AUTH_GUEST_PIN_AND_NONCE_TTL`) und ist an den Browser gebunden, in dem sie angefordert wurde: Ein Cookie mit einer Nonce, das nur über HTTPS übertragen wird, muss bei der Eingabe mitkommen. Wer die PIN aus einer abgefangenen Mail in einem anderen Browser eingibt, scheitert daran.
+
+Ist die Sitzung schon abgelaufen, öffnet OpenCloud eine Seite zur Erneuerung und schickt einen neuen Link an die hinterlegte Adresse. Der Gast muss also nicht den Kollegen anschreiben, der ihn eingeladen hat, solange die Freigabe besteht.
+
+Weil diese Endpunkte ohne Anmeldung erreichbar sind, sind sie begrenzt. Nach fünf falschen PINs (`AUTH_GUEST_BACKOFF_MAX_ATTEMPTS`) wird die PIN ungültig, und zwischen den Versuchen wächst die Wartezeit exponentiell von einer bis zu 30 Sekunden. Erneuerungen ohne gültige Sitzung sind auf eine pro Minute und 50 pro Tag und Freigabe begrenzt (`AUTH_GUEST_QUOTA_COOLDOWN`, `AUTH_GUEST_QUOTA_DAILY_CAP`). Den Tageswert haben die Entwickler bewusst über 48 gelegt, die Zahl der 30-Minuten-Fenster eines Tages, damit niemand, der nur die Kennung der Freigabe kennt, den Gast durch gezieltes Ausschöpfen aussperren kann. Solange der neueste Link noch unbenutzt und gültig ist, bewirkt eine solche Anfrage nichts. Erneuerungen mit Sitzung, die eine neue PIN erzeugen, sind auf eine pro fünf Minuten und fünf pro Tag begrenzt (`AUTH_GUEST_SESSION_QUOTA_COOLDOWN`, `AUTH_GUEST_SESSION_QUOTA_DAILY_CAP`). Das begrenzt auch, wie viele PINs jemand mit einer gestohlenen Sitzung durchprobieren kann. Den Link aus der Mail betrifft keine dieser Sperren.
+
+## Widerrufen, ablaufen lassen, nachweisen
+
+Wer teilt, kann die Rolle des Gastes jederzeit ändern, ein Ablaufdatum setzen oder die Freigabe entfernen. Das Entfernen wirkt sofort, auch wenn der Gast gerade eine gültige Sitzung hat, denn OpenCloud prüft bei jeder Anfrage des Gastes, ob die zugehörige Freigabe noch existiert. Nach dem Ablaufdatum werden keine neuen Links mehr ausgestellt. Bereits heruntergeladene Kopien bleiben beim Gast, darauf weist auch die Benutzerdokumentation hin.
+
+Gäste einladen dürfen in der Standardkonfiguration die Rollen Admin, Space Admin und User. Die Berechtigung heißt „Invite guests by email“ (`Shares.GuestMailWrite`) und lässt sich Rollen entziehen, wenn nur bestimmte Personen nach außen teilen sollen.
+
+Für Datenschutzverantwortliche zählt, dass der Gastzugang mit einem einzigen personenbezogenen Datum auskommt. Nach Projektende muss niemand ein Profil oder einen Verzeichniseintrag aufräumen. Was OpenCloud über den Gast speichert, hängt an der Freigabe und verschwindet mit ihr.
+
+## Einschalten und Grenzen
+
+Der Gastzugang ist in 9.0.0 standardmäßig ausgeschaltet. Eingeschaltet wird er mit `OC_ENABLE_GUEST_LINKS=true`. Voraussetzung ist ein funktionierender Mailversand, also eine SMTP-Konfiguration und ein laufender `notifications`-Dienst, denn ohne Mail erreicht den Gast weder Link noch PIN. Wer von 8.x aktualisiert, muss vorher die Konfiguration migrieren, damit `opencloud.yaml` die Einstellungen `auth_guest.service_account` enthält; sonst startet der Dienst `auth-guest` nicht und der Container startet immer wieder neu. Die Sitzungen sind mit einem Schlüssel signiert, der per HKDF aus `OC_JWT_SECRET` abgeleitet wird. Wer dieses Geheimnis wechselt, beendet damit alle Gastsitzungen.
+
+Einige Grenzen sollte man kennen. Gäste arbeiten nur im Browser, Desktop- und Mobil-Clients bleiben ihnen verschlossen. Teilen lassen sich Dateien und Ordner, Spaces nicht. Ein Ablaufdatum ist möglich, aber nicht vorgeschrieben; ein voreingestelltes Höchstalter für Gastfreigaben ist noch offen. Das Abmelden, seit 9.1.0 vorhanden, löscht das Cookie im Browser, die signierte Sitzung selbst bleibt aber bis zu ihrem Ablauf gültig, weil der Server sie nicht speichert. Wer den Zugang sofort beenden will, entfernt die Freigabe.
+
+Und 9.0.0 ist ein Rolling Release. Die Dokumentation rät davon ab, solche Versionen produktiv zu betreiben. 9.1.0 und 9.2.0 haben bereits eine Reihe von Fehlern behoben, etwa beim Zusammenspiel der Gastsitzung mit Tresoren und Versionen oder bei der Schreibweise von E-Mail-Adressen. Wer den Gastzugang ausprobieren will, nimmt am besten die neueste Version.
+
+## Quellen
+
+- [Release v9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub, 2026-10-27
+- [Release v9.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.1.0), GitHub, 2026-11-11
+- [Epic: Share with externals via Mail-temp Pin](https://github.com/opencloud-eu/opencloud/issues/2513), GitHub, 2026-03-23
+- [Discuss/Define authentication mechanism for "magiclinks"](https://github.com/opencloud-eu/opencloud/issues/2517), GitHub, 2026-03-24
+- [feat(guestlinks)!: auth-guest service](https://github.com/opencloud-eu/opencloud/pull/3609), GitHub, 2026-10-06
+- [Guest invite](https://github.com/opencloud-eu/web/pull/2915), GitHub, 2026-09-29
+- [feat: Guest auth](https://github.com/opencloud-eu/web/pull/3338), GitHub, 2026-10-14
+- [Add "guestlinks" authmanager](https://github.com/opencloud-eu/reva/pull/822), GitHub, 2026-10-01
+- [auth-guest README](https://github.com/opencloud-eu/opencloud/blob/main/services/auth-guest/README.md), GitHub, 2026-12-04
+- [Set Up the Guest Feature](https://docs.opencloud.eu/docs/admin/configuration/sharing-and-federation/guest-feature), OpenCloud Docs, 2026-12-04
+- [Guest Access](https://docs.opencloud.eu/docs/user/sharing/guest-access), OpenCloud Docs, 2026-12-04
+- [Upgrading to OpenCloud 9.x.x](https://docs.opencloud.eu/docs/next/admin/maintenance/upgrade/rolling/upgrade-9.x.x), OpenCloud Docs, 2026-12-04
+- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub, 2026-12-04
+- [Static Website Authentication with Magic Link Made Easy](https://schlomo.schapiro.org/2025/05/static-website-authentication-with.html), Schlomo Schapiro, 2025-05-12
