@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Drei verbundene UML-Klassenkästen und zwei Mauszeiger verschiedener Personen">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#7fd67f" stroke-width="5">
+    <rect x="260" y="60" width="200" height="140" rx="8"/><path d="M260 100 h200 M260 150 h200"/>
+    <rect x="740" y="60" width="200" height="140" rx="8"/><path d="M740 100 h200 M740 150 h200"/>
+  </g>
+  <rect x="500" y="250" width="200" height="120" rx="8" stroke="#3a4252" stroke-width="5"/>
+  <path d="M500 290 h200" stroke="#3a4252" stroke-width="5"/>
+  <path d="M460 130 h280" stroke="#3a4252" stroke-width="5"/>
+  <path d="M720 130 l20 -12 v24 z" stroke="#3a4252" stroke-width="5"/>
+  <path d="M600 250 v-120" stroke="#3a4252" stroke-width="5" stroke-dasharray="10 12"/>
+  <path d="M340 240 v60 l14 -12 l11 24 l11 -5 l-11 -24 l19 -2 z" fill="#0e121b" stroke="#5fd0bc" stroke-width="5"/>
+  <path d="M840 240 v60 l14 -12 l11 24 l11 -5 l-11 -24 l19 -2 z" fill="#0e121b" stroke="#7fd67f" stroke-width="5"/>
+</g>
+</svg>
