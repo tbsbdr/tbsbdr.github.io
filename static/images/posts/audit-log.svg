@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Protokollzeilen, eine davon ist hervorgehoben und abgehakt">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="250" y="40" width="700" height="320" rx="14" stroke="#3a4252" stroke-width="5"/>
+  <g stroke="#3a4252" stroke-width="10">
+    <path d="M300 90 h60 M390 90 h220 M640 90 h120"/>
+    <path d="M300 140 h60 M390 140 h170 M590 140 h200"/>
+    <path d="M300 240 h60 M390 240 h250 M670 240 h90"/>
+    <path d="M300 290 h60 M390 290 h140 M560 290 h180"/>
+  </g>
+  <rect x="270" y="168" width="660" height="44" rx="8" fill="#f2b56b" fill-opacity="0.12" stroke="#f2b56b" stroke-width="4"/>
+  <path d="M300 190 h60 M390 190 h240 M660 190 h150" stroke="#f2b56b" stroke-width="10"/>
+  <circle cx="1010" cy="190" r="46" stroke="#5fd0bc" stroke-width="6"/>
+  <path d="M988 191 l15 15 l28 -32" stroke="#5fd0bc" stroke-width="8"/>
+  <path d="M930 190 h34" stroke="#5fd0bc" stroke-width="5" stroke-dasharray="2 12"/>
+</g>
+</svg>
