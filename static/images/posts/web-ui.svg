@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Eine Dateiliste, in der die Ordner oben stehen">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="300" y="40" width="600" height="320" rx="14" stroke="#3a4252" stroke-width="5"/>
+  <g stroke="#9b8cff" stroke-width="5">
+    <path d="M340 80 h30 l10 10 h30 v30 h-70 z"/><path d="M340 140 h30 l10 10 h30 v30 h-70 z"/>
+  </g>
+  <path d="M440 105 h220 M440 165 h180" stroke="#9b8cff" stroke-width="10"/>
+  <g stroke="#3a4252" stroke-width="5">
+    <path d="M345 200 h40 l15 15 v35 h-55 z"/><path d="M345 270 h40 l15 15 v35 h-55 z"/>
+  </g>
+  <path d="M440 230 h240 M440 300 h200" stroke="#3a4252" stroke-width="10"/>
+  <path d="M800 90 v230 M780 110 l20 -20 l20 20" stroke="#5fd0bc" stroke-width="6"/>
+</g>
+</svg>
