@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Briefumschlag, eine App-Kachel mit Haken und ruhige Protokollzeilen">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="200" y="120" width="220" height="150" rx="12" stroke="#7fd67f" stroke-width="6"/>
+  <path d="M200 132 l110 80 l110 -80" stroke="#7fd67f" stroke-width="6"/>
+  <rect x="510" y="110" width="170" height="170" rx="20" stroke="#3a4252" stroke-width="6"/>
+  <rect x="550" y="150" width="40" height="40" rx="6" stroke="#3a4252" stroke-width="5"/><rect x="600" y="150" width="40" height="40" rx="6" stroke="#3a4252" stroke-width="5"/>
+  <rect x="550" y="200" width="40" height="40" rx="6" stroke="#3a4252" stroke-width="5"/><rect x="600" y="200" width="40" height="40" rx="6" stroke="#7fd67f" stroke-width="5"/>
+  <circle cx="680" cy="110" r="30" fill="#0e121b" stroke="#5fd0bc" stroke-width="6"/>
+  <path d="M667 111 l9 9 l17 -20" stroke="#5fd0bc" stroke-width="6"/>
+  <path d="M770 140 h220 M770 195 h180 M770 250 h200" stroke="#3a4252" stroke-width="10"/>
+</g>
+</svg>
