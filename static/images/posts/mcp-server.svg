@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 135 1200 400" role="img" aria-label="Eine Sprechblase ist mit einem Stapel Dateien verbunden, eine Datei ist hervorgehoben">
+<rect y="135" width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Sprechblase -->
+  <path d="M150 170 h300 a24 24 0 0 1 24 24 v170 a24 24 0 0 1 -24 24 h-210 l-60 54 v-54 h-30 a24 24 0 0 1 -24 -24 v-170 a24 24 0 0 1 24 -24 z" stroke="#9b8cff" stroke-width="6"/>
+  <path d="M190 230 h220 M190 280 h170 M190 330 h120" stroke="#9b8cff" stroke-width="10" opacity="0.55"/>
+  <!-- Verbindung -->
+  <path d="M500 280 C 600 280, 640 330, 740 330" stroke="#3a4252" stroke-width="6" stroke-dasharray="2 18"/>
+  <!-- Dateistapel -->
+  <path d="M800 150 h190 l50 50 v260 h-240 z" stroke="#3a4252" stroke-width="5"/>
+  <path d="M830 180 h190 l50 50 v260 h-240 z" stroke="#3a4252" stroke-width="5"/>
+  <path d="M760 210 h190 l50 50 v260 h-240 z" fill="#0e121b" stroke="#5fd0bc" stroke-width="6"/>
+  <path d="M950 210 v50 h50" stroke="#5fd0bc" stroke-width="6"/>
+  <path d="M800 320 h160 M800 370 h160 M800 420 h110" stroke="#3a4252" stroke-width="10"/>
+  <path d="M800 370 h160" stroke="#5fd0bc" stroke-width="10"/>
+</g>
+</svg>
