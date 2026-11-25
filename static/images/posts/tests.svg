@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Viele abgehakte Käfer in einem Raster, ein Käfer ist hervorgehoben">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="270" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M250 82 h-14 M250 98 h-14 M290 82 h14 M290 98 h14 M262 64 l-6 -10 M278 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M288 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="365" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M345 82 h-14 M345 98 h-14 M385 82 h14 M385 98 h14 M357 64 l-6 -10 M373 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M383 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="460" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M440 82 h-14 M440 98 h-14 M480 82 h14 M480 98 h14 M452 64 l-6 -10 M468 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M478 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="555" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M535 82 h-14 M535 98 h-14 M575 82 h14 M575 98 h14 M547 64 l-6 -10 M563 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M573 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="650" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M630 82 h-14 M630 98 h-14 M670 82 h14 M670 98 h14 M642 64 l-6 -10 M658 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M668 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="745" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M725 82 h-14 M725 98 h-14 M765 82 h14 M765 98 h14 M737 64 l-6 -10 M753 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M763 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="840" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M820 82 h-14 M820 98 h-14 M860 82 h14 M860 98 h14 M832 64 l-6 -10 M848 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M858 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="935" cy="90" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M915 82 h-14 M915 98 h-14 M955 82 h14 M955 98 h14 M927 64 l-6 -10 M943 64 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M953 112 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="270" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M250 192 h-14 M250 208 h-14 M290 192 h14 M290 208 h14 M262 174 l-6 -10 M278 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M288 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="365" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M345 192 h-14 M345 208 h-14 M385 192 h14 M385 208 h14 M357 174 l-6 -10 M373 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M383 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="460" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M440 192 h-14 M440 208 h-14 M480 192 h14 M480 208 h14 M452 174 l-6 -10 M468 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M478 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="555" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M535 192 h-14 M535 208 h-14 M575 192 h14 M575 208 h14 M547 174 l-6 -10 M563 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M573 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="650" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M630 192 h-14 M630 208 h-14 M670 192 h14 M670 208 h14 M642 174 l-6 -10 M658 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M668 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="745" cy="200" rx="20" ry="26" stroke="#f2b56b" stroke-width="5"/>
+  <path d="M725 192 h-14 M725 208 h-14 M765 192 h14 M765 208 h14 M737 174 l-6 -10 M753 174 l6 -10" stroke="#f2b56b" stroke-width="4"/>
+  <ellipse cx="840" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M820 192 h-14 M820 208 h-14 M860 192 h14 M860 208 h14 M832 174 l-6 -10 M848 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M858 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="935" cy="200" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M915 192 h-14 M915 208 h-14 M955 192 h14 M955 208 h14 M927 174 l-6 -10 M943 174 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M953 222 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="270" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M250 302 h-14 M250 318 h-14 M290 302 h14 M290 318 h14 M262 284 l-6 -10 M278 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M288 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="365" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M345 302 h-14 M345 318 h-14 M385 302 h14 M385 318 h14 M357 284 l-6 -10 M373 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M383 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="460" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M440 302 h-14 M440 318 h-14 M480 302 h14 M480 318 h14 M452 284 l-6 -10 M468 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M478 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="555" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M535 302 h-14 M535 318 h-14 M575 302 h14 M575 318 h14 M547 284 l-6 -10 M563 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M573 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="650" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M630 302 h-14 M630 318 h-14 M670 302 h14 M670 318 h14 M642 284 l-6 -10 M658 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M668 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="745" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M725 302 h-14 M725 318 h-14 M765 302 h14 M765 318 h14 M737 284 l-6 -10 M753 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M763 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="840" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M820 302 h-14 M820 318 h-14 M860 302 h14 M860 318 h14 M832 284 l-6 -10 M848 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M858 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+  <ellipse cx="935" cy="310" rx="20" ry="26" stroke="#3a4252" stroke-width="5"/>
+  <path d="M915 302 h-14 M915 318 h-14 M955 302 h14 M955 318 h14 M927 284 l-6 -10 M943 284 l6 -10" stroke="#3a4252" stroke-width="4"/>
+  <path d="M953 332 l8 8 l16 -18" stroke="#5fd0bc" stroke-width="5"/>
+</g>
+</svg>
