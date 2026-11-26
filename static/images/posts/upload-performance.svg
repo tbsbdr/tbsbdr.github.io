@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein sehr langer Balken mit elf Sekunden über einem winzigen Balken mit wenigen Millisekunden">
+<rect width="1200" height="400" fill="#0e121b"/>
+<g stroke-linecap="round">
+  <path d="M200 70 v260" stroke="#3a4252" stroke-width="4"/>
+  <rect x="200" y="120" width="760" height="56" rx="6" fill="#f08a8a" fill-opacity="0.15" stroke="#f08a8a" stroke-width="5"/>
+  <rect x="200" y="226" width="14" height="56" rx="4" fill="#5fd0bc"/>
+</g>
+<text x="990" y="160" fill="#f08a8a" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="40" font-weight="800">11 s</text>
+<text x="244" y="266" fill="#5fd0bc" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="40" font-weight="800">ms</text>
+</svg>
