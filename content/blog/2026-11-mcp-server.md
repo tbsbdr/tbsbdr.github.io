@@ -26,11 +26,17 @@ Betreiber können den Spielraum weiter begrenzen. Mit `--read-only` beschränkt 
 
 Im Team meldet sich jede Person einzeln an, statt dass ein zentraler Zugang mit weitreichenden Rechten für alle spricht. Möglich macht das die Fassung der MCP-Spezifikation vom 28. Juli 2026, die das Protokoll zustandslos gemacht hat: Jeder Request trägt seine eigene Anmeldung. Der Chat-Client erhält ein Token vom Identity Provider der Organisation. Der Server prüft es und tauscht es dort gegen ein Token für OpenCloud (Token Exchange nach RFC 8693). Weil sich der Server zwischen zwei Requests nichts merkt, läuft er hinter einem gewöhnlichen Load Balancer. Voraussetzung ist ein Identity Provider, der den Token Exchange beherrscht, etwa Keycloak, authentik oder Rauthy, denn der in OpenCloud eingebaute Provider kann das nicht. Ohne einen solchen Provider bleiben App-Tokens, die jede Person in OpenCloud selbst anlegt und jederzeit widerrufen kann.
 
+{{< klickstrecke "Ein App-Token anlegen" >}}
+{{< schritt src="/images/posts/mcp-server/apptoken-1-anlegen.png" alt="Dialog „Create a new app token“ mit „Note: Claude Desktop“ und einem Ablaufdatum am 31. März 2027, rechts unten „Confirm“." >}}Im Konto unter „App Tokens“ auf „New“, eine Notiz und ein Ablaufdatum eintragen.{{< /schritt >}}
+{{< schritt src="/images/posts/mcp-server/apptoken-2-token.png" alt="Hinweis „Your app token has been successfully created. This is the only time it will be displayed“, darunter das unkenntlich gemachte Token mit Kopier-Symbol und „Expires on: Mar 31, 2027“." >}}Das Token erscheint nur dieses eine Mal (hier unkenntlich gemacht).{{< /schritt >}}
+{{< schritt src="/images/posts/mcp-server/apptoken-3-liste.png" alt="Liste „App Tokens“ mit dem Eintrag „Claude Desktop“, Erstell- und Ablaufdatum, Status „Active“ und einem Papierkorb-Symbol unter „Actions“." >}}In der Liste lässt sich das Token jederzeit über das Papierkorb-Symbol löschen.{{< /schritt >}}
+{{< /klickstrecke >}}
+
 ## Ausprobieren
 
 Für einen ersten Eindruck genügt eine einzelne Person mit einem App-Token. In Claude Desktop öffnet man das MCP-Bundle aus dem Release und gibt Adresse, Benutzer und Token ein, die anschließend im Schlüsselbund des Systems liegen; für andere Clients gibt es Binärdateien für Linux, macOS und Windows. Das Repository enthält außerdem eine Demo, die OpenCloud, einen Identity Provider, den MCP-Server und LibreChat per Docker Compose lokal startet und mit Spaces, Dateien und Personen befüllt, sodass sich die Beispielfragen ohne eigene Daten stellen lassen.
 
-Der Server ist ein eigenes Projekt im Lab-Status, für Tests und Evaluation gedacht und mit OpenCloud 9.2.0 sowie dem Rolling Release erprobt; Version 1.0.0 steht an. In Arbeit sind MCP Apps, mit denen der Assistent Ergebnisse als interaktive Ansichten im Chat zeigt, etwa die Spaces mit ihrer Belegung oder eine Dateivorschau, aus der ein Klick direkt in OpenCloud führt.
+Der Server ist ein eigenes Projekt im Lab-Status, für Tests und Evaluation gedacht und mit OpenCloud 9.0.0 erprobt, ältere Versionen unterstützt er nicht; Version 1.0.0 steht an. In Arbeit sind MCP Apps, mit denen der Assistent Ergebnisse als interaktive Ansichten im Chat zeigt, etwa die Spaces mit ihrer Belegung oder eine Dateivorschau, aus der ein Klick direkt in OpenCloud führt.
 
 ## Quellen
 

@@ -17,13 +17,13 @@ Gefunden wurden sie mit Benchmarks in Vitest, die gegen echte Pinia-Stores laufe
 | 10.000 Dateien nach dem Upload abschließen | 11,6 s | 3,7 ms |
 | Konflikte prüfen, 10.000 Dateien in Ordner mit 10.000 Einträgen | 11,5 s | 4,0 ms |
 | Kontingent prüfen, gleiche Größe | 11,6 s | 11,9 ms |
-| 5.000 Konflikte mit „Beide behalten“ auflösen | 1,7 s | 8,4 ms |
+| 5.000 Konflikte mit „Keep both“ auflösen | 1,7 s | 8,4 ms |
 | Fortschrittsanzeige mit 1.000 Einträgen, Rechenzeit | 3,5 s | 6 ms |
 | Ordner mit 100 × 100 Dateien einlesen | 1,3 s | 0,7 s |
 
 ## Zustand pro Element statt im Stapel
 
-Der teuerste Posten lag am Ende des Uploads. Nach einer erfolgreichen Übertragung entfernte die Weboberfläche jede Datei einzeln aus der Upload-Bibliothek Uppy. Jeder dieser Schritte kopierte den gesamten Zustand der Bibliothek. Zehntausend Dateien bedeuteten damit zehntausend Kopien eines Objekts mit zehntausend Einträgen. Ein einziger Aufruf, der alle Dateien auf einmal entfernt, bringt den Schritt von 11,6 Sekunden auf 3,7 Millisekunden. Fünftausend Namenskonflikte mit „Beide behalten“ aufzulösen dauerte aus verwandten Gründen 1,7 Sekunden und braucht jetzt 8,4 Millisekunden.
+Der teuerste Posten lag am Ende des Uploads. Nach einer erfolgreichen Übertragung entfernte die Weboberfläche jede Datei einzeln aus der Upload-Bibliothek Uppy. Jeder dieser Schritte kopierte den gesamten Zustand der Bibliothek. Zehntausend Dateien bedeuteten damit zehntausend Kopien eines Objekts mit zehntausend Einträgen. Ein einziger Aufruf, der alle Dateien auf einmal entfernt, bringt den Schritt von 11,6 Sekunden auf 3,7 Millisekunden. Fünftausend Namenskonflikte mit „Keep both“ aufzulösen dauerte aus verwandten Gründen 1,7 Sekunden und braucht jetzt 8,4 Millisekunden.
 
 ## Schleifen in Schleifen
 

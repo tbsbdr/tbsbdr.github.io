@@ -1,24 +1,49 @@
 ---
-date: 2026-08-27
+date: 2026-10-07
 title: "E2EE Vaults in OpenCloud mit rclone crypt nach Exit-first-Paradigma"
 kicker: "OpenCloud · Tresore"
 description: "Wer Dateien auf einem Server ablegt, gibt ihren Inhalt auch dem Betreiber, der Administratorin und jedem, der an die Backups kommt. Seit OpenCloud 7.5.0 lassen sich Ordner und ganze Spaces als Tresor anlegen, deren Inhalte und Dateinamen der Browser verschlüsselt, bevor sie hochgeladen werden. Das Format ist rclone crypt, ein offener Standard, mit dem sich ein Tresor auch ohne OpenCloud öffnen und als Laufwerk einbinden lässt. Der Preis: Der Server kann mit den Dateien nichts mehr anfangen, Vorschaubilder, Suche und Collabora fallen weg. Wer die Passphrase verliert, verliert die Dateien."
 themen: [OpenCloud, Souveränität, Tech]
 image: images/posts/tresore.svg
 slug: tresore
+aliases: [/2026/08/tresore/]
 ---
 
 Eine selbst betriebene Cloud löst ein Problem, aber nicht jedes. Wer OpenCloud im eigenen Haus betreibt, weiß, wo die Daten liegen und wer die Server wartet. Für die Menschen, die die Cloud nutzen, ändert das wenig: Sie müssen weiterhin darauf vertrauen, dass niemand mit Zugriff auf den Server, den Speicher oder die Backups ihre Dateien öffnet. Für die meisten Dokumente ist dieses Vertrauen angemessen. Bei Recherchematerial und Quellen, Gesundheitsdaten, Personalakten oder Mandantenunterlagen reicht es oft nicht. Wer sie trotzdem in der Cloud ablegen wollte, musste sie bisher in ein verschlüsseltes Archiv packen, das man vor jeder Änderung herunterlädt, entpackt und wieder hochlädt.
 
 ## Verschlüsselt, bevor die Datei den Rechner verlässt
 
-OpenCloud 7.5.0 bringt dafür Tresore. Ein Tresor ist ein Ordner oder ein ganzer Space, in dem alle Dateien verschlüsselt liegen. Angelegt wird er über „Neu“ und „Ordner“: Im Dialog gibt es den Schalter „End-to-end encrypt this folder“, danach setzt man eine Passphrase. Der Ordner bekommt die Endung `.vault` und in der Dateiliste ein Schloss. Für Spaces gibt es denselben Schalter beim Anlegen.
+OpenCloud 7.5.0 bringt dafür Tresore. Ein Tresor ist ein Ordner oder ein ganzer Space, in dem alle Dateien verschlüsselt liegen. Angelegt wird er über „New“ und „Folder“: Im Dialog gibt es den Schalter „End-to-end encrypt this folder“, danach setzt man eine Passphrase. Der Ordner bekommt die Endung `.vault` und in der Dateiliste ein Schloss. Für Spaces gibt es denselben Schalter beim Anlegen.
+
+{{< klickstrecke "Einen Ordner als Tresor anlegen" >}}
+
+{{< schritt src="/images/posts/tresore/anlegen-1-neu-menue.png" alt="Geöffnetes Menü „New“ mit Folder, Files Upload, Folder Upload, Note, Markdown file und Shortcut." >}}„New“ und dann „Folder“ wählen.{{< /schritt >}}
+
+{{< schritt src="/images/posts/tresore/anlegen-2-dialog.png" alt="Dialog „Create a new folder“ mit dem Namen Personnel-Files.vault und dem eingeschalteten Schalter „End-to-end encrypt this folder“, darunter der Hinweis, dass die Dateien ohne Passwort verloren sind." >}}Den Schalter „End-to-end encrypt this folder“ einschalten. Der Name bekommt die Endung `.vault`.{{< /schritt >}}
+
+{{< schritt src="/images/posts/tresore/anlegen-3-passwort.png" alt="Zweiter Schritt des Dialogs: „Personnel-Files.vault is end-to-end encrypted“, Hinweis auf den Passwortmanager und ein ausgefülltes Feld „Password“." >}}Das Passwort setzen. Der Dialog weist darauf hin, dass OpenCloud es nicht wiederherstellen kann, und empfiehlt einen Passwortmanager.{{< /schritt >}}
+
+{{< schritt src="/images/posts/tresore/anlegen-4-liste.png" alt="Dateiliste: Personnel-Files.vault mit einem Schloss im Ordnersymbol, darunter der normale Ordner Vacation 2025." >}}In der Dateiliste trägt der Tresor ein Schloss (OpenCloud 7.5.0).{{< /schritt >}}
+
+{{< /klickstrecke >}}
+
+{{< figure src="/images/posts/tresore/space-dialog.png" width="530" alt="Dialog „Create a new space“ mit dem Namen HR Confidential und dem eingeschalteten Schalter „End-to-end encrypt this space“." caption="Beim Anlegen eines Spaces heißt der Schalter „End-to-end encrypt this space“ (OpenCloud 7.5.0)." >}}
 
 Die Verschlüsselung passiert im Browser. Aus der Passphrase leitet der Browser per scrypt einen Schlüssel ab, verschlüsselt damit Inhalt und Dateinamen und lädt erst dann hoch. Auf dem Server liegen nur Blöcke, die mit XSalsa20 und Poly1305 verschlüsselt sind, unter Namen, die nichts verraten, auch die Namen von Unterordnern sind verschlüsselt. Die Passphrase wird nirgends gespeichert, weder auf dem Server noch im Browser. Den abgeleiteten Schlüssel hält die Weboberfläche nur im Arbeitsspeicher, nach einem Neuladen der Seite fragt sie die Passphrase erneut ab. Um eine falsche Passphrase zu erkennen, ohne sie zu kennen, legt OpenCloud beim Anlegen eine zufällige ID, verschlüsselt mit dem Schlüssel des Tresors, als Eigenschaft am Tresor ab. Lässt sie sich entschlüsseln, stimmt die Passphrase.
+
+{{< figure src="/images/posts/tresore/web-klartext.png" width="490" alt="Weboberfläche im Tresor Personnel-Files.vault mit lesbaren Dateinamen wie Employment-contract-template.docx, Onboarding.md, Salary-list-2026.xlsx und drei Fotos." caption="In der Weboberfläche: der entsperrte Tresor mit lesbaren Namen." >}}
+
+{{< figure src="/images/posts/tresore/server-verschluesselt.png" width="570" alt="Terminal mit ls -1 Personnel-Files.vault: sechs Einträge mit zufällig wirkenden Namen wie 6n1if3gphohtg31cmsme7b6if4." caption="Derselbe Ordner im Speicher des Servers: sechs Dateien, keiner der Namen verrät etwas (OpenCloud 7.5.0, Testdaten)." >}}
+
+{{< figure src="/images/posts/tresore/entsperren.png" width="500" alt="Seite „Unlock folder“ für Personnel-Files.vault mit dem Hinweis, dass der Ordner Ende-zu-Ende-verschlüsselt ist, einem Feld „Password“ und den Knöpfen „Cancel“ und „Unlock“." caption="Nach dem Neuladen fragt die Weboberfläche das Passwort erneut ab." >}}
+
+{{< figure src="/images/posts/tresore/entsperren-falsches-passwort.png" width="500" alt="Dieselbe Seite mit der Fehlermeldung „Incorrect password.“ unter dem Passwortfeld." caption="Ein falsches Passwort erkennt sie sofort: „Incorrect password.“ (OpenCloud 7.5.0)." >}}
 
 Daraus folgt die wichtigste Einschränkung: Es gibt keine Wiederherstellung, auch Admins kommen nicht an den Inhalt. Wer die Passphrase verliert, behält die verschlüsselten Dateien auf dem Server, kann sie aber nie wieder lesen. OpenCloud weist beim Anlegen darauf hin und empfiehlt einen Passwortmanager. In 8.1.0 akzeptiert der Dialog jede nicht leere Passphrase, wie stark sie ist, liegt also bei den Nutzenden.
 
 Einen Tresor teilt man wie einen Ordner mit anderen Personen in OpenCloud. Die Passphrase muss man ihnen auf einem anderen Weg mitteilen, OpenCloud überträgt sie nicht. Einzelne Dateien aus einem Tresor lassen sich nicht teilen, öffentliche Links gibt es weder für den Tresor noch für seinen Inhalt.
+
+{{< figure src="/images/posts/tresore/teilen-panel.png" width="350" alt="Freigabe-Panel von Personnel-Files.vault: oben „Share with people“ mit Suchfeld, darunter „Public links“ mit „This folder has no public link.“ und „You do not have permission to create public links.“" caption="Teilen mit Personen geht, öffentliche Links lassen sich für einen Tresor nicht anlegen (OpenCloud 7.5.0)." >}}
 
 ## Das Format von rclone
 
@@ -31,6 +56,10 @@ Der Desktop-Client und die mobilen Apps von OpenCloud können mit Tresoren nicht
 ## Was der Server nicht mehr kann
 
 Wenn der Server die Dateien nicht lesen kann, fällt alles weg, was der Server für die Nutzenden erledigt. Vorschaubilder in der Dateiliste fehlen, Bilder öffnet die Vorschau-App trotzdem, weil der Browser sie dafür selbst entschlüsselt. Die Suche findet nichts in einem Tresor. Office-Dokumente lassen sich nicht in Collabora öffnen, und seit 8.0.0 ist auch das gemeinsame Schreiben im Editor in Tresoren abgeschaltet. Direkt im Tresor anlegen lassen sich nur Dateien für den eingebauten Editor wie Markdown, alles andere kommt per Upload hinein. Verschieben, Kopieren und Einfügen in einen Tresor hinein oder aus ihm heraus ist gesperrt, ebenso Favoriten und das Herunterladen von Teilen eines Tresors als Archiv. Bild, Beschreibung und README lassen sich für verschlüsselte Spaces nicht setzen.
+
+{{< figure src="/images/posts/tresore/kacheln-normal.png" width="490" alt="Kachelansicht des normalen Ordners Vacation 2025 mit Vorschaubildern der Fotos." caption="Normaler Ordner: Die Kacheln zeigen Vorschaubilder." >}}
+
+{{< figure src="/images/posts/tresore/kacheln-tresor.png" width="490" alt="Kachelansicht im Tresor: Employment-contract-template.docx, Onboarding.md, Salary-list-2026.xlsx und Vacation-011.jpg nur mit allgemeinen Dateisymbolen und Schloss." caption="Im Tresor: nur allgemeine Symbole, auch bei Fotos (OpenCloud 7.5.0)." >}}
 
 Eine weitere Grenze ist technischer Natur. In 8.1.0 liest der Browser jede Datei vollständig in den Arbeitsspeicher, bevor er sie ver- oder entschlüsselt. Das rclone-Format ist in Blöcke von 64 KiB geteilt und erlaubt eine Verarbeitung Stück für Stück, die Weboberfläche nutzt das noch nicht. Für Dokumente spielt das keine Rolle, bei Videodateien mit mehreren Gigabyte schon.
 

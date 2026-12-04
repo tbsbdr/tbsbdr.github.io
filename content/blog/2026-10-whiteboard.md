@@ -1,8 +1,8 @@
 ---
-date: 2026-10-12
+date: 2026-10-28
 title: "Whiteboard-Integration Excalidraw"
 kicker: "OpenCloud · Whiteboard"
-description: "Skizzen entstehen gemeinsam am Whiteboard, sind danach aber oft nur noch ein Handyfoto oder liegen bei einem fremden Onlinedienst. Seit OpenCloud 8.1.0 gibt es Excalidraw als Erweiterung: Im Menü „Neu“ legt man ein Whiteboard an, das als `.excalidraw`-Datei bei den übrigen Dateien liegt. Mehrere Personen zeichnen gleichzeitig darauf, sehen die Cursor der anderen und können einer Person über die Fläche folgen. Betreiber installieren die Erweiterung aus dem App Store, für das gemeinsame Zeichnen braucht es zusätzlich den Yjs-Server."
+description: "Skizzen entstehen gemeinsam am Whiteboard, sind danach aber oft nur noch ein Handyfoto oder liegen bei einem fremden Onlinedienst. Seit OpenCloud 8.1.0 gibt es Excalidraw als Erweiterung: Im Menü „New“ legt man ein Whiteboard an, das als `.excalidraw`-Datei bei den übrigen Dateien liegt. Mehrere Personen zeichnen gleichzeitig darauf, sehen die Cursor der anderen und können einer Person über die Fläche folgen. Betreiber installieren die Erweiterung aus dem App Store, für das gemeinsame Zeichnen braucht es zusätzlich den Yjs-Server."
 themen: [OpenCloud, UX]
 image: images/posts/whiteboard.svg
 slug: whiteboard
@@ -14,17 +14,29 @@ In verteilten Teams fehlt selbst das Whiteboard. Dort öffnet jemand einen Onlin
 
 ## Ein Whiteboard ist eine Datei
 
-Mit der Excalidraw-Erweiterung steht im Menü „Neu“ der Eintrag „Whiteboard“. Er legt eine Datei mit der Endung `.excalidraw` an, im Ordner, in dem man gerade arbeitet, also etwa im Space des Projekts neben Protokoll und Planung. OpenCloud 8.1.0 zeigt solche Dateien in der Liste mit einem eigenen Symbol. Ein Klick öffnet die Zeichenfläche.
+Mit der Excalidraw-Erweiterung steht im Menü „New“ der Eintrag „Whiteboard“. Er legt eine Datei mit der Endung `.excalidraw` an, im Ordner, in dem man gerade arbeitet, also etwa im Space des Projekts neben Protokoll und Planung. OpenCloud 8.1.0 zeigt solche Dateien in der Liste mit einem eigenen Symbol. Ein Klick öffnet die Zeichenfläche.
+
+{{< klickstrecke "Ein Whiteboard anlegen" >}}
+{{< schritt src="/images/posts/whiteboard/neu-1-menue.png" alt="Ordner „Sprint 42“ im Space „Produktteam“, geöffnetes Menü „New“ mit dem Eintrag „Whiteboard“ und der Endung excalidraw." >}}Im Menü „New“ den Eintrag „Whiteboard“ wählen.{{< /schritt >}}
+{{< schritt src="/images/posts/whiteboard/neu-2-datei.png" alt="Kachelansicht des Ordners „Sprint 42“ mit Planung.csv, Protokoll.md und Retro.excalidraw; die Whiteboard-Datei hat ein eigenes rotes Symbol mit Pinsel." >}}Die neue Datei Retro.excalidraw liegt neben Protokoll und Planung, mit eigenem Symbol.{{< /schritt >}}
+{{< schritt src="/images/posts/whiteboard/neu-3-flaeche.png" alt="Leere Excalidraw-Zeichenfläche mit Werkzeugleiste und dem Knopf „Library“, oben die Kopfleiste von OpenCloud mit dem Dateinamen Retro.excalidraw." >}}Ein Klick öffnet die leere Zeichenfläche.{{< /schritt >}}
+{{< /klickstrecke >}}
 
 Excalidraw ist ein Open-Source-Zeichenwerkzeug unter der MIT-Lizenz, dessen Striche wie von Hand gezeichnet aussehen. Es gibt Rechtecke, Ellipsen, Rauten, Pfeile, die an Formen haften bleiben, Freihandlinien und Text. Bilder lassen sich auf die Fläche ziehen.
 
 Weil das Whiteboard eine gewöhnliche Datei ist, gelten für sie dieselben Regeln wie für jede andere Datei. Sie wird mit denselben Rechten geteilt wie ein Dokument, auch über einen öffentlichen Link. Wer nur lesen darf, sieht die Fläche im Ansichtsmodus und kann darin verschieben und zoomen, aber nichts zeichnen. Gespeichert wird im offenen Format von Excalidraw, einer JSON-Datei mit allen Elementen, eingefügten Bildern, Hintergrundfarbe und Raster. Dieselbe Datei öffnet auch excalidraw.com oder jedes andere Programm, das das Format liest. Wer sie herunterlädt, hat seine Skizze also nicht an OpenCloud gebunden.
 
+{{< figure src="/images/posts/whiteboard/nur-ansehen.png" width="600" alt="Das Whiteboard Retro.excalidraw über einen Link mit Leserecht: Zeichnung sichtbar, keine Werkzeugleiste, kein Speichern-Knopf." caption="Mit Leserecht fehlen Werkzeugleiste und Speichern, verschieben und zoomen geht (Excalidraw 1.1.0 auf OpenCloud 8.1.0, Demodaten)." >}}
+
 Für Präsentationen und Dokumente bietet Excalidraw den Export als PNG oder SVG, für Personen mit Schreibrechten. Die Menüpunkte zum Öffnen einer anderen Datei und zum Speichern unter einem neuen Namen hat die Erweiterung bewusst ausgeblendet. Die Datei in OpenCloud ist das Whiteboard, eine zweite Fassung soll nicht nebenher entstehen.
+
+{{< figure src="/images/posts/whiteboard/hauptmenue-export.png" width="250" alt="Geöffnetes Hauptmenü von Excalidraw mit „Export image…“, „Find on canvas“, „Help“ und „Reset the canvas“; Einträge zum Öffnen oder Speichern unter fehlen." caption="Das Hauptmenü bietet „Export image…“, Öffnen und Speichern unter gibt es nicht." >}}
 
 ## Gemeinsam zeichnen und folgen
 
 Öffnen mehrere Personen dasselbe Whiteboard, sieht jede die Striche der anderen, während sie entstehen, dazu deren Mauszeiger und Auswahl. Oben rechts zeigt Excalidraw die Anwesenden. Ein Klick auf eine Person lässt die eigene Ansicht ihrer folgen. Auf einer großen Fläche zeichnet jede Person schnell in einer anderen Ecke, und wer etwas erklären will, nimmt die anderen auf diese Weise mit, statt „weiter links, nein, darunter“ zu sagen.
+
+{{< video src="/images/posts/whiteboard/gemeinsam-zeichnen.mp4" poster="/images/posts/whiteboard/gemeinsam-zeichnen-poster.png" >}}Links Anna Beispiel, rechts Ben Test auf demselben Whiteboard: Beide zeichnen, jede sieht die Striche und den beschrifteten Zeiger der anderen. Am Ende klickt Ben oben rechts auf Annas Avatar, Excalidraw meldet „Following Anna Beispiel“ (Excalidraw 1.1.0, Yjs-Server 1.1.0, OpenCloud 8.1.0, Demodaten).{{< /video >}}
 
 Die Synchronisation läuft über denselben Yjs-Dienst, der seit OpenCloud 8.0.0 das gemeinsame Schreiben im Texteditor trägt. Yjs ist ein Verfahren, bei dem gleichzeitige Änderungen ohne Sperren zusammengeführt werden. Damit eine Erweiterung diesen Dienst nutzen kann, gibt die Weboberfläche ab 8.1.0 ihre Yjs-Bibliothek an Apps weiter. Zwei Kopien auf derselben Seite würden nicht zusammenarbeiten. Deshalb läuft die Erweiterung erst ab 8.1.0, und deshalb kam sie am selben Tag heraus wie diese Version. Der Yjs-Server prüft jede Verbindung gegen OpenCloud und setzt Schreibrechte pro Datei und Person durch. Über diesen Weg kann also niemand mit reinen Leserechten etwas ändern.
 

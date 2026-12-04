@@ -16,7 +16,21 @@ Ein dunkles Design hilft allerdings nur, wenn es durchgehalten wird. Eine dunkle
 
 Mit OpenCloud 3.2.0 enthält das mitgelieferte Theme neben dem hellen ein dunkles Design (opencloud#1188). Unter Konto und dem Punkt „Theme“ stehen drei Optionen zur Wahl: „Auto (same as system)“, „Light Theme“ und „Dark Theme“. Voreingestellt ist die automatische Variante. Sie liest beim Laden der Seite aus, ob Betriebssystem oder Browser einen dunklen Modus bevorzugen, und wählt danach das passende Design. Wer nichts einstellt, bekommt also die Darstellung, die er von seinem Gerät gewohnt ist. Eine feste Wahl wird im Browser gespeichert und gilt damit für dieses Gerät, nicht für das Konto auf allen Geräten.
 
+{{< klickstrecke "Theme wählen" >}}
+
+{{< schritt src="/images/posts/dunkelmodus/theme-auswahl.png" alt="Zeile „Theme“ in den Einstellungen mit dem Text „Select your favorite theme“ und der Auswahl „Auto (same as system)“." >}}In den Kontoeinstellungen unter „Preferences“ steht die Zeile „Theme“, voreingestellt ist „Auto (same as system)“.{{< /schritt >}}
+
+{{< schritt src="/images/posts/dunkelmodus/theme-optionen.png" alt="Aufgeklappte Auswahl mit „Auto (same as system)“, „Light Theme“ und „Dark Theme“." >}}Die Auswahl bietet „Auto (same as system)“, „Light Theme“ und „Dark Theme“.{{< /schritt >}}
+
+{{< schritt src="/images/posts/dunkelmodus/konto-dunkel.png" alt="Die Seite „Preferences“ im dunklen Theme mit der Auswahl „Dark Theme“; das Logo oben links ist weiß." >}}Nach „Dark Theme“ wechselt die Oberfläche sofort, auch das Logo.{{< /schritt >}}
+
+{{< /klickstrecke >}}
+
 Die Farben entstehen nicht von Hand. Seit 2.0.0 baut OpenCloud seine Palette aus Farbrollen nach Material Design, die sich aus einer Grundfarbe ableiten lassen. Im selben Zug wie der Dunkelmodus wurden in der Oberfläche Farbkorrekturen entfernt, die vom generierten Schema abwichen (web#912), und die Farben des hellen Themes an das generierte Schema angepasst. Beide Varianten folgen damit denselben Regeln. Im dunklen Theme steht Text in `#e1e3e4` auf `#191c1d`, ein Kontrastverhältnis von etwa 13:1. Die Akzentfarbe `#5cd5fb` erreicht auf diesem Hintergrund etwa 10:1, schwächer gesetzter Text in `#bfc8cc` ebenfalls etwa 10:1. WCAG verlangt für normalen Text mindestens 4,5:1. Auch das Logo wechselt: Im dunklen Theme zeigt OpenCloud eine weiße Fassung.
+
+{{< figure src="/images/posts/dunkelmodus/marketing-hell.png" width="720" alt="Space „Marketing“ in OpenCloud 3.7.0 im hellen Theme: Kacheln mit Ordner, PDF, Dokument, Präsentation und Fotos, Kopfleiste petrol mit hellviolettem Logo." caption="Der Space „Marketing“ im hellen Theme (OpenCloud 3.7.0)." >}}
+
+{{< figure src="/images/posts/dunkelmodus/marketing-dunkel.png" width="720" alt="Derselbe Space im dunklen Theme: dunkle Flächen, helle Schrift, das Logo oben links in Weiß." caption="Derselbe Space im dunklen Theme, mit weißem Logo (OpenCloud 3.7.0)." >}}
 
 Für Betreiber mit eigenem Branding ist eine Einschränkung wichtig. Die Auswahl im Konto zeigt die Themes, die in der `theme.json` stehen. Ein dunkles Design gibt es nur, wenn die Datei einen Eintrag mit `"isDark": true` enthält. Wer vor 3.2.0 ein eigenes Theme auf Basis der alten Datei angelegt hat, bekommt ohne Ergänzung weiterhin nur die helle Variante, auch bei dunkel eingestelltem System. Das mitgelieferte Theme kann als Vorlage dienen.
 
@@ -30,7 +44,15 @@ Eine Grenze gibt es dabei. Das Kalenderfenster ist ein Element des Browsers, das
 
 Der größte Bruch lag beim Office. Wer in OpenCloud dunkel arbeitete und ein Dokument öffnete, sah Collabora bisher im hellen Modus und musste dort selbst umschalten. Der Wunsch dazu stand seit Mai 2025 als Issue im Projekt (web#705): Collabora soll sich nach der Einstellung in OpenCloud richten, der eigene Schalter für den Dunkelmodus soll verschwinden.
 
+{{< figure src="/images/posts/dunkelmodus/collabora-hell-3.6.png" width="720" alt="OpenCloud 3.6.0 im dunklen Theme mit geöffnetem Dokument „Offer.odt“: Die Kopfleiste von OpenCloud ist dunkel, Collabora darunter mit blauer Menüleiste, heller Symbolleiste und weißem Dokument." caption="Bis 3.6: Dunkle Oberfläche, aber Collabora öffnet hell (OpenCloud 3.6.0)." >}}
+
 Mit 3.7.0 ist das umgesetzt (web#1376). Beim Öffnen eines Dokuments übergibt OpenCloud Collabora den aktuellen Modus als Voreinstellung, `UITheme=dark` oder `UITheme=light`. Der Schalter für den Dunkelmodus in der Collabora-Oberfläche wird ausgeblendet, damit es nur noch einen Ort gibt, an dem man das Design wählt. Die Farbe der Kopfleiste reichte OpenCloud bereits vorher an Collabora weiter, sodass Editor und Rahmen zusammenpassen.
+
+{{< video src="/images/posts/dunkelmodus/collabora-dunkel.mp4" poster="/images/posts/dunkelmodus/collabora-dunkel-poster.png" >}}Seit 3.7.0: Klick auf „Offer.odt“ in der dunklen Dateiliste, Collabora öffnet direkt dunkel. Die Markierung der Datei ist für die Aufnahme ergänzt; das Willkommensfenster von Collabora erscheint nur beim ersten Öffnen (OpenCloud 3.7.0).{{< /video >}}
+
+{{< figure src="/images/posts/dunkelmodus/ansicht-3.6.png" width="720" alt="Registerkarte „View“ in Collabora unter OpenCloud 3.6.0 mit hervorgehobener Schaltfläche „Dark Mode“." caption="Bis 3.6: Collabora bringt unter „View“ einen eigenen Schalter „Dark Mode“ mit (OpenCloud 3.6.0)." >}}
+
+{{< figure src="/images/posts/dunkelmodus/ansicht-3.7.png" width="720" alt="Registerkarte „View“ in Collabora unter OpenCloud 3.7.0 im dunklen Theme: Der Schalter „Dark Mode“ fehlt, an seiner Stelle steht „Invert Background“." caption="Seit 3.7.0: Der Schalter ist ausgeblendet, das Design kommt aus OpenCloud (OpenCloud 3.7.0)." >}}
 
 Weil der Modus beim Öffnen übergeben wird, wirkt ein Wechsel des Themes in Collabora erst beim nächsten geöffneten Dokument. Die Übergabe ist für Collabora gebaut, andere Editoren erhalten den Modus nicht.
 

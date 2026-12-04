@@ -2,7 +2,7 @@
 date: 2025-11-25
 title: "Barrierefreiheitstests automatisiert"
 kicker: "OpenCloud · Barrierefreiheit"
-description: "Barrieren stecken meist in Kleinigkeiten wie einem Knopf ohne Namen oder einem Dialog, der nur mit der Maus geht. Zwischen OpenCloud 2.3.0 und 3.6.0 sind Pflichtfelder einheitlich markiert, Bildausschnitte und das neue „Öffnen“-Menü per Tastatur bedienbar, und Betreiber können einen Link zu ihrer Erklärung zur Barrierefreiheit ins Benutzermenü setzen. Seit 3.6.0 lässt die Testumgebung der Weboberfläche keine Änderung mehr durch, bei der das Prüfwerkzeug axe einen Verstoß gegen WCAG 2.1 A/AA findet."
+description: "Barrieren stecken meist in Kleinigkeiten wie einem Knopf ohne Namen oder einem Dialog, der nur mit der Maus geht. Zwischen OpenCloud 2.3.0 und 3.6.0 sind Pflichtfelder einheitlich markiert, Bildausschnitte und das neue „Open“-Menü per Tastatur bedienbar, und Betreiber können einen Link zu ihrer Erklärung zur Barrierefreiheit ins Benutzermenü setzen. Seit 3.6.0 lässt die Testumgebung der Weboberfläche keine Änderung mehr durch, bei der das Prüfwerkzeug axe einen Verstoß gegen WCAG 2.1 A/AA findet."
 themen: [OpenCloud, a11y]
 image: images/posts/barrierefreiheit.svg
 slug: barrierefreiheit
@@ -16,13 +16,23 @@ OpenCloud hat sich vorgenommen, dass Barrierefreiheit zum Kern gehört und kein 
 
 Bisher hing an manchen Feldbeschriftungen ein Sternchen, das fest in den Text geschrieben war, an anderen fehlte es. Ein Screenreader las es als Teil der Beschriftung mit. Seit 2.3.0 kennt das Texteingabefeld des Design-Systems eine eigene Option für die Pflichtfeld-Markierung (web#675), seit 3.1.0 nutzen sie alle Formulare, in denen ein Wert gesetzt werden muss (web#798), auch Auswahllisten. Das betrifft etwa das Anlegen von Benutzern und Gruppen in der Verwaltung, neue Spaces, Dateien und Ordner, das Umbenennen, das Passwort für einen Link und das Erstellen von App-Tokens. Das rote Sternchen steht jetzt überall an derselben Stelle neben der Beschriftung und ist für Screenreader ausgeblendet. Ein `aria-required` setzt die Komponente in diesem Stand nicht; als Pflichtfeld angekündigt wird das Feld vom Screenreader also nicht.
 
+{{< figure src="/images/posts/barrierefreiheit/pflichtfelder-3.0.png" width="500" alt="Dialog „Create user“ in OpenCloud 3.0.0: Beschriftungen „User name*“, „First and last name*“, „Email*“ und „Password*“, das Sternchen schwarz direkt am Text." caption="Bis 3.0: Das Sternchen ist Teil der Beschriftung (OpenCloud 3.0.0)." >}}
+
+{{< figure src="/images/posts/barrierefreiheit/pflichtfelder-3.1.png" width="500" alt="Derselbe Dialog in OpenCloud 3.1.0: hinter jeder Beschriftung ein rotes Sternchen mit etwas Abstand." caption="Seit 3.1.0: ein rotes Sternchen neben der Beschriftung, für Screenreader ausgeblendet (OpenCloud 3.1.0)." >}}
+
 Seit 3.0.0 lassen sich Space-Bilder und Profilbilder zuschneiden. Kurz nach der Einführung meldete ein Issue, dass das nur mit der Maus ging, und verwies auf das Tastatur-Kriterium der WCAG 2.1 (web#804). Seit 3.0.0 funktioniert der Zuschnitt auch per Tastatur (web#805): Die Pfeiltasten verschieben das Bild um jeweils 10 Pixel, `+` und `-` zoomen in Schritten von 10 Prozent. Der Dialog nennt diese Tasten selbst, man muss sie nicht kennen.
 
-Mit 3.1.0 hat das Kontextmenü für Dateien statt mehrerer Einträge „Öffnen mit …“ einen einzigen Eintrag „Öffnen“, an dem ein Untermenü mit den passenden Apps hängt (web#820). In der Anforderung dazu stand ausdrücklich, dass das Untermenü per Tastatur und mit Screenreader bedienbar sein muss. Auf dem Desktop öffnet es sich deshalb nicht nur beim Überfahren mit der Maus, sondern auch, wenn der Eintrag den Tastaturfokus bekommt.
+{{< video src="/images/posts/profilbilder/zuschnitt-tastatur.mp4" poster="/images/posts/profilbilder/zuschnitt-tastatur-poster.png" >}}Zuschnitt eines Profilbilds nur mit der Tastatur: `+` und `-` zoomen, die Pfeiltasten verschieben das Bild. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.1.0).{{< /video >}}
+
+Mit 3.1.0 hat das Kontextmenü für Dateien statt mehrerer Einträge „Open with...“ einen einzigen Eintrag „Open“, an dem ein Untermenü mit den passenden Apps hängt (web#820). In der Anforderung dazu stand ausdrücklich, dass das Untermenü per Tastatur und mit Screenreader bedienbar sein muss. Auf dem Desktop öffnet es sich deshalb nicht nur beim Überfahren mit der Maus, sondern auch, wenn der Eintrag den Tastaturfokus bekommt.
+
+{{< video src="/images/posts/barrierefreiheit/kontextmenue-tastatur.mp4" poster="/images/posts/barrierefreiheit/kontextmenue-tastatur-poster.png" >}}Kontextmenü nur mit der Tastatur: Mit Tab auf das Drei-Punkte-Menü von „Readme.txt“, Enter öffnet es, und sobald „Open with...“ den Fokus bekommt, klappt das Untermenü mit „Text Editor“ und „CollaboraOnline“ auf. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.7.0).{{< /video >}}
 
 ## Ein Platz für die Erklärung zur Barrierefreiheit
 
-Die Erklärung zur Barrierefreiheit muss dort auffindbar sein, wo die Anwendung genutzt wird. Seit 3.1.0 gibt es dafür im Theme von OpenCloud einen eigenen Eintrag `common.urls.accessibility` (opencloud#1108). Ist er gesetzt, erscheint unten im Benutzermenü neben „Impressum“ und „Datenschutz“ ein Link „Barrierefreiheit“ (web#861). Im mitgelieferten Theme ist der Eintrag leer, der Link erscheint also erst, wenn der Betreiber ihn einträgt.
+Die Erklärung zur Barrierefreiheit muss dort auffindbar sein, wo die Anwendung genutzt wird. Seit 3.1.0 gibt es dafür im Theme von OpenCloud einen eigenen Eintrag `common.urls.accessibility` (opencloud#1108). Ist er gesetzt, erscheint unten im Benutzermenü neben „Imprint“ und „Privacy“ ein Link „Accessibility“ (web#861). Im mitgelieferten Theme ist der Eintrag leer, der Link erscheint also erst, wenn der Betreiber ihn einträgt.
+
+{{< figure src="/images/posts/barrierefreiheit/benutzermenue-accessibility.png" width="474" alt="Geöffnetes Benutzermenü von Alan Turing mit „Preferences“ und „Log out“, unten die Links „Imprint“, „Privacy“ und hervorgehoben „Accessibility“." caption="Mit eingetragener Adresse steht „Accessibility“ unten im Benutzermenü neben „Imprint“ und „Privacy“ (OpenCloud 3.1.0, englische Oberfläche)." >}}
 
 Eingetragen wird er in der Datei `theme.json`. Eigene Themes legt man im Verzeichnis ab, das `WEB_ASSET_THEMES_PATH` festlegt, standardmäßig `$OC_BASE_DATA_PATH/web/assets/themes`. Liegt dort `opencloud/theme.json`, ersetzt sie die mitgelieferte Datei. Am sichersten kopiert man deshalb die mitgelieferte `theme.json` und ergänzt nur die Adresse:
 

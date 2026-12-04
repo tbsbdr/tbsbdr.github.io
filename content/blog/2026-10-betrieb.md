@@ -26,11 +26,25 @@ Für den Suchindex hat 7.4.0 den Befehl `opencloud search index --all-spaces` ü
 
 ## Mit allen Nutzern sprechen
 
-Wenn ein Update ansteht oder der Suchindex neu aufgebaut wird, sollten die Nutzer davon erfahren. Bisher ging das nur per Rundmail. Seit 7.4.0 gibt es in den Admin-Einstellungen unter „Allgemein“ einen Ankündigungsbanner. Admins tragen einen kurzen Text ein, optional einen längeren Text mit Markdown, der sich per Klick in einem Dialog öffnet, sehen eine Vorschau und schalten den Banner ein oder aus. Alle Nutzer sehen ihn über der oberen Leiste, und zwar bereits auf der Anmeldeseite, damit sich zum Beispiel ein ausgefallener Login-Anbieter ankündigen lässt. Deshalb gehören keine vertraulichen Angaben hinein. Gespeichert wird die Ankündigung zentral im Server, sodass keine Konfigurationsdatei angepasst werden muss.
+Wenn ein Update ansteht oder der Suchindex neu aufgebaut wird, sollten die Nutzer davon erfahren. Bisher ging das nur per Rundmail. Seit 7.4.0 gibt es in den Admin-Einstellungen unter „General“ einen Ankündigungsbanner. Admins tragen einen kurzen Text ein, optional einen längeren Text mit Markdown, der sich per Klick in einem Dialog öffnet, sehen eine Vorschau und schalten den Banner ein oder aus. Alle Nutzer sehen ihn über der oberen Leiste, und zwar bereits auf der Anmeldeseite, damit sich zum Beispiel ein ausgefallener Login-Anbieter ankündigen lässt. Deshalb gehören keine vertraulichen Angaben hinein. Gespeichert wird die Ankündigung zentral im Server, sodass keine Konfigurationsdatei angepasst werden muss.
 
-Ebenfalls in 7.4.0 kam die Rolle „Space-Betrachter mit Versionen“: Mitglieder dürfen Dateien eines Spaces ansehen und herunterladen und zusätzlich die Versionen einsehen. Sie ist wie die vergleichbaren Rollen für Freigaben aus 7.3.0 ab Werk ausgeschaltet. Wer sie anbieten will, nimmt ihre ID `3de465fc-6e17-4839-8b8a-a77cc497878b` in die Liste `GRAPH_AVAILABLE_ROLES` auf, muss dort dann aber alle gewünschten Rollen aufführen.
+{{< klickstrecke "Eine Wartung ankündigen" >}}
 
-In 8.1.0 sind die Admin-Einstellungen im Alltag handlicher geworden. Die Suche findet Nutzer auch über Benutzernamen und E-Mail-Adresse, die Detailansicht zeigt den belegten Speicher, die Bearbeitungsdialoge für Nutzer und Gruppen sind neu gestaltet, und „Anmeldung erlaubt“ ist ein Schalter. Die gewählte Sortierung der Tabellen bleibt erhalten.
+{{< schritt src="/images/posts/betrieb/banner-1-formular.png" alt="Admin-Einstellungen, Bereich „Announcement banner“: Kurztext „Maintenance on Saturday, 8–10 am: OpenCloud will not be available.“, darunter ein Editor mit dem längeren Text, unten der eingeschaltete Schalter „Show banner“ und die Knöpfe „Preview“ und „Save“." >}}Unter „General“ den Kurztext und optional einen längeren Text mit Markdown eintragen, dann „Show banner“ einschalten.{{< /schritt >}}
+
+{{< schritt src="/images/posts/betrieb/banner-2-nutzer.png" alt="Gelber Streifen über der oberen Leiste mit dem Kurztext, rechts „Details“ und ein Schließen-Kreuz." >}}Alle Nutzer sehen den Banner über der oberen Leiste.{{< /schritt >}}
+
+{{< schritt src="/images/posts/betrieb/banner-3-details.png" alt="Dialog „Announcement“ mit dem Kurztext als Überschrift und dem formatierten längeren Text." >}}„Details“ öffnet den längeren Text in einem Dialog (OpenCloud 8.1.0).{{< /schritt >}}
+
+{{< /klickstrecke >}}
+
+Ebenfalls in 7.4.0 kam eine Space-Rolle zum Ansehen mit Versionen (in der Oberfläche ebenfalls „Can view“, mit der Beschreibung „View and download including the history.“): Mitglieder dürfen Dateien eines Spaces ansehen und herunterladen und zusätzlich die Versionen einsehen. Sie ist wie die vergleichbaren Rollen für Freigaben aus 7.3.0 ab Werk ausgeschaltet. Wer sie anbieten will, nimmt ihre ID `3de465fc-6e17-4839-8b8a-a77cc497878b` in die Liste `GRAPH_AVAILABLE_ROLES` auf, muss dort dann aber alle gewünschten Rollen aufführen.
+
+In 8.1.0 sind die Admin-Einstellungen im Alltag handlicher geworden. Die Suche findet Nutzer auch über Benutzernamen und E-Mail-Adresse, die Detailansicht zeigt den belegten Speicher, die Bearbeitungsdialoge für Nutzer und Gruppen sind neu gestaltet, und „Login allowed“ ist ein Schalter. Die gewählte Sortierung der Tabellen bleibt erhalten.
+
+{{< figure src="/images/posts/betrieb/nutzer-bearbeiten-vorher-8.0.png" width="360" alt="Bearbeitungsdialog eines Nutzers in OpenCloud 8.0.0, die Anmeldung als Auswahlfeld „Login“ mit dem Wert „Allowed“." caption="Vorher (8.0.0): „Login“ ist ein Auswahlfeld." >}}
+
+{{< figure src="/images/posts/betrieb/nutzer-bearbeiten-nachher-8.1.png" width="360" alt="Bearbeitungsdialog eines Nutzers in OpenCloud 8.1.0, gegliedert in „Profile“ und „Access“, mit dem Schalter „Login allowed“." caption="Nachher (8.1.0): neu gegliedert, „Login allowed“ ist ein Schalter." >}}
 
 ## Messen und ausrollen in Kubernetes
 

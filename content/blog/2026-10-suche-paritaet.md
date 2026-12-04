@@ -1,11 +1,12 @@
 ---
-date: 2026-09-18
+date: 2026-10-09
 title: "Ultraperformante Dateisuche mit Bleve und OpenSearch"
 kicker: "OpenCloud · Suche"
 description: "OpenCloud bringt mit Bleve einen eingebauten Suchindex mit und unterstützt für große Installationen OpenSearch. Bis 7.x lieferten beide für dieselbe Anfrage oft unterschiedliche Treffer. Seit 8.0.0 läuft jede Suchanfrage in über 300 Testfällen gegen beide Engines, mehr als 50 Fehler sind behoben, und ein offener Bericht im Code zeigt, was die Suche kann. Dazu kommt eine Korrektur, die beim Löschen oder Verschieben eines Ordners mit 100.000 Dateien den Speicherbedarf von Bleve von 1,2 GB auf 133 MB senkt."
 themen: [OpenCloud, Tech]
 image: images/posts/suche-paritaet.svg
 slug: suche-paritaet
+aliases: [/2026/09/suche-paritaet/]
 ---
 
 Eine kleine Organisation startet OpenCloud mit dem, was ohne weitere Dienste mitkommt: Bleve, ein Suchindex, der im selben Prozess läuft wie der Rest. Wächst die Installation, kommt OpenSearch dazu, als eigener Dienst mit Clustering und Replikation. Der Wechsel soll Betrieb und Skalierung ändern, nicht das, was Menschen finden. Wer gestern mit `report` die Datei `Report.txt` gefunden hat, soll sie auch morgen finden.
@@ -39,6 +40,8 @@ Damit die Engines nicht wieder auseinanderlaufen, gibt es seit 8.0.0 eine Parit�
 Weicht eine Engine bewusst ab, muss das im Testfall stehen. Hört die Abweichung auf, schlägt der Test fehl, bis jemand den Vermerk entfernt. Jede Verhaltensänderung zeigt sich so im Diff als entfernte Ausnahme. Als die Testreihe zum ersten Mal gegen den damaligen Stand lief, listete sie 73 bekannte Abweichungen. Im Bericht zu 8.0.0 steht keine mehr.
 
 Der Bericht ist eine Markdown-Datei im Suchpaket, `services/search/pkg/parity/README.md`, die die Testreihe selbst schreibt. Ist sie veraltet, schlägt die Testreihe fehl. Für jeden Fall steht dort die Anfrage, das erwartete Ergebnis und was Bleve und OpenSearch geantwortet haben. Wer wissen will, ob `name:"Rep*rt.txt"` oder `path:"./parent/"` etwas findet, kann dort nachsehen, statt es auszuprobieren. So dient der Bericht zugleich als Dokumentation der Suche.
+
+{{< figure src="/images/posts/suche-paritaet/parity-bericht.png" width="1000" alt="Auf GitHub gerenderter Bericht „Engine parity“: Einleitung, die Beispieldateien der Gruppe „name“ und eine Tabelle mit den Spalten Case, Query, expected, bleve, OpenSearch und same?, in der alle Zeilen ein grünes Häkchen haben." caption="Der Paritätsbericht im Tag v8.0.0, wie GitHub ihn anzeigt: pro Testfall Anfrage, Erwartung und die Antwort beider Engines." >}}
 
 ## Weniger Speicher für Bleve
 

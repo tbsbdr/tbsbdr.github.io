@@ -14,13 +14,25 @@ Die üblichen Wege haben jeweils einen Haken. Ein Desktop-Programm erzeugt eine 
 
 ## Diagramme liegen bei den Dateien
 
-Apollon dreht diese Anordnung um. Im Menü „Neu“ steht der Eintrag „UML diagram“, der eine Datei mit der Endung `.apollon` anlegt. Beim ersten Öffnen wählt man den Diagrammtyp aus einer Galerie mit Vorschaubildern, gegliedert in vier Gruppen: UML-Struktur (Klassen-, Objekt-, Komponenten- und Verteilungsdiagramm), UML-Verhalten (Aktivitäts-, Anwendungsfall- und Kommunikationsdiagramm), Petrinetze mit Erreichbarkeitsgraph sowie Prozesse und Logik mit Flussdiagramm, BPMN, Ablaufsprache und Syntaxbaum. Den Typ eines bestehenden Diagramms kann man später nicht mehr ändern.
+Apollon dreht diese Anordnung um. Im Menü „New“ steht der Eintrag „UML diagram“, der eine Datei mit der Endung `.apollon` anlegt. Beim ersten Öffnen wählt man den Diagrammtyp aus einer Galerie mit Vorschaubildern, gegliedert in vier Gruppen: UML-Struktur (Klassen-, Objekt-, Komponenten- und Verteilungsdiagramm), UML-Verhalten (Aktivitäts-, Anwendungsfall- und Kommunikationsdiagramm), Petrinetze mit Erreichbarkeitsgraph sowie Prozesse und Logik mit Flussdiagramm, BPMN, Ablaufsprache und Syntaxbaum. Den Typ eines bestehenden Diagramms kann man später nicht mehr ändern.
+
+{{< klickstrecke "Ein neues Diagramm anlegen" >}}
+{{< schritt src="/images/posts/apollon-uml/neu-1-menue.png" alt="Geöffnetes Menü „New“ im Ordner „Modul Bestellung“ mit dem Eintrag „UML diagram“ und der Endung apollon; daneben die Datei Pflichtenheft.docx." >}}Im Menü „New“ den Eintrag „UML diagram“ wählen.{{< /schritt >}}
+{{< schritt src="/images/posts/apollon-uml/neu-2-galerie.png" alt="Galerie „New diagram“ mit Filterfeld und den Gruppen „UML structure (4)“ und „UML behavior (3)“, jeweils mit Vorschaubildern." >}}Beim ersten Öffnen den Diagrammtyp aus der Galerie wählen.{{< /schritt >}}
+{{< schritt src="/images/posts/apollon-uml/neu-3-leer.png" alt="Leeres Klassendiagramm „Klassenmodell.apollon“ mit der Palette „Package“, „Class“, „Abstract“, „Enumeration“, „Interface“ und „Description“." >}}Das leere Klassendiagramm mit der Palette am Rand.{{< /schritt >}}
+{{< /klickstrecke >}}
+
+{{< figure src="/images/posts/apollon-uml/klassendiagramm.png" width="640" alt="Klassendiagramm mit den Klassen Beleg, Bestellung, Position und Artikel samt Attributen und Methoden; Bestellung erbt von Beleg, Bestellung und Position sind per Komposition verbunden, Position verweist auf Artikel." caption="Ein Klassendiagramm in Apollon: Vererbung, Komposition und gerichtete Assoziation mit Multiplizitäten (Apollon 1.1.0 auf OpenCloud 9.0.0, Demodaten)." >}}
 
 Weil das Diagramm eine gewöhnliche Datei ist, gilt für sie alles, was für andere Dateien in OpenCloud auch gilt. Sie liegt im Projektordner oder im Space der Abteilung, wird mit denselben Rechten geteilt und lässt sich auch über einen öffentlichen Link zum Ansehen oder Bearbeiten weitergeben, ohne dass die Empfänger ein Konto brauchen. Mit Leserechten öffnet sich das Diagramm nur zum Ansehen. Speichern und die Warnung vor ungespeicherten Änderungen funktionieren wie in den übrigen Editoren von OpenCloud. Das Dateiformat ist das Apollon-Modell als JSON, dasselbe Format, das die Apollon-Erweiterung für VS Code liest und schreibt. Ein Diagramm lässt sich also auch neben dem Code weiterbearbeiten.
+
+{{< figure src="/images/posts/apollon-uml/nur-ansehen.png" width="560" alt="Dasselbe Klassendiagramm über einen öffentlichen Link mit Leserecht geöffnet: keine Palette, kein Speichern-Knopf in der Kopfleiste." caption="Über einen Link mit Leserecht fehlen Palette und Speichern, das Diagramm lässt sich nur ansehen." >}}
 
 ## Gleichzeitig am selben Modell
 
 Öffnen mehrere Personen dasselbe Diagramm, sehen alle die Änderungen der anderen sofort, dazu deren Cursor, die markierten Elemente und eine Leiste mit den Anwesenden. Ein Klick auf eine Person zeigt ihren Ausschnitt und folgt ihm. Das hilft, wenn jemand in einem großen Diagramm etwas erklärt. Die Synchronisation läuft über den Yjs-Dienst von OpenCloud, den auch der Texteditor und die Excalidraw-Erweiterung aus OpenCloud 8.1.0 nutzen. Der Yjs-Server prüft jede Verbindung gegen OpenCloud und setzt die Schreibrechte pro Datei und Person durch, deshalb kann jemand mit reinen Leserechten über diesen Weg nichts ändern.
+
+{{< video src="/images/posts/apollon-uml/gemeinsam-folgen.mp4" poster="/images/posts/apollon-uml/gemeinsam-folgen-poster.png" >}}Links Anna Beispiel, rechts Ben Test im selben Diagramm: Anna verschiebt „Position“, Ben verschiebt „Artikel“, beide sehen die Änderung sofort. Dann klickt Ben in der Anwesenheitsleiste auf Anna („Following Anna Beispiel“) und seine Ansicht folgt ihrem Zoom (Apollon 1.1.0, Yjs-Server 1.1.1, OpenCloud 9.0.0, Demodaten).{{< /video >}}
 
 Excalidraw und Apollon ergänzen sich. Excalidraw ist eine freie Zeichenfläche im Stil einer Handskizze, für Ideen und erste Entwürfe. Apollon kennt die Elemente und Beziehungen der jeweiligen Notation: Eine Klasse hat Attribute und Methoden, eine Vererbung ist etwas anderes als eine Assoziation. Die Skizze an der Tafel gehört nach Excalidraw, das Modell, das den Regeln von UML folgen muss, nach Apollon.
 

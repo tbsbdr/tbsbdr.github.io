@@ -30,13 +30,37 @@ Nach `docker compose up -d` startet ein zusätzlicher Container mit dem Image `o
 
 Auf der Seite der Nutzer reicht ein App-Token. Nur wenige Kalenderprogramme beherrschen eine Anmeldung über OpenID Connect, deshalb melden sie sich mit Benutzername und einem App-Token als Passwort an. App-Tokens erzeugt man in den Kontoeinstellungen, der Proxy akzeptiert sie in der Grundeinstellung (`PROXY_ENABLE_APP_AUTH` ist standardmäßig `true`). Als Server-Adresse genügt die Adresse der OpenCloud selbst, etwa `https://cloud.example.com`. Über die `.well-known`-Pfade finden Thunderbird oder Apple Kalender Kalender und Adressbuch dann von allein.
 
+{{< klickstrecke "App-Token für das Kalenderprogramm anlegen" >}}
+
+{{< schritt src="/images/posts/kalender/app-tokens-seite.png" alt="Kontoeinstellungen in OpenCloud 3.6.0 mit der Navigation links und der Seite „App Tokens“: Schaltfläche „New“, darunter „No app tokens available.“" >}}In den Kontoeinstellungen öffnet man „App Tokens“ und klickt auf „New“.{{< /schritt >}}
+
+{{< schritt src="/images/posts/kalender/app-token-neu.png" alt="Dialog „Create a new app token“ mit der Notiz „Thunderbird Laptop“ und einem Ablaufdatum." >}}Eine Notiz sagt später, wofür das Token gedacht ist; das Ablaufdatum ist freiwillig.{{< /schritt >}}
+
+{{< schritt src="/images/posts/kalender/app-token-angezeigt.png" alt="Dialog mit dem Hinweis, dass das Token nur dieses eine Mal angezeigt wird; das Token selbst ist für die Aufnahme unkenntlich gemacht, darunter das Ablaufdatum und „Close“." >}}Das Token erscheint genau einmal. Es kommt als Passwort ins Kalenderprogramm (hier für die Aufnahme unkenntlich gemacht).{{< /schritt >}}
+
+{{< /klickstrecke >}}
+
 ## Damit man es auch findet
 
 Damit Nutzer ihre Zugangsdaten nicht in der Doku suchen müssen, hat die Kontoseite seit 3.0.0 ein Feld „Calendar“ ([web#693](https://github.com/opencloud-eu/web/pull/693)). Es zeigt die Server-Adresse und den Benutzernamen, beide mit einem Knopf zum Kopieren, und den Hinweis, dass als Passwort ein App-Token dient. Ob Radicale eingerichtet ist, prüft die Oberfläche selbst: Sie ruft `/.well-known/caldav` auf und blendet das Feld nur ein, wenn die Anfrage bei `/caldav` ankommt.
 
 Gereicht hat das nicht. Auf der FrOSCon 2025 gehörte „Habt ihr einen Kalender?“ zu den häufigsten Fragen am Stand, und selbst ein Redakteur, der OpenCloud kannte, wusste nichts von der Funktion ([web#1119](https://github.com/opencloud-eu/web/issues/1119)). Das Feld stand ganz unten auf einer langen Kontoseite, und auf der öffentlichen Demo war Radicale nicht eingeschaltet.
 
+{{< figure src="/images/posts/kalender/kontoseite-3.5.png" width="640" alt="Die lange Kontoseite „My Account“ in OpenCloud 3.5.0: Profil, Einstellungen, Erweiterungen, GDPR und App-Tokens, ganz unten der markierte Bereich „Calendar“ mit CalDAV-URL und Benutzername." caption="Bis 3.5: Das Feld „Calendar“ steht ganz unten auf der Kontoseite (OpenCloud 3.5.0, Markierung für den Post ergänzt)." >}}
+
 Mit 3.6.0 ist die Kontoseite in eigene Unterseiten mit einer Navigation links aufgeteilt ([web#1200](https://github.com/opencloud-eu/web/pull/1200)). Der Kalender hat dort eine eigene Seite, und der App-Switcher oben links bekommt einen Eintrag „Calendar“, der direkt dorthin führt. Ist Radicale nicht eingerichtet, sagt die Seite das und verlinkt die Anleitung zum Einschalten. So erfahren auch Nutzer einer Instanz ohne Kalender, dass es die Funktion gibt, und können ihren Admin darauf ansprechen.
+
+{{< klickstrecke "Seit 3.6.0: vom App-Switcher zu den Zugangsdaten" >}}
+
+{{< schritt src="/images/posts/kalender/app-switcher-calendar.png" alt="Geöffneter App-Switcher oben links mit den Einträgen „Files“, „Text Editor“ und hervorgehoben „Calendar“." >}}Im App-Switcher oben links steht jetzt „Calendar“.{{< /schritt >}}
+
+{{< schritt src="/images/posts/kalender/kalenderseite-3.6.png" alt="Kontoeinstellungen in OpenCloud 3.6.0 mit der Navigation links (Profile, Preferences, Extensions, Calendar, GDPR, App Tokens) und der Seite „Calendar“ mit CalDAV-URL, Benutzername und dem Hinweis auf das App-Token." >}}Der Eintrag führt auf die eigene Seite „Calendar“ in den Kontoeinstellungen.{{< /schritt >}}
+
+{{< schritt src="/images/posts/kalender/kopieren-haken.png" alt="Zeilen „CalDAV URL“ und „Username“; neben „Copy CalDAV URL“ steht nach dem Klick ein Haken statt des Kopiersymbols." >}}Nach dem Kopieren zeigt der Knopf kurz einen Haken, eine eigene Meldung gibt es nicht.{{< /schritt >}}
+
+{{< /klickstrecke >}}
+
+{{< figure src="/images/posts/kalender/kalenderseite-ohne-radicale.png" width="690" alt="Seite „Calendar“ in OpenCloud 3.6.0 ohne Radicale: Hinweis „The calendar is not yet configured on your system, in order to learn how to enable click“, darunter trotzdem CalDAV-URL und Benutzername." caption="Ohne Radicale meldet die Seite, dass der Kalender nicht eingerichtet ist. In 3.6.0 endet der Satz allerdings mit „click“, ohne Link, und die Zugangsdaten stehen trotzdem darunter." >}}
 
 ## Was es ist und was nicht
 

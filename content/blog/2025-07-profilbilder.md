@@ -14,7 +14,17 @@ Ein Gesicht erkennt man schneller als einen Namen, ein vertrautes Bild schneller
 
 ## Ein Profilbild, das überall erscheint
 
-Seit OpenCloud 3.0.0 gibt es auf der Kontoseite unter „Profilbild“ eine Schaltfläche zum Hochladen. Erlaubt sind JPG und PNG bis 10 MB. Nach der Auswahl öffnet sich ein Dialog, in dem man einen runden Ausschnitt festlegt; die Oberfläche speichert ihn als quadratisches PNG mit 256 × 256 Pixeln. Wer das Bild nicht mehr möchte, entfernt es über „Entfernen“ und bestätigt die Rückfrage. Eine Einstellung zum Einschalten gibt es nicht, die Funktion steht allen Nutzern sofort zur Verfügung.
+Seit OpenCloud 3.0.0 gibt es auf der Kontoseite unter „Profile picture“ eine Schaltfläche zum Hochladen. Erlaubt sind JPG und PNG bis 10 MB. Nach der Auswahl öffnet sich ein Dialog, in dem man einen runden Ausschnitt festlegt; die Oberfläche speichert ihn als quadratisches PNG mit 256 × 256 Pixeln. Wer das Bild nicht mehr möchte, entfernt es über „Delete image“ und bestätigt die Rückfrage. Eine Einstellung zum Einschalten gibt es nicht, die Funktion steht allen Nutzern sofort zur Verfügung.
+
+{{< klickstrecke "Profilbild hochladen und zuschneiden" >}}
+
+{{< schritt src="/images/posts/profilbilder/konto-profilbild.png" alt="Kontoseite „My Account“ in OpenCloud 3.1.0: Zeile „Profile picture“ mit dem Hinweis „Max. 10MB, JPG, PNG“, darunter ein Kreis mit den Initialen AM und die Schaltfläche „Upload“." >}}Auf der Kontoseite steht unter „Profile picture“ die Schaltfläche „Upload“. Solange es kein Bild gibt, zeigt der Kreis die Initialen.{{< /schritt >}}
+
+{{< schritt src="/images/posts/profilbilder/zuschnitt-rund.png" alt="Dialog „Crop your new profile picture“: Porträtfoto mit rundem Zuschnitt-Rahmen und Hilfslinien, darunter der Hinweis „Zoom via +-, pan via ↑↓←→“ und die Schaltflächen „Cancel“ und „Set“." >}}Nach der Dateiauswahl legt man im Dialog den runden Ausschnitt fest und bestätigt mit „Set“.{{< /schritt >}}
+
+{{< schritt src="/images/posts/profilbilder/kopfleiste-avatar.png" alt="Rechter Teil der Kopfleiste mit Glocke, Seitenleisten-Symbol und dem runden Profilbild statt der Initialen." >}}Danach erscheint das Bild sofort oben rechts im Benutzermenü.{{< /schritt >}}
+
+{{< /klickstrecke >}}
 
 Zu sehen ist das Bild danach überall, wo bisher nur Initialen standen:
 
@@ -22,6 +32,10 @@ Zu sehen ist das Bild danach überall, wo bisher nur Initialen standen:
 - beim Teilen, sowohl in den Vorschlägen beim Tippen eines Namens als auch in der Liste der Personen, die schon Zugriff haben,
 - in der Liste der geteilten Dateien und in den Aktivitäten einer Datei,
 - in der Benutzerverwaltung für Admins, bei den Mitgliedern von Gruppen und Spaces.
+
+{{< figure src="/images/posts/profilbilder/teilen-vorschlaege-initialen.png" width="624" alt="Teilen-Dialog in OpenCloud 3.1.0, Suchfeld mit „Müll“: drei Vorschläge Anna, Lena und Max Müller, alle nur mit Initialen auf farbigem Kreis." caption="Vorher: Drei „Müller“ beim Teilen, nur an den Initialen zu unterscheiden." >}}
+
+{{< figure src="/images/posts/profilbilder/teilen-vorschlaege-fotos.png" width="624" alt="Derselbe Teilen-Dialog, nachdem Anna und Max Müller ein Profilbild hochgeladen haben: Anna und Max mit Foto, Lena weiter mit den Initialen LM." caption="Nachher: Wer ein Profilbild hat, erscheint mit Foto in den Vorschlägen, die anderen weiter mit Initialen (OpenCloud 3.1.0)." >}}
 
 Ohne hochgeladenes Bild erscheint eine Person weiter mit ihren Initialen auf farbigem Grund, und solange ein Bild noch lädt, stehen ebenfalls die Initialen da. Damit eine lange Liste von Mitgliedern den Server nicht mit Anfragen überschüttet, lädt die Oberfläche höchstens vier Bilder gleichzeitig und fragt für jede Person nur einmal nach, auch wenn sie keins hat.
 
@@ -31,9 +45,31 @@ Auf dem Server liegt das Bild über die Graph-API unter `/me/photo/$value`. Ange
 
 Ein Space ist der gemeinsame Ort eines Teams oder Projekts, und sein Bild ist das Erste, was man in der Übersicht sieht. Bisher übernahm OpenCloud ein hochgeladenes Bild so, wie es war, und die Kacheln zeigten davon, was gerade hineinpasste. Seit 3.0.0 öffnet sich beim Hochladen ein Dialog, in dem Space-Manager den sichtbaren Bereich wählen. Der Rahmen hat das feste Seitenverhältnis 16:9, das auch die Übersicht und die Details des Spaces verwenden. Was man im Dialog sieht, erscheint später auch in der Kachel.
 
-Den Dialog gibt es auf zwei Wegen. Über das Kontextmenü des Spaces lädt man ein Bild vom eigenen Rechner hoch, JPG oder PNG. Liegt das gewünschte Bild schon im Space, wählt man in dessen Kontextmenü „Als Space-Bild festlegen“, und derselbe Zuschnitt-Dialog öffnet sich. Gespeichert wird der Ausschnitt als PNG im versteckten Ordner des Spaces, in dem OpenCloud auch Bild und Beschreibung ablegt.
+{{< figure src="/images/posts/profilbilder/hochformat-2.3.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 2.3.0 mit einem hochformatigen Teamfoto: Die Kachel zeigt die Bildmitte, die Köpfe stoßen an den oberen Rand." caption="Bis 2.x: Die Kachel zeigt vom Hochformat-Foto, was in der Mitte liegt (OpenCloud 2.3.0)." >}}
 
-Mit OpenCloud 3.1.0 sind die Aktionen rund um das Bild im Kontextmenü unter „Bild bearbeiten“ zusammengefasst: Bild setzen, Symbol setzen und, neu, Bild löschen. Nach einer Rückfrage zeigt der Space wieder das Standardbild. Dieses Standardbild erscheint jetzt überall dort, wo ein Space kein eigenes Bild hat, und es ist seit 3.1.0 in der Markenfarbe von OpenCloud gehalten. Auch das Vorlagenbild, das der Server für neue Spaces mitbringt, wurde daran angepasst.
+{{< figure src="/images/posts/profilbilder/hochformat-3.1.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 3.1.0 mit demselben Foto: Der gewählte Ausschnitt zeigt die Gesichter mit etwas Raum darüber." caption="Seit 3.0.0: Der Ausschnitt ist im Dialog gewählt und landet genau so in der Kachel (OpenCloud 3.1.0)." >}}
+
+Den Dialog gibt es auf zwei Wegen. Über das Kontextmenü des Spaces lädt man ein Bild vom eigenen Rechner hoch, JPG oder PNG. Liegt das gewünschte Bild schon im Space, wählt man in dessen Kontextmenü „Set as space image“, und derselbe Zuschnitt-Dialog öffnet sich. Gespeichert wird der Ausschnitt als PNG im versteckten Ordner des Spaces, in dem OpenCloud auch Bild und Beschreibung ablegt.
+
+{{< klickstrecke "Space-Bild hochladen und zuschneiden" >}}
+
+{{< schritt src="/images/posts/profilbilder/space-menue-bild.png" alt="Kontextmenü des Spaces „Marketing“ in der Space-Übersicht, Untermenü „Edit image“ mit „Set image“ und „Set icon“ geöffnet." >}}Im Kontextmenü des Spaces führt „Edit image“ zu „Set image“. Danach wählt man ein Bild vom eigenen Rechner aus.{{< /schritt >}}
+
+{{< schritt src="/images/posts/profilbilder/space-zuschnitt-16-9.png" alt="Dialog „Crop your Space image“ mit einem breiten Teamfoto und dem festen 16:9-Rahmen, darunter der Hinweis „Zoom via +-, pan via ↑↓←→“ und die Schaltflächen „Cancel“ und „Confirm“." >}}Im Dialog „Crop your Space image“ legt man den Ausschnitt im festen 16:9-Rahmen fest und bestätigt mit „Confirm“.{{< /schritt >}}
+
+{{< schritt src="/images/posts/profilbilder/space-kachel-bild.png" alt="Kachel des Spaces „Marketing“ in der Übersicht mit dem gewählten Ausschnitt des Teamfotos." >}}Die Kachel in der Übersicht zeigt genau diesen Ausschnitt.{{< /schritt >}}
+
+{{< /klickstrecke >}}
+
+{{< figure src="/images/posts/profilbilder/datei-als-space-bild.png" width="600" alt="Kontextmenü der Datei „team-photo.jpg“ in einem Space mit dem hervorgehobenen Eintrag „Set as space image“." caption="Liegt das Bild schon im Space, führt „Set as space image“ zum selben Zuschnitt-Dialog (OpenCloud 3.1.0)." >}}
+
+Mit OpenCloud 3.1.0 sind die Aktionen rund um das Bild im Kontextmenü unter „Edit image“ zusammengefasst: Bild setzen, Symbol setzen und, neu, Bild löschen. Nach einer Rückfrage zeigt der Space wieder das Standardbild. Dieses Standardbild erscheint jetzt überall dort, wo ein Space kein eigenes Bild hat, und es ist seit 3.1.0 in der Markenfarbe von OpenCloud gehalten. Auch das Vorlagenbild, das der Server für neue Spaces mitbringt, wurde daran angepasst.
+
+{{< figure src="/images/posts/profilbilder/space-bild-loeschen.png" width="474" alt="Kontextmenü eines Spaces in OpenCloud 3.1.0 mit aufgeklapptem Untermenü „Edit image“: „Set image“, „Set icon“ und hervorgehoben „Delete image“." caption="Seit 3.1.0 unter „Edit image“: „Set image“, „Set icon“ und neu „Delete image“." >}}
+
+{{< figure src="/images/posts/profilbilder/standardbild-3.0.png" width="360" alt="Kachel eines Spaces ohne eigenes Bild in OpenCloud 3.0.0: Kachelsymbol in Graublau." caption="Standardbild in 3.0.0: graublau." >}}
+
+{{< figure src="/images/posts/profilbilder/standardbild-3.1.png" width="360" alt="Dieselbe Kachel in OpenCloud 3.1.0: Kachelsymbol im dunklen Petrol der Marke OpenCloud." caption="Standardbild seit 3.1.0: in der Markenfarbe." >}}
 
 ## Zuschneiden ohne Maus
 
@@ -43,6 +79,8 @@ Ein Zuschnitt-Dialog, den man nur mit der Maus bedienen kann, schließt Menschen
 - `+` und `-` zoomen in Schritten von 10 Prozent hinein und hinaus.
 
 Unter dem Bild steht ein kurzer Hinweis auf diese Tasten, damit niemand sie in der Doku suchen muss.
+
+{{< video src="/images/posts/profilbilder/zuschnitt-tastatur.mp4" poster="/images/posts/profilbilder/zuschnitt-tastatur-poster.png" >}}Zuschnitt nur mit der Tastatur: `+` und `-` zoomen, die Pfeiltasten verschieben den Ausschnitt. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.1.0).{{< /video >}}
 
 ## Was noch fehlt
 
