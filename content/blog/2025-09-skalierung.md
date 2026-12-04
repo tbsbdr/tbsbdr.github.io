@@ -10,7 +10,7 @@ slug: skalierung
 
 Im April 2025 meldete ein Betreiber, dass sein OpenCloud nach dem Kopieren größerer Datenmengen Tage lang einen CPU-Kern voll auslastete. Andere bestätigten das Bild: rund 200 GB direkt ins Dateisystem kopiert, acht Kerne stundenlang beschäftigt, ein Log, das im Sekundentakt weiterlief. Das Issue ist ein guter Ausgangspunkt für diesen Rückblick, weil es zeigt, worauf es im Betrieb ankommt. Ein System mit wenigen Dateien und Nutzern verhält sich anders als eines mit Millionen Dateien und Spaces, in denen Hunderte Menschen arbeiten. Wer OpenCloud betreibt, soll davon möglichst wenig merken. Ein großer Import sollte ohne Sonderwissen gelingen, und wenn etwas hängt, braucht man Messwerte statt Vermutungen.
 
-## Das activitylog macht keine Dauerlast mehr
+## Activitylog ohne Dauerlast
 
 Die Ursache fand sich im Dienst `activitylog`, der für jede Datei und jeden Ordner die Aktivitäten speichert, die in der Seitenleiste erscheinen. Für jedes Ereignis ermittelte er die übergeordneten Ordner per Abfrage an den Speicher, und das immer wieder für dieselben Ordner. Außerdem lag pro Ressource eine Liste mit bis zu 6000 Einträgen als JSON im NATS-Key-Value-Store, die für jedes neue Ereignis vollständig gelesen und neu geschrieben wurde. Ein Profiling nach dem Kopieren von 50.000 kleinen Dateien zeigte, dass das activitylog etwa die Hälfte der CPU-Zeit beanspruchte, rund die Hälfte davon für das Umwandeln von JSON.
 
@@ -20,7 +20,7 @@ Wer einen sehr großen Import plant, kann das activitylog weiterhin vorübergehe
 
 In 3.0.0 folgte der zweite Schritt. Bis dahin ließ sich das activitylog nicht gefahrlos auf mehrere Instanzen verteilen: Jede Instanz las die Liste einer Ressource, ergänzte sie und schrieb sie zurück, sodass Aktivitäten verloren gehen konnten, wenn zwei Instanzen gleichzeitig schrieben. Der Dienst speichert Aktivitäten jetzt in Teilstücken pro Ressource direkt in NATS. Damit können mehrere Instanzen nebeneinander laufen. Die Obergrenze pro Ressource ist jetzt einstellbar (`ACTIVITYLOG_MAX_ACTIVITIES`, Standard `6000`). Vorhandene Daten migriert der Dienst beim ersten Start automatisch in das neue Format; von Hand ist nichts zu tun.
 
-## Space-Listen laden ohne alle Mitglieder
+## Schnellere Space-Listen
 
 Das zweite Problem betraf Spaces mit vielen Mitgliedern. In einem Testsystem mit 600 Nutzern dauerte die Anfrage nach der Liste der eigenen Spaces 14 Sekunden. Der Server löste dafür bei jedem Space alle Mitglieder einzeln auf, obwohl die Weboberfläche die Mitgliederliste erst beim Öffnen eines Spaces gesondert abruft.
 
@@ -28,11 +28,11 @@ Seit 3.0.0 liefert die Graph-API die Berechtigungen eines Spaces beim Auflisten 
 
 Die Mitgliederliste eines einzelnen großen Spaces bleibt langsamer, weil der Server dafür jedes Mitglied auflösen muss. Die Grenze besteht auch nach 3.0.0.
 
-## Sehen, was in der Warteschlange liegt
+## Monitoring der Event-Queue
 
 Nach einem großen Import stellt sich oft die Frage, ob OpenCloud noch arbeitet oder hängt. Viele Dienste verarbeiten Ereignisse aus NATS, darunter die Suche, die neue Dateien indexiert, und das Postprocessing, das Uploads nach dem Hochladen abschließt. Ab 3.2.0 geben beide Dienste Prometheus-Metriken unter `/metrics` an ihrer Debug-Adresse aus (`SEARCH_DEBUG_ADDR`, Standard `127.0.0.1:9224`, und `POSTPROCESSING_DEBUG_ADDR`, Standard `127.0.0.1:9255`). Dazu gehören die Zahl unverarbeiteter Ereignisse (`opencloud_search_events_unprocessed`, `opencloud_postprocessing_events_unprocessed`), ausstehende Bestätigungen und erneut zugestellte Ereignisse. Die Suche misst außerdem die Dauer von Suchanfragen und Indexierungen, das Postprocessing die Zahl laufender und abgeschlossener Vorgänge und deren Dauer. Wer diese Werte in ein vorhandenes Monitoring übernimmt, sieht, ob eine Warteschlange schrumpft oder wächst.
 
-## Suche: schneller mit Bleve, verteilt mit OpenSearch
+## Bleve für kleine, OpenSearch für große Instanzen
 
 Standardmäßig nutzt die Suche Bleve, eine Suchbibliothek, die im OpenCloud-Prozess läuft und ihren Index im Dateisystem ablegt. Für die meisten Installationen passt das, weil kein zusätzlicher Dienst nötig ist. Seit 3.3.0 schreibt die Suche beim Indexieren eines ganzen Spaces, etwa mit `opencloud search index --all-spaces`, in Batches statt jedes Dokument einzeln. Der Pull Request nennt eine etwa 50-fache Beschleunigung beim Indexieren und Löschen. Die Batchgröße lässt sich mit `SEARCH_BATCH_SIZE` einstellen, Standard ist `500`.
 

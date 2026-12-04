@@ -12,7 +12,7 @@ In vielen Besprechungen kommt der Moment, in dem jemand aufsteht und zum Stift g
 
 In verteilten Teams fehlt selbst das Whiteboard. Dort öffnet jemand einen Onlinedienst für Zeichenflächen, teilt den Link im Videocall, und alle zeichnen mit. Das funktioniert, nur liegt die Skizze danach bei diesem Dienst. Für die Bearbeitung braucht man dort meist ein Konto, oft mit Lizenz pro Kopf. Das Projekt selbst hat seine Unterlagen woanders. Wer später dazukommt, muss erst wissen, dass es die Skizze gibt und wo sie liegt.
 
-## Ein Whiteboard ist eine Datei
+## Whiteboards als .excalidraw-Datei
 
 Mit der Excalidraw-Erweiterung steht im Menü „New“ der Eintrag „Whiteboard“. Er legt eine Datei mit der Endung `.excalidraw` an, im Ordner, in dem man gerade arbeitet, also etwa im Space des Projekts neben Protokoll und Planung. OpenCloud 8.1.0 zeigt solche Dateien in der Liste mit einem eigenen Symbol. Ein Klick öffnet die Zeichenfläche.
 
@@ -32,7 +32,7 @@ Für Präsentationen und Dokumente bietet Excalidraw den Export als PNG oder SVG
 
 {{< figure src="/images/posts/whiteboard/hauptmenue-export.png" width="250" alt="Geöffnetes Hauptmenü von Excalidraw mit „Export image…“, „Find on canvas“, „Help“ und „Reset the canvas“; Einträge zum Öffnen oder Speichern unter fehlen." caption="Das Hauptmenü bietet „Export image…“, Öffnen und Speichern unter gibt es nicht." >}}
 
-## Gemeinsam zeichnen und folgen
+## Echtzeit-Collaboration und Follow-Modus
 
 Öffnen mehrere Personen dasselbe Whiteboard, sieht jede die Striche der anderen, während sie entstehen, dazu deren Mauszeiger und Auswahl. Oben rechts zeigt Excalidraw die Anwesenden. Ein Klick auf eine Person lässt die eigene Ansicht ihrer folgen. Auf einer großen Fläche zeichnet jede Person schnell in einer anderen Ecke, und wer etwas erklären will, nimmt die anderen auf diese Weise mit, statt „weiter links, nein, darunter“ zu sagen.
 
@@ -42,7 +42,7 @@ Die Synchronisation läuft über denselben Yjs-Dienst, der seit OpenCloud 8.0.0 
 
 Gespeichert wird wie im Texteditor automatisch, standardmäßig alle 120 Sekunden. Der Abstand lässt sich mit `WEB_OPTION_EDITOR_AUTOSAVE_INTERVAL` ändern.
 
-## Eine Erweiterung, kein Teil des Kerns
+## Installation als Erweiterung
 
 Excalidraw ist eine Web-Erweiterung aus dem Repository opencloud-eu/web-extensions und steht dort wie die übrigen Erweiterungen unter der AGPL-3.0. Sie steckt nicht im OpenCloud-Image. Nach dem Update auf 8.1.0 ist das Whiteboard also nicht automatisch da. Betreiber laden die App im App Store von OpenCloud herunter, entpacken sie in das Verzeichnis für Web-Apps (standardmäßig `$OC_DATA_DIR/web/assets/apps`, im Setup mit opencloud-compose `config/opencloud/apps`) und starten OpenCloud neu. Eine eigene Konfiguration braucht die App nicht.
 

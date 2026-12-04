@@ -13,7 +13,7 @@ Jede Organisation hat ihre Wünsche an eine Dateiablage. Die eine Abteilung möc
 
 OpenCloud hat dafür eine Regel in seinem Produktumfang festgeschrieben: Wo es sinnvoll ist, andere Werkzeuge einzubinden, geschieht das über Erweiterungen, damit die Kernanwendung stabil und beherrschbar bleibt. Die offiziell gepflegten Erweiterungen liegen im Repository `opencloud-eu/web-extensions`, das sie selbst als Sammlung von Apps beschreibt, die „aus verschiedenen Gründen“ nicht im Haupt-Repository stehen. Jede hat ein eigenes Changelog und eine eigene Versionsnummer, alle stehen unter AGPL-3.0. Zwei kleine Beispiele kamen mit OpenCloud 6.0.0 vom 31. März 2026 dazu.
 
-## Rechnen, ohne die Seite zu verlassen
+## Calculator in der Suchleiste
 
 Die Erweiterung „Calculator“ ist ein zusätzlicher Suchanbieter. Wer in der Suchleiste ein Gleichheitszeichen und dahinter einen Ausdruck eingibt, etwa `=1+2` oder `=(1200*0.19)`, sieht das Ergebnis sofort in der Vorschau unter dem Suchfeld. Ein Knopf daneben kopiert es in die Zwischenablage. Die Zahl wird im Format der eingestellten Sprache angezeigt, auf Deutsch also mit Komma.
 
@@ -25,7 +25,7 @@ Ausgewertet wird mit der Bibliothek mathjs, und zwar in ihrer Variante nur für 
 
 Das ist wenig Code für eine kleine Bequemlichkeit, die man aus KRunner unter KDE oder aus der macOS-Suche kennt. Für den Kern wäre das zu wenig, als Erweiterung passt es: Wer sie nicht will, installiert sie nicht, und der Kern bleibt davon unberührt.
 
-## Text teilen per Link
+## Pastebin
 
 Das Pastebin löst ein Alltagsproblem: Ein Konfigurationsausschnitt, ein Logauszug oder ein Stück Code soll an jemanden gehen, und Chat oder E-Mail zerlegen die Formatierung. Öffentliche Pastebin-Dienste sind dafür bequem, aber man gibt den Inhalt an einen fremden Anbieter.
 
@@ -43,7 +43,7 @@ Die Erweiterung legt im App-Menü den Eintrag „Pastebin“ an. Dort gibt man e
 
 Die App hält sich an die Regeln des Servers. Sie nimmt den dort eingestellten Standard-Linktyp. Verlangt der Server Passwörter für Links, fragt die App eins ab und prüft es gegen die Passwortrichtlinie; das Passwort wird dann zusammen mit dem Link kopiert. Ein Ablaufdatum setzt die App nicht selbst. Die Inhalte sind normale Dateien im persönlichen Bereich, sie zählen also zum eigenen Kontingent. Der Ordner `.space` beginnt mit einem Punkt und ist deshalb in der Dateiliste normalerweise ausgeblendet. Ein eigener Dienst oder eine Datenbank ist nicht nötig.
 
-## Wie Erweiterungen auf den Server kommen
+## App Store und Installation
 
 Installiert werden Erweiterungen nicht mit einem Klick. Der App Store gehört zu den Apps, die OpenCloud standardmäßig ausliefert, und ist über den App-Umschalter erreichbar. Er liest einen Katalog aus dem Repository `opencloud-eu/awesome-apps`, in dem Calculator und Pastebin seit dem 24. März 2026 stehen. Der Store bietet die Apps aber nur zum Herunterladen an. Der Admin entpackt das Archiv in das Apps-Verzeichnis, standardmäßig `web/assets/apps` unterhalb von `OC_BASE_DATA_PATH`, abweichend einstellbar über `WEB_ASSET_APPS_PATH`, und startet OpenCloud neu. Im Setup mit opencloud-compose ist das der Ordner `config/opencloud/apps`. Einstellungen für einzelne Apps gehören in die Datei `apps.yaml`. Für Rechner und Pastebin gibt es nichts einzustellen.
 
@@ -63,7 +63,7 @@ Mit 7.4.0 haben Admins eine Übersicht in den Admin-Einstellungen bekommen. Sie 
 
 {{< figure src="/images/posts/erweiterungen/admin-apps.png" width="600" alt="Admin-Einstellungen, Bereich „Apps“: Calculator mit Version 2.1.0 und Status „Active“, pastebin ohne Version mit Status „Failed“." caption="Admin-Einstellungen > Apps in 7.5.0: Calculator 2.1.0 läuft, das alte Pastebin 1.0.0 im AMD-Format lädt nicht mehr." >}}
 
-## Was sonst bis 8.1.0 dazukam
+## BPMN, Importer und mehr
 
 Rechner und Pastebin sind nicht die einzigen neuen Erweiterungen dieses Jahres. Im Juli 2026 erschien ein BPMN-Editor auf Basis von bpmn-js, mit Eigenschaftsfenster, Minikarte und SVG-Export. Der Importer, der Dateien aus Google Drive, OneDrive und über öffentliche Links aus OpenCloud und Nextcloud übernimmt, steht seit August 2026 in Version 2.0.0 im App Store; er braucht einen eigenen Uppy-Companion-Server. Mit 8.1.0 kam Excalidraw als gemeinsames Whiteboard dazu, ebenfalls als Erweiterung. Es nutzt den Yjs-Dienst, den OpenCloud seit 8.0.0 für das gemeinsame Bearbeiten im Editor mitbringt; dazu gibt es einen eigenen Beitrag.
 

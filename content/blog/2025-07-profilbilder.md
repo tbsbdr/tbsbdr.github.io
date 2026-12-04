@@ -1,6 +1,6 @@
 ---
 date: 2025-07-02
-title: "Gesichter statt Avatare und Bilder zuschneiden"
+title: "Profilbilder und Space-Bilder zuschneiden"
 kicker: "OpenCloud · Profilbilder"
 description: "In einer Dateiablage sieht man oft nur Namen, Kürzel und graue Kreise. Seit OpenCloud 3.0.0 kann jede Person ein Profilbild hochladen, das danach überall erscheint, wo die Oberfläche Menschen zeigt: in der Kopfleiste, beim Teilen, in den Aktivitäten, in der Benutzerverwaltung. Space-Manager wählen beim Hochladen eines Space-Bildes den sichtbaren Ausschnitt im Format 16:9, mit Maus oder Tastatur. Mit 3.1.0 lässt sich ein Space-Bild auch wieder entfernen."
 themen: [OpenCloud, UX]
@@ -12,7 +12,7 @@ Wer einen Ordner mit einer Kollegin teilen will, tippt ihren Namen ins Suchfeld 
 
 Ein Gesicht erkennt man schneller als einen Namen, ein vertrautes Bild schneller als einen Projekttitel. OpenCloud will ohne Handbuch benutzbar sein, und dazu gehört, dass man auf einen Blick sieht, mit wem man es zu tun hat und wo man gerade ist.
 
-## Ein Profilbild, das überall erscheint
+## Profilbild für alle Ansichten
 
 Seit OpenCloud 3.0.0 gibt es auf der Kontoseite unter „Profile picture“ eine Schaltfläche zum Hochladen. Erlaubt sind JPG und PNG bis 10 MB. Nach der Auswahl öffnet sich ein Dialog, in dem man einen runden Ausschnitt festlegt; die Oberfläche speichert ihn als quadratisches PNG mit 256 × 256 Pixeln. Wer das Bild nicht mehr möchte, entfernt es über „Delete image“ und bestätigt die Rückfrage. Eine Einstellung zum Einschalten gibt es nicht, die Funktion steht allen Nutzern sofort zur Verfügung.
 
@@ -41,7 +41,7 @@ Ohne hochgeladenes Bild erscheint eine Person weiter mit ihren Initialen auf far
 
 Auf dem Server liegt das Bild über die Graph-API unter `/me/photo/$value`. Angelehnt ist sie an die Profilfoto-Schnittstelle von Microsoft Graph. Jede Person kann nur ihr eigenes Bild setzen oder löschen; lesen lassen sich die Bilder anderer über `/users/{id}/photo/$value`. Gespeichert wird es im internen Metadatenspeicher, nicht im persönlichen Space der Person.
 
-## Space-Bilder mit dem richtigen Ausschnitt
+## Zuschnitt für Space-Bilder
 
 Ein Space ist der gemeinsame Ort eines Teams oder Projekts, und sein Bild ist das Erste, was man in der Übersicht sieht. Bisher übernahm OpenCloud ein hochgeladenes Bild so, wie es war, und die Kacheln zeigten davon, was gerade hineinpasste. Seit 3.0.0 öffnet sich beim Hochladen ein Dialog, in dem Space-Manager den sichtbaren Bereich wählen. Der Rahmen hat das feste Seitenverhältnis 16:9, das auch die Übersicht und die Details des Spaces verwenden. Was man im Dialog sieht, erscheint später auch in der Kachel.
 
@@ -71,7 +71,7 @@ Mit OpenCloud 3.1.0 sind die Aktionen rund um das Bild im Kontextmenü unter „
 
 {{< figure src="/images/posts/profilbilder/standardbild-3.1.png" width="360" alt="Dieselbe Kachel in OpenCloud 3.1.0: Kachelsymbol im dunklen Petrol der Marke OpenCloud." caption="Standardbild seit 3.1.0: in der Markenfarbe." >}}
 
-## Zuschneiden ohne Maus
+## Zuschneiden per Tastatur
 
 Ein Zuschnitt-Dialog, den man nur mit der Maus bedienen kann, schließt Menschen aus, die mit Tastatur oder Hilfstechnik arbeiten. Die WCAG verlangen in Kriterium 2.1.1, dass sich jede Funktion auch per Tastatur bedienen lässt. In den ersten Testversionen fehlte die Tastatursteuerung noch; bis zum Release 3.0.0 wurde sie nachgerüstet. Beide Dialoge, für das Profilbild wie für das Space-Bild, reagieren auf diese Tasten:
 
@@ -82,7 +82,7 @@ Unter dem Bild steht ein kurzer Hinweis auf diese Tasten, damit niemand sie in d
 
 {{< video src="/images/posts/profilbilder/zuschnitt-tastatur.mp4" poster="/images/posts/profilbilder/zuschnitt-tastatur-poster.png" >}}Zuschnitt nur mit der Tastatur: `+` und `-` zoomen, die Pfeiltasten verschieben den Ausschnitt. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.1.0).{{< /video >}}
 
-## Was noch fehlt
+## Grenzen
 
 Das Profilbild kommt nur auf einem Weg in OpenCloud: Man lädt es selbst in der Weboberfläche hoch. Wer sich über einen externen Identity Provider per OpenID Connect anmeldet und dort schon ein Bild hinterlegt hat, muss es in OpenCloud ein zweites Mal hochladen; OpenCloud übernimmt es nicht aus dem Login. Ebenso wenig liest es Bilder aus einem LDAP-Verzeichnis. Admins können Profilbilder anderer Personen nicht setzen oder entfernen, und es gibt keine Einstellung, mit der sich die Funktion abschalten ließe.
 

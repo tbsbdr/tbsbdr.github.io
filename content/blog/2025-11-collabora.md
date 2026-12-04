@@ -1,6 +1,6 @@
 ---
 date: 2025-11-06
-title: "Collabora in OpenCloud: Speichern unter und Exportieren als PDF"
+title: "Collabora: Save As und Export als PDF"
 kicker: "OpenCloud · Collabora"
 description: "Wer in OpenCloud mit Collabora arbeitet, musste für eine Kopie oder ein PDF bisher zurück in die Dateiliste oder den Umweg über den Download nehmen. Seit 3.1.0 funktionieren „Save As“ und „Export As“ direkt im Editor, die neue Datei landet im selben Ordner. Das Kontextmenü hat einen Eintrag „Open“ für die Standard-App und darunter „Open with...“ für alle anderen, und seit 3.0.0 gibt es im Editor nur noch einen Schließen-Button. Bilder aus OpenCloud einfügen kann man in 3.7.0 noch nicht."
 themen: [OpenCloud, UX]
@@ -10,7 +10,7 @@ slug: collabora
 
 Ein Angebot entsteht selten in einem Zug. Man öffnet die Vorlage vom letzten Mal, ändert Kunde und Positionen, speichert unter neuem Namen und schickt am Ende ein PDF hinaus. Jeder dieser Schritte war in OpenCloud mit Collabora bisher ein kleiner Ausflug: die Kopie vorher in der Dateiliste anlegen, für das PDF das Dokument herunterladen und lokal umwandeln oder in der Dateiliste nach dem richtigen Programm suchen. Für Menschen, die den halben Tag in Dokumenten verbringen, kommen so viele Klicks zusammen, die mit der eigentlichen Arbeit nichts zu tun haben. Die Releases 3.0.0 bis 3.7.0 haben mehrere dieser Umwege entfernt.
 
-## Kopie und PDF direkt aus dem Editor
+## Save As und Export As im Editor
 
 Collabora hat im Menü „File“ seit jeher die Einträge „Save As“ und „Export As“. In OpenCloud waren beide abgeschaltet, weil der Web-Client nicht wusste, was er mit der Anfrage aus dem Editor anfangen sollte. Seit 3.1.0 ist das gelöst. Der Server meldet Collabora, dass Dateien neben dem Original angelegt werden dürfen, und der Web-Client übernimmt den Dialog.
 
@@ -48,7 +48,7 @@ Zwei Grenzen gibt es. Collabora nimmt nur einen Dateinamen entgegen, keinen Pfad
 
 {{< figure src="/images/posts/collabora/geschuetzte-ansicht-datei.png" width="720" alt="Collabora in der geschützten Ansicht für die Demo-Nutzerin Mary: Wasserzeichen mit Name und Mail-Adresse über dem Dokument, Menü „File“ geöffnet, darin nur „Digital Signatures...“." caption="Geschützte Ansicht: Im Menü „File“ bleibt nur „Digital Signatures...“, Export, Download und Drucken fehlen (OpenCloud 3.7.0, Freigabe mit der Rolle „Secure View“)." >}}
 
-## Ein Eintrag zum Öffnen, ein Button zum Schließen
+## Kontextmenü aufgeräumt
 
 Wer bisher mit der rechten Maustaste auf ein Dokument klickte, sah oben im Kontextmenü eine Reihe von Einträgen „Open with...“, je einen für jede App, die mit dem Dateityp umgehen kann. Seit 3.1.0 steht dort ein einziger Eintrag „Open“, der die Datei mit der Standard-App öffnet. Direkt darunter klappt „Open with...“ ein Untermenü mit allen anderen Apps auf. Das entspricht dem, was man aus dem Dateimanager von Windows, macOS oder Linux kennt, und bei Dateitypen mit vielen passenden Apps wird das Menü deutlich kürzer. Das Untermenü lässt sich vollständig mit der Tastatur bedienen.
 
@@ -66,7 +66,7 @@ Eine Kleinigkeit für alle, die OpenCloud auf Englisch nutzen: Collabora überni
 
 {{< figure src="/images/posts/collabora/einheiten-3.7.png" width="465" alt="Dieselbe Seitenleiste unter OpenCloud 3.7.0: Abstände und Einzüge in Zentimetern, etwa „0,42 cm“." caption="Seit 3.1.0: Zentimeter (OpenCloud 3.7.0)." >}}
 
-## Bilder aus OpenCloud: angelegt, aber in 3.7.0 noch nicht nutzbar
+## Grenzen
 
 Wer in einen Bericht ein Diagramm oder ein Foto einfügen will, das bereits in OpenCloud liegt, muss es bisher zuerst auf den eigenen Rechner herunterladen und dann über „Insert“ und „Image“ von dort hochladen. Collabora kennt für diesen Fall eine zweite Quelle neben dem eigenen Gerät: Die Anwendung, in die der Editor eingebettet ist, darf eine Dateiauswahl anbieten und das gewählte Bild zurückgeben.
 

@@ -10,7 +10,7 @@ slug: ruhige-oberflaeche
 
 Wer täglich mit einer Dateiablage arbeitet, schaut auf Dateinamen, nicht auf Rahmen, Farbflächen und Leisten. Jedes Element, das um Aufmerksamkeit konkurriert, kostet einen kurzen Moment der Orientierung, und bei hundert Handgriffen am Tag summiert sich das. In OpenCloud kam eine konkrete Rückmeldung dazu: Nutzer übersahen den Knopf „New“ oder hielten ihn für einen Navigationspunkt, weil die dunkle Kopfleiste und der Rahmen um den Inhalt ihn optisch mit der Navigation verbanden. In Editoren wirkte die Kopfleiste zu hoch, obwohl sie kaum höher war als bei OneDrive; die schwere Farbe ließ sie größer erscheinen. Daraus entstand über mehrere Releases eine Reihe von Änderungen, die alle in dieselbe Richtung gehen.
 
-## Weniger Rahmen, mehr Inhalt (7.3.0)
+## Helle Kopfleiste, weniger Rahmen (7.3.0)
 
 Die Kopfleiste ist nicht mehr dunkel petrolfarben, sondern nimmt die helle Flächenfarbe der Seitenleiste an. Das Logo erscheint im hellen Theme in Petrol, im dunklen in Flieder. Damit sehen helles und dunkles Theme in der Struktur gleich aus, und der Inhaltsbereich hebt sich als einzige weiße Fläche ab. Der Knopf „New“ hat einen Farbverlauf und einen Schatten bekommen und sieht damit wieder wie ein Knopf aus statt wie eine Überschrift. In der öffentlichen Diskussion zum zugehörigen Issue war der Verlauf umstritten; einem Teilnehmer war er zu verspielt, ein anderer fühlte sich an das ältere oCIS erinnert.
 
@@ -25,7 +25,7 @@ Die Leiste über einer geöffneten Datei, etwa im Editor oder in Collabora, hat 
 
 {{< figure src="/images/posts/ruhige-oberflaeche/editor-leiste.png" width="650" alt="Zwei Ausschnitte der Leiste über der geöffneten Datei Protokoll.md: oben in 7.2.0 als umrahmter Kasten auf dunkler Kopfleiste mit Dateiname und Ordner „Personal“, unten in 7.3.0 als helle Zeile ohne Rahmen mit Schließen-Kreuz links, Dateiname und Symbolen." caption="Die Leiste über einer geöffneten Datei, oben in 7.2.0, unten in 7.3.0 (Demodaten)." >}}
 
-## Auswählen, filtern, Platz sparen (7.3.0 und 7.5.0)
+## Mehrfachauswahl und Favoritenfilter (7.3.0 und 7.5.0)
 
 Sind mehrere Dateien markiert, stehen die passenden Aktionen jetzt immer an derselben Stelle: in einer Leiste über der Liste, die die normalen Aktionen dieser Zeile solange ersetzt. Rechts zeigt sie, wie viele Elemente ausgewählt sind, und ein Klick auf das Kreuz daneben hebt die ganze Auswahl auf. Auf schmalen Bildschirmen blendet die Leiste die Beschriftungen aus und zeigt nur Symbole, damit alle Aktionen in eine Zeile passen.
 
@@ -38,7 +38,7 @@ Ebenfalls in 7.5.0 ist der Kopf eines Spaces geschrumpft. Das Bild ist im eingek
 {{< schritt src="/images/posts/ruhige-oberflaeche/space-kopf-2-neu.png" alt="Derselbe Space in 7.5.0: kleineres Bild, die Beschreibung ist nach dem ersten Absatz eingeklappt und endet mit „Show more“; die Ordnerkacheln rücken nach oben." >}}Nachher (7.5.0): kleineres Bild, die Beschreibung klappt früh ein, „Show more“ öffnet sie.{{< /schritt >}}
 {{< /klickstrecke >}}
 
-## Die erste Seite für Gäste (8.0.0)
+## Public-Link-Seiten neu gestaltet (8.0.0)
 
 Wer einen öffentlichen Link öffnet, sieht OpenCloud oft zum ersten Mal. Weil öffentliche Links standardmäßig ein Passwort brauchen (`OC_SHARING_PUBLIC_SHARE_MUST_HAVE_PASSWORD` ist im Code auf `true` gesetzt), ist das in den meisten Fällen die Passwortseite. Sie zeigt jetzt eine aufgeräumte Karte mit Schloss-Symbol, einem kurzen Hinweis, dass man das erhaltene Passwort eingeben soll, und einem deutlicheren Knopf. Die Seite „Access denied“ und die Seiten beim An- und Abmelden nutzen dasselbe Layout. Beim An- und Abmelden flackert die Seite weniger, weil Ladeanzeige und Hintergrundfarbe vom ersten Bild an zum geladenen Theme passen.
 
@@ -52,7 +52,7 @@ Die geheime Dateiablage, ein Link, über den Externe nur hochladen und nichts se
 {{< schritt src="/images/posts/ruhige-oberflaeche/dateiablage-erfolg.png" alt="Erfolgsmeldung mit grünem Haken: „3 files transferred“, „alan has successfully received your files.“ und Knopf „Upload more files“." >}}Nach dem Hochladen: „3 files transferred“ und „Upload more files“.{{< /schritt >}}
 {{< /klickstrecke >}}
 
-## Ein Space in einem Schritt, eine Sprache überall (8.1.0)
+## Spaces in einem Schritt anlegen (8.1.0)
 
 Einen Space anzulegen hieß bisher: Namen vergeben, anlegen, danach Bild, Beschreibung und Mitglieder einzeln nachtragen. Der Dialog „Create a new space“ hat jetzt wie der Dialog für öffentliche Links einen Knopf „Options“. Er öffnet zwei Gruppen: „Customize“ mit Bild oder Emoji, Untertitel und Beschreibung, „Advanced“ mit Quota und Mitgliedern samt Rolle. Das Feld für die Quota erscheint nur für Personen, die Quotas setzen dürfen. Ohne geöffnete Optionen bleibt der Dialog so knapp wie bisher. Schlägt ein Teilschritt fehl, etwa das Hochladen des Bildes, bleibt der Space bestehen, und eine Meldung fasst zusammen, was nachzuholen ist.
 
@@ -67,7 +67,7 @@ Daneben hat 8.1.0 viele kleine Unterschiede zwischen den Teilen der Oberfläche 
 
 {{< figure src="/images/posts/ruhige-oberflaeche/neu-ausgegraut.png" width="400" alt="Seitenleiste in der Ansicht „Deleted files“: der Knopf „New“ ist ausgegraut, ein Tooltip darüber sagt „To create or upload files, switch to Personal or a Space“." caption="Im Papierkorb ist „New“ ausgegraut, der Tooltip nennt den Weg (OpenCloud 8.1.0)." >}}
 
-## Und die Barrierefreiheit?
+## Barrierefreiheit
 
 Eine ruhigere Oberfläche darf nicht auf Kosten der Lesbarkeit gehen. In 8.0.0 wurden Rahmen von Kontrollkästchen und Platzhaltertexte bewusst etwas blasser gestellt. Nachgerechnet mit den Farben des mitgelieferten hellen Themes liegt der Rahmen eines Kontrollkästchens auf weißem Grund bei etwa 3,1:1. Das ist knapp über den 3:1, die WCAG für Bedienelemente verlangt. Platzhaltertext im Suchfeld erreicht 4,5:1, genau die Grenze für normalen Text. Spielraum nach unten gibt es damit nicht.
 

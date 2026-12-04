@@ -18,7 +18,7 @@ Radicale speichert Termine, Aufgaben und Kontakte, OpenCloud kümmert sich um di
 
 Beim ersten Zugriff legt Radicale für jeden Benutzer einen „Personal Calendar“ für Termine, Notizen und Aufgaben (`VEVENT`, `VJOURNAL`, `VTODO`) und ein „Personal Address Book“ an. Die meisten Programme finden beides daher ohne weitere Einrichtung.
 
-## Einschalten und verbinden
+## Einrichtung mit Thunderbird & Co.
 
 Radicale läuft nicht von selbst mit. Mit 2.3.0 kam es als Baustein in das Deployment-Beispiel `opencloud_full` ([opencloud#773](https://github.com/opencloud-eu/opencloud/pull/773)), mit 3.6.0 liegt es im Beispiel [`opencloud-compose`](https://github.com/opencloud-eu/opencloud-compose). Dort ergänzt man in der `.env` die Variable `COMPOSE_FILE` um `radicale/radicale.yml`, zum Beispiel:
 
@@ -40,7 +40,7 @@ Auf der Seite der Nutzer reicht ein App-Token. Nur wenige Kalenderprogramme behe
 
 {{< /klickstrecke >}}
 
-## Damit man es auch findet
+## Kalender im App-Switcher
 
 Damit Nutzer ihre Zugangsdaten nicht in der Doku suchen müssen, hat die Kontoseite seit 3.0.0 ein Feld „Calendar“ ([web#693](https://github.com/opencloud-eu/web/pull/693)). Es zeigt die Server-Adresse und den Benutzernamen, beide mit einem Knopf zum Kopieren, und den Hinweis, dass als Passwort ein App-Token dient. Ob Radicale eingerichtet ist, prüft die Oberfläche selbst: Sie ruft `/.well-known/caldav` auf und blendet das Feld nur ein, wenn die Anfrage bei `/caldav` ankommt.
 
@@ -62,7 +62,7 @@ Mit 3.6.0 ist die Kontoseite in eigene Unterseiten mit einer Navigation links au
 
 {{< figure src="/images/posts/kalender/kalenderseite-ohne-radicale.png" width="690" alt="Seite „Calendar“ in OpenCloud 3.6.0 ohne Radicale: Hinweis „The calendar is not yet configured on your system, in order to learn how to enable click“, darunter trotzdem CalDAV-URL und Benutzername." caption="Ohne Radicale meldet die Seite, dass der Kalender nicht eingerichtet ist. In 3.6.0 endet der Satz allerdings mit „click“, ohne Link, und die Zugangsdaten stehen trotzdem darunter." >}}
 
-## Was es ist und was nicht
+## Grenzen
 
 Termine sieht und bearbeitet man in Thunderbird, Apple Kalender oder einer Android-App. Eine Kalender- oder Adressbuchansicht im Browser bringt OpenCloud nicht mit, die Seite im App-Switcher zeigt nur die Zugangsdaten. Die Weboberfläche von Radicale ist im Beispiel abgeschaltet. Wer sie etwa zum Import einer bestehenden Kalenderdatei braucht, findet in der Proxy-Konfiguration eine auskommentierte Route und muss in der Radicale-Konfiguration `type` unter `[web]` auf `internal` setzen.
 

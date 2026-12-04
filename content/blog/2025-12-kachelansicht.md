@@ -43,7 +43,7 @@ Damit eine gemeinsame Einstellung überhaupt trägt, braucht jede Seite alle Ans
 
 Gespeichert wird die Einstellung im Browser. Auf Laptop und Smartphone stellt man die Ansicht deshalb getrennt ein. Nach dem Löschen der Browserdaten gilt wieder die Kachelansicht. Hinzu kommt eine Folge der Umstellung: Die bisher pro Seite gespeicherte Wahl wird nicht übernommen. Wer vor 3.6.0 bewusst die Tabelle gewählt hatte, sieht nach dem Update zunächst Kacheln und stellt einmal um.
 
-## Auch die Suche
+## Suchergebnisse als Kacheln
 
 Eine Lücke blieb in 3.6.0 noch: Die Ergebnisseite der Suche kannte nur die Tabelle. Seit OpenCloud 3.7.0 mit Web 4.2.0 folgt auch sie der gemeinsamen Einstellung und bietet Kacheln, Tabelle und kompakte Tabelle an. Angestoßen hat das ein Issue aus Sicht von Nutzern am Smartphone, die in einer breiten Tabelle seitlich scrollen mussten. Weil Suchergebnisse aus vielen Ordnern kommen, zeigen die Kacheln dort zusätzlich den übergeordneten Ordner. Ist die Volltextsuche eingerichtet, erscheint unter dem Namen der gefundene Textausschnitt mit hervorgehobenem Suchbegriff, aus Platzgründen auf eine Zeile gekürzt.
 
@@ -51,7 +51,7 @@ Eine Lücke blieb in 3.6.0 noch: Die Ergebnisseite der Suche kannte nur die Tabe
 
 {{< figure src="/images/posts/kachelansicht/suche-handy-3.7.png" width="280" alt="Dieselbe Suche in OpenCloud 3.7.0: große Kachel „Offer crane rental.odt“ mit dem Ordner „Construction June“ darunter, oben rechts der Schalter für die Ansicht." caption="Nachher: Kacheln mit übergeordnetem Ordner (OpenCloud 3.7.0)." >}}
 
-## Was bleibt
+## Tabelle bleibt verfügbar
 
 Die Kachelansicht ist für Bilder, Präsentationen und Dokumente mit Vorschau gedacht. Wer in Ordnern mit Hunderten ähnlich benannter Dateien nach Datum oder Größe sortiert, ist mit der Tabelle weiterhin besser bedient, und sie bleibt auf jeder Seite verfügbar. Neu ist, dass man sich die Ansicht nur noch einmal aussucht. Zwischen eigenen Dateien, Freigaben, Papierkorb und Suche sehen die Dateien überall gleich aus, und die Frage, wo welche Schaltfläche liegt, stellt sich nicht neu.
 

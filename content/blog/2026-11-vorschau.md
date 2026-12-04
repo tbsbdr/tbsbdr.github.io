@@ -1,6 +1,6 @@
 ---
 date: 2026-11-23
-title: "Mehr Vorschauformate, inkl. Apples HEIC und Motion Photos"
+title: "Mehr Vorschauformate: HEIC, AVIF und Motion Photos"
 kicker: "OpenCloud · Vorschau"
 description: "OpenCloud will keine Fotoverwaltung sein, Fotos sollen sich aber ohne Umweg ansehen lassen. Seit 9.0.0 zeigt die Vorschau HEIC-, HEIF- und AVIF-Bilder an, wenn der Admin einen imagor-Container als Thumbnail-Generator einrichtet; standardmäßig ist das aus. Apple Live Photos spielen wie Motion Photos ab, mit der Standardkonfiguration ab 9.1.0. In 9.1.0 kamen außerdem ein überarbeiteter EPUB-Reader und eine SVG-Vorschau, in der eingebetteter Code nicht mehr ausgeführt wird."
 themen: [OpenCloud, UX]
@@ -10,13 +10,13 @@ slug: vorschau
 
 Ein iPhone speichert Fotos standardmäßig als HEIC. Wer so ein Foto in einen Projektordner legt, etwa das Bild einer Whiteboard-Skizze oder eines Schadens auf der Baustelle, erwartet, dass die Kollegen es mit einem Klick sehen. Bis OpenCloud 9.0.0 blieb für solche Dateien nur der Download. Das Issue dazu stammt vom April 2025 und lautet knapp: HEIC-Bilder haben kein Vorschaubild, lassen sich nicht anzeigen, man kann sie nur herunterladen. Und manches E-Book öffnete sich gar nicht: Begann es mit einer Bildseite, drehte sich im Reader endlos die Ladeanzeige.
 
-## Wo die Grenze zur Fotoverwaltung liegt
+## Vorschau ja, Fotoverwaltung nein
 
 Das Scope-Dokument von OpenCloud ist bei Fotos eindeutig. Im Fokus stehen Office-Dokumente, PDFs und Textformate. Mediendateien, also Audio, Video und Fotos, stehen ausdrücklich nicht im Fokus: Man kann sie ablegen, aber OpenCloud will ihre Verwaltung nicht optimieren. Für Fotos verweist das Dokument auf Immich, für Videos auf Jellyfin. Daran ändern die Releases 9.0.0 bis 9.2.0 nichts. Alben, Gesichtserkennung oder eine Zeitleiste kommen nicht dazu.
 
 Die Grenze verläuft beim Öffnen. Ein Foto, ein Video oder ein Buch, das jemand in einen Ordner legt, gehört dort zu einem Vorgang, und wer den Vorgang bearbeitet, will die Datei ansehen. Dafür soll man weder etwas herunterladen noch vorher ein Format umwandeln müssen.
 
-## HEIC, HEIF und AVIF: mit einem zusätzlichen Container
+## HEIC, HEIF und AVIF mit imagor
 
 Seit 9.0.0 öffnet die Vorschau-App HEIC-, HEIF- und AVIF-Dateien, einschließlich der Bildfolgen-Varianten von HEIC und HEIF. Dateilisten und Seitenleiste zeigen Vorschaubilder. Die Datei selbst bleibt unverändert, der Browser bekommt ein vom Server berechnetes Vorschaubild. Auch die Endung `.hif`, die Kameras von Canon und Sony für HEIF verwenden, wird erkannt.
 
@@ -32,7 +32,7 @@ Die Grenzen: Bilder über 7680 × 7680 Pixel verarbeitet der Generator nicht, An
 
 {{< figure src="/images/posts/vorschau/heic-download-dialog.png" width="520" alt="Dialog „No preview available for »IMG_4711.HEIC«“ mit dem Text „There is no preview available for this file. Do you want to download it instead?“ und der Schaltfläche „Download“." caption="Ohne passenden Generator bietet OpenCloud die HEIC-Datei zum Download an (9.1.0)." >}}
 
-## Live Photos, Bücher und kleinere Verbesserungen im Viewer
+## Live Photos, E-Books und mehr im Viewer
 
 Motion Photos von Android-Geräten spielt OpenCloud seit 8.0.0 ab. Mit 9.0.0 kamen Apple Live Photos dazu. Ein Live Photo besteht aus zwei Dateien, einem Standbild und einem `.mov`-Video, die über eine gemeinsame Kennung in den Metadaten zusammengehören. Ausgelesen wird diese Kennung bei der Indexierung durch Apache Tika ab Version 4. Das Standbild bekommt in der Dateiliste ein Abspielsymbol und spielt in der Kachelansicht, der Seitenleiste und der Vorschau ab. Das Video bleibt eine eigene Datei: Wer das Foto verschiebt, verschiebt das Video nicht mit. Die Standard-Sicherheitsrichtlinie des Proxys hat die Wiedergabe in 9.0.0 noch blockiert, erst seit 9.1.0 funktioniert sie ohne Anpassung.
 

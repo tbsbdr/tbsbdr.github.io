@@ -12,7 +12,7 @@ Viele Menschen haben ihr Betriebssystem auf dunkel gestellt. Die einen arbeiten 
 
 Ein dunkles Design hilft allerdings nur, wenn es durchgehalten wird. Eine dunkle Dateiliste, die beim Klick auf ein Kalenderfeld oder beim Öffnen eines Dokuments auf Weiß springt, kann für empfindliche Augen unangenehmer sein als eine durchgehend helle Oberfläche, weil das Auge sich bei jedem Wechsel neu einstellen muss. OpenCloud hat den Dunkelmodus deshalb in drei Schritten eingeführt, vom Rahmen der Anwendung bis in den Office-Editor.
 
-## Hell, dunkel oder wie das System
+## Light, Dark oder System
 
 Mit OpenCloud 3.2.0 enthält das mitgelieferte Theme neben dem hellen ein dunkles Design (opencloud#1188). Unter Konto und dem Punkt „Theme“ stehen drei Optionen zur Wahl: „Auto (same as system)“, „Light Theme“ und „Dark Theme“. Voreingestellt ist die automatische Variante. Sie liest beim Laden der Seite aus, ob Betriebssystem oder Browser einen dunklen Modus bevorzugen, und wählt danach das passende Design. Wer nichts einstellt, bekommt also die Darstellung, die er von seinem Gerät gewohnt ist. Eine feste Wahl wird im Browser gespeichert und gilt damit für dieses Gerät, nicht für das Konto auf allen Geräten.
 
@@ -34,13 +34,13 @@ Die Farben entstehen nicht von Hand. Seit 2.0.0 baut OpenCloud seine Palette aus
 
 Für Betreiber mit eigenem Branding ist eine Einschränkung wichtig. Die Auswahl im Konto zeigt die Themes, die in der `theme.json` stehen. Ein dunkles Design gibt es nur, wenn die Datei einen Eintrag mit `"isDark": true` enthält. Wer vor 3.2.0 ein eigenes Theme auf Basis der alten Datei angelegt hat, bekommt ohne Ergänzung weiterhin nur die helle Variante, auch bei dunkel eingestelltem System. Das mitgelieferte Theme kann als Vorlage dienen.
 
-## Auch der Kalender wird dunkel
+## Darkmode im Kalender
 
 Wie konsequent ein Dunkelmodus ist, zeigt sich in den Ecken. Bald nach 3.2.0 kam die Meldung, dass der Kalender zur Auswahl eines Datums im dunklen Modus hell blieb (web#1224). Der Kalender erscheint an mehreren Stellen: beim Ablaufdatum eines Links, beim Filter nach Änderungsdatum in der Suche, beim Ablaufdatum einer Freigabe und beim Anlegen eines App-Tokens. Mit 3.6.0 folgt er dem gewählten Theme (web#1235).
 
 Eine Grenze gibt es dabei. Das Kalenderfenster ist ein Element des Browsers, das OpenCloud nur über die CSS-Eigenschaft `color-scheme` umstellen kann. Chromium-basierte Browser und Safari setzen das um, Firefox zeigt den Kalender weiterhin hell. So steht es auch in der Dokumentation der Komponente.
 
-## Bis ins Dokument
+## Darkmode in Collabora
 
 Der größte Bruch lag beim Office. Wer in OpenCloud dunkel arbeitete und ein Dokument öffnete, sah Collabora bisher im hellen Modus und musste dort selbst umschalten. Der Wunsch dazu stand seit Mai 2025 als Issue im Projekt (web#705): Collabora soll sich nach der Einstellung in OpenCloud richten, der eigene Schalter für den Dunkelmodus soll verschwinden.
 
@@ -56,7 +56,7 @@ Mit 3.7.0 ist das umgesetzt (web#1376). Beim Öffnen eines Dokuments übergibt O
 
 Weil der Modus beim Öffnen übergeben wird, wirkt ein Wechsel des Themes in Collabora erst beim nächsten geöffneten Dokument. Die Übergabe ist für Collabora gebaut, andere Editoren erhalten den Modus nicht.
 
-## Eine Einstellung für alles
+## Eine Einstellung für alle Apps
 
 Mit 3.7.0 stellt man einmal ein, ob man hell oder dunkel arbeiten will, oder überlässt es dem Betriebssystem. Die Wahl gilt dann in der Dateiliste, in den Dialogen und im Office-Dokument. Einschalten muss dafür niemand etwas: Betreiber, die das mitgelieferte Theme verwenden, bekommen den Dunkelmodus mit dem Update. Wer ein eigenes Theme pflegt, ergänzt einen dunklen Eintrag in der `theme.json`.
 

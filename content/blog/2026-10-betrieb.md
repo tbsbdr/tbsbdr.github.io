@@ -10,7 +10,7 @@ slug: betrieb
 
 Ein Update ist für viele Betreiber der heikelste Moment im Jahr. Wer OpenCloud nebenher für einen Verein oder ein kleines Büro betreut, hat keine Testumgebung und keinen Kollegen, der das Changelog gegenliest. Wer eine große Installation betreibt, hat beides, aber Millionen Dateien und Tausende Spaces, an denen jede Migration länger dauert als gedacht. Beide wollen dasselbe: Das Update soll durchlaufen, man soll sehen können, was gerade passiert, und wenn etwas nicht stimmt, braucht man ein Werkzeug, das den Fehler findet. Die Rolling Releases von Mai bis Oktober 2026 haben an diesen Stellen gearbeitet.
 
-## Migrationen, die beim Start laufen
+## Automatische Migrationen beim Start
 
 Zwei Umbauten in diesem Zeitraum haben gespeicherte Daten verändert, und beide erledigen das beim ersten Start selbst. Mit 6.2.0 hat sich das Schlüsselformat des ID-Caches im PosixFS-Treiber geändert. Bisher lagen dort Pfade als lange Liste, sodass beim Löschen oder Verschieben eines Ordners die ganze Liste durchsucht werden musste. Jetzt bildet der Schlüssel die Ordnerstruktur ab, und alle Einträge unterhalb eines Ordners lassen sich gezielt abfragen. Beim Update wird der Cache neu aufgebaut. Je nach Größe des Speichers dauert das laut Release Notes bis zu einigen Minuten, in denen einzelne Spaces noch nicht erreichbar sind.
 
@@ -18,13 +18,13 @@ Größer war der Schritt in 7.0.0. Space-Mitgliedschaften werden seitdem wie Fre
 
 In 7.0.0 wurden allerdings Spaces übersprungen, die zum Zeitpunkt der Migration deaktiviert waren. 7.1.0 hat die Migration deshalb ein zweites Mal gestartet. Seit 8.0.0 überspringt eine frische Installation die Wartezeit der Migration beim Start ganz, weil es dort nichts zu migrieren gibt.
 
-## Prüfen, reparieren, neu indizieren
+## CLI: prüfen, reparieren, neu indizieren
 
 Wer Dateien direkt auf dem Dateisystem ablegt oder einen Speicher aus einem Backup zurückholt, braucht Werkzeuge, die den Zustand von OpenCloud mit dem Dateisystem abgleichen. Für den PosixFS-Treiber gibt es seit 7.1.0 `opencloud posixfs scan`, der neue Dateien erfasst und den ID-Cache aktualisiert. Den Befehl `opencloud posixfs consistency` gab es schon vorher; seit 7.4.0 prüft er zusätzlich Dateigröße und Prüfsummen. Beide Befehle lassen sich auf einen Space, einen Ordner oder eine Datei beschränken, statt immer den ganzen Speicher zu durchlaufen. Falsche Prüfsummen berechnet die Konsistenzprüfung nur mit `--fix-checksums` neu, weil sie dafür jede Datei lesen muss. In 8.1.0 kam `opencloud posixfs index` hinzu, der Spaces von der Platte wieder in die internen Indizes einträgt. Laut Pull Request ist das nach dem Zurückspielen eines Spaces aus einem Backup nötig.
 
 Für den Suchindex hat 7.4.0 den Befehl `opencloud search index --all-spaces` überarbeitet. Er indiziert jetzt mehrere Spaces gleichzeitig, standardmäßig drei, einstellbar über `SEARCH_REINDEX_MAX_CONCURRENCY`. Während er läuft, zählt er die fertigen Spaces mit, protokolliert erfolgreiche und fehlgeschlagene und lässt sich mit Strg+C abbrechen. Die alte Grenze von zehn Minuten sollte damit fallen, wurde aber erst in 8.0.1 tatsächlich entfernt. Das war rechtzeitig, denn 8.0.0 verlangt nach dem Update einen vollständigen Neuaufbau des Index; mehr dazu im Beitrag über die Suche. Seit 8.1.0 werden Spaces, die während des Reindex deaktiviert waren, nachgeholt, sobald sie wieder aktiviert werden.
 
-## Mit allen Nutzern sprechen
+## Banner für alle Nutzer
 
 Wenn ein Update ansteht oder der Suchindex neu aufgebaut wird, sollten die Nutzer davon erfahren. Bisher ging das nur per Rundmail. Seit 7.4.0 gibt es in den Admin-Einstellungen unter „General“ einen Ankündigungsbanner. Admins tragen einen kurzen Text ein, optional einen längeren Text mit Markdown, der sich per Klick in einem Dialog öffnet, sehen eine Vorschau und schalten den Banner ein oder aus. Alle Nutzer sehen ihn über der oberen Leiste, und zwar bereits auf der Anmeldeseite, damit sich zum Beispiel ein ausgefallener Login-Anbieter ankündigen lässt. Deshalb gehören keine vertraulichen Angaben hinein. Gespeichert wird die Ankündigung zentral im Server, sodass keine Konfigurationsdatei angepasst werden muss.
 
@@ -46,7 +46,7 @@ In 8.1.0 sind die Admin-Einstellungen im Alltag handlicher geworden. Die Suche f
 
 {{< figure src="/images/posts/betrieb/nutzer-bearbeiten-nachher-8.1.png" width="360" alt="Bearbeitungsdialog eines Nutzers in OpenCloud 8.1.0, gegliedert in „Profile“ und „Access“, mit dem Schalter „Login allowed“." caption="Nachher (8.1.0): neu gegliedert, „Login allowed“ ist ein Schalter." >}}
 
-## Messen und ausrollen in Kubernetes
+## Kubernetes: Metriken und Rollouts
 
 Für größere Installationen hat 8.0.0 dem Graph-Dienst Prometheus-Metriken mitgegeben. Gemessen werden die Dauer eingehender HTTP-Anfragen nach Pfad und Statuscode, die Zahl gleichzeitiger Anfragen, die Dauer ausgehender LDAP-Operationen und die Aufrufe des Identity-Backends, jeweils als Histogramm. Damit lassen sich Fehlerquoten, Perzentile und langsame LDAP-Server in Grafana sichtbar machen. Ab Werk sind diese Metriken ausgeschaltet, weil der Aufwand zur Laufzeit noch nicht gemessen ist. Eingeschaltet werden sie mit `GRAPH_HTTP_METRICS_DISABLE=false`, `GRAPH_LDAP_METRICS_DISABLE=false` und `GRAPH_IDENTITY_BACKEND_METRICS_DISABLE=false`. Abgerufen werden sie wie bei den anderen Diensten über den Debug-Endpunkt, beim Graph-Dienst standardmäßig `127.0.0.1:9124`. Mit `GRAPH_HTTP_DISABLE` und `GRAPH_EVENTS_DISABLE_CONSUMER` lassen sich außerdem Instanzen betreiben, die nur Anfragen beantworten oder nur Ereignisse verarbeiten. Laut Release Notes sollen andere Dienste nach diesem Muster folgen.
 

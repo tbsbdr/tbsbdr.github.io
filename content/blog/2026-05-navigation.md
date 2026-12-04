@@ -11,7 +11,7 @@ aliases: [/2026/04/navigation/]
 
 Ein großer Teil der Arbeit mit einer Dateiablage hat mit Inhalt wenig zu tun. Man sucht den Knopf zum Hochladen, klickt sich zum dritten Mal am Tag durch fünf Ordnerebenen zum selben Projektordner und bleibt in einem tiefen Pfad hängen, weil der Weg eine Ebene höher hinter drei Punkten verschwunden ist. Einzeln sind das Sekunden. Für Menschen, die nicht jeden Tag mit der Oberfläche arbeiten, sind es die Stellen, an denen sie nachfragen. OpenCloud hat sich vorgenommen, ohne Handbuch benutzbar zu sein, und die Releases 5.2.0 bis 6.2.0 haben an genau diesen Stellen gearbeitet.
 
-## Ein Ort für alles, was neu entsteht
+## Floating Action Button „New“
 
 Bis 5.1 gab es über der Dateiliste zwei Buttons, „New“ und „Upload“. Wer eine Datei ablegen wollte, musste zuerst entscheiden, welcher von beiden zuständig ist. Seit 5.2.0 gibt es nur noch einen Button „New“. Dahinter liegen das Anlegen von Ordnern und Dateien, der Upload von Dateien und ganzen Ordnern sowie Einträge, die Erweiterungen dort ergänzen.
 
@@ -41,7 +41,7 @@ Auf dem Desktop bleibt der Button auch dort stehen, wo man nichts anlegen darf, 
 
 Im selben Release fiel der eingeklappte Zustand der linken Seitenleiste weg. Ob sie gerade ein- oder ausgeklappt war, ließ sich schlecht erkennen, und beim Umschalten sprang das Layout. Jetzt ist sie auf dem Desktop immer offen.
 
-## Favoriten, die der Server sich merkt
+## Favoriten serverseitig gespeichert
 
 In der Weboberfläche gab es Favoriten schon länger, nur waren sie standardmäßig abgeschaltet, weil das Backend sie nicht dauerhaft speichern konnte. Mit 6.0.0 hat OpenCloud das neu gebaut: Gesetzt werden Favoriten über die Graph-API, gelistet über den Suchdienst. Der Schalter `FRONTEND_ENABLE_FAVORITES` ist entfallen, Favoriten sind damit für alle eingeschaltet, ohne dass ein Admin etwas tun muss.
 
@@ -59,7 +59,7 @@ Im Alltag sieht das so aus: Über das Kontextmenü oder die Stapelaktionen marki
 
 Zwei Grenzen gehören dazu. Spaces und geteilte Ordner ließen sich in 6.0.0 noch nicht als Favoriten markieren. Und die Favoriten kamen zuerst in der Weboberfläche an. In der Diskussion zum Feature heißt es ausdrücklich, dass weitere Schritte nötig sind, bis sie in allen Clients angekommen sind.
 
-## Zurückfinden und schneller suchen
+## Breadcrumbs und Shortcuts für die Suche
 
 In tiefen Ordnerstrukturen kürzt OpenCloud die Brotkrumen. Der Anfang des Pfads bleibt stehen, in einem Space also der Name des Spaces, der Rest verschwindet hinter drei Punkten. In einem Issue auf GitHub wurde beschrieben, was daran stört: Ab einer bestimmten Tiefe kam man über die Brotkrumen nicht mehr einen einzigen Schritt zurück. Seit 6.1.0 sind die drei Punkte klickbar und öffnen ein Menü mit den ausgeblendeten Ordnern dazwischen. Jede Ebene des Pfads ist damit wieder mit einem Klick erreichbar.
 
@@ -69,7 +69,7 @@ Ebenfalls seit 6.1.0 lässt sich die globale Suche per Tastatur erreichen. Ein D
 
 Kleiner, aber in dieselbe Richtung: Seit 6.1.0 zeigt die linke Seitenleiste eindeutig an, in welchem Bereich man sich befindet. Vorher blieb etwa das Symbol für „Personal“ hervorgehoben, auch wenn man den Bereich längst verlassen hatte.
 
-## Für Admins: Dateien im neuen Tab öffnen
+## Admin-Option: Öffnen im neuen Tab
 
 Wer von anderen Ablagen kommt, ist oft gewohnt, dass sich eine Datei in einem neuen Browser-Tab öffnet und die Ordneransicht stehen bleibt. Seit 6.0.0 lässt sich das für eine ganze Instanz einstellen. Die Option ist standardmäßig aus. Eingeschaltet wird sie mit der Umgebungsvariable `WEB_OPTION_OPEN_FILES_IN_NEW_TAB=true` oder mit `openFilesInNewTab` in der Web-Konfiguration. Das Verhalten gab es vorher nur zusammen mit anderen Sonderfunktionen hinter dem Schalter `cernFeatures`. Wer sich die eigenständige Option im Issue gewünscht hatte, hat die Änderung auch selbst beigesteuert.
 

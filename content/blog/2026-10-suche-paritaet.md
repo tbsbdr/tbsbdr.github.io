@@ -13,7 +13,7 @@ Eine kleine Organisation startet OpenCloud mit dem, was ohne weitere Dienste mit
 
 Bis 7.x war das nicht so. Beide Engines übersetzen die Suchsprache KQL in ihre eigenen Abfragen, und diese Übersetzungen waren über die Zeit auseinandergelaufen. Je nach Engine fehlten Treffer oder es gab einen Fehler.
 
-## Was vorher auseinanderlief
+## Unterschiedliche Treffer je Engine
 
 Der Pull Request, mit dem 8.0.0 die beiden Engines angleicht, beginnt mit einer Tabelle. Ein Auszug:
 
@@ -33,7 +33,7 @@ Drei Bereiche fallen besonders auf. Die Suche im Pfad, also alles unterhalb eine
 
 Der dritte Bereich ist Chinesisch. Ein Nutzer meldete im August, dass OpenSearch unter 7.4.0 chinesische Begriffe nicht fand, englische dagegen schon. Chinesisch kennt keine Leerzeichen zwischen Wörtern, OpenSearch zerlegt den Text deshalb in einzelne Schriftzeichen, und die Abfragen aus KQL passten nicht dazu. Seit 8.0.0 finden beide Engines `报告.txt` über den Namen und über Begriffe im Inhalt. Eine Grenze nennen die Entwickler selbst: Im Inhalt funktioniert ein Platzhalter neben einem einzelnen Zeichen, `Content:销*` findet also etwas, `Content:*销售*` mit zwei Zeichen dagegen nicht.
 
-## Ein Test, zwei Engines
+## Parity-Tests für Bleve und OpenSearch
 
 Damit die Engines nicht wieder auseinanderlaufen, gibt es seit 8.0.0 eine Paritäts-Testreihe. Ein Testfall beschreibt Beispieldateien, eine KQL-Anfrage und das erwartete Ergebnis, ohne eine Engine zu nennen. Die Testreihe lässt jeden Fall gegen Bleve und gegen eine echte OpenSearch-Instanz im Container laufen und vergleicht die Antworten. Abgedeckt sind Namen, Endungen, Tags, Titel, Inhalt, chinesische Texte, Pfade, Größen und Datumsbereiche, aber auch Abläufe wie Löschen, Wiederherstellen, Verschieben und endgültiges Entfernen. Über 300 Fälle sind es. Sie ersetzen mehr als 90 Prozent der bisher doppelt gepflegten Tests je Engine, rund 200 Fälle sind neu.
 
@@ -53,7 +53,7 @@ Seit 8.1.0 arbeiten Löschen, Verschieben, Wiederherstellen und endgültiges Ent
 
 Wichtig ist das, weil ein Speicherabsturz von Bleve den ganzen Prozess beendet. In der Docker-Installation läuft NATS im selben Container, und ein abgebrochener Schreibvorgang kann dort Daten beschädigen.
 
-## Der Umstieg auf 8.0.0
+## Reindex beim Update auf 8.0.0
 
 Die Korrekturen ändern, wie Dateien im Index liegen. 8.0.0 legt deshalb einen neuen, versionierten Index an, bei Bleve `bleve-v5` neben dem alten Verzeichnis `bleve`. Der alte bleibt unberührt, bis man ihn entfernt. Der neue ist zunächst leer, neue Änderungen landen sofort darin, vorhandene Dateien erst nach einem Neuaufbau:
 

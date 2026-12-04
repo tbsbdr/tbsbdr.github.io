@@ -12,7 +12,7 @@ Wer für viele kleine Organisationen Dateiablage anbietet, rechnet anders als ei
 
 Bis OpenCloud 3.2 gab es dieses Konzept nicht. Jeder, der sich an einer Instanz anmelden konnte, fand in der Personensuche alle anderen und konnte mit allen teilen.
 
-## Ein Mandant ist eine Kennung am Benutzer
+## Tenant-ID am Benutzerkonto
 
 Wie die Trennung aussehen soll, hat das Team im Sommer 2025 in einem Architektur-Dokument festgehalten (ADR 0001, opencloud#896). Die Leitlinien sind bewusst eng: wenig zusätzlicher Ressourcenverbrauch pro Mandant, wenig Code, und niemand darf etwas aus einem anderen Mandanten sehen. Jeder Benutzer gehört zu genau einem Mandanten, ein Umzug in einen anderen ist nicht vorgesehen. Die Benutzerverwaltung liegt außerhalb von OpenCloud, es gibt einen gemeinsamen Identity Provider und ein gemeinsames LDAP-Verzeichnis, in dem jeder Benutzer ein Attribut mit seiner Mandanten-ID trägt. Getrennte Speicher je Mandant und Gruppen innerhalb eines Mandanten gehören ausdrücklich nicht dazu.
 
@@ -24,7 +24,7 @@ Mit 3.6.0 kam ein globaler Schalter dazu, der eine Instanz ausdrücklich in den 
 
 Diese beiden Vorgaben zeigen die Grenzen des aktuellen Stands. Über das `cs3`-Backend kann OpenCloud Benutzer lesen, aber nicht anlegen, ändern oder löschen; die Benutzerverwaltung in den Admin-Einstellungen zeigt im Mandantenbetrieb nur an. Gruppen gibt es mit dem `null`-Treiber keine. Für Mandanten mit einer Handvoll Personen ist das vertretbar, für größere Organisationen auf derselben Instanz eher nicht.
 
-## Wie Mandanten und Benutzer angelegt werden
+## Provisionierung per API (geplant)
 
 Offen ist bis 3.7.0, wie ein Hoster Mandanten und Benutzer anlegt, wenn er kein eigenes LDAP-Verzeichnis mit Mandanten-Attribut mitbringt. Die Antwort steht in einem zweiten Architektur-Dokument, das mit 3.6.0 beschlossen wurde (ADR 0002, opencloud#1548). OpenCloud nutzt dafür keine automatische Anlage beim ersten Login, weil dann niemand mit einem Kollegen teilen könnte, der sich noch nie angemeldet hat. Stattdessen soll die bereits vorhandene Education-API des Graph-Dienstes, die sich an der Education-API von Microsoft Graph orientiert, zur Provisionierungsschnittstelle werden. Ein Mandant heißt dort „School“. Der Hoster verbindet sein bestehendes System für Anlage und Löschung von Konten mit dieser API und behält damit den Lebenszyklus der Benutzer in der eigenen Hand. Der Preis ist, dass er dafür eine Anbindung schreiben muss.
 
@@ -32,7 +32,7 @@ In 3.7.0 ist dafür ein erster Baustein umgesetzt: Die Schulnummer eines Mandant
 
 Wer die Mandantenfähigkeit in 3.7.0 einsetzen will, braucht deshalb einen Identity Provider und ein LDAP-Verzeichnis, die er selbst pflegt und in denen jeder Benutzer seine Mandanten-ID trägt. In der Konfigurationsreferenz sind `OC_LDAP_USER_SCHEMA_TENANT_ID` mit Version „next“ aufgeführt, `OC_MULTI_TENANT_ENABLED` dagegen noch nicht, und eine Anleitung zum Mandantenbetrieb gibt es noch nicht. Damit eignet sich der Stand für Pilotprojekte mit technisch versierten Betreibern.
 
-## Wenn die Benutzer aus einem anderen System kommen
+## Benutzer aus LDAP und Keycloak
 
 Zwei Änderungen aus dem gleichen Zeitraum helfen allen Admins, deren Benutzer in einem externen Verzeichnis gepflegt werden, ob mit Mandanten oder ohne.
 
@@ -58,7 +58,7 @@ Die zweite betrifft das Löschen. Bisher entfernte das Löschen eines Benutzers 
 
 Die Frist wird gespeichert, aber in 3.7.0 läuft noch kein Job, der Konten nach ihrem Ablauf von selbst löscht, auch wenn die Beschreibung der Einstellung das nahelegt. Die Weboberfläche sendet beim Löschen kein `purge`, sodass sich ein stillgelegtes Konto nur über die API endgültig entfernen lässt. Einen eigenen Schritt, der ein stillgelegtes Konto samt persönlichem Space zurückholt, gibt es noch nicht. Ist das Verzeichnis für OpenCloud schreibgeschützt, gelingt das Sperren nur, wenn Benutzer über eine Gruppe deaktiviert werden (`GRAPH_DISABLE_USER_MECHANISM=group`). Im Mandantenbetrieb mit dem `cs3`-Backend steht Soft-Delete nicht zur Verfügung, weil OpenCloud dort keine Benutzer löscht.
 
-## Was daraus folgt
+## Folgen für den Betrieb
 
 Für Hoster ist mit 3.7.0 die wichtigste Eigenschaft vorhanden: Menschen aus verschiedenen Organisationen können auf derselben Instanz arbeiten, ohne einander zu sehen oder einander Dateien freizugeben, und der Server erzwingt das. Was noch fehlt, ist der Weg, auf dem Mandanten und Benutzer ohne eigenes LDAP-Verzeichnis entstehen, sowie eine Doku, mit der man das ohne Blick in den Code einrichten kann. Soft-Delete und die ausgeblendete Login-Freigabe sind dagegen schon heute für jede Installation mit externem Identity Provider nutzbar, beide sind standardmäßig aus und mit je einer Einstellung einzuschalten.
 

@@ -1,6 +1,6 @@
 ---
 date: 2026-11-22
-title: "Externe einladen, ohne ihnen ein Konto aufzuzwingen"
+title: "Gäste ohne Konto: Zugang per E-Mail-Link"
 kicker: "OpenCloud · Gastzugang"
 description: "Bisher blieb bei der Zusammenarbeit mit Externen die Wahl zwischen einem anonymen öffentlichen Link und einem vollen Konto. OpenCloud 9.0.0 bringt den Gastzugang: Man gibt im Teilen-Dialog eine E-Mail-Adresse ein, der Gast bekommt einen persönlichen Link, der 30 Minuten gilt und nur einmal funktioniert, und arbeitet danach 24 Stunden im Browser, ohne Passwort. Jeder Zugriff ist einer E-Mail-Adresse zugeordnet und lässt sich jederzeit widerrufen. Die Funktion ist standardmäßig ausgeschaltet und wird mit `OC_ENABLE_GUEST_LINKS=true` aktiviert."
 themen: [OpenCloud, UX, Souveränität]
@@ -15,7 +15,7 @@ Der öffentliche Link ist schnell erstellt, aber er ist anonym. Wer ihn hat, kom
 
 Das volle Konto beantwortet diese Frage, verlangt aber viel. Die IT muss es anlegen, der Externe braucht ein weiteres Passwort, das er vergisst und zurücksetzen lassen muss, im Verzeichnis landen Profildaten einer Person, die nicht zur Organisation gehört, und nach dem Projekt muss jemand daran denken, das Konto wieder zu löschen. Für eine Zusammenarbeit über einige Wochen ist das zu viel, weshalb in der Praxis doch der öffentliche Link gewählt wird.
 
-## Der Gast liegt dazwischen
+## Gäste per E-Mail einladen
 
 Mit OpenCloud 9.0.0 gibt es einen dritten Weg. Im Teilen-Dialog gibt man die E-Mail-Adresse der externen Person ein, wählt den Eintrag mit dem Zusatz „(Guest)“ und eine Rolle, von „Can view“ bis „Can edit“, und teilt. Der Gast erhält eine E-Mail mit einem persönlichen Link, öffnet ihn im Browser und sieht die freigegebene Datei oder den Ordner. Ein Konto legt dabei niemand an, ein Passwort gibt es nicht.
 
@@ -35,7 +35,7 @@ Sicher ist der Zugang trotzdem, weil der Besitz des Postfachs als Nachweis dient
 
 Die Versionshinweise zu 9.0.0 stellen die drei Wege nebeneinander. Der öffentliche Link eignet sich für einmaliges Verschicken oder Einsammeln von Dateien und identifiziert niemanden. Das Konto ist für die tägliche Arbeit des eigenen Teams gedacht. Der Gastzugang ist für die laufende Zusammenarbeit mit einem namentlich bekannten externen Partner gebaut und braucht dafür nur eine E-Mail-Adresse.
 
-## Woher die Idee kommt
+## Vorbild: Magic Links
 
 Den Anstoß für den Entwurf gab ein Artikel von Schlomo Schapiro, „Static Website Authentication with Magic Link Made Easy“ vom Mai 2025. Darin beschreibt er, wie er das Programm einer Konferenz nur für die angemeldeten Teilnehmer zugänglich machte. Von ihnen kannte er nur die E-Mail-Adresse aus der Anmeldung, und genau diese machte er zum Schlüssel: Wer Zugang will, bekommt einen Link per Mail, der etwa 15 Minuten gilt. Ein Klick darauf setzt ein signiertes Cookie, das JavaScript nicht lesen kann, und damit bleibt die Sitzung bestehen. Passwörter gibt es nicht, eine Datenbank auch nicht, und außer der E-Mail-Adresse wird nichts erhoben. Schapiro schreibt, der Abschied vom Passwort sei viel einfacher gewesen, als er selbst befürchtet hatte.
 
@@ -49,7 +49,7 @@ Drittens muss die Sitzung enden und sich verlängern lassen, ohne dass der Gast 
 
 Die Daten bleiben dabei so knapp wie bei Schapiro. Der Dienst `auth-guest` speichert pro Freigabe einen Datensatz, der von Link, PIN und Browser-Nonce nur Hashwerte enthält, die PIN als argon2id-Hash. Wird die Freigabe entfernt oder läuft sie ab, löscht der Dienst den Datensatz.
 
-## Wie lange ein Zugang gilt
+## 30 Minuten, 24 Stunden, PIN
 
 Im Alltag des Gastes laufen drei Zeiten. Der Link aus der Einladung gilt 30 Minuten und nur einmal; diese Dauer ist im Code fest eingestellt und nicht konfigurierbar. Öffnet der Gast ihn, beginnt eine Sitzung von 24 Stunden, die Admins über `AUTH_GUEST_JWT_TTL` anpassen können. Solange sie läuft, kommt der Gast im selben Browser auch über den bereits benutzten Link wieder hinein.
 
@@ -67,7 +67,7 @@ Ist die Sitzung schon abgelaufen, öffnet OpenCloud eine Seite zur Erneuerung un
 
 Weil diese Endpunkte ohne Anmeldung erreichbar sind, sind sie begrenzt. Nach fünf falschen PINs (`AUTH_GUEST_BACKOFF_MAX_ATTEMPTS`) wird die PIN ungültig, und zwischen den Versuchen wächst die Wartezeit exponentiell von einer bis zu 30 Sekunden. Erneuerungen ohne gültige Sitzung sind auf eine pro Minute und 50 pro Tag und Freigabe begrenzt (`AUTH_GUEST_QUOTA_COOLDOWN`, `AUTH_GUEST_QUOTA_DAILY_CAP`). Den Tageswert haben die Entwickler bewusst über 48 gelegt, die Zahl der 30-Minuten-Fenster eines Tages, damit niemand, der nur die Kennung der Freigabe kennt, den Gast durch gezieltes Ausschöpfen aussperren kann. Solange der neueste Link noch unbenutzt und gültig ist, bewirkt eine solche Anfrage nichts. Erneuerungen mit Sitzung, die eine neue PIN erzeugen, sind auf eine pro fünf Minuten und fünf pro Tag begrenzt (`AUTH_GUEST_SESSION_QUOTA_COOLDOWN`, `AUTH_GUEST_SESSION_QUOTA_DAILY_CAP`). Das begrenzt auch, wie viele PINs jemand mit einer gestohlenen Sitzung durchprobieren kann. Den Link aus der Mail betrifft keine dieser Sperren.
 
-## Widerrufen, ablaufen lassen, nachweisen
+## Widerruf, Ablauf und Rechte
 
 Wer teilt, kann die Rolle des Gastes jederzeit ändern, ein Ablaufdatum setzen oder die Freigabe entfernen. Das Entfernen wirkt sofort, auch wenn der Gast gerade eine gültige Sitzung hat, denn OpenCloud prüft bei jeder Anfrage des Gastes, ob die zugehörige Freigabe noch existiert. Nach dem Ablaufdatum werden keine neuen Links mehr ausgestellt. Bereits heruntergeladene Kopien bleiben beim Gast, darauf weist auch die Benutzerdokumentation hin.
 

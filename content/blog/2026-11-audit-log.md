@@ -1,6 +1,6 @@
 ---
 date: 2026-11-17
-title: "Audit Log, SIEM und Zertifizierungen mit OpenCloud leicht gemacht"
+title: "Audit Log für SIEM und Zertifizierungen"
 kicker: "OpenCloud · Audit-Log"
 description: "Wer OpenCloud selbst betreibt, muss für Zertifizierungen und nach Vorfällen belegen können, wer was getan hat. Das neue Audit-Log in 9.3.0 hält Akteur, Adresse, Anmeldeweg und Ergebnis jeder Aktion fest, auch gescheiterte und verweigerte. Es verwendet Feldnamen nach OpenTelemetry und OCSF, damit es ohne eigenen Parser im SIEM ankommt. Passwörter, Tokens und Dateiinhalte schreibt es nie."
 themen: [OpenCloud, Tech, Souveränität]
@@ -12,7 +12,7 @@ Eine Organisation, die ihre Dateien auf eigenen Servern ablegt statt bei einem g
 
 Open Source erleichtert solche Nachweise von Anfang an, weil sich jede Zeile Code prüfen lässt. Wer wissen will, ob eine Software heimlich Daten an Dritte sendet, kann nachsehen, statt einer Zusicherung vertrauen zu müssen. Bisher fehlte ein Protokoll, das die Fragen von Prüfern und Sicherheitsteams vollständig beantwortet. Das alte Audit-Log von OpenCloud nannte bei Dateiaktionen den Eigentümer der Datei statt der Person, die gehandelt hatte, verzeichnete keine Client-Adresse und sah nur erfolgreiche Aktionen, weshalb gescheiterte Anmeldungen fehlten. Downloads zählte es bereits, wenn sie begannen.
 
-## Ein Protokoll, das Fragen beantwortet
+## Strukturierte Events in JSON
 
 Mit OpenCloud 9.3.0 ersetzt ein neu gebautes Audit-Log das alte. Jedes Ereignis ist eine Zeile JSON, die festhält, was geschehen ist, wann, wer gehandelt hat, auf welchem Weg sich diese Person angemeldet hat, von welcher Adresse sie kam, welches Objekt betroffen war und ob die Aktion gelang, scheiterte oder verweigert wurde. Ein fehlgeschlagener Login sieht so aus:
 
@@ -22,7 +22,7 @@ Mit OpenCloud 9.3.0 ersetzt ein neu gebautes Audit-Log das alte. Jedes Ereignis 
 
 Wer Passwörter durchprobiert, hinterlässt eine Folge gescheiterter Anmeldungen mit Adresse und Client, die ein SIEM als Muster erkennt. Ein Benutzer, der sich selbst eine höhere Rolle zu geben versucht, erscheint als verweigerte Aktion, statt gar nicht aufzutauchen. Ein abgebrochener Download ist als solcher erkennbar, was bei der Frage, ob Daten das Haus verlassen haben, den Ausschlag gibt. Zugriffe über öffentliche Links tragen den Link als Akteur, Gäste erscheinen als Gäste, sodass sich auch dort rekonstruieren lässt, auf welchem Weg ein Dokument geöffnet wurde.
 
-## Zertifizierung ohne eigene Entwicklungsabteilung
+## ISO 27001, BSI und OpenTelemetry
 
 Zertifizieren lassen soll sich auch eine Organisation, die keine eigene Security-Abteilung hat. Deshalb verlangt das Log keinen selbst geschriebenen Parser, der gepflegt werden müsste und beim nächsten Update bricht. Die Feldnamen folgen den semantischen Konventionen von OpenTelemetry, die Werkzeuge wie Splunk oder Elastic bereits verstehen. Jeder Datensatz ist zusätzlich einer Klasse des Open Cybersecurity Schema Framework (OCSF) zugeordnet, auf das unter anderem AWS Security Lake und Google SecOps normalisieren. Jedes Ereignis ist genau einmal in einem Katalog definiert und trägt einen stabilen Code, etwa `A001F` für eine gescheiterte Anmeldung. Neue Felder dürfen hinzukommen, bestehende ändern sich nicht, weshalb eine Alarmregel, die heute geschrieben wird, auch nach dem nächsten Release noch greift und der Aufwand für ein kleines IT-Team bei einer einmaligen Einrichtung bleibt.
 
@@ -30,7 +30,7 @@ ISO/IEC 27001 verlangt in Control A.8.15, dass Aktivitäten, Fehler und sicherhe
 
 Ebenso wichtig für eine Prüfung ist, was nicht im Log steht. Passwörter, Tokens und Dateiinhalte werden nie geschrieben, öffentliche Links erscheinen mit ihrer Share-ID und bei einem fehlgeschlagenen Aufruf mit einem Hash des Tokens, während bei geänderten Links nur vermerkt wird, ob ein Passwort gesetzt ist. Ein Protokoll voller Passwörter und Tokens wäre selbst ein Sicherheitsrisiko und verstieße gegen die Datenminimierung, die die DSGVO verlangt.
 
-## Damit nichts verloren geht
+## Zustellung über NATS und OTLP
 
 Ihre Ereignisse schreiben Proxy, Graph, Frontend, Sharing und Storage-Users in einen Stream in NATS, aus dem der Audit-Dienst sie liest und auf stdout ausgibt oder per OTLP an einen OpenTelemetry Collector sendet. Sieben Tage lang puffert der Stream. Ein Ereignis gilt erst als zugestellt, wenn alle Ausgaben es geschrieben haben, sodass ein Ausfall des Collectors die Zustellung verzögert, aber keinen Datensatz kostet. Weil die Dienste im Hintergrund schreiben, wird kein Request durch das Audit-Log langsamer.
 

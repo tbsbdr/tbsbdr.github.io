@@ -1,6 +1,6 @@
 ---
 date: 2026-12-03
-title: "Weniger Klicks, mehr Klarheit: 10 Erleichterungen in der OpenCloud Web UI"
+title: "Schnellanlage, Link-Details und mehr: 10 Verbesserungen"
 kicker: "OpenCloud · Files und Editor"
 description: "OpenCloud soll sich ohne Handbuch bedienen lassen. Version 9.3.0 bringt dafür Schaltflächen zum direkten Anlegen von Dateien, Favoriten für Spaces und geteilte Ordner, Löschen per Ziehen in den Papierkorb, Duplizieren und fortlaufendes Scrollen. Dazu zeigt die Oberfläche mehr von dem, was sie weiß: wer einen Link erstellt hat, neue Metadaten ohne Neuladen und im Editor einen unauffälligen Speicherstatus."
 themen: [OpenCloud, UX]
@@ -10,7 +10,7 @@ slug: files-und-editor
 
 Das Handbuch einer Dateiablage liest kaum jemand. Wer es doch öffnet, sucht meist einen Handgriff, der offensichtlich hätte sein sollen. OpenCloud hat sich deshalb vorgenommen, ohne Handbuch benutzbar zu sein. Gemeint ist eine Oberfläche, die sich so verhält, wie man es aus dem Dateimanager des eigenen Rechners kennt. An jeder Stelle soll sie zeigen, was im Moment geschieht. Messen lässt sich dieser Anspruch an den kleinen Handgriffen, die in einem Team hundertfach am Tag vorkommen, weil jede Abweichung dort zu einer Frage an die Kollegin oder den Support wird. OpenCloud 9.3.0 räumt eine Reihe solcher Stellen auf.
 
-## Was man tun will, liegt dort, wo man es sucht
+## Schnellanlage über der Dateiliste und mehr
 
 Wer eine neue Notiz anlegen will, fand den Weg bisher über das Menü „New“, was sich herumsprechen musste. Jetzt bietet eine Zeile über der Dateiliste die häufigsten Dateitypen direkt an, Notiz, Textdokument und Präsentation. Ein Klick öffnet die neue Datei. Die Zeile erscheint nur dort, wo man Dateien anlegen darf. Auf dem Smartphone zeigt sie Symbole statt Beschriftungen. Für Entwickler ist sie zugleich ein Erweiterungspunkt, an dem sich Apps mit ihren Dateitypen eintragen können; das Whiteboard Excalidraw wird das als Nächstes tun.
 
@@ -20,7 +20,7 @@ Favoriten waren bisher nur für Dateien und Ordner im eigenen Bereich möglich, 
 
 In Ordnern mit Hunderten oder Tausenden Dateien lässt sich die Seitennavigation durch fortlaufendes Scrollen ersetzen, wie man es von Webseiten und Apps kennt, indem man in den Ansichtsoptionen bei „Items per page“ die Option „All“ wählt. Standard bleibt die Seitennavigation, weil Screenreader mit ihr besser zurechtkommen. Der Beitrag kam aus der Community, von @eriktews.
 
-## Die Oberfläche sagt, was sie weiß
+## Details zu Links und mehr
 
 Ein Handbuch wird auch dort nötig, wo eine Software Informationen hat, sie aber nicht zeigt. Öffentliche Links haben einen Eintrag „Details“ erhalten, der anzeigt, wann ein Link angelegt wurde, ob er ein Passwort hat, wann er abläuft und vor allem, wer ihn erstellt hat. Wer in einem Team-Space aufräumt und auf einen alten Link stößt, weiß damit, wen er fragen kann, statt den Link im Zweifel zu löschen oder aus Unsicherheit bestehen zu lassen.
 

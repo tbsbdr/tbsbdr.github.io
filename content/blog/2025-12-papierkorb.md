@@ -24,7 +24,7 @@ Wer Urlaubsfotos sortiert, klickt sich durch Hunderte Bilder und behält die bes
 
 Seit 3.0.0 haben mehrere Rolling Releases die Bedingungen fürs Löschen verbessert. Wer einen Fehler macht, soll ihn sofort und ohne Umweg zurücknehmen können, damit man gar nicht erst zögert.
 
-## Löschen, wo man gerade ist
+## Löschen in Vorschau und Apps
 
 Bis Version 3.0.0 musste man zum Löschen eine geöffnete Datei schließen, sie in der Dateiliste wiederfinden und dort löschen. Wer Fotos sortiert, verliert dabei den Vergleich mit dem vorigen Bild, und in einer langen Liste erwischt man leicht die Nachbardatei. Der Vorschlag, direkt in der Vorschau zu löschen, kam aus der Community. Seit 3.0.0 gibt es „Delete“ im Kontextmenü der oberen Leiste jeder App, in den Aktionen der rechten Seitenleiste und in der Bildvorschau als Schaltfläche in der Steuerleiste. Dort reicht auch die Tastatur: Entf, Strg+Rücktaste oder am Mac ⌘+Rücktaste schieben das angezeigte Bild in den Papierkorb, und die Vorschau zeigt das nächste Bild. Man darf die Datei dafür allerdings löschen. Fehlt dieses Recht, erscheint die Schaltfläche nicht.
 
@@ -34,7 +34,7 @@ Bis Version 3.0.0 musste man zum Löschen eine geöffnete Datei schließen, sie 
 
 Eine Ausnahme gilt für Dokumente, die gerade in Collabora geöffnet sind. Sie sind gesperrt, und der Versuch, sie zu löschen, schlug bisher mit einer Fehlermeldung fehl. Seit 3.7.0 ist „Delete“ bei einer einzelnen gesperrten Datei ausgegraut, und ein Tooltip sagt warum: „Datei kann nicht gelöscht werden, da sie momentan gesperrt ist.“ Ein Nutzer hatte das gemeldet, nachdem er aus dem Tab-Menü von Collabora heraus löschen wollte.
 
-## Rückgängig, ohne den Papierkorb zu öffnen
+## Undo nach dem Löschen
 
 Nach dem Löschen meldet OpenCloud, dass etwa „Urlaub-017.jpg“ in den Papierkorb verschoben wurde. In dieser Meldung steht seit 3.7.0 die Schaltfläche „Undo“. Ein Klick stellt die Dateien an ihrem alten Ort wieder her, und im geöffneten Ordner erscheinen sie ohne Neuladen. Solange die Meldung sichtbar ist, also sieben Sekunden lang, funktioniert auch Strg+Z oder ⌘+Z. Das gilt auch, wenn man mehrere Dateien auf einmal gelöscht hat. Damit verhält sich OpenCloud wie der Dateimanager des eigenen Rechners. Der Wunsch kam aus dem Alltag: Wer Fotos durchsieht und dabei eines zu viel löscht, will nicht erst in den Papierkorb navigieren. In 4.1.0 kamen zwei Korrekturen dazu. Seitdem lässt sich dieselbe Löschung nicht mehr zweimal zurücknehmen, und auch in Projekt-Spaces erscheint die zurückgeholte Datei sofort wieder in der Liste.
 
@@ -44,7 +44,7 @@ Nach dem Löschen meldet OpenCloud, dass etwa „Urlaub-017.jpg“ in den Papier
 
 Die Funktion hat Grenzen. Sie steht im persönlichen Bereich und in Projekt-Spaces zur Verfügung, aber nicht in Ordnern, die andere mit einem geteilt haben. Auf Servern ohne Papierkorb fehlt sie ebenfalls. Ist die Meldung verschwunden, liegen die Dateien weiter im Papierkorb ihres Spaces und lassen sich über „Deleted files“ und „Restore“ zurückholen.
 
-## Ein Papierkorb, der zeigt, was drin ist
+## Übersicht aller Papierkörbe
 
 Unter „Deleted files“ hat jeder Space seinen eigenen Papierkorb. Wer in vielen Spaces mitarbeitet, sah dort bis 3.2.0 eine lange Liste und musste jeden Eintrag öffnen, um herauszufinden, ob überhaupt etwas darin lag. Mit 3.2.0 meldet der Server für jeden Space, ob sein Papierkorb gelöschte Elemente enthält, und die Übersicht zeigt das an. Oberhalb der Liste steht, wie viele Papierkörbe es insgesamt gibt und wie viele davon leer sind. In den Ansichtsoptionen lässt sich „Show empty trash bins“ abschalten, sodass nur noch die übrig bleiben, die etwas enthalten. Standardmäßig ist die Option eingeschaltet. In 4.1.0 bekam ein leerer Papierkorb zusätzlich ein eigenes Symbol, weil der bisherige kleine Farbunterschied kaum auffiel.
 

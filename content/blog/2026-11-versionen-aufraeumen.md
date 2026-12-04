@@ -1,6 +1,6 @@
 ---
 date: 2026-11-14
-title: "Version Cleanup: Bisher war die Zeitmaschine in OpenCloud teuer, Version Cleanup bringt endlich Erleichterung"
+title: "Version Cleanup: alte Versionen automatisch ausdünnen"
 kicker: "OpenCloud · Versionen aufräumen"
 description: "OpenCloud hebt jede Fassung einer Datei auf, damit sich jeder Fehler zurücknehmen lässt, bisher allerdings ohne Grenze. Ab Version 9.3.0 dünnt eine Strategie alte Versionen aus: In der letzten Stunde bleibt eine pro Minute, später eine pro Stunde, Tag und Woche, auf Wunsch kombiniert mit festen Altersgrenzen. Ein Probelauf zeigt vorab, was gelöscht würde und wie viel Speicher frei wird."
 themen: [OpenCloud, Tech, Souveränität]
@@ -12,7 +12,7 @@ Solange jede Person ihre eigene Fassung eines Dokuments auf dem eigenen Rechner 
 
 Eine solche Quelle muss deshalb belastbar sein, technisch ebenso wie im Erleben derer, die mit ihr arbeiten. Wer befürchtet, mit einer Änderung etwas kaputt zu machen, das sich nicht reparieren lässt, fasst ein gemeinsames Dokument im Zweifel nicht an, legt sich lieber eine private Kopie an und kehrt damit zu genau dem Zustand zurück, den gemeinsame Ablagen überwinden sollten. Dagegen helfen Versionen. Jedes Speichern hält den vorherigen Stand fest, sodass sich jeder Schritt zurücknehmen lässt, ob er vor einer Minute oder vor einem halben Jahr geschah. OpenCloud formuliert diesen Anspruch in seinem Produktverständnis knapp: Jede Änderung ist sichtbar und wiederherstellbar, kaputt machen kann man nichts.
 
-## Der Preis der Sicherheit
+## Speicherbedarf unbegrenzter Versionen
 
 Diese Zeitmaschine hat bisher einen Preis gehabt, der mit jeder Stunde gemeinsamer Arbeit wuchs. OpenCloud hat Versionen nie gelöscht, weshalb eine Kalkulation, die ein Team ein Jahr lang an jedem Arbeitstag bearbeitet, mehr als zweihundertmal auf der Platte liegt, gesichert und repliziert. Den Stand von gestern Nachmittag braucht jemand vielleicht noch heute, den vom vergangenen März kaum jemand. Trotzdem kosteten beide gleich viel Speicher. Betreiber standen vor einer unbefriedigenden Wahl: den Haufen wachsen lassen oder die Versionierung abschalten und damit die Sicherheit aufgeben, die gemeinsames Arbeiten erst angstfrei macht. Der Wunsch nach einem dritten Weg steht seit August 2025 als Issue im Repository und hat dort 31 Reaktionen gesammelt.
 
@@ -20,7 +20,7 @@ Mit OpenCloud 9.3.0 lässt sich die Zeitmaschine behalten, ohne dass sie überl�
 
 Wo Betreiber feste Grenzen brauchen, lässt sich `auto` mit ihnen verbinden. Die Strategie `7d, auto, 90d` lässt alles aus der letzten Woche unangetastet, dünnt bis zu neunzig Tagen aus und löscht, was älter ist; `10` behält die zehn neuesten Versionen, `30d` alles aus dreißig Tagen. Gesetzt wird sie in `STORAGE_USERS_REVISIONS_CLEANUP_STRATEGY`, standardmäßig ist die Funktion ausgeschaltet.
 
-## Ausdünnen, ohne das Versprechen zu brechen
+## Ausdünnen mit festen Ausnahmen
 
 Damit das Aufräumen keine Fassung kostet, die noch gebraucht wird, gelten feste Ausnahmen. Der aktuelle Inhalt einer Datei bleibt immer unberührt, Dateien mit einem Upload in Verarbeitung überspringt die Bereinigung. Nach einer Wiederherstellung bleibt die Version des ersetzten Inhalts erhalten, bis sich die Datei erneut ändert, selbst wenn eine Altersgrenze sie sonst erfassen würde. Wer versehentlich die falsche Fassung zurückgeholt hat, kann auch diesen Schritt zurücknehmen.
 

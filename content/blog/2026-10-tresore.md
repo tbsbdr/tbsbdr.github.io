@@ -11,7 +11,7 @@ aliases: [/2026/08/tresore/]
 
 Eine selbst betriebene Cloud löst ein Problem, aber nicht jedes. Wer OpenCloud im eigenen Haus betreibt, weiß, wo die Daten liegen und wer die Server wartet. Für die Menschen, die die Cloud nutzen, ändert das wenig: Sie müssen weiterhin darauf vertrauen, dass niemand mit Zugriff auf den Server, den Speicher oder die Backups ihre Dateien öffnet. Für die meisten Dokumente ist dieses Vertrauen angemessen. Bei Recherchematerial und Quellen, Gesundheitsdaten, Personalakten oder Mandantenunterlagen reicht es oft nicht. Wer sie trotzdem in der Cloud ablegen wollte, musste sie bisher in ein verschlüsseltes Archiv packen, das man vor jeder Änderung herunterlädt, entpackt und wieder hochlädt.
 
-## Verschlüsselt, bevor die Datei den Rechner verlässt
+## E2EE im Browser
 
 OpenCloud 7.5.0 bringt dafür Tresore. Ein Tresor ist ein Ordner oder ein ganzer Space, in dem alle Dateien verschlüsselt liegen. Angelegt wird er über „New“ und „Folder“: Im Dialog gibt es den Schalter „End-to-end encrypt this folder“, danach setzt man eine Passphrase. Der Ordner bekommt die Endung `.vault` und in der Dateiliste ein Schloss. Für Spaces gibt es denselben Schalter beim Anlegen.
 
@@ -45,7 +45,7 @@ Einen Tresor teilt man wie einen Ordner mit anderen Personen in OpenCloud. Die P
 
 {{< figure src="/images/posts/tresore/teilen-panel.png" width="350" alt="Freigabe-Panel von Personnel-Files.vault: oben „Share with people“ mit Suchfeld, darunter „Public links“ mit „This folder has no public link.“ und „You do not have permission to create public links.“" caption="Teilen mit Personen geht, öffentliche Links lassen sich für einen Tresor nicht anlegen (OpenCloud 7.5.0)." >}}
 
-## Das Format von rclone
+## Kompatibel mit rclone crypt
 
 Für die Tresore nutzt OpenCloud das Format von rclone crypt. rclone ist ein freies Kommandozeilenwerkzeug, das seit Jahren Daten zwischen Cloud-Speichern kopiert, synchronisiert und einbindet. Ein Tresor aus OpenCloud ist für rclone ein ganz normales Crypt-Verzeichnis mit Standardeinstellungen: `filename_encryption = standard`, `directory_name_encryption = true` und ohne zweites Passwort (`password2`).
 
@@ -53,7 +53,7 @@ Damit bleiben die Daten auch ohne OpenCloud lesbar. Wer den verschlüsselten Ord
 
 Der Desktop-Client und die mobilen Apps von OpenCloud können mit Tresoren nichts anfangen. Sie zeigen verschlüsselte Dateien verschlüsselt an, und was man über sie in einen Tresor legt, landet unverschlüsselt dort. Laut Dokumentation sollen sie für Tresore nicht verwendet werden.
 
-## Was der Server nicht mehr kann
+## Keine Suche, keine Thumbnails
 
 Wenn der Server die Dateien nicht lesen kann, fällt alles weg, was der Server für die Nutzenden erledigt. Vorschaubilder in der Dateiliste fehlen, Bilder öffnet die Vorschau-App trotzdem, weil der Browser sie dafür selbst entschlüsselt. Die Suche findet nichts in einem Tresor. Office-Dokumente lassen sich nicht in Collabora öffnen, und seit 8.0.0 ist auch das gemeinsame Schreiben im Editor in Tresoren abgeschaltet. Direkt im Tresor anlegen lassen sich nur Dateien für den eingebauten Editor wie Markdown, alles andere kommt per Upload hinein. Verschieben, Kopieren und Einfügen in einen Tresor hinein oder aus ihm heraus ist gesperrt, ebenso Favoriten und das Herunterladen von Teilen eines Tresors als Archiv. Bild, Beschreibung und README lassen sich für verschlüsselte Spaces nicht setzen.
 
@@ -65,7 +65,7 @@ Eine weitere Grenze ist technischer Natur. In 8.1.0 liest der Browser jede Datei
 
 Die Fixes nach 7.5.0 betreffen vor allem den Alltag: Ein deaktivierter Space wird in 8.1.0 automatisch gesperrt, die eigenen Aktionen zum Entsperren sind entfallen, weil man einen Tresor einfach durch Öffnen entsperrt, und der Brotkrumenpfad zeigt das Schloss in jedem Unterordner.
 
-## Für Admins: standardmäßig an
+## Admins: standardmäßig aktiv
 
 Die Tresore stecken in der Web-App `rclone-crypt`. Erste Teile waren schon in 7.3.0 enthalten, in die Standardliste der Apps kam sie mit 7.5.0. Seitdem steht der Schalter für verschlüsselte Ordner allen zur Verfügung, die Ordner anlegen dürfen. Abschalten lässt sich das für die ganze Instanz, indem man die Liste der Kern-Apps in `WEB_UI_CORE_APPS` ohne `rclone-crypt` setzt, etwa `files,search,text-editor,pdf-viewer,external,admin-settings,epub-reader,preview,app-store`. Die Variable ersetzt die ganze Liste, alle anderen Apps müssen also mit hinein. Damit verschwindet die Funktion in der Weboberfläche. Wer per WebDAV und rclone selbst verschlüsselte Dateien hochlädt, wird dadurch nicht aufgehalten.
 

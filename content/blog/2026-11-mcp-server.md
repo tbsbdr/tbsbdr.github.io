@@ -1,6 +1,6 @@
 ---
 date: 2026-11-24
-title: "Rede mit deinen Dateien"
+title: "KI-Assistenten mit OpenCloud verbinden: der MCP Server"
 kicker: "OpenCloud · MCP-Server"
 description: "In Dateien steckt viel Wissen, das niemand findet, weil man dafür wissen muss, wo es liegt. Der OpenCloud MCP Server verbindet einen KI-Assistenten mit OpenCloud, der dann sucht, liest, zusammenfasst und auf Wunsch Dateien ablegt oder teilt. Er arbeitet immer mit den Rechten der fragenden Person, legt keine Kopie der Daten an und funktioniert auch mit lokal betriebenen Modellen."
 themen: [OpenCloud, KI, Souveränität]
@@ -18,7 +18,7 @@ Wie viel ein solcher Assistent leistet, hängt davon ab, wie viele Systeme er er
 
 Als Gegenstelle kommen Claude, Chat-Oberflächen wie LibreChat und Open WebUI sowie lokal betriebene Modelle in Frage, etwa über Ollama oder vLLM; in Tests liefern auch offene Modelle wie Qwen brauchbare Ergebnisse. Wer kein Dokument an einen externen Anbieter senden will, betreibt Modell, Chat-Oberfläche und OpenCloud im eigenen Rechenzentrum und bekommt dieselben Werkzeuge. Viele Organisationen schalten einen Router wie LiteLLM zwischen Oberfläche und Modell, um Budgets und Nutzung pro Team zu steuern. In diese Architektur fügt sich der MCP-Server als weiterer Baustein ein.
 
-## Ohne Kopie und mit den eigenen Rechten
+## Keine Kopie, eigene Rechte, Read-only
 
 Einem Assistenten die eigene Ablage zu öffnen, kommt nur in Frage, wenn dabei die über Jahre gepflegten Berechtigungen gelten. Manche KI-Dienste laden Dokumente in einen Index des KI-Anbieters, wo sie als Kopie mit eigenen Zugriffsregeln weiterleben, getrennt von den Berechtigungen der Organisation. Der OpenCloud MCP Server legt weder einen Index noch einen Cache noch eine Hintergrundkopie an. Er ruft OpenCloud in dem Moment auf, in dem eine Frage es erfordert, immer als die Person, die fragt, weshalb der Assistent genau das sieht, was diese Person in der Weboberfläche sehen würde. Ein Space, auf den sie keinen Zugriff hat, bleibt auch für das Modell unsichtbar.
 

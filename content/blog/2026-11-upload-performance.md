@@ -1,6 +1,6 @@
 ---
 date: 2026-11-26
-title: "Von elf Sekunden auf wenige Millisekunden"
+title: "Uploads mit 10.000 Dateien: von 11 Sekunden auf Millisekunden"
 kicker: "OpenCloud · Upload-Performance"
 description: "Bei Uploads mit zehntausend Dateien fror die Weboberfläche von OpenCloud sekundenlang ein, weil mehrere Stellen im Browser quadratisch viel Arbeit erzeugten. Sammelaufrufe statt Einzelschritten, Namensverzeichnisse statt verschachtelter Schleifen und ein gedrosseltes Neuzeichnen bringen einzelne Schritte von über elf Sekunden auf wenige Millisekunden. Die Muster dahinter finden sich in vielen Single-Page-Apps."
 themen: [OpenCloud, Tech]
@@ -21,11 +21,11 @@ Gefunden wurden sie mit Benchmarks in Vitest, die gegen echte Pinia-Stores laufe
 | Fortschrittsanzeige mit 1.000 Einträgen, Rechenzeit | 3,5 s | 6 ms |
 | Ordner mit 100 × 100 Dateien einlesen | 1,3 s | 0,7 s |
 
-## Zustand pro Element statt im Stapel
+## Sammelaufrufe statt Einzelschritte in Uppy
 
 Der teuerste Posten lag am Ende des Uploads. Nach einer erfolgreichen Übertragung entfernte die Weboberfläche jede Datei einzeln aus der Upload-Bibliothek Uppy. Jeder dieser Schritte kopierte den gesamten Zustand der Bibliothek. Zehntausend Dateien bedeuteten damit zehntausend Kopien eines Objekts mit zehntausend Einträgen. Ein einziger Aufruf, der alle Dateien auf einmal entfernt, bringt den Schritt von 11,6 Sekunden auf 3,7 Millisekunden. Fünftausend Namenskonflikte mit „Keep both“ aufzulösen dauerte aus verwandten Gründen 1,7 Sekunden und braucht jetzt 8,4 Millisekunden.
 
-## Schleifen in Schleifen
+## Namensverzeichnis statt verschachtelter Schleifen
 
 Vor dem Upload prüft die Weboberfläche, ob Dateien gleichen Namens im Ziel bereits existieren und ob das Kontingent reicht. Die Konfliktprüfung verglich dafür jede neue Datei mit dem gesamten Inhalt des Zielordners, was bei zehntausend Dateien in einen ebenso großen Ordner auf hundert Millionen Vergleiche hinauslief. Ein Verzeichnis der vorhandenen Namen, einmal pro Upload angelegt, macht daraus zehntausend Nachschlagevorgänge. Die Prüfung des Kontingents greift auf dasselbe Verzeichnis zurück, statt den Ordner ihrerseits für jede Datei zu durchsuchen. Dateien innerhalb eines gezogenen Ordners überspringen die Suche vollständig, weil sie im Ziel noch nicht existieren können. Nach demselben Muster prüft die Weboberfläche jetzt, ob eine Datei, die während eines laufenden Uploads hinzukommt, bereits übertragen wird.
 

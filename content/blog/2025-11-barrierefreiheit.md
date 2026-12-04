@@ -12,7 +12,7 @@ Wer mit Screenreader, Tastatur oder Vergrößerung arbeitet, merkt schnell, ob e
 
 OpenCloud hat sich vorgenommen, dass Barrierefreiheit zum Kern gehört und kein Nachtrag wird. In den Rolling Releases von 2.3.0 bis 3.6.0 zeigt sich das an drei Stellen: an Formularen und Bedienelementen, an einem Platz für die Erklärung und an Tests, die verhindern, dass neue Barrieren unbemerkt hineinkommen.
 
-## Pflichtfelder und Tastatur
+## Pflichtfelder und Tastaturbedienung
 
 Bisher hing an manchen Feldbeschriftungen ein Sternchen, das fest in den Text geschrieben war, an anderen fehlte es. Ein Screenreader las es als Teil der Beschriftung mit. Seit 2.3.0 kennt das Texteingabefeld des Design-Systems eine eigene Option für die Pflichtfeld-Markierung (web#675), seit 3.1.0 nutzen sie alle Formulare, in denen ein Wert gesetzt werden muss (web#798), auch Auswahllisten. Das betrifft etwa das Anlegen von Benutzern und Gruppen in der Verwaltung, neue Spaces, Dateien und Ordner, das Umbenennen, das Passwort für einen Link und das Erstellen von App-Tokens. Das rote Sternchen steht jetzt überall an derselben Stelle neben der Beschriftung und ist für Screenreader ausgeblendet. Ein `aria-required` setzt die Komponente in diesem Stand nicht; als Pflichtfeld angekündigt wird das Feld vom Screenreader also nicht.
 
@@ -28,7 +28,7 @@ Mit 3.1.0 hat das Kontextmenü für Dateien statt mehrerer Einträge „Open wit
 
 {{< video src="/images/posts/barrierefreiheit/kontextmenue-tastatur.mp4" poster="/images/posts/barrierefreiheit/kontextmenue-tastatur-poster.png" >}}Kontextmenü nur mit der Tastatur: Mit Tab auf das Drei-Punkte-Menü von „Readme.txt“, Enter öffnet es, und sobald „Open with...“ den Fokus bekommt, klappt das Untermenü mit „Text Editor“ und „CollaboraOnline“ auf. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.7.0).{{< /video >}}
 
-## Ein Platz für die Erklärung zur Barrierefreiheit
+## Link zur Barrierefreiheitserklärung
 
 Die Erklärung zur Barrierefreiheit muss dort auffindbar sein, wo die Anwendung genutzt wird. Seit 3.1.0 gibt es dafür im Theme von OpenCloud einen eigenen Eintrag `common.urls.accessibility` (opencloud#1108). Ist er gesetzt, erscheint unten im Benutzermenü neben „Imprint“ und „Privacy“ ein Link „Accessibility“ (web#861). Im mitgelieferten Theme ist der Eintrag leer, der Link erscheint also erst, wenn der Betreiber ihn einträgt.
 
@@ -46,7 +46,7 @@ Eingetragen wird er in der Datei `theme.json`. Eigene Themes legt man im Verzeic
 
 Den Text der Erklärung liefert OpenCloud nicht mit. Er hängt vom eigenen Betrieb ab, von der eingesetzten Version, den aktivierten Apps und dem Kontakt für Rückmeldungen, und muss deshalb von der Stelle stammen, die OpenCloud betreibt.
 
-## Tests, die neue Barrieren aufhalten
+## Automatisierte a11y-Tests in der CI
 
 Einzelne Verbesserungen helfen wenig, wenn die nächste Änderung an anderer Stelle eine neue Barriere einbaut. Seit 3.1.0 prüfen deshalb automatische Tests die Weboberfläche mit axe, einem verbreiteten Prüfwerkzeug für Barrierefreiheit (web#819), seit 3.2.0 laufen sie bei jeder Änderung in der CI mit (web#886). Geprüft wird gegen die Regeln für WCAG 2.0 und 2.1 auf den Stufen A und AA sowie gegen die Best Practices von axe. Dazu gehören fehlende Namen von Knöpfen und Links, ungültige Attribute und zu geringe Farbkontraste.
 

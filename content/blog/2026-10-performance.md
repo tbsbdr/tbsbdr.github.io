@@ -12,19 +12,19 @@ Ob sich eine Weboberfläche schnell anfühlt, entscheidet sich selten auf dem Re
 
 Die Arbeit daran verteilt sich über rund acht Monate und etwa zwanzig Pull Requests, einen großen Umbau gab es nicht. Viele Änderungen folgen denselben drei Regeln: nur laden, was zu sehen ist, nur neu zeichnen, was sich geändert hat, und Bilder in der Größe anfordern, in der sie angezeigt werden. Wo es Messungen gibt, stehen sie in den Pull Requests und Issues.
 
-## Nur laden, was im Bild ist
+## Lazy Loading für Vorschau und Kacheln
 
 Den Anfang machte im Februar die Vorschau-App (5.1.0). In großen Fotoordnern forderte sie Bilder in voller Auflösung an, auch für die Filmleiste am unteren Rand. Seitdem lädt nur das gerade angezeigte Bild in hoher Qualität. Die Filmleiste bekommt kleine Vorschaubilder, und zwar nur für die Einträge, die im sichtbaren Bereich liegen. Wer schnell durch die Bilder blättert, bricht laufende Anfragen ab, statt sie im Hintergrund weiterlaufen zu lassen. Das entlastet den Browser und den Server, auf langsamen Verbindungen besonders.
 
 Dasselbe Prinzip half in 7.4.0 der Kachelansicht. Beim Öffnen eines Ordners berechnete sie den Link für jede einzelne Datei, auch für die weit unterhalb des sichtbaren Bereichs. Ein Ordner mit 250 Dateien brauchte laut Issue ein bis zwei Sekunden. Jetzt entstehen die Links nur für Kacheln im sichtbaren Bereich.
 
-## Nur neu zeichnen, was sich ändert
+## Weniger Re-Renders in langen Listen
 
 Ebenfalls in 7.4.0 ging es um eine Verzögerung, die schon ab hundert Dateien auffiel: Wer eine einzelne Datei auswählte, wartete spürbar. Der Grund war, dass die Auswahl als Liste von IDs an die gesamte Tabelle übergeben wurde. Jede Änderung zeichnete deshalb alle Zeilen neu und rechnete für jede Zeile Hilfsfunktionen erneut durch. Heute liest jede Zeile ihren Auswahlzustand selbst aus dem Store und zeichnet sich nur neu, wenn er sich ändert. Ob eine Datei ausgewählt ist, beantwortet ein Set mit einem Nachschlagen statt einer Suche durch ein Array. Die Kachelansicht bekam dieselbe Änderung.
 
 Bei sehr langen Listen in der Administration lag der Fehler woanders. Die Einstellung „Items per page“ wird asynchron aus der URL gelesen und stand beim ersten Zeichnen noch nicht zur Verfügung. Die Paginierung gab in diesem Moment die ganze Liste zurück, bei 6.000 Gruppen rund 90.000 DOM-Knoten, bevor sie auf 50 Einträge zurückschaltete. Mit einem Standardwert für diesen Moment sank die Ladezeit der Liste in der Messung im Pull Request von 5.172 auf 509 Millisekunden. In der Nutzerliste lädt die Oberfläche Nutzer, Gruppen und Rollen jetzt parallel und fragt die Mitglieder der Gruppen nicht mehr mit ab, die dort ohnehin nicht angezeigt wurden. Der Gruppenfilter öffnet sich dadurch bei rund 6.000 Nutzern und Gruppen nach 25 statt nach 1.219 Millisekunden. Die Listen von Freigaben, Space-Mitgliedern und Gruppenmitgliedern in der Seitenleiste sind seitdem ebenfalls paginiert.
 
-## Vorschaubilder in passender Größe
+## Thumbnails in passender Größe
 
 Kurz nach 7.4.0 meldete ein Nutzer aus der Community, dass das Scrollen in einem Ordner mit mehr als 550 Einträgen in Safari zäh geworden sei. Bei der Analyse fanden sich mehrere Ursachen. Jede Kachel forderte ihr Vorschaubild in 1000 × 1000 Pixeln an, rund 816 KB groß und dekodiert etwa 4 MB im Speicher, für eine Fläche von 316 × 178 Pixeln. Bei 500 Kacheln kamen so rund 400 MB Bilddaten zusammen. Freigegeben wurde davon nichts, und der Cache fasste 250 Einträge, sodass bei einer Seite mit 500 Einträgen die zweite Hälfte die erste verdrängte. In WebKit lag die mittlere Zeit pro Frame bei 80 Millisekunden, mit blockierten Vorschaubildern bei 32.
 
@@ -34,7 +34,7 @@ Seinen Umfang misst der Cache seitdem in Bytes statt in Einträgen, mit einem Bu
 
 In 8.0.0 folgten zwei weitere Funde. Jeder Listeneintrag hatte einen eigenen IntersectionObserver, in einem Ordner mit 500 Einträgen also 500 Stück. Jetzt teilen sich alle einen. Hauptursache der Probleme in Safari waren laut Pull Request aber CSS-Klassen mit dem Selektor `:has()` im Bereich der Sammelaktionen, mit denen Safari schlecht zurechtkommt. Seit sie entfernt sind, gilt das gemeldete Issue als behoben. Laut Release Notes halten Kacheln und Vorschaubilder in einem Ordner mit 1.000 Fotos nun auch schnellem Scrollen stand. Messwerte nach den Änderungen nennen die Issues nicht.
 
-## Weniger laden beim Start
+## Code-Splitting und kleinere Bundles
 
 Wie lange die Oberfläche nach dem Aufruf leer bleibt, hing lange an Dingen, die für den ersten Bildschirm gar nicht nötig sind. In 6.2.0 teilte das Team große JavaScript-Pakete auf und ließ mehrere Anfragen beim Start parallel statt nacheinander laufen, darunter die Webfinger-Abfrage und die Capabilities. Auf einer gedrosselten „Slow 4G“-Verbindung sank die Ladezeit in der Messung des Entwicklers von etwa 16,4 auf 14 Sekunden.
 

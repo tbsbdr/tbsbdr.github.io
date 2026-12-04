@@ -10,7 +10,7 @@ slug: texteditor
 
 Ein großer Teil dessen, was Teams ablegen, besteht aus Text ohne Layout: das Protokoll der Montagsrunde, eine Checkliste für neue Kolleginnen, die Notiz zu einem Kundengespräch, eine `docker-compose.yml` oder eine `.env`-Datei. Für solche Dateien ein Office-Programm zu starten, ist zu viel. Sie herunterzuladen, lokal zu ändern und wieder hochzuladen, ist umständlich und erzeugt Kopien, von denen später niemand weiß, welche die aktuelle ist. OpenCloud bringt deshalb einen Texteditor mit, der im Browser läuft und Dateien dort ändert, wo sie liegen. Mit 4.1.0 ist er an mehreren Stellen erwachsener geworden.
 
-## Markdown ist der Normalfall
+## Markdown mit Vorschau
 
 Markdown ist das Format, auf das der Editor ausgelegt ist. Öffnet man eine Datei mit der Endung `.md` oder `.markdown`, teilt sich das Fenster: links der Text, rechts die formatierte Vorschau, die sich beim Tippen mitändert. Eine Werkzeugleiste bietet seit 3.7.0 eine feste Auswahl: fett, unterstrichen, kursiv, Überschrift, durchgestrichen, hoch- und tiefgestellt, Zitat, Aufzählung, nummerierte Liste, Aufgabenliste, Code im Text und als Block, Link, Bild und Tabelle, dazu Rückgängig, Wiederherstellen und zwei Schalter für die Vorschau. Die Markdown-Zeichen muss man dafür nicht kennen; wer sie kennt, tippt sie direkt.
 
@@ -28,7 +28,7 @@ Im Menü „New“ der Dateiliste stehen eine einfache Textdatei und eine Markdo
 
 Zwei Grenzen hat der Editor. Bilder, die man über die Werkzeugleiste einfügt, landen als Base64-Daten direkt in der Markdown-Datei und nicht als eigene Datei im Ordner. Das hält alles in einer Datei zusammen, macht sie aber schnell groß. Ab 2 MB warnt OpenCloud vor dem Öffnen, dass die Datei die empfohlene Größe für die Bearbeitung überschreitet. Man kann trotzdem weitermachen. Außerdem ist der Editor ein Werkzeug für eine Person zur Zeit: Gemeinsames Bearbeiten in Echtzeit wie in Collabora gibt es hier nicht.
 
-## Mehr als `.txt`
+## 36 Formate
 
 Bis 3.0.0 öffnete der Editor neun Endungen: `txt`, `md`, `markdown`, `js`, `json`, `xml`, `py`, `php` und `yaml`. Im Issue web#839 schrieb ein Nutzer, er wolle auch eine `Cargo.toml` im Browser ansehen und ändern können, und schlug vor, Textdateien am Inhalt zu erkennen, so wie es das Linux-Kommando `file` tut. Das Entwicklungsteam lehnte die Erkennung am Inhalt ab, weil der Server dafür beim Anzeigen jeder Dateiliste in die Dateien schauen müsste. Stattdessen erweiterte web#848 die Liste der Endungen. Seit 3.1.0 sind es 36, darunter `html`, `css`, `scss`, `ts`, `vue`, `c`, `cpp`, `java`, `sh`, `bat`, `yml`, `toml`, `ini`, `conf`, `env`, `csv`, `tsv`, `log`, `ics` und `rtf`.
 
@@ -48,7 +48,7 @@ Alle Formate außer Markdown behandelt der Editor als reinen Text, ohne Vorschau
 
 Der Editor ersetzt keine Entwicklungsumgebung. Er prüft keine Syntax, vervollständigt nichts und kennt keine Projektstruktur. Für die kleine Änderung an einer Konfiguration, ohne Terminal und ohne Synchronisation auf den eigenen Rechner, reicht er.
 
-## Die README.md steht über dem Ordner
+## README.md über der Dateiliste
 
 Wer Software auf GitHub oder GitLab ansieht, kennt das: Liegt in einem Ordner eine README, erscheint sie unter der Dateiliste und erklärt, was der Ordner enthält. OpenCloud macht das seit 4.1.0 ebenso, nur oben (web#1708). Enthält ein Ordner eine Datei namens `README.md`, zeigt OpenCloud ihren Inhalt formatiert über der Dateiliste. Groß- und Kleinschreibung spielen keine Rolle. Ist der Text höher als 300 Pixel, klappt OpenCloud ihn ein und bietet „Show more“ an. Die Anzeige ist nur zum Lesen da; zum Ändern öffnet man die Datei im Editor.
 

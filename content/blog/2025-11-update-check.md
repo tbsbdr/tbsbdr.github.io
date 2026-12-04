@@ -1,6 +1,6 @@
 ---
 date: 2025-11-18
-title: "In-App-Hinweis für Security-Updates"
+title: "In-App-Hinweis für Updates"
 kicker: "OpenCloud · Update-Check"
 description: "Bei einem Cloud-Dienst zum Mieten kümmert sich der Anbieter um Updates, wer selbst betreibt, muss sie bemerken. Seit OpenCloud 3.6.0 fragt die Weboberfläche beim Laden ab, ob es eine neuere Version gibt, und zeigt das Ergebnis unauffällig unter der Versionsnummer an. Übertragen werden Versionsnummer, Release-Kanal und ein SHA-256-Hash der Server-URL. Der Check ist standardmäßig eingeschaltet und lässt sich mit `FRONTEND_CHECK_FOR_UPDATES=false` abschalten."
 themen: [OpenCloud, Tech]
@@ -18,7 +18,7 @@ Seit Version 1.0.0 vom Februar 2025 erscheint OpenCloud als Rolling Release im A
 
 Zwischen 1.0.0 und 3.7.0 sind so 14 Rolling Releases erschienen. Wer auf diesem Kanal bleiben will, sollte also ungefähr alle drei Wochen aktualisieren. Genau dafür ist ein Hinweis in der Oberfläche nützlich.
 
-## Was der Update-Check anzeigt
+## Anzeige in der Web UI
 
 Mit OpenCloud 3.6.0 steht unten in der linken Seitenleiste unter der Versionsnummer, ob es etwas Neues gibt. Während der Abfrage erscheint „Checking for updates“, danach entweder „Up to date“ mit einem Häkchen oder „Version x.y.z available“. Ein Klick auf diesen Hinweis öffnet die Release Notes der neuen Version. Banner, Pop-ups oder Erinnerungen per E-Mail gibt es nicht, die Information steht dort, wo man auch die eigene Version abliest.
 
@@ -34,7 +34,7 @@ Die Abfrage läuft einmal beim Laden der Oberfläche, nicht in regelmäßigen Ab
 
 {{< figure src="/images/posts/update-check/admin-verfuegbar.png" width="350" alt="Admin-Einstellungen, Abschnitt „Info“: „Version 3.7.0“, darunter „Version 4.0.0 available“." caption="Derselbe Hinweis steht in den Admin-Einstellungen unter „General“ (Antwort des Update-Servers simuliert)." >}}
 
-## Was übertragen wird
+## Datenschutz: Version, Edition, Hash
 
 Die Anfrage geht an `https://update.opencloud.eu/server.json` und enthält drei Parameter:
 
@@ -46,7 +46,7 @@ Die Server-URL wurde zunächst im Klartext mitgeschickt. Noch vor dem Release vo
 
 Benutzernamen, Dateien oder Inhalte gehören nicht zur Anfrage. Sie geht aber vom Browser aus, nicht vom Server. Deshalb sieht der Update-Server, wie bei jeder Anfrage aus dem Browser, die IP-Adresse und die üblichen Header des Browsers. Weil die Anfrage an eine andere Domain geht, sendet der Browser im `Origin`-Header auch die Adresse der OpenCloud-Instanz mit. Ausgelöst wird die Abfrage bei jedem Laden der Oberfläche nach der Anmeldung und beim Öffnen eines öffentlichen Links, also nicht nur bei Admins, sondern bei allen, die OpenCloud im Browser nutzen.
 
-## Abschalten und Voraussetzungen
+## Abschalten und CSP
 
 Der Check ist standardmäßig eingeschaltet. Abschalten lässt er sich für die ganze Instanz mit der Umgebungsvariable `FRONTEND_CHECK_FOR_UPDATES=false` am OpenCloud-Dienst, in der Konfigurationsdatei heißt die Einstellung `check_for_updates`. Der Server meldet den Wert über die Capability `check-for-updates` an die Weboberfläche. Steht sie auf `false`, stellt der Browser keine Anfrage an den Update-Server und blendet den Hinweis aus.
 

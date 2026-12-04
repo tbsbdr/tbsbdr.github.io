@@ -1,6 +1,6 @@
 ---
 date: 2026-11-03
-title: "Ein Diagramm für das ganze Team, ohne extra Konto"
+title: "UML und BPMN mit Apollon in OpenCloud"
 kicker: "OpenCloud · Apollon"
 description: "Klassendiagramme, Abläufe und Geschäftsprozesse entstehen selten allein, liegen aber oft in einem eigenen Werkzeug mit eigenem Konto, getrennt von den Dokumenten, zu denen sie gehören. Mit OpenCloud 9.0.0 wurde Apollon vorgestellt, lauffähig ist es schon ab 8.1.0: ein Editor für 13 Diagrammtypen von UML bis BPMN, der an der TU München entsteht. Die Diagramme liegen als Dateien in OpenCloud, mehrere Personen bearbeiten sie gleichzeitig und sehen dabei die Cursor der anderen. Apollon ist eine Erweiterung, die Betreiber im App Store herunterladen und installieren."
 themen: [OpenCloud, UX]
@@ -12,7 +12,7 @@ Ein Diagramm ist selten das Werk einer einzelnen Person. Das Klassenmodell für 
 
 Die üblichen Wege haben jeweils einen Haken. Ein Desktop-Programm erzeugt eine Datei, die per E-Mail herumgeht und in mehreren Fassungen zurückkommt. Ein Online-Dienst für Diagramme löst das Problem der gemeinsamen Bearbeitung, verlangt aber für jede beteiligte Person ein Konto bei einem weiteren Anbieter, oft mit eigener Lizenz pro Kopf. Die Diagramme liegen dann dort und nicht neben dem Pflichtenheft, dem Prozesshandbuch oder den Seminarunterlagen, zu denen sie gehören. Wer das Projekt verlässt, nimmt den Zugang mit, und wer neu dazukommt, muss erst wissen, dass es dieses zweite Werkzeug überhaupt gibt.
 
-## Diagramme liegen bei den Dateien
+## Diagramme als .apollon-Datei
 
 Apollon dreht diese Anordnung um. Im Menü „New“ steht der Eintrag „UML diagram“, der eine Datei mit der Endung `.apollon` anlegt. Beim ersten Öffnen wählt man den Diagrammtyp aus einer Galerie mit Vorschaubildern, gegliedert in vier Gruppen: UML-Struktur (Klassen-, Objekt-, Komponenten- und Verteilungsdiagramm), UML-Verhalten (Aktivitäts-, Anwendungsfall- und Kommunikationsdiagramm), Petrinetze mit Erreichbarkeitsgraph sowie Prozesse und Logik mit Flussdiagramm, BPMN, Ablaufsprache und Syntaxbaum. Den Typ eines bestehenden Diagramms kann man später nicht mehr ändern.
 
@@ -28,7 +28,7 @@ Weil das Diagramm eine gewöhnliche Datei ist, gilt für sie alles, was für and
 
 {{< figure src="/images/posts/apollon-uml/nur-ansehen.png" width="560" alt="Dasselbe Klassendiagramm über einen öffentlichen Link mit Leserecht geöffnet: keine Palette, kein Speichern-Knopf in der Kopfleiste." caption="Über einen Link mit Leserecht fehlen Palette und Speichern, das Diagramm lässt sich nur ansehen." >}}
 
-## Gleichzeitig am selben Modell
+## Echtzeit-Collaboration mit Yjs
 
 Öffnen mehrere Personen dasselbe Diagramm, sehen alle die Änderungen der anderen sofort, dazu deren Cursor, die markierten Elemente und eine Leiste mit den Anwesenden. Ein Klick auf eine Person zeigt ihren Ausschnitt und folgt ihm. Das hilft, wenn jemand in einem großen Diagramm etwas erklärt. Die Synchronisation läuft über den Yjs-Dienst von OpenCloud, den auch der Texteditor und die Excalidraw-Erweiterung aus OpenCloud 8.1.0 nutzen. Der Yjs-Server prüft jede Verbindung gegen OpenCloud und setzt die Schreibrechte pro Datei und Person durch, deshalb kann jemand mit reinen Leserechten über diesen Weg nichts ändern.
 
@@ -36,13 +36,13 @@ Weil das Diagramm eine gewöhnliche Datei ist, gilt für sie alles, was für and
 
 Excalidraw und Apollon ergänzen sich. Excalidraw ist eine freie Zeichenfläche im Stil einer Handskizze, für Ideen und erste Entwürfe. Apollon kennt die Elemente und Beziehungen der jeweiligen Notation: Eine Klasse hat Attribute und Methoden, eine Vererbung ist etwas anderes als eine Assoziation. Die Skizze an der Tafel gehört nach Excalidraw, das Modell, das den Regeln von UML folgen muss, nach Apollon.
 
-## Gebaut an der TU München, eingebunden als Erweiterung
+## Open Source von der TU München
 
 Apollon wird an der TU München entwickelt und steht unter der MIT-Lizenz. An der TUM steckt es in der Lernplattform Artemis, auf der Studierende in großen Lehrveranstaltungen UML-Aufgaben bearbeiten. OpenCloud bettet den Editor ein, statt einen eigenen zu schreiben. Die nötigen Anpassungen für die gemeinsame Bearbeitung hat ein OpenCloud-Entwickler als Beiträge an das Apollon-Projekt geschickt, das sie in Version 5.4.0 veröffentlicht hat. Die OpenCloud-Erweiterung selbst steht wie die übrigen Web-Erweiterungen unter der AGPL-3.0.
 
 Dass Apollon eine Erweiterung ist und nicht Teil des Kerns, folgt dem Grundsatz, den OpenCloud in seinem Scope festhält: Wo es sinnvoll ist, spezialisierte Anwendungen einzubinden, geschieht das über Erweiterungen, damit der Kern stabil und überschaubar bleibt. Nach einem Update ist Apollon deshalb nicht automatisch da, und wer keine Diagramme braucht, installiert nichts. Betreiber laden die App im App Store von OpenCloud herunter, entpacken sie in das Verzeichnis für Web-Apps (standardmäßig `$OC_DATA_DIR/web/assets/apps`, im Setup mit opencloud-compose `config/opencloud/apps`) und starten OpenCloud neu. Für die gemeinsame Bearbeitung muss der Yjs-Server laufen und `WEB_OPTION_YJS_SERVER_URL` auf ihn zeigen. Im opencloud-compose-Setup genügt es, `yjs/yjs.yml` an `COMPOSE_FILE` anzuhängen. Ohne Yjs-Server funktioniert Apollon auch, jede Person bearbeitet das Diagramm dann allein.
 
-## Was noch fehlt
+## Grenzen
 
 Ändern zwei Personen im selben Moment dasselbe Element, gilt die letzte Änderung, Änderungen an verschiedenen Elementen werden zusammengeführt. Die Beschriftungen im Editor selbst sind nur auf Englisch, auch wenn die Oberfläche von OpenCloud auf Deutsch eingestellt ist. Ein Export als SVG, PNG oder PDF fehlt in der OpenCloud-App bisher, obwohl der Apollon-Editor ihn grundsätzlich kann. Wer ein Diagramm in eine Präsentation oder ein Dokument übernehmen will, braucht vorerst einen Umweg. Für BPMN gibt es außerdem eine eigene Erweiterung auf Basis von bpmn-js, die das Standardformat `.bpmn` liest und schreibt und als SVG exportiert. Apollon speichert BPMN-Diagramme dagegen in seinem eigenen Format.
 
