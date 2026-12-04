@@ -1,6 +1,7 @@
 {{ define "main" }}
 <article class="article">
   {{ if eq .Section "blog" }}
+  {{ with .Params.image }}<img class="post-image" src="{{ . | relURL }}" alt="" width="1200" height="400">{{ end }}
   <div class="meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
     <span>{{ .ReadingTime }} Min. Lesezeit</span>
