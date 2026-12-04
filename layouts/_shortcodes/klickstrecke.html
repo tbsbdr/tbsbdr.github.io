@@ -1,0 +1,4 @@
+{{- /* Nummerierte Bildfolge ohne JavaScript: {{< klickstrecke "Titel" >}}{{< schritt src="…" alt="…" >}}Text{{< /schritt >}}…{{< /klickstrecke >}} */ -}}
+<ol class="klickstrecke" tabindex="0" aria-label="{{ .Get 0 | default "Klickstrecke" }}">
+{{ .Inner }}
+</ol>
