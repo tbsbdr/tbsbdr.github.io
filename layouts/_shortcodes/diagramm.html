@@ -1,0 +1,8 @@
+{{- /* Diagramm mit schmaler Fassung fürs Handy: {{< diagramm src="…svg" schmal="…svg" alt="…" >}}Bildunterschrift{{< /diagramm >}} */ -}}
+<figure class="diagramm">
+  <picture>
+    {{ with .Get "schmal" }}<source media="(max-width: 40rem)" srcset="{{ . | relURL }}">{{ end }}
+    <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy">
+  </picture>
+  {{ with .Inner }}<figcaption>{{ . | strings.TrimSpace | $.Page.RenderString }}</figcaption>{{ end }}
+</figure>

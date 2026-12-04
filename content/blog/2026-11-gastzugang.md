@@ -35,6 +35,20 @@ Sicher ist der Zugang trotzdem, weil der Besitz des Postfachs als Nachweis dient
 
 Die Versionshinweise zu 9.0.0 stellen die drei Wege nebeneinander. Der öffentliche Link eignet sich für einmaliges Verschicken oder Einsammeln von Dateien und identifiziert niemanden. Das Konto ist für die tägliche Arbeit des eigenen Teams gedacht. Der Gastzugang ist für die laufende Zusammenarbeit mit einem namentlich bekannten externen Partner gebaut und braucht dafür nur eine E-Mail-Adresse.
 
+| | Öffentlicher Link | Gastzugang | Konto |
+|---|---|---|---|
+| Gedacht für | Einmal verschicken oder einsammeln | Laufende Arbeit mit bekannten Externen | Tägliche Arbeit im eigenen Team |
+| Wer hineinkommt | Jeder, der den Link hat | Wer das Postfach besitzt | Die angemeldete Person |
+| Weitergeben | Link und Passwort lassen sich weiterleiten | Link gilt nur einmal, PIN nur im eigenen Browser | Passwort ist persönlich |
+| Passwort | Optional, für alle gleich | Keins | Persönlich |
+| Im Aktivitätsprotokoll | Niemand zuzuordnen | Mit E-Mail-Adresse | Mit Namen |
+| Daten zur Person | Keine | Nur die E-Mail-Adresse, gelöscht mit der Freigabe | Profil im Verzeichnis |
+| Freigeben lassen sich | Dateien, Ordner, Spaces | Dateien und Ordner | Dateien, Ordner, Spaces |
+| Clients | Browser | Nur Browser | Browser, Desktop, Mobil |
+| Gültigkeit | Bis Ablaufdatum oder Löschen | Sitzung 24 Stunden, verlängerbar, solange die Freigabe besteht | Dauerhaft |
+| Aufwand für die IT | Keiner | Einmal einschalten, Mailversand nötig | Konto anlegen und später löschen |
+| Beenden | Link löschen | Freigabe entfernen, wirkt sofort | Konto sperren oder löschen |
+
 ## Vorbild: Magic Links
 
 Den Anstoß für den Entwurf gab ein Artikel von Schlomo Schapiro, „Static Website Authentication with Magic Link Made Easy“ vom Mai 2025. Darin beschreibt er, wie er das Programm einer Konferenz nur für die angemeldeten Teilnehmer zugänglich machte. Von ihnen kannte er nur die E-Mail-Adresse aus der Anmeldung, und genau diese machte er zum Schlüssel: Wer Zugang will, bekommt einen Link per Mail, der etwa 15 Minuten gilt. Ein Klick darauf setzt ein signiertes Cookie, das JavaScript nicht lesen kann, und damit bleibt die Sitzung bestehen. Passwörter gibt es nicht, eine Datenbank auch nicht, und außer der E-Mail-Adresse wird nichts erhoben. Schapiro schreibt, der Abschied vom Passwort sei viel einfacher gewesen, als er selbst befürchtet hatte.
@@ -50,6 +64,9 @@ Drittens muss die Sitzung enden und sich verlängern lassen, ohne dass der Gast 
 Die Daten bleiben dabei so knapp wie bei Schapiro. Der Dienst `auth-guest` speichert pro Freigabe einen Datensatz, der von Link, PIN und Browser-Nonce nur Hashwerte enthält, die PIN als argon2id-Hash. Wird die Freigabe entfernt oder läuft sie ab, löscht der Dienst den Datensatz.
 
 ## 30 Minuten, 24 Stunden, PIN
+
+{{< diagramm src="/images/posts/gastzugang/ablauf.svg" schmal="/images/posts/gastzugang/ablauf-schmal.svg" alt="Ablaufdiagramm: Die teilende Person lädt einen Gast mit E-Mail-Adresse, „(Guest)“ und Rolle ein. OpenCloud schickt eine Mail mit persönlichem Link, ohne Konto und Passwort. Der Gast öffnet den Link, der 30 Minuten und nur einmal gilt, und arbeitet dann 24 Stunden in einer Sitzung mit signiertem Cookie. Endet die Sitzung bald, kommt 15 Minuten vorher ein Hinweis, eine sechsstellige PIN per Mail verlängert sie, gültig nur in diesem Browser. Ist sie abgelaufen, führt der alte Link zu „Check your inbox“ und ein neuer Link kommt per Mail. Jederzeit kann die Freigabe entfernt werden, dann endet der Zugriff sofort." >}}Der Weg eines Gastes: Einladung, Sitzung, Verlängerung oder neuer Link.{{< /diagramm >}}
+
 
 Im Alltag des Gastes laufen drei Zeiten. Der Link aus der Einladung gilt 30 Minuten und nur einmal; diese Dauer ist im Code fest eingestellt und nicht konfigurierbar. Öffnet der Gast ihn, beginnt eine Sitzung von 24 Stunden, die Admins über `AUTH_GUEST_JWT_TTL` anpassen können. Solange sie läuft, kommt der Gast im selben Browser auch über den bereits benutzten Link wieder hinein.
 
