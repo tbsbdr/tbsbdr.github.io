@@ -20,7 +20,8 @@ Rechtsgrundlage ist mein berechtigtes Interesse, die Seite zuverlässig und sich
 - keine Cookies und keinen lokalen Speicher im Browser
 - kein Tracking, keine Statistik, keine Werbung
 - keine eingebundenen Inhalte von Dritten: Schriften, Bilder und Styles liegen auf dieser Seite selbst
-- kein JavaScript, keine Kommentare, keine Formulare
+- keine Kommentare, keine Formulare
+- kein JavaScript, mit einer Ausnahme: Ein kurzes Skript auf der deutschen Startseite liest die bevorzugte Sprache deines Browsers und leitet zur englischen Fassung weiter, wenn sie nicht Deutsch ist. Es speichert nichts und sendet nichts. Wer über den Sprachumschalter auf die deutsche Seite wechselt, bleibt dort.
 
 Links zu GitHub, LinkedIn oder Mastodon sind normale Links. Erst wenn du einen anklickst, gelten die Datenschutzregeln des jeweiligen Dienstes.
 

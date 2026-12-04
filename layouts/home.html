@@ -5,7 +5,7 @@
     {{ range first site.Params.homePosts $posts }}{{ partial "post-teaser.html" . }}{{ end }}
   </ul>
   {{ with site.GetPage "/blog" }}
-  <div class="more"><a href="{{ .RelPermalink }}" class="btn">Alle {{ len $posts }} Posts →</a></div>
+  <div class="more"><a href="{{ .RelPermalink }}" class="btn">{{ i18n "allPosts" (len $posts) }}</a></div>
   {{ end }}
 </main>
 {{ end }}

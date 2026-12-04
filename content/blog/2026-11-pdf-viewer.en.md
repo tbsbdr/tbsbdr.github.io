@@ -1,0 +1,36 @@
+---
+date: 2026-11-20
+title: "PDF viewer: filling in and signing forms"
+kicker: "OpenCloud · PDF viewer"
+description: "Signing used to mean printing, signing and scanning, or uploading the document to an unknown online service. The new PDF viewer in OpenCloud 9.3.0 is built on PDF.js and lets you sign, fill in, comment and reorder pages right where the PDF is stored. It doesn't run scripts from PDFs and only saves when you ask it to, so form templates don't get overwritten."
+themen: [OpenCloud, UX]
+image: images/posts/pdf-viewer.svg
+slug: pdf-viewer
+---
+
+A large part of digital office work still imitates the paper it was supposed to replace. Contracts, applications, travel expense reports and minutes are created as A4 pages, with margins, page numbers and a signature field at the bottom right. The PDF is the format that preserves this sheet most faithfully. A form on screen wouldn't need pages, and consent wouldn't need a drawn line. Public agencies, HR departments and business partners work this way anyway. That won't change any time soon.
+
+So a PDF that has to go back signed is still often printed, filled in and signed by hand, scanned or photographed with a phone, and sent back as a new PDF that is crooked, gray and no longer contains searchable text. If you wanted to avoid the printer, you uploaded the document to a free online service that offers signing in the browser. That meant a contract or a payslip ended up with a provider you knew nothing about. The third option, a locally installed PDF editor, often required its own license and created a second copy of the file next to the one in the cloud, and nobody could say for sure which one was valid.
+
+## Filling in and signing forms
+
+OpenCloud 9.3.0 removes these detours, because PDFs can now be edited where they are stored. Until now, OpenCloud displayed documents with the browser's built-in viewer, which allowed reading but no changes that would make it back to the cloud. The new viewer is built on PDF.js, the PDF engine Mozilla develops for Firefox. It offers the tools that used to require a printer and scanner: drawing, typing or inserting a signature as an image, filling in forms, highlighting text, adding annotations and comments, inserting images, deleting or reordering pages. Saving writes the document back to its location in OpenCloud, with versioning and with the shares that already apply there, so the colleague waiting for the signed copy finds it in the folder where she put the blank one.
+
+The result is an ordinary PDF that shows the same content in any other program, in macOS Preview as well as in Firefox or a commercial reader. If you know the Firefox toolbar, you'll find your way around immediately, because the two viewers were matched feature by feature. For IT managers this also shifts a calculation: the browser now covers much of what licenses for a commercial PDF editor are used for day to day. Those licenses can be reserved for people who design documents or build complex forms.
+
+## No autosave, no stored signatures
+
+The other editors in OpenCloud save automatically every 120 seconds; the PDF viewer doesn't. The reason lies in the paper model. Many forms are blank templates that sit in the team space and are filled in by everyone who wants to file a travel expense report or request vacation. Autosave would overwrite such a template with the first person's details, and the next person would find someone else's completed form. So saving only happens with the button or with Ctrl+S. If you close the viewer with unsaved changes, it asks. People with read-only access see no editing tools, but can fill in and print a form without anything being saved.
+
+The viewer also deliberately differs from Firefox in how it handles signatures. Firefox keeps saved signatures in the browser's local storage, where on a shared computer at a reception desk or in shift work the next person would find the previous person's signature. OpenCloud therefore keeps signatures only while the viewer is open. If you need your own signature regularly, store it as an image in a personal folder and insert it from there; a user settings service in which signatures can be stored securely is in the works.
+
+## No JavaScript from PDFs
+
+A PDF is external content that can contain JavaScript. A viewer that runs such scripts would open an attack surface in exactly the tool used to edit contracts and invoices. The new viewer therefore doesn't run scripts from a PDF. Forms can still be filled in, saved and printed; only calculated fields and script-based validation don't work, which doesn't affect most forms from public administration and HR. PDF.js runs without WebAssembly, so the Content Security Policy doesn't have to be loosened. All files come from your own OpenCloud server instead of a content delivery network. The viewer rejects signatures from SVG files, which can contain scripts, and always downloads files embedded in a PDF instead of opening them in the browser.
+
+For operators there is nothing to set up after the update, because the new viewer replaces the previous one under the same name and the same app ID. PDF.js is only loaded when someone opens a PDF, so the web interface starts as fast as before. Large documents also stay responsive, because the file is only written on save, download or close. One limitation affects older devices: the viewer requires Chrome 119, Firefox 121 or Safari 17.4, so iPhones and iPads running iOS 15.6 to 17.3 can no longer open PDFs in OpenCloud, which according to the project's browser list affects around 2.7 percent of visits.
+
+## Sources
+
+- [feat(pdf-viewer): view, annotate and edit PDFs based on PDF.js](https://github.com/opencloud-eu/web/pull/4614), GitHub, 2026-11-26
+- [feat: show a save indicator instead of a toast when saving](https://github.com/opencloud-eu/web/pull/4644), GitHub, 2026-11-27

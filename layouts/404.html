@@ -1,7 +1,7 @@
 {{ define "main" }}
 <main>
-  <h1 class="page-title">Seite nicht gefunden</h1>
-  <p class="lead">Diese Adresse gibt es nicht oder nicht mehr.</p>
-  <a href="{{ "/" | relURL }}" class="btn">Zur Startseite →</a>
+  <h1 class="page-title">{{ i18n "notFoundTitle" }}</h1>
+  <p class="lead">{{ i18n "notFoundText" }}</p>
+  <a href="{{ "/" | relURL }}" class="btn">{{ i18n "toHome" }}</a>
 </main>
 {{ end }}

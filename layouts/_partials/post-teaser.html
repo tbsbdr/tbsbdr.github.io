@@ -6,6 +6,6 @@
   <div class="meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
     {{- partial "tags.html" . }}
-    <span class="post-teaser__more" aria-hidden="true">Lesen →</span>
+    <span class="post-teaser__more" aria-hidden="true">{{ i18n "read" }}</span>
   </div>
 </li>

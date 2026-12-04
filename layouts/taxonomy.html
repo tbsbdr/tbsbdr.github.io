@@ -3,7 +3,7 @@
 {{- $themen := site.Taxonomies.themen.ByCount -}}
 <main>
   <h1 class="page-title">{{ .Title }}</h1>
-  <nav class="topic-index" aria-label="Themenübersicht">
+  <nav class="topic-index" aria-label="{{ i18n "topicIndex" }}">
     {{ range $themen }}<a href="#{{ anchorize .Page.LinkTitle }}" class="plain">#{{ .Page.LinkTitle }} <span class="count">{{ .Count }}</span></a>{{ end }}
   </nav>
   {{ range $themen }}
@@ -11,7 +11,7 @@
   <section class="topic" id="{{ anchorize $name }}">
     <div class="topic__head">
       <h2>#{{ $name }}</h2>
-      <span>{{ with index $namen (lower $name) }}{{ . }} · {{ end }}{{ .Count }} {{ cond (eq .Count 1) "Post" "Posts" }}</span>
+      <span>{{ with index $namen (lower $name) }}{{ . }} · {{ end }}{{ i18n "posts" .Count }}</span>
     </div>
     <ul class="topic__posts">
       {{ range .Pages }}<li><a href="{{ .RelPermalink }}" class="plain">{{ .Title }}</a></li>{{ end }}

@@ -2,12 +2,12 @@
 <main>
   <h1 class="page-title">{{ .Title }}</h1>
   {{- $years := .Pages.GroupByDate "2006" }}
-  <nav class="topic-index" aria-label="Jahre">
+  <nav class="topic-index" aria-label="{{ i18n "years" }}">
     {{ range $years }}<a href="#jahr-{{ .Key }}" class="plain">{{ .Key }} <span class="count">{{ len .Pages }}</span></a>{{ end }}
   </nav>
   {{ range $years }}
   <section class="topic" id="jahr-{{ .Key }}">
-    <div class="topic__head"><h2>{{ .Key }}</h2><span>{{ len .Pages }} Posts</span></div>
+    <div class="topic__head"><h2>{{ .Key }}</h2><span>{{ i18n "posts" (len .Pages) }}</span></div>
     <ul class="topic__posts">
       {{ range .Pages }}<li><a href="{{ .RelPermalink }}" class="plain">{{ .Title }}</a></li>{{ end }}
     </ul>

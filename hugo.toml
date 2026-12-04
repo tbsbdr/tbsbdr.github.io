@@ -1,12 +1,10 @@
 baseURL = 'https://tbaader.de/'
 defaultContentLanguage = 'de'
-locale = 'de-DE'
+defaultContentLanguageInSubdir = false
 title = 'Tobias Baader'
 enableRobotsTXT = true
 
 [params]
-  tagline = 'Produkt, Open Source, Organisation und Chaos'
-  description = 'Tobias Baader schreibt über Produktmanagement, Organisation, Open Source und digitale Souveränität.'
   author = 'Tobias Baader'
   image = 'images/og-image.png'
   mainSections = ['blog']
@@ -18,16 +16,71 @@ enableRobotsTXT = true
   linkedin = 'https://www.linkedin.com/in/tbaader/'
   mastodon = 'https://mastodon.social/@tbsbdr'
 
-  # Klarnamen für Themen-Abkürzungen auf /themen/. Themen ohne Eintrag zeigen nur die Anzahl.
-  [params.themenNamen]
-    PM = 'Produktmanagement'
-    Org = 'Organisation'
-    KI = 'Künstliche Intelligenz'
-    'Souveränität' = 'Digitale Souveränität'
-    Tech = 'Technologie'
-    OpenCloud = 'OpenCloud'
-    a11y = 'Barrierefreiheit'
-    UX = 'User Experience'
+# Deutsch an der Wurzel, Englisch unter /en/. Übersetzungen liegen als *.en.md neben dem Original.
+[languages]
+  [languages.de]
+    label = 'Deutsch'
+    locale = 'de-DE'
+    weight = 1
+    [languages.de.params]
+      tagline = 'Produkt, Open Source, Organisation und Chaos'
+      description = 'Tobias Baader schreibt über Produktmanagement, Organisation, Open Source und digitale Souveränität.'
+      # Klarnamen für Themen-Abkürzungen auf /themen/. Themen ohne Eintrag zeigen nur die Anzahl.
+      [languages.de.params.themenNamen]
+        PM = 'Produktmanagement'
+        Org = 'Organisation'
+        KI = 'Künstliche Intelligenz'
+        'Souveränität' = 'Digitale Souveränität'
+        Tech = 'Technologie'
+        OpenCloud = 'OpenCloud'
+        a11y = 'Barrierefreiheit'
+        UX = 'User Experience'
+    [[languages.de.menus.main]]
+      identifier = 'blog'
+      name = 'Blog'
+      pageRef = '/'
+      weight = 1
+    [[languages.de.menus.main]]
+      identifier = 'themen'
+      name = 'Themen'
+      pageRef = '/themen'
+      weight = 2
+    [[languages.de.menus.main]]
+      identifier = 'ueber-mich'
+      name = 'Über mich'
+      pageRef = '/ueber-mich'
+      weight = 3
+  [languages.en]
+    label = 'English'
+    locale = 'en-US'
+    weight = 2
+    [languages.en.params]
+      tagline = 'Product, open source, organization and chaos'
+      description = 'Tobias Baader writes about product management, organization, open source and digital sovereignty.'
+      [languages.en.params.themenNamen]
+        PM = 'Product management'
+        Org = 'Organization'
+        AI = 'Artificial intelligence'
+        Sovereignty = 'Digital sovereignty'
+        Tech = 'Technology'
+        OpenCloud = 'OpenCloud'
+        a11y = 'Accessibility'
+        UX = 'User experience'
+    [[languages.en.menus.main]]
+      identifier = 'blog'
+      name = 'Blog'
+      pageRef = '/'
+      weight = 1
+    [[languages.en.menus.main]]
+      identifier = 'themen'
+      name = 'Topics'
+      pageRef = '/themen'
+      weight = 2
+    [[languages.en.menus.main]]
+      identifier = 'ueber-mich'
+      name = 'About'
+      pageRef = '/ueber-mich'
+      weight = 3
 
 # Einzelseiten pro Thema werden nicht gerendert, die Hashtags springen auf /themen/#thema.
 [outputs]
@@ -38,23 +91,6 @@ enableRobotsTXT = true
 
 [taxonomies]
   thema = 'themen'
-
-[menus]
-  [[menus.main]]
-    identifier = 'blog'
-    name = 'Blog'
-    pageRef = '/'
-    weight = 1
-  [[menus.main]]
-    identifier = 'themen'
-    name = 'Themen'
-    pageRef = '/themen'
-    weight = 2
-  [[menus.main]]
-    identifier = 'ueber-mich'
-    name = 'Über mich'
-    pageRef = '/ueber-mich'
-    weight = 3
 
 [markup.goldmark.renderer]
   unsafe = true

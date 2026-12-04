@@ -7,9 +7,14 @@
 <header class="site-header">
   <div class="site-brand">
     <a href="{{ "/" | relURL }}" class="site-title plain">{{ site.Title }}</a>  </div>
-  <nav class="site-nav" aria-label="Hauptmenü">
+  <nav class="site-nav" aria-label="{{ i18n "mainMenu" }}">
     {{- range site.Menus.main }}
     <a href="{{ .URL }}" class="plain"{{ if eq .Identifier $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
     {{- end }}
+    {{- $other := cond (eq site.Language.Lang "de") "en" "de" -}}
+    {{- $target := "" -}}
+    {{- range .Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end -}}
+    {{- if not $target }}{{ range site.Home.Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end }}{{ end }}
+    <a href="{{ $target }}" class="plain lang-switch" hreflang="{{ $other }}" lang="{{ $other }}" aria-label="{{ i18n "languageSwitch" }}">{{ upper $other }}</a>
   </nav>
 </header>
