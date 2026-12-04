@@ -1,9 +1,11 @@
 <li class="post-teaser">
+  {{ with .Params.image }}<img class="post-teaser__image" src="{{ . | relURL }}" alt="" width="1200" height="400" loading="lazy">{{ end }}
   {{ with .Params.kicker }}<span class="kicker">{{ . }}</span>{{ end }}
   <a href="{{ .RelPermalink }}" class="post-teaser__title plain">{{ .Title }}</a>
   {{ with .Description }}<p class="post-teaser__desc">{{ . }}</p>{{ end }}
   <div class="meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
     {{- partial "tags.html" . }}
+    <span class="post-teaser__more" aria-hidden="true">Lesen →</span>
   </div>
 </li>

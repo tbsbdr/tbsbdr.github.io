@@ -11,13 +11,12 @@ enableRobotsTXT = true
   image = 'images/og-image.png'
   mainSections = ['blog']
   homePosts = 50
-  since = 2010
 
   # Kontakt. Leere Werte werden nicht angezeigt.
   github = 'https://github.com/tbsbdr'
-  email = ''     # TODO: E-Mail-Adresse
-  linkedin = ''  # TODO: LinkedIn-URL
-  mastodon = ''  # TODO: Mastodon-URL (wird mit rel="me" verlinkt)
+  email = 'hi@tbaader.de'
+  linkedin = 'https://www.linkedin.com/in/tbaader/'
+  mastodon = 'https://mastodon.social/@tbsbdr'
 
   # Klarnamen für Themen-Abkürzungen auf /themen/. Themen ohne Eintrag zeigen nur die Anzahl.
   [params.themenNamen]
@@ -26,6 +25,7 @@ enableRobotsTXT = true
     KI = 'Künstliche Intelligenz'
     'Souveränität' = 'Digitale Souveränität'
     Tech = 'Technologie'
+    OpenCloud = 'OpenCloud'
     a11y = 'Barrierefreiheit'
     UX = 'User Experience'
 
@@ -61,3 +61,7 @@ enableRobotsTXT = true
 
 [markup.goldmark.extensions.typographer]
   disable = true
+
+# Syntax-Highlighting per CSS-Klassen, Farben in static/css/anpassungen.css
+[markup.highlight]
+  noClasses = false
