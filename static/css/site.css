@@ -288,7 +288,7 @@ html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter d
 .cbar__nav a:hover { color: var(--text-strong); }
 .cbar__nav a[aria-current] { color: var(--text-strong); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; text-decoration-color: var(--accent); }
 .cbar__divider { width: 1px; height: 20px; background: var(--line); }
-.cbar__slash { color: var(--border-strong); }
+.cbar__home { flex: none; margin-left: -10px; margin-right: -8px; }
 .cbar__actions { display: flex; margin-right: -10px; }
 .cbar--toc .cbar__actions { margin-left: auto; }
 .cbar__btn { width: var(--target); height: var(--target); display: flex; align-items: center; justify-content: center; color: var(--text-soft); border-radius: var(--radius-s); }
@@ -321,7 +321,7 @@ html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter d
   .cbar__inner { height: 52px; padding: 0 12px; gap: 4px; }
   .cbar__nav, .cbar__divider { display: none; }
   .cbar__name { margin-right: auto; }
-  .cbar--toc .cbar__name, .cbar__slash { display: none; }
+  .cbar__home { margin-left: 0; margin-right: 0; }
   .cbar__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } /* bleibt im Namen des Knopfs */
   .cbar__actions { margin-right: 0; }
   .cbar--toc .cbar__actions { margin-left: 0; }

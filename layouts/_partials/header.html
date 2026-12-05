@@ -20,9 +20,8 @@
 {{- $h2 := 0 -}}{{- if and .IsPage (eq .Section "blog") }}{{ range .Fragments.HeadingsMap }}{{ if eq .Level 2 }}{{ $h2 = add $h2 1 }}{{ end }}{{ end }}{{ end -}}
 <nav class="cbar{{ if ge $h2 3 }} cbar--toc{{ end }}" aria-label="{{ i18n "compactNav" }}" hidden>
   <div class="cbar__inner">
-    <a class="cbar__name" href="{{ "/" | relLangURL }}">{{ site.Title }}</a>
     {{- if ge $h2 3 }}
-    <span class="cbar__slash" aria-hidden="true">/</span>
+    <a class="cbar__btn cbar__home" href="{{ "/" | relLangURL }}" aria-label="{{ i18n "toHome" }}" title="{{ i18n "toHome" }}">{{ partial "icon.html" "house" }}</a>
     <div class="cbar__tocwrap">
     <button class="cbar__toc" type="button" aria-expanded="false" aria-controls="cbar-toc" data-intro="{{ i18n "intro" }}">
       {{ partial "icon.html" (dict "name" "list-bullets" "size" 18) }}<span class="cbar__label">{{ i18n "contents" }}:</span><span class="cbar__current">{{ i18n "intro" }}</span><span class="cbar__caret cbar__caret--down">{{ partial "icon.html" (dict "name" "caret-down" "size" 16) }}</span><span class="cbar__caret cbar__caret--up">{{ partial "icon.html" (dict "name" "caret-up" "size" 16) }}</span>
@@ -33,6 +32,7 @@
     </div>
     </div>
     {{- else }}
+    <a class="cbar__name" href="{{ "/" | relLangURL }}">{{ site.Title }}</a>
     <ul class="cbar__nav">
       {{- range site.Menus.main }}
       <li><a href="{{ .URL }}"{{ if eq .Identifier $current }} aria-current="{{ $currentVal }}"{{ end }}>{{ .Name }}</a></li>
