@@ -12,4 +12,4 @@ facts:
     text: Deutsch, Englisch
 ---
 
-Ich bin Produktmanager für OpenCloud, eine souveräne, kollaborative File-Cloud. Was mache ich als PM? Zusammengefasst: Ich triagiere Marktsignale zu einem einzigen Produkt, das Customer Pull und Stickiness erzeugt.
+Ich bin Produktmanager für OpenCloud, eine souveräne, kollaborative File-Cloud. Was mache ich als PM? Zusammengefasst: Ich triagiere Marktsignale zu einem einzigen Produkt, das Customer Pull und Stickiness erzeugt. Hier im Blog schreibe ich privat.

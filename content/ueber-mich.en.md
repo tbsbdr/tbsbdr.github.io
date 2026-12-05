@@ -12,4 +12,4 @@ facts:
     text: German, English
 ---
 
-I'm a product manager for OpenCloud, a sovereign, collaborative file cloud. What do I do as a PM? In short: I triage market signals into a single product that creates customer pull and stickiness.
+I'm a product manager for OpenCloud, a sovereign, collaborative file cloud. What do I do as a PM? In short: I triage market signals into a single product that creates customer pull and stickiness. I write this blog in a personal capacity.
