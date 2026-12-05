@@ -88,6 +88,10 @@ enableRobotsTXT = true
 [markup.goldmark.renderer]
   unsafe = true
 
+# Attribute wie {.mail} unter Absätzen und Zitaten
+[markup.goldmark.parser.attribute]
+  block = true
+
 [markup.goldmark.extensions.typographer]
   disable = true
 

@@ -158,6 +158,8 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .prose blockquote { margin: 1.5em 0; padding: 32px 36px; background: var(--surface); border-radius: var(--radius-m); }
 .prose blockquote p { margin: 0; font-size: var(--fs-lead); line-height: 1.45; font-weight: var(--fw-ui); color: var(--text); }
 .prose blockquote p + p { margin-top: 0.75em; }
+/* Beispieltexte (z. B. E-Mails) im Zitatkasten: Fließtextgröße statt Pull-Quote */
+.prose blockquote.mail p { font-size: inherit; font-weight: inherit; line-height: inherit; }
 .prose blockquote cite { display: block; margin-top: 12px; font-size: var(--fs-meta); font-style: normal; color: var(--text-muted); }
 
 /* Code: Systemschrift in Monospace (keine Fremdschrift) */

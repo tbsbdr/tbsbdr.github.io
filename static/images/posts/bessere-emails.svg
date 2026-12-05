@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Briefumschlag, auf dem ein großer, funkelnder Diamant liegt, umgeben von Glanzsternen."><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#8a93a3"]{stroke:#4f586a}[stroke="#c27510"]{stroke:#f2b56b}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+  
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Strahlen -->
+    <path d="M478 66 458 52M722 66 742 52M492 160 472 172M708 160 728 172" stroke="#8a93a3" stroke-width="5"/>
+    <!-- Umschlag -->
+    <rect x="430" y="210" width="340" height="160" rx="18" stroke="#0a8a76" stroke-width="6"/>
+    <path d="M430 218 600 316 770 218" stroke="#0a8a76" stroke-width="6"/>
+    <path d="M434 364 558 290M766 364 642 290" stroke="#0a8a76" stroke-width="5" stroke-opacity="0.5"/>
+    <!-- Diamant -->
+    <path d="M500 114 546 52H654L700 114 600 204Z" stroke="#0a8a76" stroke-width="6"/>
+    <path d="M500 114H700M546 52 572 114 600 52 628 114 654 52M572 114 600 204 628 114" stroke="#0a8a76" stroke-width="5"/>
+    <path d="M524 114 600 204 676 114" stroke="#0a8a76" stroke-width="4" stroke-opacity="0.5"/>
+    <!-- Glanz -->
+    <path d="M424 88Q424 110 446 110Q424 110 424 132Q424 110 402 110Q424 110 424 88Z" stroke="#c27510" stroke-width="5"/>
+    <path d="M782 82Q782 98 798 98Q782 98 782 114Q782 98 766 98Q782 98 782 82Z" stroke="#c27510" stroke-width="5"/>
+    <path d="M724 15Q724 26 735 26Q724 26 724 37Q724 26 713 26Q724 26 724 15Z" stroke="#c27510" stroke-width="4"/>
+    <path d="M808 174Q808 184 818 184Q808 184 808 194Q808 184 798 184Q808 184 808 174Z" stroke="#c27510" stroke-width="4"/>
+  </g>
+</svg>
