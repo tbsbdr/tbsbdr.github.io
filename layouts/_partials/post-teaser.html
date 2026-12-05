@@ -1,9 +1,9 @@
 {{- /* Karte: Titel-Link ist der einzige Link und spannt sich über die ganze Karte.
-   Aufruf mit der Seite (Titel als h3) oder mit dict "page" . "h" 2, wo keine h2 darüber steht. */ -}}
-{{- $p := . -}}{{- $h := 3 -}}
-{{- if reflect.IsMap . }}{{ $p = .page }}{{ $h = .h }}{{ end -}}
+   Aufruf mit der Seite (Titel als h3) oder mit dict "page" . "h" 2 "id" "post-6" (Archiv: h2 und Sprungziel). */ -}}
+{{- $p := . -}}{{- $h := 3 -}}{{- $id := "" -}}
+{{- if reflect.IsMap . }}{{ $p = .page }}{{ $h = .h }}{{ $id = .id }}{{ end -}}
 {{- with $p -}}
-<li class="card">
+<li class="card"{{ with $id }} id="{{ . }}"{{ end }}>
   {{- with .Params.image }}<img class="card__image" src="{{ . | relURL }}" alt="" width="1200" height="400" loading="lazy">{{ end }}
   {{- with .Params.kicker }}<p class="kicker">{{ . }}</p>{{ end }}
   {{ printf `<h%d class="card__title"><a class="card__link" href="%s">%s</a></h%d>` $h .RelPermalink (.Title | htmlEscape) $h | safeHTML }}
