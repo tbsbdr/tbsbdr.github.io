@@ -5,6 +5,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
+  overflow-wrap: break-word; /* lange Wörter wie ENV_VARIABLEN=true brechen statt seitlich zu scrollen */
   margin: 0;
   background: var(--bg);
   color: var(--text);
@@ -186,7 +187,9 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .prose .klickstrecke > li { flex: 0 0 85%; margin: 0; padding: 0; scroll-snap-align: start; counter-increment: schritt; }
 .prose .klickstrecke figure { margin: 0; }
 .prose .klickstrecke figcaption::before { content: counter(schritt) ". "; color: var(--accent); font-weight: var(--fw-head); }
-.prose table { display: block; max-width: 100%; overflow-x: auto; margin: 2rem 0; border-collapse: collapse; font-size: var(--fs-meta); line-height: 1.45; }
+.prose .table-scroll { max-width: 100%; overflow-x: auto; margin: 2rem 0; }
+.prose .table-scroll:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.prose table { border-collapse: collapse; font-size: var(--fs-meta); line-height: 1.45; }
 .prose th, .prose td { min-width: 8.5rem; padding: 0.6rem 0.9rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); hyphens: manual; }
 .prose thead th { color: var(--text-strong); border-bottom: 2px solid var(--border-strong); white-space: nowrap; }
 .prose tbody th, .prose tbody td:first-child { color: var(--text-muted); font-weight: var(--fw-ui); }
@@ -261,6 +264,17 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .site-footer ul { display: flex; flex-wrap: wrap; gap: 0 28px; list-style: none; margin: 0; padding: 0; }
 .site-footer a { min-height: var(--target); display: inline-flex; align-items: center; gap: 6px; color: var(--text-soft); }
 .site-footer a:hover { color: var(--text-strong); }
+
+/* Schwebender Nach-oben-Link */
+.to-top {
+  position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 5;
+  width: 48px; height: 48px; display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border-strong); border-radius: 50%; background: var(--surface); color: var(--text-strong);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+}
+.to-top:hover { background: var(--surface-hover); color: var(--text-strong); }
+.to-top[hidden] { display: none; }
+html { scroll-padding-bottom: 80px; } /* Fokus per Tastatur landet nicht unter dem Link (WCAG 2.4.11) */
 
 /* Bewegung nur, wenn erwünscht */
 @media (prefers-reduced-motion: no-preference) {
