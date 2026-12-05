@@ -21,7 +21,7 @@ Rechtsgrundlage ist mein berechtigtes Interesse, die Seite zuverlässig und sich
 - kein Tracking, keine Statistik, keine Werbung
 - keine eingebundenen Inhalte von Dritten: Schriften, Bilder und Styles liegen auf dieser Seite selbst
 - keine Kommentare, keine Formulare
-- kein JavaScript, mit einer Ausnahme: Ein kurzes Skript auf der deutschen Startseite liest die bevorzugte Sprache deines Browsers und leitet zur englischen Fassung weiter, wenn sie nicht Deutsch ist. Es speichert nichts und sendet nichts. Wer über den Sprachumschalter auf die deutsche Seite wechselt, bleibt dort.
+- kein JavaScript, mit zwei Ausnahmen: Ein kurzes Skript auf der deutschen Startseite liest die bevorzugte Sprache deines Browsers und leitet zur englischen Fassung weiter, wenn sie nicht Deutsch ist. Wer über den Sprachumschalter auf die deutsche Seite wechselt, bleibt dort. Die Suchseite lädt ein Such-Skript (Pagefind) und einen Suchindex, beide von tbaader.de selbst. Deine Suchbegriffe werden nur in deinem Browser ausgewertet und nicht an den Server geschickt. Beide Skripte speichern nichts und senden nichts.
 
 Links zu GitHub, LinkedIn oder Mastodon sind normale Links. Erst wenn du einen anklickst, gelten die Datenschutzregeln des jeweiligen Dienstes.
 

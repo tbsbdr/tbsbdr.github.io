@@ -30,6 +30,12 @@ jobs:
           hugo version
       - name: Build
         run: hugo --minify --environment production
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      # Suchindex für /suche/ (statisch, ohne Fremdserver). Version fest, damit der Build reproduzierbar bleibt.
+      - name: Search index
+        run: npx --yes pagefind@1.6.0 --site public
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ./public

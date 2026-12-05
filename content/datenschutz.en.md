@@ -24,7 +24,7 @@ The legal basis is my legitimate interest in providing the site reliably and sec
 - no tracking, no analytics, no ads
 - no embedded third-party content: fonts, images and styles are hosted on this site
 - no comments, no forms
-- no JavaScript, with one exception: a short script on the German homepage reads your browser's preferred language and redirects to the English version if it isn't German. It stores nothing and sends nothing. If you switch to German with the language switcher, you stay there.
+- no JavaScript, with two exceptions: a short script on the German homepage reads your browser's preferred language and redirects to the English version if it isn't German. If you switch to German with the language switcher, you stay there. The search page loads a search script (Pagefind) and a search index, both from tbaader.de itself. Your search terms are processed in your browser only and are not sent to the server. Neither script stores or sends anything.
 
 Links to GitHub, LinkedIn or Mastodon are plain links. Only when you click one do that service's privacy rules apply.
 
