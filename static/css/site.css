@@ -269,8 +269,8 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 
 /* Kompakte Navigation (assets/js/compact-nav.js): fixiert oben, blendet scrollgekoppelt über den Header (--reveal 0…1) */
 html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter der Leiste (WCAG 2.4.11) */
-/* Übergang gestaffelt über --reveal (0…1, scrollgekoppelt): erst legt sich die Fläche über den ausblendenden Header,
-   ab der Hälfte erscheinen Name, Menü und Knöpfe. So liest es sich als eine Leiste, die sich verdichtet. */
+/* Übergang über --reveal (0…1, scrollgekoppelt, compact-nav.js): die Fläche blendet ein, Name, Menü und Suche
+   rutschen aus dem Header an ihre Stelle, übrige Elemente blenden ein. */
 .cbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 10;
   visibility: hidden; pointer-events: none;
@@ -278,12 +278,11 @@ html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter d
 .cbar::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: var(--bg); border-bottom: 1px solid var(--line);
-  opacity: clamp(0, calc(var(--reveal, 0) * 1.7), 1);
+  opacity: var(--reveal, 0);
 }
 @supports (backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px)) {
   .cbar::before { background: color-mix(in srgb, var(--bg) 92%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 }
-.cbar__inner, .cbar__progress { opacity: clamp(0, calc((var(--reveal, 0) - 0.4) / 0.6), 1); }
 .cbar.is-visible { visibility: visible; }
 .cbar.is-shown { pointer-events: auto; }
 .cbar[hidden] { display: none; }
@@ -341,6 +340,4 @@ html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter d
   .card__image { transition: opacity .15s ease-out; }
   .card:hover .card__image { opacity: .85; }
   html { scroll-behavior: smooth; }
-  /* Inhalt rückt beim Einblenden 6 px nach oben, in Scrollrichtung, wie die Header-Zeile darunter */
-  .cbar__inner { transform: translateY(calc((1 - var(--reveal, 0)) * 4px)); }
 }
