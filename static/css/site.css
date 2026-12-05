@@ -267,7 +267,7 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .site-footer a { min-height: var(--target); display: inline-flex; align-items: center; gap: 6px; color: var(--text-soft); }
 .site-footer a:hover { color: var(--text-strong); }
 
-/* Kompakte Navigation (assets/js/compact-nav.js): fixiert oben, erscheint beim Hochscrollen */
+/* Kompakte Navigation (assets/js/compact-nav.js): fixiert oben, sichtbar sobald der Header aus dem Bild ist */
 html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter der Leiste (WCAG 2.4.11) */
 .cbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 10;

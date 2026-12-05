@@ -1,5 +1,4 @@
-// Kompakte Navigation: erscheint beim Hochscrollen, sobald der Header ganz aus dem Bild ist,
-// und verschwindet beim Herunterscrollen. In Artikeln mit Inhaltsliste, aktuellem Abschnitt und Lesefortschritt.
+// Kompakte Navigation: sichtbar, sobald der Header ganz aus dem Bild ist. In Artikeln mit Inhaltsliste, aktuellem Abschnitt und Lesefortschritt.
 // Ohne dieses Skript bleibt die Leiste hidden, die Seite funktioniert unverändert.
 (() => {
   const bar = document.querySelector(".cbar");
@@ -16,7 +15,6 @@
   let links = [];
   let headVisible = true;
   let shown = false;
-  let lastY = scrollY;
 
   const isOpen = () => !!btn && btn.getAttribute("aria-expanded") === "true";
   function close(returnFocus) {
@@ -61,11 +59,7 @@
   }
 
   function update() {
-    const y = scrollY;
-    if (headVisible || short.matches) show(false);
-    else if (y < lastY - 2) show(true);
-    else if (y > lastY + 2 && !isOpen() && !bar.contains(document.activeElement)) show(false);
-    lastY = y;
+    show(!headVisible && !short.matches);
 
     if (!btn) return;
     const top = bar.offsetHeight + 24;
