@@ -2,7 +2,7 @@
 <figure class="video">
   <video controls muted playsinline preload="none"{{ with .Get "poster" }} poster="{{ . | relURL }}"{{ end }}>
     <source src="{{ .Get "src" | relURL }}" type="video/mp4">
-    <a href="{{ .Get "src" | relURL }}">Video herunterladen</a>
+    <a href="{{ .Get "src" | relURL }}">{{ i18n "downloadVideo" }}</a>
   </video>
   {{ with .Inner }}<figcaption>{{ . | strings.TrimSpace | $.Page.RenderString }}</figcaption>{{ end }}
 </figure>
