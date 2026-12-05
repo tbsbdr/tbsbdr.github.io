@@ -19,22 +19,9 @@ UI = ["border-strong", "accent"]
 
 
 def tokens(css: str) -> tuple[dict, dict]:
-    var = re.compile(r"--([\w-]+):\s*(#[0-9a-fA-F]{6})")
-    light, dark = {}, {}
-    parts = re.split(r"@media \(prefers-color-scheme: dark\)", css)
-    light.update(var.findall(parts[0]))
-    for p in parts[1:]:
-        # nur der erste Block nach dem @media gehört zu Dark
-        depth, end = 0, len(p)
-        for i, ch in enumerate(p):
-            depth += ch == "{"
-            depth -= ch == "}"
-            if depth == 0 and ch == "}":
-                end = i
-                break
-        light.update(var.findall(p[end:]))
-        dark.update(var.findall(p[:end]))
-    return light, {**light, **dark}
+    """Farben stehen als --name: light-dark(#light, #dark) in tokens.css und site.css."""
+    pairs = re.findall(r"--([\w-]+):\s*light-dark\((#[0-9a-fA-F]{6}),\s*(#[0-9a-fA-F]{6})\)", css)
+    return {n: l for n, l, _ in pairs}, {n: d for n, _, d in pairs}
 
 
 def lum(h: str) -> float:

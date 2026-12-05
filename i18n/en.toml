@@ -29,3 +29,4 @@ searchNoJS = 'Search needs JavaScript. Without it, you can find every post in th
 searchReady = 'Type a term, results appear below.'
 searchNone = 'No results.'
 searchResults = '{n} results'
+darkMode = 'Dark mode'

@@ -29,3 +29,4 @@ searchNoJS = 'Die Suche braucht JavaScript. Ohne JavaScript findest du alle Arti
 searchReady = 'Tippe einen Begriff ein, die Treffer erscheinen darunter.'
 searchNone = 'Keine Treffer.'
 searchResults = '{n} Treffer'
+darkMode = 'Dunkler Modus'

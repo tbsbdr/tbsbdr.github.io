@@ -1,5 +1,5 @@
 /* tbaader.de Komponenten, Redesign Dezember 2026. Benötigt tokens.css.
-   Farben nur über Variablen; Light ist Standard, Dark über prefers-color-scheme (tokens.css). */
+   Farben nur über Variablen; Light ist Standard, Dark per light-dark() und color-scheme (tokens.css). */
 
 /* Basis */
 *, *::before, *::after { box-sizing: border-box; }
@@ -43,6 +43,8 @@ a:hover { color: var(--text-strong); }
   color: var(--text-soft);
 }
 .icon-link:hover { color: var(--text-strong); }
+button.icon-link { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
+.theme-toggle[hidden], .theme-toggle[aria-pressed="true"] .theme-toggle__to-dark, .theme-toggle[aria-pressed="false"] .theme-toggle__to-light { display: none; }
 .meta-bar__sep { width: 1px; height: 20px; margin: 0 8px; background: var(--line); }
 .lang {
   min-height: var(--target); display: inline-flex; align-items: center; gap: 8px; padding: 0 4px;
@@ -73,14 +75,16 @@ a:hover { color: var(--text-strong); }
   .site-header { flex-direction: column; align-items: stretch; gap: 4px; padding-bottom: 12px; }
   .site-header__row { display: flex; align-items: center; gap: 4px; }
   .site-title { min-height: var(--target); display: flex; align-items: center; }
-  .site-header__row .lang { margin-left: auto; padding: 0; }
+  .site-header__row .lang { margin-left: auto; width: var(--target); justify-content: center; padding: 0; }
+  /* Mobil nur der Globus, damit Name, Sprache, Farbmodus und Suche in eine Zeile passen; der Name bleibt für Screenreader */
+  .site-header__row .lang span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .site-header__row .icon-link--search { margin-right: -12px; }
   .site-header__row--nav { justify-content: space-between; }
   .nav ul { gap: 4px; margin-left: -12px; }
   .follow--mobile { margin-right: -12px; }
 }
 @media (min-width: 640px) {
-  .site-header__row .lang, .site-header__row .icon-link--search, .follow--mobile { display: none; }
+  .site-header__row .lang, .site-header__row .theme-toggle, .site-header__row .icon-link--search, .follow--mobile { display: none; }
 }
 
 /* Startseite: Kartenliste */
@@ -163,8 +167,7 @@ a:hover { color: var(--text-strong); }
 .prose pre code[data-lang]::before { content: attr(data-lang); display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-family: var(--font); font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; }
 .prose pre:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 /* Syntax-Highlighting (Chroma-Klassen): eigene Werte pro Modus, alle mind. 7:1 auf --surface */
-:root { --code-keyword: #4a2db0; --code-string: #6e3a00; --code-number: #8e1f24; }
-@media (prefers-color-scheme: dark) { :root { --code-keyword: #b3a8ff; --code-string: #f2b56b; --code-number: #f5a3a3; } }
+:root { --code-keyword: light-dark(#4a2db0, #b3a8ff); --code-string: light-dark(#6e3a00, #f2b56b); --code-number: light-dark(#8e1f24, #f5a3a3); }
 .chroma .c, .chroma .c1, .chroma .cm, .chroma .ch, .chroma .cs { color: var(--text-muted); font-style: italic; }
 .chroma .k, .chroma .kd, .chroma .kn, .chroma .kr, .chroma .kt, .chroma .nt, .chroma .o, .chroma .ow { color: var(--code-keyword); }
 .chroma .s, .chroma .s1, .chroma .s2, .chroma .sb, .chroma .sd, .chroma .se, .chroma .sh, .chroma .si, .chroma .sx, .chroma .dl { color: var(--code-string); }

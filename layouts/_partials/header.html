@@ -10,20 +10,24 @@
 {{- range .Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end -}}
 {{- if not $target }}{{ range site.Home.Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end }}{{ end -}}
 {{- $langName := cond (eq $other "en") "English" "Deutsch" -}}
-{{- $lang := printf `<a class="lang" href="%s" lang="%s" hreflang="%s">%s<span>%s</span></a>` $target $other $other (partial "icon.html" "globe-simple") $langName | safeHTML -}}
+{{- $lang := printf `<a class="lang" href="%s" lang="%s" hreflang="%s" title="%s">%s<span>%s</span></a>` $target $other $other $langName (partial "icon.html" "globe-simple") $langName | safeHTML -}}
 {{- $search := "" -}}
 {{- with site.GetPage "/suche" }}{{ $search = printf `<a class="icon-link icon-link--search" href="%s" aria-label="%s" title="%s">%s</a>` .RelPermalink (i18n "search") (i18n "search") (partial "icon.html" "magnifying-glass") | safeHTML }}{{ end -}}
+{{- /* Hell/Dunkel: ohne JavaScript versteckt (hidden), das Skript in head.html zeigt ihn und hält aria-pressed aktuell */ -}}
+{{- $theme := printf `<button class="icon-link theme-toggle" type="button" aria-pressed="false" aria-label="%s" title="%s" hidden><span class="theme-toggle__to-dark">%s</span><span class="theme-toggle__to-light">%s</span></button>` (i18n "darkMode") (i18n "darkMode") (partial "icon.html" "moon") (partial "icon.html" "sun") | safeHTML -}}
 <a class="skip" href="#inhalt">{{ i18n "skipToContent" }}</a>
 <div class="meta-bar">
   {{ partial "follow.html" "" }}
   <span class="meta-bar__sep" aria-hidden="true"></span>
   {{ $lang }}
+  {{ $theme }}
   {{ $search }}
 </div>
 <header class="site-header">
   <div class="site-header__row">
     <a href="{{ "/" | relLangURL }}" class="site-title">{{ site.Title }}</a>
     {{ $lang }}
+    {{ $theme }}
     {{ $search }}
   </div>
   <div class="site-header__row site-header__row--nav">

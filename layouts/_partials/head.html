@@ -20,6 +20,14 @@
 var s=localStorage.getItem("lang"),b=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;if(s==="en"||(s!=="de"&&!/^de\b/i.test(b)))location.replace("{{ "/en/" | relURL }}")
 {{- end -}}
 }catch(e){}})()</script>
+{{- /* Hell/Dunkel. Ohne Wahl gilt die System-Einstellung. Der Umschalter speichert localStorage "theme",
+   aber nur, wenn die Wahl vom System abweicht; wer zurückschaltet, folgt wieder dem System. Läuft vor dem CSS, damit nichts flackert. */}}
+<script>(function(){var d=document.documentElement,m=matchMedia("(prefers-color-scheme: dark)");
+try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t}catch(e){}
+function dark(){return d.dataset.theme?d.dataset.theme==="dark":m.matches}
+function sync(){var on=dark();document.querySelectorAll(".theme-toggle").forEach(function(b){b.hidden=false;b.setAttribute("aria-pressed",on)});document.querySelectorAll("meta[name=theme-color]").forEach(function(x){x.content=on?"#0d1117":"#ffffff"})}
+document.addEventListener("DOMContentLoaded",sync);m.addEventListener("change",sync);
+document.addEventListener("click",function(e){if(!e.target.closest(".theme-toggle"))return;var next=dark()?"light":"dark";try{if((next==="dark")===m.matches){delete d.dataset.theme;localStorage.removeItem("theme")}else{d.dataset.theme=next;localStorage.setItem("theme",next)}}catch(x){d.dataset.theme=next}sync()})})()</script>
 <link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
 <link rel="preload" href="{{ "fonts/atkinson-next-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">

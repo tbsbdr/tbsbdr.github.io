@@ -20,11 +20,11 @@ The legal basis is my legitimate interest in providing the site reliably and sec
 
 ## What you won't find here
 
-- no cookies. Local storage in your browser only for your language choice, see below
+- no cookies. Local storage in your browser only for your choice of language and color mode, see below
 - no tracking, no analytics, no ads
 - no embedded third-party content: fonts, images and styles are hosted on this site
 - no comments, no forms
-- no JavaScript, with two exceptions. First, the language switch: on the German homepage, a short script reads your browser's preferred language and redirects to the English version if it isn't German. If you change the language with the language switcher, your browser remembers that choice in local storage (localStorage, entry “lang” with the value “de” or “en”), so the homepage opens in your language next time. The entry stays in your browser, is never sent to the server, and is removed when you clear the site data. Second, search: the search page loads a search script (Pagefind) and a search index, both from tbaader.de itself. Your search terms are processed in your browser only and are not sent to the server.
+- no JavaScript, with three exceptions. First, the language switch: on the German homepage, a short script reads your browser's preferred language and redirects to the English version if it isn't German. If you change the language with the language switcher, your browser remembers that choice in local storage (localStorage, entry “lang” with the value “de” or “en”), so the homepage opens in your language next time. The entry stays in your browser, is never sent to the server, and is removed when you clear the site data. Second, color mode: unless you choose otherwise, the site follows your system's light or dark setting. If you pick the other mode with the switch, your browser remembers it in local storage (entry “theme” with the value “light” or “dark”). If you switch back to your system's mode, the entry is deleted again. It is never sent to the server either. Third, search: the search page loads a search script (Pagefind) and a search index, both from tbaader.de itself. Your search terms are processed in your browser only and are not sent to the server.
 
 Links to GitHub, LinkedIn or Mastodon are plain links. Only when you click one do that service's privacy rules apply.
 

@@ -1,25 +1,26 @@
 /* tbaader.de Design-Tokens, Redesign Dezember 2026
-   Light ist der Standard. Dark greift über prefers-color-scheme.
+   Light und Dark folgen dem System, der Umschalter in der Metaleiste kann es überstimmen.
    Alle Textfarben erreichen auf bg, surface und surface-hover mindestens 7:1 (WCAG AAA).
    Bedienelement-Ränder und Fokus mindestens 3:1 (WCAG 1.4.11). */
 
 :root {
   color-scheme: light dark;
 
-  /* Farben: Light */
-  --bg: #ffffff;
-  --surface: #f2f4f7;          /* Karten, Zitatbox */
-  --surface-hover: #e9edf2;
-  --text: #1f2733;             /* 15,0:1 Fließtext UI, Links */
-  --text-strong: #0f141c;      /* 18,5:1 Überschriften */
-  --text-prose: #2b3442;       /* 12,6:1 Artikeltext */
-  --text-soft: #343d4c;        /* 11,0:1 Teaser, Lead, Icons */
-  --text-muted: #454f60;       /* 8,3:1 Meta (min. 7,0:1 auf surface-hover) */
-  --accent: #05584a;           /* 8,4:1 Kicker, Links im Text, Fokus */
-  --accent-hover: #033d33;
-  --on-accent: #ffffff;        /* Skip-Link */
-  --border-strong: #6b7588;    /* 4,6:1 Button-Rahmen, Hover-Unterstrich */
-  --line: #dde1e7;             /* Trennlinien, dekorativ */
+  /* Farben: light-dark(Light, Dark). Welcher Wert gilt, entscheidet color-scheme:
+     System-Einstellung oder die Wahl im Umschalter (data-theme, localStorage "theme"). */
+  --bg: light-dark(#ffffff, #0d1117);
+  --surface: light-dark(#f2f4f7, #151b26);          /* Karten, Zitatbox */
+  --surface-hover: light-dark(#e9edf2, #1b2230);
+  --text: light-dark(#1f2733, #e6eaf0);             /* 15,0:1 Fließtext UI, Links */
+  --text-strong: light-dark(#0f141c, #ffffff);      /* 18,5:1 Überschriften */
+  --text-prose: light-dark(#2b3442, #d6dbe3);       /* 12,6:1 Artikeltext */
+  --text-soft: light-dark(#343d4c, #c9cfd8);        /* 11,0:1 Teaser, Lead, Icons */
+  --text-muted: light-dark(#454f60, #a8b0bd);       /* 8,3:1 Meta (min. 7,0:1 auf surface-hover) */
+  --accent: light-dark(#05584a, #5fd0bc);           /* 8,4:1 Kicker, Links im Text, Fokus */
+  --accent-hover: light-dark(#033d33, #7fe0cf);
+  --on-accent: light-dark(#ffffff, #0d1117);        /* Skip-Link */
+  --border-strong: light-dark(#6b7588, #7a8498);    /* 4,6:1 Button-Rahmen, Hover-Unterstrich */
+  --line: light-dark(#dde1e7, #262e3d);             /* Trennlinien, dekorativ */
   --brand-gradient: linear-gradient(90deg, #355ba8, #3f9384); /* Header-Linie, beide Modi */
 
   /* Typografie */
@@ -45,24 +46,9 @@
   --radius-m: 8px;
   --target: 44px;       /* Mindest-Klickfläche */
 }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0d1117;
-    --surface: #151b26;
-    --surface-hover: #1b2230;
-    --text: #e6eaf0;
-    --text-strong: #ffffff;
-    --text-prose: #d6dbe3;
-    --text-soft: #c9cfd8;
-    --text-muted: #a8b0bd;     /* min. 7,3:1 auf surface-hover */
-    --accent: #5fd0bc;
-    --accent-hover: #7fe0cf;
-    --on-accent: #0d1117;
-    --border-strong: #7a8498;
-    --line: #262e3d;
-  }
-}
 
 /* Fokus für alle interaktiven Elemente (WCAG 2.4.7) */
 :where(a, button, input):focus-visible {
