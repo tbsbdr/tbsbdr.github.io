@@ -16,6 +16,7 @@ input.form.addEventListener("submit", e => e.preventDefault());
 try {
   const pagefind = await import({{ "pagefind/pagefind.js" | relURL }});
   input.disabled = false;
+  input.focus(); // Suchseite ruft man nur auf, um zu suchen: gleich tippen können
   status.textContent = t.ready;
   let timer;
   const run = async () => {
