@@ -1,10 +1,12 @@
-// Kompakte Navigation: sichtbar, sobald der Header ganz aus dem Bild ist. In Artikeln mit Inhaltsliste, aktuellem Abschnitt und Lesefortschritt.
+// Kompakte Navigation: dieselbe Navigation wie im Header, nur verdichtet. Sie blendet scrollgekoppelt ein,
+// während die letzten Pixel des Headers unter ihr verschwinden (keine eigene Animation). In Artikeln mit Inhaltsliste, aktuellem Abschnitt und Lesefortschritt.
 // Ohne dieses Skript bleibt die Leiste hidden, die Seite funktioniert unverändert.
 (() => {
   const bar = document.querySelector(".cbar");
   const head = document.querySelector(".site-header");
-  if (!bar || !head || !("IntersectionObserver" in window)) return;
+  if (!bar || !head) return;
 
+  const nav = head.querySelector(".nav") || head;
   const short = matchMedia("(max-height: 500px)"); // Querformat, starker Zoom: Leiste bleibt aus
   const btn = bar.querySelector(".cbar__toc");
   const panel = document.getElementById("cbar-toc");
@@ -13,7 +15,6 @@
   const article = document.querySelector(".article");
   const h2s = btn ? [...document.querySelectorAll(".prose h2[id]")] : [];
   let links = [];
-  let headVisible = true;
   let shown = false;
 
   const isOpen = () => !!btn && btn.getAttribute("aria-expanded") === "true";
@@ -59,7 +60,15 @@
   }
 
   function update() {
-    show(!headVisible && !short.matches);
+    // Übergang, solange die Menüzeile des Headers (Desktop: Name und Menü, Mobil: Menü) aus dem Bild gleitet:
+    // 0 = Menüzeile erreicht den oberen Rand, 1 = Header samt Verlaufslinie ist weg
+    const navTop = nav.getBoundingClientRect().top;
+    const span = Math.max(1, head.getBoundingClientRect().bottom - navTop);
+    const k = short.matches ? 0 : Math.min(1, Math.max(0, -navTop / span));
+    bar.style.setProperty("--reveal", k.toFixed(3));
+    head.style.opacity = k > 0 ? Math.max(0, 1 - 2 * k).toFixed(3) : ""; // Header ist weg, bevor der Inhalt der Leiste erscheint: ein Übergang statt zwei Leisten
+    bar.classList.toggle("is-visible", k > 0);
+    show(k >= 0.5);
 
     if (!btn) return;
     const top = bar.offsetHeight + 24;
@@ -74,7 +83,7 @@
 
   bar.hidden = false;
   bar.inert = true;
-  new IntersectionObserver(([e]) => { headVisible = e.isIntersecting; update(); }).observe(head);
+  addEventListener("resize", update, { passive: true });
   let ticking = false;
   addEventListener("scroll", () => {
     if (ticking) return;
