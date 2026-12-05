@@ -2,6 +2,6 @@
 {{- $p := site.Params -}}
 <ul class="follow {{ . }}" aria-label="{{ i18n "follow" }}">
   {{- with site.Home.OutputFormats.Get "rss" }}<li><a class="icon-link" href="{{ .RelPermalink }}" type="application/rss+xml" aria-label="{{ i18n "rssFeed" }}" title="{{ i18n "rssFeed" }}">{{ partial "icon.html" "rss" }}</a></li>{{ end }}
-  {{- with $p.mastodon }}<li><a class="icon-link" href="{{ . }}" rel="me" aria-label="Mastodon" title="Mastodon">{{ partial "social-icon.html" "mastodon" }}</a></li>{{ end }}
-  {{- with $p.linkedin }}<li><a class="icon-link" href="{{ . }}" aria-label="LinkedIn" title="LinkedIn">{{ partial "social-icon.html" "linkedin" }}</a></li>{{ end }}
+  {{- with $p.mastodon }}<li><a class="icon-link" href="{{ . }}" rel="me" aria-label="Mastodon" title="Mastodon">{{ partial "icon.html" "mastodon-logo" }}</a></li>{{ end }}
+  {{- with $p.linkedin }}<li><a class="icon-link" href="{{ . }}" aria-label="LinkedIn" title="LinkedIn">{{ partial "icon.html" "linkedin-logo" }}</a></li>{{ end }}
 </ul>
