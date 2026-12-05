@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $isPost := eq .Section "blog" -}}
-<article class="article"{{ if $isPost }} data-pagefind-body{{ end }}>
+<article class="article" id="artikel"{{ if $isPost }} data-pagefind-body{{ end }}>
   <header class="article__head">
     {{ with .Params.kicker }}<p class="kicker" data-pagefind-meta="kicker">{{ . }}</p>{{ end }}
     <h1>{{ .Title }}</h1>

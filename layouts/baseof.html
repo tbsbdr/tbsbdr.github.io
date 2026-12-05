@@ -11,11 +11,5 @@
   </main>
   {{ partial "footer.html" . }}
 </div>
-{{- /* Schwebender Nach-oben-Link. Ohne JavaScript versteckt, der Footer hat denselben Link.
-   Sichtbar ab etwa einer Bildschirmhöhe unter dem Header, wieder weg, sobald der Footer im Bild ist (dort steht „Nach oben“ schon). */}}
-<a class="to-top" href="#top" aria-label="{{ i18n "toTop" }}" title="{{ i18n "toTop" }}" hidden>{{ partial "icon.html" (dict "name" "arrow-up" "size" 24) }}</a>
-<script>(function(){if(!("IntersectionObserver" in window))return;var b=document.querySelector(".to-top"),h=document.querySelector(".site-header"),s={};
-var o=new IntersectionObserver(function(es){es.forEach(function(e){s[e.target===h?"h":"f"]=e.isIntersecting});b.hidden=s.h||s.f},{rootMargin:"100% 0px 0px 0px"});
-o.observe(h);o.observe(document.querySelector(".site-footer"))})()</script>
 </body>
 </html>

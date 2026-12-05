@@ -16,6 +16,37 @@
 {{- /* Hell/Dunkel: ohne JavaScript versteckt (hidden), das Skript in head.html zeigt ihn und hält aria-pressed aktuell */ -}}
 {{- $theme := printf `<button class="icon-link theme-toggle" type="button" aria-pressed="false" aria-label="%s" title="%s" hidden><span class="theme-toggle__to-dark">%s</span><span class="theme-toggle__to-light">%s</span></button>` (i18n "darkMode") (i18n "darkMode") (partial "icon.html" "moon") (partial "icon.html" "sun") | safeHTML -}}
 <a class="skip" href="#inhalt">{{ i18n "skipToContent" }}</a>
+{{- /* Kompakte Navigation (assets/js/compact-nav.js). In Artikeln ab drei H2 mit Inhaltsliste statt Menü. */ -}}
+{{- $h2 := 0 -}}{{- if and .IsPage (eq .Section "blog") }}{{ range .Fragments.HeadingsMap }}{{ if eq .Level 2 }}{{ $h2 = add $h2 1 }}{{ end }}{{ end }}{{ end -}}
+<nav class="cbar{{ if ge $h2 3 }} cbar--toc{{ end }}" aria-label="{{ i18n "compactNav" }}" hidden>
+  <div class="cbar__inner">
+    <a class="cbar__name" href="{{ "/" | relLangURL }}">{{ site.Title }}</a>
+    {{- if ge $h2 3 }}
+    <span class="cbar__slash" aria-hidden="true">/</span>
+    <div class="cbar__tocwrap">
+    <button class="cbar__toc" type="button" aria-expanded="false" aria-controls="cbar-toc" data-intro="{{ i18n "intro" }}">
+      {{ partial "icon.html" (dict "name" "list-bullets" "size" 18) }}<span class="cbar__label">{{ i18n "contents" }}:</span><span class="cbar__current">{{ i18n "intro" }}</span><span class="cbar__caret cbar__caret--down">{{ partial "icon.html" (dict "name" "caret-down" "size" 16) }}</span><span class="cbar__caret cbar__caret--up">{{ partial "icon.html" (dict "name" "caret-up" "size" 16) }}</span>
+    </button>
+    <div class="cbar__panel" id="cbar-toc" hidden>
+      <p class="cbar__panel-title">{{ i18n "contents" }}</p>
+      <ol></ol>
+    </div>
+    </div>
+    {{- else }}
+    <ul class="cbar__nav">
+      {{- range site.Menus.main }}
+      <li><a href="{{ .URL }}"{{ if eq .Identifier $current }} aria-current="{{ $currentVal }}"{{ end }}>{{ .Name }}</a></li>
+      {{- end }}
+    </ul>
+    <span class="cbar__divider" aria-hidden="true"></span>
+    {{- end }}
+    <div class="cbar__actions">
+      {{- with site.GetPage "/suche" }}<a class="cbar__btn" href="{{ .RelPermalink }}" aria-label="{{ i18n "search" }}" title="{{ i18n "search" }}">{{ partial "icon.html" "magnifying-glass" }}</a>{{ end }}
+      <a class="cbar__btn" href="#top" aria-label="{{ i18n "toTop" }}" title="{{ i18n "toTop" }}">{{ partial "icon.html" "arrow-up" }}</a>
+    </div>
+  </div>
+  {{- if ge $h2 3 }}<div class="cbar__progress" aria-hidden="true"></div>{{ end }}
+</nav>
 <div class="meta-bar">
   {{ partial "follow.html" "" }}
   <span class="meta-bar__sep" aria-hidden="true"></span>

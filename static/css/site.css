@@ -267,20 +267,72 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .site-footer a { min-height: var(--target); display: inline-flex; align-items: center; gap: 6px; color: var(--text-soft); }
 .site-footer a:hover { color: var(--text-strong); }
 
-/* Schwebender Nach-oben-Link */
-.to-top {
-  position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 5;
-  width: 48px; height: 48px; display: flex; align-items: center; justify-content: center;
-  border: 1px solid var(--border-strong); border-radius: 50%; background: var(--surface); color: var(--text-strong);
-  box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+/* Kompakte Navigation (assets/js/compact-nav.js): fixiert oben, erscheint beim Hochscrollen */
+html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter der Leiste (WCAG 2.4.11) */
+.cbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+  background: var(--bg); border-bottom: 1px solid var(--line);
+  transform: translateY(-100%); visibility: hidden;
 }
-.to-top:hover { background: var(--surface-hover); color: var(--text-strong); }
-.to-top[hidden] { display: none; }
-html { scroll-padding-bottom: 80px; } /* Fokus per Tastatur landet nicht unter dem Link (WCAG 2.4.11) */
+@supports (backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px)) {
+  .cbar { background: color-mix(in srgb, var(--bg) 92%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+}
+.cbar.is-shown { transform: none; visibility: visible; }
+.cbar[hidden] { display: none; }
+.cbar__inner { position: relative; max-width: var(--container); height: 56px; margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; gap: 24px; }
+.cbar--toc .cbar__inner { gap: 16px; }
+.cbar a { text-decoration: none; }
+.cbar__name { font-size: var(--fs-ui); font-weight: var(--fw-head); color: var(--text-strong); white-space: nowrap; }
+.cbar__nav { display: flex; gap: 4px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: var(--fs-meta); font-weight: var(--fw-ui); }
+.cbar__nav a { min-height: var(--target); display: flex; align-items: center; padding: 0 10px; color: var(--text-soft); }
+.cbar__nav a:hover { color: var(--text-strong); }
+.cbar__nav a[aria-current] { color: var(--text-strong); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; text-decoration-color: var(--accent); }
+.cbar__divider { width: 1px; height: 20px; background: var(--line); }
+.cbar__slash { color: var(--border-strong); }
+.cbar__actions { display: flex; margin-right: -10px; }
+.cbar--toc .cbar__actions { margin-left: auto; }
+.cbar__btn { width: var(--target); height: var(--target); display: flex; align-items: center; justify-content: center; color: var(--text-soft); border-radius: var(--radius-s); }
+.cbar__btn:hover { background: var(--surface); color: var(--text-strong); }
+.cbar__tocwrap { position: relative; flex: 1; min-width: 0; }
+.cbar__toc {
+  width: 100%; min-height: var(--target); display: flex; align-items: center; gap: 8px; padding: 0 12px;
+  border: 0; border-radius: var(--radius-s); background: var(--surface); color: var(--text);
+  font: inherit; font-size: var(--fs-meta); font-weight: var(--fw-ui); text-align: left; cursor: pointer;
+}
+.cbar__toc:hover { background: var(--surface-hover); }
+.cbar__label { color: var(--text-muted); font-weight: var(--fw-text); }
+.cbar__current { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cbar__caret { margin-left: auto; flex: none; }
+.cbar__toc[aria-expanded="true"] .cbar__caret--down, .cbar__toc[aria-expanded="false"] .cbar__caret--up { display: none; }
+.cbar__panel {
+  position: absolute; top: calc(100% + 10px); left: 0; width: min(420px, 100%); max-height: calc(100vh - 80px); overflow-y: auto;
+  padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 16px 40px rgb(0 0 0 / 0.25);
+}
+.cbar__panel[hidden] { display: none; }
+.cbar__panel-title { margin: 8px 16px 6px; font-size: 0.875rem; font-weight: var(--fw-ui); letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-muted); }
+.cbar__panel ol { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.cbar__panel a { min-height: var(--target); display: flex; align-items: center; gap: 10px; padding: 0 16px; border-radius: var(--radius-s); font-size: 1.0625rem; color: var(--text-soft); }
+.cbar__panel a:hover { background: var(--surface-hover); color: var(--text-strong); }
+.cbar__panel a[aria-current] { background: var(--surface-hover); color: var(--text-strong); font-weight: var(--fw-ui); }
+.cbar__mark { flex: none; width: 3px; height: 20px; border-radius: 2px; }
+.cbar__panel a[aria-current] .cbar__mark { background: var(--accent); }
+.cbar__progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--brand-gradient); transform: scaleX(0); transform-origin: left; }
+@media (max-width: 639px) {
+  .cbar__inner { height: 52px; padding: 0 12px; gap: 4px; }
+  .cbar__nav, .cbar__divider { display: none; }
+  .cbar__name { margin-right: auto; }
+  .cbar--toc .cbar__name, .cbar__slash { display: none; }
+  .cbar__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } /* bleibt im Namen des Knopfs */
+  .cbar__actions { margin-right: 0; }
+  .cbar--toc .cbar__actions { margin-left: 0; }
+  .cbar__panel { top: calc(100% + 8px); width: calc(100vw - 24px); }
+}
 
 /* Bewegung nur, wenn erwünscht */
 @media (prefers-reduced-motion: no-preference) {
   .card__image { transition: opacity .15s ease-out; }
   .card:hover .card__image { opacity: .85; }
   html { scroll-behavior: smooth; }
+  .cbar { transition: transform .15s ease-out, visibility 0s .15s; }
+  .cbar.is-shown { transition: transform .15s ease-out; }
 }

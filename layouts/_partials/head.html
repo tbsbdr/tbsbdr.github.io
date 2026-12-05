@@ -33,6 +33,7 @@ document.addEventListener("click",function(e){if(!e.target.closest(".theme-toggl
 <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+{{ with resources.Get "js/compact-nav.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
 {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="tbaader.de">{{ end }}
 
 <meta property="og:site_name" content="{{ site.Title }}">
