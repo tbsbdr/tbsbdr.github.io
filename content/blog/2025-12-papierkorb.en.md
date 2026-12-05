@@ -72,18 +72,18 @@ Only deleting inside the trash bin itself is final, meaning removing individual 
 
 ## Sources
 
-- [Release v3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
-- [Release v3.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.2.0), GitHub, 2026-12-04
-- [Release v3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
-- [Release v4.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v4.1.0), GitHub, 2026-12-04
-- [feat: allow delete file within app](https://github.com/opencloud-eu/web/pull/610), GitHub, 2026-12-04
-- [feat: delete file from within preview app](https://github.com/opencloud-eu/web/pull/616), GitHub, 2026-12-04
-- [feat: add context actions to trash](https://github.com/opencloud-eu/web/pull/887), GitHub, 2026-12-04
-- [Improve Trashbin](https://github.com/opencloud-eu/web/pull/905), GitHub, 2026-12-04
-- [Add `HasTrashedItems` property to /me/drives endpoint](https://github.com/opencloud-eu/opencloud/pull/1163), GitHub, 2026-12-04
-- [feat: undo delete action](https://github.com/opencloud-eu/web/pull/1381), GitHub, 2026-12-04
-- ["Undo" action in notification](https://github.com/opencloud-eu/web/issues/1357), GitHub, 2026-12-04
-- [feat: show disabled delete button for locked files](https://github.com/opencloud-eu/web/pull/1366), GitHub, 2026-12-04
-- [feat: show empty trash bin icon at quick action if trash is empty](https://github.com/opencloud-eu/web/pull/1647), GitHub, 2026-12-04
-- [Storage users: trash bin commands (v4.1.0)](https://github.com/opencloud-eu/opencloud/blob/v4.1.0/services/storage-users/README.md), GitHub, 2026-12-04
-- [Delete - Restore (docs as of December 2025)](https://github.com/opencloud-eu/docs/blob/7fface9c09b4aef612d5acc65fa89cd89a2c3751/docs/user/files-and-folders/delete-restore.md), GitHub, 2026-12-04
+- [Release v3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub
+- [Release v3.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.2.0), GitHub
+- [Release v3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub
+- [Release v4.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v4.1.0), GitHub
+- [feat: allow delete file within app](https://github.com/opencloud-eu/web/pull/610), GitHub
+- [feat: delete file from within preview app](https://github.com/opencloud-eu/web/pull/616), GitHub
+- [feat: add context actions to trash](https://github.com/opencloud-eu/web/pull/887), GitHub
+- [Improve Trashbin](https://github.com/opencloud-eu/web/pull/905), GitHub
+- [Add `HasTrashedItems` property to /me/drives endpoint](https://github.com/opencloud-eu/opencloud/pull/1163), GitHub
+- [feat: undo delete action](https://github.com/opencloud-eu/web/pull/1381), GitHub
+- ["Undo" action in notification](https://github.com/opencloud-eu/web/issues/1357), GitHub
+- [feat: show disabled delete button for locked files](https://github.com/opencloud-eu/web/pull/1366), GitHub
+- [feat: show empty trash bin icon at quick action if trash is empty](https://github.com/opencloud-eu/web/pull/1647), GitHub
+- [Storage users: trash bin commands (v4.1.0)](https://github.com/opencloud-eu/opencloud/blob/v4.1.0/services/storage-users/README.md), GitHub
+- [Delete - Restore (docs)](https://github.com/opencloud-eu/docs/blob/7fface9c09b4aef612d5acc65fa89cd89a2c3751/docs/user/files-and-folders/delete-restore.md), GitHub

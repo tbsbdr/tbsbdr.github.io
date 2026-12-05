@@ -94,20 +94,20 @@ Spaces lassen sich nicht verschachteln, jeder steht für sich. Einzelne Unterord
 
 ## Quellen
 
-- [Why Spaces?](https://docs.opencloud.eu/docs/user/spaces/why-spaces/), OpenCloud Docs, 2026-12-05
-- [Space Roles](https://docs.opencloud.eu/docs/user/roles/space-roles/), OpenCloud Docs, 2026-12-05
-- [Share Roles](https://docs.opencloud.eu/docs/user/roles/share-roles/), OpenCloud Docs, 2026-12-05
-- [User Roles](https://docs.opencloud.eu/docs/user/roles/user-roles/), OpenCloud Docs, 2026-12-05
-- [Space Quota](https://docs.opencloud.eu/docs/user/spaces/space-quota/), OpenCloud Docs, 2026-12-05
-- [Graph-Dienst: Löschen von Benutzern (users.go, v9.2.0)](https://github.com/opencloud-eu/opencloud/blob/v9.2.0/services/graph/pkg/service/v0/users.go), GitHub, 2026-12-05
-- [What are shared drives?](https://support.google.com/a/users/answer/7212025), Google Workspace Learning Center, 2026-12-05
-- [Delete or remove a user from your organization](https://knowledge.workspace.google.com/admin/users/delete-or-remove-a-user-from-your-organization), Google Workspace Admin Help, 2026-12-05
-- [Best practices and tips for shared drives](https://support.google.com/a/users/answer/13015138), Google Workspace Learning Center, 2026-12-05
-- [Identify business requirements for SharePoint and OneDrive](https://learn.microsoft.com/en-us/sharepoint/business-requirements), Microsoft Learn, 2026-12-05
-- [OneDrive retention and deletion](https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion), Microsoft Learn, 2026-12-05
-- [File storage in Microsoft Teams](https://support.microsoft.com/en-us/teams/files/file-storage-in-microsoft-teams), Microsoft Support, 2026-12-05
-- [Admins: How to delete a member from a Dropbox team](https://help.dropbox.com/account-access/delete-member), Dropbox Help, 2026-12-05
-- [Deprovision Users](https://developer.box.com/guides/users/deprovision), Box Developer Docs, 2026-12-05
-- [Team folders (groupfolders)](https://github.com/nextcloud/groupfolders), GitHub, 2026-12-05
-- [Personnel Security, PS-4 Personnel Termination](https://fedramp.gov/2026/reference/controls/personnel-security/), FedRAMP, 2026-12-05
-- [Employee Departure or Transfer](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/information-management/employee-departure-transfer.html), Government of Canada, 2026-12-05
+- [Why Spaces?](https://docs.opencloud.eu/docs/user/spaces/why-spaces/), OpenCloud Docs
+- [Space Roles](https://docs.opencloud.eu/docs/user/roles/space-roles/), OpenCloud Docs
+- [Share Roles](https://docs.opencloud.eu/docs/user/roles/share-roles/), OpenCloud Docs
+- [User Roles](https://docs.opencloud.eu/docs/user/roles/user-roles/), OpenCloud Docs
+- [Space Quota](https://docs.opencloud.eu/docs/user/spaces/space-quota/), OpenCloud Docs
+- [Graph-Dienst: Löschen von Benutzern (users.go, v9.2.0)](https://github.com/opencloud-eu/opencloud/blob/v9.2.0/services/graph/pkg/service/v0/users.go), GitHub
+- [What are shared drives?](https://support.google.com/a/users/answer/7212025), Google Workspace Learning Center
+- [Delete or remove a user from your organization](https://knowledge.workspace.google.com/admin/users/delete-or-remove-a-user-from-your-organization), Google Workspace Admin Help
+- [Best practices and tips for shared drives](https://support.google.com/a/users/answer/13015138), Google Workspace Learning Center
+- [Identify business requirements for SharePoint and OneDrive](https://learn.microsoft.com/en-us/sharepoint/business-requirements), Microsoft Learn
+- [OneDrive retention and deletion](https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion), Microsoft Learn
+- [File storage in Microsoft Teams](https://support.microsoft.com/en-us/teams/files/file-storage-in-microsoft-teams), Microsoft Support
+- [Admins: How to delete a member from a Dropbox team](https://help.dropbox.com/account-access/delete-member), Dropbox Help
+- [Deprovision Users](https://developer.box.com/guides/users/deprovision), Box Developer Docs
+- [Team folders (groupfolders)](https://github.com/nextcloud/groupfolders), GitHub
+- [Personnel Security, PS-4 Personnel Termination](https://fedramp.gov/2026/reference/controls/personnel-security/), FedRAMP
+- [Employee Departure or Transfer](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/information-management/employee-departure-transfer.html), Government of Canada

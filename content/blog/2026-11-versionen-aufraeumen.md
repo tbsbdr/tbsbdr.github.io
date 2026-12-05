@@ -38,8 +38,8 @@ Als Nächstes werden sich persönliche und Projekt-Spaces getrennt behandeln las
 
 ## Quellen
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub, 2026-09-29
-- [🧹 Clean-Up File Versions](https://github.com/opencloud-eu/opencloud/issues/1419), GitHub, 2025-08-28
-- [feat: clean up old revisions according to a cleanup strategy](https://github.com/opencloud-eu/opencloud/pull/3778), GitHub, 2026-11-24
-- [storage-users README: Clean Up Old Revisions](https://github.com/opencloud-eu/opencloud/blob/main/services/storage-users/README.md#clean-up-old-revisions), GitHub, 2026-11-23
-- [feat: a revision cleanup strategy per type of space](https://github.com/opencloud-eu/opencloud/pull/4111), GitHub, 2026-11-24
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub
+- [🧹 Clean-Up File Versions](https://github.com/opencloud-eu/opencloud/issues/1419), GitHub
+- [feat: clean up old revisions according to a cleanup strategy](https://github.com/opencloud-eu/opencloud/pull/3778), GitHub
+- [storage-users README: Clean Up Old Revisions](https://github.com/opencloud-eu/opencloud/blob/main/services/storage-users/README.md#clean-up-old-revisions), GitHub
+- [feat: a revision cleanup strategy per type of space](https://github.com/opencloud-eu/opencloud/pull/4111), GitHub

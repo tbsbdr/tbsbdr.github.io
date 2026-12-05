@@ -60,14 +60,14 @@ Der Check meldet nur, dass es eine neue Version gibt. Er spielt sie nicht ein un
 
 ## Quellen
 
-- [OpenCloud 1.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v1.0.0), GitHub, 2026-12-04
-- [OpenCloud 3.6.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
-- [OpenCloud 3.7.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
-- [Inform Users about new OpenCloud version](https://github.com/opencloud-eu/web/issues/1158), GitHub, 2026-12-04
-- [feat: add update check](https://github.com/opencloud-eu/web/pull/1264), GitHub, 2026-12-04
-- [feat: send server url sha256 encoded to update server](https://github.com/opencloud-eu/web/pull/1311), GitHub, 2026-12-04
-- [feat: add update check for mobile view](https://github.com/opencloud-eu/web/pull/1323), GitHub, 2026-12-04
-- [feat: hide update check if server is not available, show update check in admin settings](https://github.com/opencloud-eu/web/pull/1455), GitHub, 2026-12-04
-- [chore: add config for capability CheckForUpdates](https://github.com/opencloud-eu/opencloud/pull/1556), GitHub, 2026-12-04
-- [chore: add update server to csp.yaml](https://github.com/opencloud-eu/opencloud-compose/commit/6be2c824eac5d2485884ce1d58c94add35318c37), GitHub, 2026-12-04
-- [Release Lifecycle](https://docs.opencloud.eu/docs/admin/resources/lifecycle), OpenCloud Docs, 2026-12-04
+- [OpenCloud 1.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v1.0.0), GitHub
+- [OpenCloud 3.6.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub
+- [OpenCloud 3.7.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub
+- [Inform Users about new OpenCloud version](https://github.com/opencloud-eu/web/issues/1158), GitHub
+- [feat: add update check](https://github.com/opencloud-eu/web/pull/1264), GitHub
+- [feat: send server url sha256 encoded to update server](https://github.com/opencloud-eu/web/pull/1311), GitHub
+- [feat: add update check for mobile view](https://github.com/opencloud-eu/web/pull/1323), GitHub
+- [feat: hide update check if server is not available, show update check in admin settings](https://github.com/opencloud-eu/web/pull/1455), GitHub
+- [chore: add config for capability CheckForUpdates](https://github.com/opencloud-eu/opencloud/pull/1556), GitHub
+- [chore: add update server to csp.yaml](https://github.com/opencloud-eu/opencloud-compose/commit/6be2c824eac5d2485884ce1d58c94add35318c37), GitHub
+- [Release Lifecycle](https://docs.opencloud.eu/docs/admin/resources/lifecycle), OpenCloud Docs

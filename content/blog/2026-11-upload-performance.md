@@ -41,7 +41,7 @@ Die Muster dahinter kommen in vielen Single-Page-Apps vor. Wer eine Web-Extensio
 
 ## Quellen
 
-- [Improve performance of uploads with many files](https://github.com/opencloud-eu/web/issues/4426), GitHub, 2026-11-11
-- [perf: avoid quadratic work when uploading many files](https://github.com/opencloud-eu/web/pull/4617), GitHub, 2026-11-25
-- [perf: throttle upload info and read dropped folders concurrently](https://github.com/opencloud-eu/web/pull/4626), GitHub, 2026-12-03
-- [perf: limit parallel folder create requests, prevent folder reload after upload](https://github.com/opencloud-eu/web/pull/4628), GitHub, 2026-12-03
+- [Improve performance of uploads with many files](https://github.com/opencloud-eu/web/issues/4426), GitHub
+- [perf: avoid quadratic work when uploading many files](https://github.com/opencloud-eu/web/pull/4617), GitHub
+- [perf: throttle upload info and read dropped folders concurrently](https://github.com/opencloud-eu/web/pull/4626), GitHub
+- [perf: limit parallel folder create requests, prevent folder reload after upload](https://github.com/opencloud-eu/web/pull/4628), GitHub

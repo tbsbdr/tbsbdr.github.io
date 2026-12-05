@@ -72,17 +72,17 @@ This has a consequence for operations you should be aware of: a virus scanner on
 
 ## Sources
 
-- [Release Notes OpenCloud 7.5.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.5.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-12-04
-- [feat: rclone-crypt folder vault](https://github.com/opencloud-eu/web/pull/2639), GitHub, 2026-12-04
-- [feat(vault): use integrity id as passphrase verifier](https://github.com/opencloud-eu/web/pull/3018), GitHub, 2026-12-04
-- [feat: rework vault setup process](https://github.com/opencloud-eu/web/pull/3031), GitHub, 2026-12-04
-- [feat: e2ee vault spaces](https://github.com/opencloud-eu/web/pull/3115), GitHub, 2026-12-04
-- [feat(web): add rclone-crypt to default apps](https://github.com/opencloud-eu/opencloud/pull/3313), GitHub, 2026-12-04
-- [Disable collaboration for vault files](https://github.com/opencloud-eu/web/pull/3234), GitHub, 2026-12-04
-- [Lock an encrypted space when it gets disabled](https://github.com/opencloud-eu/web/pull/3408), GitHub, 2026-12-04
-- [Granular Admin Control and “Default Off” for E2EE](https://github.com/opencloud-eu/opencloud/issues/4099), GitHub, 2026-12-04
-- [End-to-End Encrypted Folders](https://docs.opencloud.eu/docs/user/files-and-folders/encryption/e2ee-folders), OpenCloud Docs, 2026-12-04
-- [Access End-to-End Encrypted Folders with rclone](https://docs.opencloud.eu/docs/user/files-and-folders/encryption/e2ee-folders-rclone), OpenCloud Docs, 2026-12-04
-- [rclone crypt](https://rclone.org/crypt/), rclone.org, 2026-12-04
+- [Release Notes OpenCloud 7.5.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.5.0), GitHub
+- [Release Notes OpenCloud 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub
+- [Release Notes OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub
+- [feat: rclone-crypt folder vault](https://github.com/opencloud-eu/web/pull/2639), GitHub
+- [feat(vault): use integrity id as passphrase verifier](https://github.com/opencloud-eu/web/pull/3018), GitHub
+- [feat: rework vault setup process](https://github.com/opencloud-eu/web/pull/3031), GitHub
+- [feat: e2ee vault spaces](https://github.com/opencloud-eu/web/pull/3115), GitHub
+- [feat(web): add rclone-crypt to default apps](https://github.com/opencloud-eu/opencloud/pull/3313), GitHub
+- [Disable collaboration for vault files](https://github.com/opencloud-eu/web/pull/3234), GitHub
+- [Lock an encrypted space when it gets disabled](https://github.com/opencloud-eu/web/pull/3408), GitHub
+- [Granular Admin Control and “Default Off” for E2EE](https://github.com/opencloud-eu/opencloud/issues/4099), GitHub
+- [End-to-End Encrypted Folders](https://docs.opencloud.eu/docs/user/files-and-folders/encryption/e2ee-folders), OpenCloud Docs
+- [Access End-to-End Encrypted Folders with rclone](https://docs.opencloud.eu/docs/user/files-and-folders/encryption/e2ee-folders-rclone), OpenCloud Docs
+- [rclone crypt](https://rclone.org/crypt/), rclone.org

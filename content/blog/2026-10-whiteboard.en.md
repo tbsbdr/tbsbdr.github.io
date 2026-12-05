@@ -60,15 +60,15 @@ The first version, 1.0.0, loaded Excalidraw's fonts from an external server, whi
 
 ## Sources
 
-- [OpenCloud 8.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-10-05
-- [feat: add collaborative whiteboard app](https://github.com/opencloud-eu/web-extensions/pull/572), GitHub, 2026-10-05
-- [Prepare excalidraw 1.0.0 release](https://github.com/opencloud-eu/web-extensions/pull/589), GitHub, 2026-10-05
-- [fix(excalidraw): restore missing fonts](https://github.com/opencloud-eu/web-extensions/pull/619), GitHub, 2026-10-09
-- [feat: share yjs with external apps](https://github.com/opencloud-eu/web/pull/3398), GitHub, 2026-09-22
-- [feat: add icon for excalidraw files](https://github.com/opencloud-eu/web/pull/3483), GitHub, 2026-09-29
-- [Port the excalidraw app to web-extensions](https://github.com/opencloud-eu/web/issues/3111), GitHub, 2026-12-04
-- [web-app-excalidraw README](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-excalidraw), GitHub, 2026-12-04
-- [Excalidraw](https://github.com/excalidraw/excalidraw), GitHub, 2026-12-04
-- [Web Applications](https://docs.opencloud.eu/docs/admin/configuration/web-interface/web-applications), OpenCloud Docs, 2026-12-04
-- [Collaborative Editing with the Yjs Server](https://docs.opencloud.eu/docs/admin/configuration/office-and-editing/collaborative-editing), OpenCloud Docs, 2026-12-04
-- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub, 2026-12-04
+- [OpenCloud 8.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub
+- [feat: add collaborative whiteboard app](https://github.com/opencloud-eu/web-extensions/pull/572), GitHub
+- [Prepare excalidraw 1.0.0 release](https://github.com/opencloud-eu/web-extensions/pull/589), GitHub
+- [fix(excalidraw): restore missing fonts](https://github.com/opencloud-eu/web-extensions/pull/619), GitHub
+- [feat: share yjs with external apps](https://github.com/opencloud-eu/web/pull/3398), GitHub
+- [feat: add icon for excalidraw files](https://github.com/opencloud-eu/web/pull/3483), GitHub
+- [Port the excalidraw app to web-extensions](https://github.com/opencloud-eu/web/issues/3111), GitHub
+- [web-app-excalidraw README](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-excalidraw), GitHub
+- [Excalidraw](https://github.com/excalidraw/excalidraw), GitHub
+- [Web Applications](https://docs.opencloud.eu/docs/admin/configuration/web-interface/web-applications), OpenCloud Docs
+- [Collaborative Editing with the Yjs Server](https://docs.opencloud.eu/docs/admin/configuration/office-and-editing/collaborative-editing), OpenCloud Docs
+- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub

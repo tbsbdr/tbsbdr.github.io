@@ -54,18 +54,18 @@ Dazu kamen in 9.0.0 einige kleinere Änderungen. Bilder lassen sich mit Strg ode
 
 ## Quellen
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/12b89488c42cecfd4754c2a4c8c2ea144b4034c4/SCOPE.md), GitHub, 2026-12-04
-- [OpenCloud 9.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub, 2026-12-04
-- [OpenCloud 9.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.1.0), GitHub, 2026-12-04
-- [[FR] Thumbnailer for HEIC](https://github.com/opencloud-eu/opencloud/issues/630), GitHub, 2026-12-04
-- [Push based thumbnailer architecture](https://github.com/opencloud-eu/opencloud/pull/3397), GitHub, 2026-12-04
-- [feat(preview): open heic, heif and avif images](https://github.com/opencloud-eu/web/pull/4009), GitHub, 2026-12-04
-- [Use imagor as Thumbnail Generator](https://docs.opencloud.eu/docs/admin/configuration/integrations/thumbnailer), docs.opencloud.eu, 2026-12-04
-- [Photos and Videos](https://docs.opencloud.eu/docs/user/files-and-folders/view-and-edit/photos-and-videos), docs.opencloud.eu, 2026-12-04
-- [feat: support Apple Live Photos](https://github.com/opencloud-eu/web/pull/3548), GitHub, 2026-12-04
-- [fix(proxy): allow blob: in media-src for motion and live photo playback](https://github.com/opencloud-eu/opencloud/pull/3896), GitHub, 2026-12-04
-- [Rework the EPUB reader](https://github.com/opencloud-eu/web/pull/3924), GitHub, 2026-12-04
-- [fix: render svg previews as images instead of inlining them](https://github.com/opencloud-eu/web/pull/4298), GitHub, 2026-12-04
-- [Zoom images in the preview app with ctrl/cmd + mouse wheel](https://github.com/opencloud-eu/web/pull/3996), GitHub, 2026-12-04
-- [feat(preview): preload next and previous image](https://github.com/opencloud-eu/web/pull/3529), GitHub, 2026-12-04
-- [feat(preview): add support for mkv video files](https://github.com/opencloud-eu/web/pull/3564), GitHub, 2026-12-04
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/12b89488c42cecfd4754c2a4c8c2ea144b4034c4/SCOPE.md), GitHub
+- [OpenCloud 9.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub
+- [OpenCloud 9.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.1.0), GitHub
+- [[FR] Thumbnailer for HEIC](https://github.com/opencloud-eu/opencloud/issues/630), GitHub
+- [Push based thumbnailer architecture](https://github.com/opencloud-eu/opencloud/pull/3397), GitHub
+- [feat(preview): open heic, heif and avif images](https://github.com/opencloud-eu/web/pull/4009), GitHub
+- [Use imagor as Thumbnail Generator](https://docs.opencloud.eu/docs/admin/configuration/integrations/thumbnailer), docs.opencloud.eu
+- [Photos and Videos](https://docs.opencloud.eu/docs/user/files-and-folders/view-and-edit/photos-and-videos), docs.opencloud.eu
+- [feat: support Apple Live Photos](https://github.com/opencloud-eu/web/pull/3548), GitHub
+- [fix(proxy): allow blob: in media-src for motion and live photo playback](https://github.com/opencloud-eu/opencloud/pull/3896), GitHub
+- [Rework the EPUB reader](https://github.com/opencloud-eu/web/pull/3924), GitHub
+- [fix: render svg previews as images instead of inlining them](https://github.com/opencloud-eu/web/pull/4298), GitHub
+- [Zoom images in the preview app with ctrl/cmd + mouse wheel](https://github.com/opencloud-eu/web/pull/3996), GitHub
+- [feat(preview): preload next and previous image](https://github.com/opencloud-eu/web/pull/3529), GitHub
+- [feat(preview): add support for mkv video files](https://github.com/opencloud-eu/web/pull/3564), GitHub

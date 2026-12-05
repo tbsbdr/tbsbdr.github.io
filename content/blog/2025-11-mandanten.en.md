@@ -64,22 +64,22 @@ For hosting providers, 3.7.0 has the most important property in place: people fr
 
 ## Sources
 
-- [Release Notes OpenCloud 3.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.3.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 3.4.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.4.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
-- [ADR 0001: Simple Multi-Tenancy using a single OpenCloud Instance](https://github.com/opencloud-eu/opencloud/blob/v3.7.0/docs/adr/0001-simple-multi-tenancy-using-a-single-opencloud-instance.md), GitHub, 2026-12-04
-- [ADR 0002: Use the graph education API for multi-tenant user provisioning](https://github.com/opencloud-eu/opencloud/blob/v3.7.0/docs/adr/0002-use-education-api-for-multitenant-user-provisioning.md), GitHub, 2026-12-04
-- [Add ADR for simple multi-tenancy (opencloud#896)](https://github.com/opencloud-eu/opencloud/pull/896), GitHub, 2026-12-04
-- [Tenant (opencloud#1274)](https://github.com/opencloud-eu/opencloud/pull/1274), GitHub, 2026-12-04
-- [add tenant check for shares (reva#295)](https://github.com/opencloud-eu/reva/pull/295), GitHub, 2026-12-04
-- [Filter users by tenant id (reva#297)](https://github.com/opencloud-eu/reva/pull/297), GitHub, 2026-12-04
-- [Introduce a multi-tenancy enablement configuration switch (opencloud#1554)](https://github.com/opencloud-eu/opencloud/pull/1554), GitHub, 2026-12-04
-- [adr: use eduation api for multi-tenancy provisioning (opencloud#1548)](https://github.com/opencloud-eu/opencloud/pull/1548), GitHub, 2026-12-04
-- [multi-tenancy: Optional attributes on provision API (opencloud#1663)](https://github.com/opencloud-eu/opencloud/pull/1663), GitHub, 2026-12-04
-- [feat: added capability for Edit Login Allowed (opencloud#1406)](https://github.com/opencloud-eu/opencloud/pull/1406), GitHub, 2026-12-04
-- [feat: hide Login allowed for users (web#1121)](https://github.com/opencloud-eu/web/pull/1121), GitHub, 2026-12-04
-- [initial skel for user soft delete (opencloud#1344)](https://github.com/opencloud-eu/opencloud/pull/1344), GitHub, 2026-12-04
-- [Store user state in nats-kv (opencloud#1443)](https://github.com/opencloud-eu/opencloud/pull/1443), GitHub, 2026-12-04
-- [Make it possible to modify and track the state of a user (Issue #1286)](https://github.com/opencloud-eu/opencloud/issues/1286), GitHub, 2026-12-04
-- [Graph service, environment variables (as of 2025-11-20)](https://github.com/opencloud-eu/docs/blob/97d74735ab2f11f4c17a931d194597bee39d57d7/static/env-vars/graph_configvars.md), GitHub, 2026-12-04
+- [Release Notes OpenCloud 3.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.3.0), GitHub
+- [Release Notes OpenCloud 3.4.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.4.0), GitHub
+- [Release Notes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub
+- [Release Notes OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub
+- [ADR 0001: Simple Multi-Tenancy using a single OpenCloud Instance](https://github.com/opencloud-eu/opencloud/blob/v3.7.0/docs/adr/0001-simple-multi-tenancy-using-a-single-opencloud-instance.md), GitHub
+- [ADR 0002: Use the graph education API for multi-tenant user provisioning](https://github.com/opencloud-eu/opencloud/blob/v3.7.0/docs/adr/0002-use-education-api-for-multitenant-user-provisioning.md), GitHub
+- [Add ADR for simple multi-tenancy (opencloud#896)](https://github.com/opencloud-eu/opencloud/pull/896), GitHub
+- [Tenant (opencloud#1274)](https://github.com/opencloud-eu/opencloud/pull/1274), GitHub
+- [add tenant check for shares (reva#295)](https://github.com/opencloud-eu/reva/pull/295), GitHub
+- [Filter users by tenant id (reva#297)](https://github.com/opencloud-eu/reva/pull/297), GitHub
+- [Introduce a multi-tenancy enablement configuration switch (opencloud#1554)](https://github.com/opencloud-eu/opencloud/pull/1554), GitHub
+- [adr: use eduation api for multi-tenancy provisioning (opencloud#1548)](https://github.com/opencloud-eu/opencloud/pull/1548), GitHub
+- [multi-tenancy: Optional attributes on provision API (opencloud#1663)](https://github.com/opencloud-eu/opencloud/pull/1663), GitHub
+- [feat: added capability for Edit Login Allowed (opencloud#1406)](https://github.com/opencloud-eu/opencloud/pull/1406), GitHub
+- [feat: hide Login allowed for users (web#1121)](https://github.com/opencloud-eu/web/pull/1121), GitHub
+- [initial skel for user soft delete (opencloud#1344)](https://github.com/opencloud-eu/opencloud/pull/1344), GitHub
+- [Store user state in nats-kv (opencloud#1443)](https://github.com/opencloud-eu/opencloud/pull/1443), GitHub
+- [Make it possible to modify and track the state of a user (Issue #1286)](https://github.com/opencloud-eu/opencloud/issues/1286), GitHub
+- [Graph service, environment variables](https://github.com/opencloud-eu/docs/blob/97d74735ab2f11f4c17a931d194597bee39d57d7/static/env-vars/graph_configvars.md), GitHub

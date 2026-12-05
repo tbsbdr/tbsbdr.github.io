@@ -58,25 +58,25 @@ Automatische Prüfungen finden allerdings nur einen Teil der Probleme. Ob eine R
 
 ## Quellen
 
-- [Richtlinie (EU) 2016/2102 über den barrierefreien Zugang zu den Websites und mobilen Anwendungen öffentlicher Stellen](https://eur-lex.europa.eu/eli/dir/2016/2102/oj), EUR-Lex, 2026-12-04
-- [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/), W3C, 2026-12-04
-- [OpenCloud 3.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
-- [OpenCloud 3.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub, 2026-12-04
-- [OpenCloud 3.6.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
-- [feat(design-system): add required mark to text input component](https://github.com/opencloud-eu/web/pull/675), GitHub, 2026-12-04
-- [feat: add required mark to input fields that require a value to be set](https://github.com/opencloud-eu/web/pull/798), GitHub, 2026-12-04
-- [cant crop image via keyboard](https://github.com/opencloud-eu/web/issues/804), GitHub, 2026-12-04
-- [feat: add keyboard support for space image and user avatar cropping](https://github.com/opencloud-eu/web/pull/805), GitHub, 2026-12-04
-- [Extend "open" option as context menu for files](https://github.com/opencloud-eu/web/issues/773), GitHub, 2026-12-04
-- [feat: add open with context menu item](https://github.com/opencloud-eu/web/pull/820), GitHub, 2026-12-04
-- [Add A11Y statement URL to user menu](https://github.com/opencloud-eu/web/issues/858), GitHub, 2026-12-04
-- [feat: add accessibility url to theme.json files](https://github.com/opencloud-eu/opencloud/pull/1108), GitHub, 2026-12-04
-- [feat: add accessibility config link to user menu footer section](https://github.com/opencloud-eu/web/pull/861), GitHub, 2026-12-04
-- [Web service README: Loading Themes](https://github.com/opencloud-eu/opencloud/blob/v3.6.0/services/web/README.md#loading-themes), GitHub, 2026-12-04
-- [A11y tests](https://github.com/opencloud-eu/web/pull/819), GitHub, 2026-12-04
-- [enable a11y tests in CI](https://github.com/opencloud-eu/web/pull/886), GitHub, 2026-12-04
-- [Expand accessibility testing coverage](https://github.com/opencloud-eu/web/pull/1164), GitHub, 2026-12-04
-- [A11y list of issues](https://github.com/opencloud-eu/web/issues/889), GitHub, 2026-12-04
-- [fix: resolve axe violations (button-name, empty-table-header, spinner)](https://github.com/opencloud-eu/web/pull/1296), GitHub, 2026-12-04
-- [fix: use valid autocomplete values (axe autocomplete-valid)](https://github.com/opencloud-eu/opencloud/pull/1588), GitHub, 2026-12-04
-- [fail accessibility tests on any violation](https://github.com/opencloud-eu/web/pull/1319), GitHub, 2026-12-04
+- [Richtlinie (EU) 2016/2102 über den barrierefreien Zugang zu den Websites und mobilen Anwendungen öffentlicher Stellen](https://eur-lex.europa.eu/eli/dir/2016/2102/oj), EUR-Lex
+- [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/), W3C
+- [OpenCloud 3.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub
+- [OpenCloud 3.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub
+- [OpenCloud 3.6.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub
+- [feat(design-system): add required mark to text input component](https://github.com/opencloud-eu/web/pull/675), GitHub
+- [feat: add required mark to input fields that require a value to be set](https://github.com/opencloud-eu/web/pull/798), GitHub
+- [cant crop image via keyboard](https://github.com/opencloud-eu/web/issues/804), GitHub
+- [feat: add keyboard support for space image and user avatar cropping](https://github.com/opencloud-eu/web/pull/805), GitHub
+- [Extend "open" option as context menu for files](https://github.com/opencloud-eu/web/issues/773), GitHub
+- [feat: add open with context menu item](https://github.com/opencloud-eu/web/pull/820), GitHub
+- [Add A11Y statement URL to user menu](https://github.com/opencloud-eu/web/issues/858), GitHub
+- [feat: add accessibility url to theme.json files](https://github.com/opencloud-eu/opencloud/pull/1108), GitHub
+- [feat: add accessibility config link to user menu footer section](https://github.com/opencloud-eu/web/pull/861), GitHub
+- [Web service README: Loading Themes](https://github.com/opencloud-eu/opencloud/blob/v3.6.0/services/web/README.md#loading-themes), GitHub
+- [A11y tests](https://github.com/opencloud-eu/web/pull/819), GitHub
+- [enable a11y tests in CI](https://github.com/opencloud-eu/web/pull/886), GitHub
+- [Expand accessibility testing coverage](https://github.com/opencloud-eu/web/pull/1164), GitHub
+- [A11y list of issues](https://github.com/opencloud-eu/web/issues/889), GitHub
+- [fix: resolve axe violations (button-name, empty-table-header, spinner)](https://github.com/opencloud-eu/web/pull/1296), GitHub
+- [fix: use valid autocomplete values (axe autocomplete-valid)](https://github.com/opencloud-eu/opencloud/pull/1588), GitHub
+- [fail accessibility tests on any violation](https://github.com/opencloud-eu/web/pull/1319), GitHub

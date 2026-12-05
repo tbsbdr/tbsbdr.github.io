@@ -42,7 +42,7 @@ The server is a separate project with lab status, intended for testing and evalu
 
 ## Sources
 
-- [OpenCloud MCP Server: README](https://github.com/opencloud-eu/opencloud-mcp/blob/main/README.md), GitHub, 2026-12-03
-- [OpenCloud MCP Server: Sign-in](https://github.com/opencloud-eu/opencloud-mcp/blob/main/docs/sign-in.md), GitHub, 2026-12-03
-- [OpenCloud MCP Server: Tools](https://github.com/opencloud-eu/opencloud-mcp/blob/main/docs/tools.md), GitHub, 2026-12-03
-- [feat: show the tools' results in mcp apps views](https://github.com/opencloud-eu/opencloud-mcp/pull/24), GitHub, 2026-12-03
+- [OpenCloud MCP Server: README](https://github.com/opencloud-eu/opencloud-mcp/blob/main/README.md), GitHub
+- [OpenCloud MCP Server: Sign-in](https://github.com/opencloud-eu/opencloud-mcp/blob/main/docs/sign-in.md), GitHub
+- [OpenCloud MCP Server: Tools](https://github.com/opencloud-eu/opencloud-mcp/blob/main/docs/tools.md), GitHub
+- [feat: show the tools' results in mcp apps views](https://github.com/opencloud-eu/opencloud-mcp/pull/24), GitHub

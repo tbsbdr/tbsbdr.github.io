@@ -54,25 +54,25 @@ Two additions from the 8.0.0 release notes concern the OpenCloud Helm chart. You
 
 ## Sources
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub, 2026-12-04
-- [Release 6.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.2.0), GitHub, 2026-12-04
-- [Release 7.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.0.0), GitHub, 2026-12-04
-- [Release 7.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.1.0), GitHub, 2026-12-04
-- [Release 7.4.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.4.0), GitHub, 2026-12-04
-- [Release 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub, 2026-12-04
-- [Release 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-12-04
-- [Fix performance issue by changing the key format of the id cache in posix fs](https://github.com/opencloud-eu/reva/pull/602), GitHub, 2026-12-04
-- [Persist space memberships in share manager](https://github.com/opencloud-eu/opencloud/pull/2760), GitHub, 2026-12-04
-- [Migrate disabled spaces](https://github.com/opencloud-eu/reva/pull/649), GitHub, 2026-12-04
-- [Upgrade 7.x.x](https://github.com/opencloud-eu/docs/blob/main/docs/admin/maintenance/upgrade/production/upgrade-7.x.x.md), GitHub, 2026-12-04
-- [Add a "posixfs scan" command](https://github.com/opencloud-eu/opencloud/pull/2789), GitHub, 2026-12-04
-- [Extend posixfs consistency check](https://github.com/opencloud-eu/opencloud/pull/3220), GitHub, 2026-12-04
-- [add posixfs index command](https://github.com/opencloud-eu/opencloud/pull/3068), GitHub, 2026-12-04
-- [Reindex spaces concurrently](https://github.com/opencloud-eu/opencloud/pull/3207), GitHub, 2026-12-04
-- [Improve reindex command](https://github.com/opencloud-eu/opencloud/pull/3213), GitHub, 2026-12-04
-- [Remove the timeout when reindexing spaces](https://github.com/opencloud-eu/opencloud/pull/3543), GitHub, 2026-12-04
-- [Reindex disabled spaces once they get enabled again](https://github.com/opencloud-eu/opencloud/pull/3579), GitHub, 2026-12-04
-- [feat: add announcement banner](https://github.com/opencloud-eu/opencloud/pull/3189), GitHub, 2026-12-04
-- [Announcement Banner](https://github.com/opencloud-eu/docs/blob/main/docs/admin/configuration/web-interface/announcement-banner.md), GitHub, 2026-12-04
-- [feat: add space viewer with versions role](https://github.com/opencloud-eu/opencloud/pull/2961), GitHub, 2026-12-04
-- [chore(graph): disable HTTP or eventhandlers by configuration](https://github.com/opencloud-eu/opencloud/pull/3293), GitHub, 2026-12-04
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub
+- [Release 6.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.2.0), GitHub
+- [Release 7.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.0.0), GitHub
+- [Release 7.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.1.0), GitHub
+- [Release 7.4.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.4.0), GitHub
+- [Release 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub
+- [Release 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub
+- [Fix performance issue by changing the key format of the id cache in posix fs](https://github.com/opencloud-eu/reva/pull/602), GitHub
+- [Persist space memberships in share manager](https://github.com/opencloud-eu/opencloud/pull/2760), GitHub
+- [Migrate disabled spaces](https://github.com/opencloud-eu/reva/pull/649), GitHub
+- [Upgrade 7.x.x](https://github.com/opencloud-eu/docs/blob/main/docs/admin/maintenance/upgrade/production/upgrade-7.x.x.md), GitHub
+- [Add a "posixfs scan" command](https://github.com/opencloud-eu/opencloud/pull/2789), GitHub
+- [Extend posixfs consistency check](https://github.com/opencloud-eu/opencloud/pull/3220), GitHub
+- [add posixfs index command](https://github.com/opencloud-eu/opencloud/pull/3068), GitHub
+- [Reindex spaces concurrently](https://github.com/opencloud-eu/opencloud/pull/3207), GitHub
+- [Improve reindex command](https://github.com/opencloud-eu/opencloud/pull/3213), GitHub
+- [Remove the timeout when reindexing spaces](https://github.com/opencloud-eu/opencloud/pull/3543), GitHub
+- [Reindex disabled spaces once they get enabled again](https://github.com/opencloud-eu/opencloud/pull/3579), GitHub
+- [feat: add announcement banner](https://github.com/opencloud-eu/opencloud/pull/3189), GitHub
+- [Announcement Banner](https://github.com/opencloud-eu/docs/blob/main/docs/admin/configuration/web-interface/announcement-banner.md), GitHub
+- [feat: add space viewer with versions role](https://github.com/opencloud-eu/opencloud/pull/2961), GitHub
+- [chore(graph): disable HTTP or eventhandlers by configuration](https://github.com/opencloud-eu/opencloud/pull/3293), GitHub

@@ -40,7 +40,7 @@ Abgedeckt sind im ersten Schritt Anmeldung, Dateien, Shares, Links, Spaces, Benu
 
 ## Quellen
 
-- [feat: new audit log](https://github.com/opencloud-eu/opencloud/pull/3864), GitHub, 2026-11-26
-- [fix: audit log follow-ups from the review](https://github.com/opencloud-eu/opencloud/pull/4141), GitHub, 2026-11-27
-- [Audit service README](https://github.com/opencloud-eu/opencloud/blob/main/services/audit/README.md), GitHub, 2026-11-27
-- [ADR 0006: Audit Logging](https://github.com/opencloud-eu/opencloud/blob/main/docs/adr/0006-audit-logging.md), GitHub, 2026-11-26
+- [feat: new audit log](https://github.com/opencloud-eu/opencloud/pull/3864), GitHub
+- [fix: audit log follow-ups from the review](https://github.com/opencloud-eu/opencloud/pull/4141), GitHub
+- [Audit service README](https://github.com/opencloud-eu/opencloud/blob/main/services/audit/README.md), GitHub
+- [ADR 0006: Audit Logging](https://github.com/opencloud-eu/opencloud/blob/main/docs/adr/0006-audit-logging.md), GitHub

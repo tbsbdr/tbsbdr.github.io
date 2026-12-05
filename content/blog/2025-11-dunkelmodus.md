@@ -64,14 +64,14 @@ Zwei Lücken bleiben. Der Kalender in Firefox ist weiterhin hell, und die feste 
 
 ## Quellen
 
-- [Releasenotes OpenCloud 3.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.2.0), GitHub, 2026-12-04
-- [Releasenotes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
-- [Releasenotes OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
-- [feat(web): add dark mode and adjust light theme colors](https://github.com/opencloud-eu/opencloud/pull/1188), GitHub, 2026-12-04
-- [feat: revert material design color hacks](https://github.com/opencloud-eu/web/pull/912), GitHub, 2026-12-04
-- [Datepicker does not follow dark mode styling](https://github.com/opencloud-eu/web/issues/1224), GitHub, 2026-12-04
-- [feat: add dark mode for OcDatePicker](https://github.com/opencloud-eu/web/pull/1235), GitHub, 2026-12-04
-- [Collabora: Use dark/light mode automatically based on user preference](https://github.com/opencloud-eu/web/issues/705), GitHub, 2026-12-04
-- [feat(external): respect light/dark theme in Collabora](https://github.com/opencloud-eu/web/pull/1376), GitHub, 2026-12-04
-- [Theme-Store der Weboberfläche (web v3.2.0)](https://github.com/opencloud-eu/web/blob/v3.2.0/packages/web-pkg/src/composables/piniaStores/theme.ts), GitHub, 2026-12-04
-- [Kontoeinstellungen](https://docs.opencloud.eu/docs/user/general/account-settings), OpenCloud-Dokumentation, 2026-12-04
+- [Releasenotes OpenCloud 3.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.2.0), GitHub
+- [Releasenotes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub
+- [Releasenotes OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub
+- [feat(web): add dark mode and adjust light theme colors](https://github.com/opencloud-eu/opencloud/pull/1188), GitHub
+- [feat: revert material design color hacks](https://github.com/opencloud-eu/web/pull/912), GitHub
+- [Datepicker does not follow dark mode styling](https://github.com/opencloud-eu/web/issues/1224), GitHub
+- [feat: add dark mode for OcDatePicker](https://github.com/opencloud-eu/web/pull/1235), GitHub
+- [Collabora: Use dark/light mode automatically based on user preference](https://github.com/opencloud-eu/web/issues/705), GitHub
+- [feat(external): respect light/dark theme in Collabora](https://github.com/opencloud-eu/web/pull/1376), GitHub
+- [Theme-Store der Weboberfläche (web v3.2.0)](https://github.com/opencloud-eu/web/blob/v3.2.0/packages/web-pkg/src/composables/piniaStores/theme.ts), GitHub
+- [Kontoeinstellungen](https://docs.opencloud.eu/docs/user/general/account-settings), OpenCloud-Dokumentation

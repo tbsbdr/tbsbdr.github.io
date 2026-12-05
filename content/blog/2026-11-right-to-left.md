@@ -26,5 +26,5 @@ Texte, die noch nicht übersetzt sind, erscheinen weiterhin auf Englisch und lau
 
 ## Quellen
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub, 2026-09-29
-- [feat: add right-to-left layout support](https://github.com/opencloud-eu/web/pull/3540), GitHub, 2026-11-17
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub
+- [feat: add right-to-left layout support](https://github.com/opencloud-eu/web/pull/3540), GitHub

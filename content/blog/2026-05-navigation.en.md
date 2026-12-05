@@ -74,30 +74,30 @@ People coming from other file storage are often used to a file opening in a new 
 
 ## Sources
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub, 2026-12-04
-- [Release Notes OpenCloud 5.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v5.2.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 6.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.0.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 6.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.1.0), GitHub, 2026-12-04
-- [Release Notes OpenCloud 6.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.2.0), GitHub, 2026-12-04
-- [Unify New+Upload Button](https://github.com/opencloud-eu/web/issues/1906), GitHub, 2026-12-04
-- [feat: unifiy create and upload button](https://github.com/opencloud-eu/web/pull/1989), GitHub, 2026-12-04
-- [Make "Create or Upload" the FAB of the files app](https://github.com/opencloud-eu/web/issues/1960), GitHub, 2026-12-04
-- [feat: create or upload floating action button](https://github.com/opencloud-eu/web/pull/1997), GitHub, 2026-12-04
-- [Context sensitive behaviour of the "+ New" FAB in files app](https://github.com/opencloud-eu/web/issues/2008), GitHub, 2026-12-04
-- [feat: add fab to admin settings and spaces overview](https://github.com/opencloud-eu/web/pull/2025), GitHub, 2026-12-04
-- [feat: show mobile sidebar and FAB on tablets in portrait mode](https://github.com/opencloud-eu/web/pull/2433), GitHub, 2026-12-04
-- [Kill the collapsed state of the left sidebar](https://github.com/opencloud-eu/web/issues/1964), GitHub, 2026-12-04
-- [Implement favorites](https://github.com/opencloud-eu/opencloud/pull/2454), GitHub, 2026-12-04
-- [Always enable favorites, remove FRONTEND_ENABLE_FAVORITES flag](https://github.com/opencloud-eu/opencloud/pull/2494), GitHub, 2026-12-04
-- [Quickly Way to Access Frequently Needed files](https://github.com/opencloud-eu/web/issues/920), GitHub, 2026-12-04
-- [Use favorites from graph api](https://github.com/opencloud-eu/web/pull/2171), GitHub, 2026-12-04
-- [feat: add to favorites in preview app](https://github.com/opencloud-eu/web/pull/2251), GitHub, 2026-12-04
-- [feat: move favorite resource indicator to resource name](https://github.com/opencloud-eu/web/pull/2261), GitHub, 2026-12-04
-- [Favorites (user docs)](https://github.com/opencloud-eu/docs/blob/main/versioned_docs/version-7.2/user/files-and-folders/favorites.md), GitHub, 2026-12-04
-- [Change in breadcrumb navigation](https://github.com/opencloud-eu/web/issues/2038), GitHub, 2026-12-04
-- [feat: add drop with truncated items to oc-breadcrumb](https://github.com/opencloud-eu/web/pull/2309), GitHub, 2026-12-04
-- [feat: focus global search bar via keyboard shortcut](https://github.com/opencloud-eu/web/pull/2274), GitHub, 2026-12-04
-- [feat(search): clear on esc keypress + misc fixes](https://github.com/opencloud-eu/web/pull/2423), GitHub, 2026-12-04
-- [feat: active state for navigation in sidebar](https://github.com/opencloud-eu/web/pull/2374), GitHub, 2026-12-04
-- [feat: add openFilesInNewTab config option](https://github.com/opencloud-eu/web/pull/2218), GitHub, 2026-12-04
-- [feat: add openFilesInNewTab web config option](https://github.com/opencloud-eu/opencloud/pull/2522), GitHub, 2026-12-04
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub
+- [Release Notes OpenCloud 5.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v5.2.0), GitHub
+- [Release Notes OpenCloud 6.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.0.0), GitHub
+- [Release Notes OpenCloud 6.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.1.0), GitHub
+- [Release Notes OpenCloud 6.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.2.0), GitHub
+- [Unify New+Upload Button](https://github.com/opencloud-eu/web/issues/1906), GitHub
+- [feat: unifiy create and upload button](https://github.com/opencloud-eu/web/pull/1989), GitHub
+- [Make "Create or Upload" the FAB of the files app](https://github.com/opencloud-eu/web/issues/1960), GitHub
+- [feat: create or upload floating action button](https://github.com/opencloud-eu/web/pull/1997), GitHub
+- [Context sensitive behaviour of the "+ New" FAB in files app](https://github.com/opencloud-eu/web/issues/2008), GitHub
+- [feat: add fab to admin settings and spaces overview](https://github.com/opencloud-eu/web/pull/2025), GitHub
+- [feat: show mobile sidebar and FAB on tablets in portrait mode](https://github.com/opencloud-eu/web/pull/2433), GitHub
+- [Kill the collapsed state of the left sidebar](https://github.com/opencloud-eu/web/issues/1964), GitHub
+- [Implement favorites](https://github.com/opencloud-eu/opencloud/pull/2454), GitHub
+- [Always enable favorites, remove FRONTEND_ENABLE_FAVORITES flag](https://github.com/opencloud-eu/opencloud/pull/2494), GitHub
+- [Quickly Way to Access Frequently Needed files](https://github.com/opencloud-eu/web/issues/920), GitHub
+- [Use favorites from graph api](https://github.com/opencloud-eu/web/pull/2171), GitHub
+- [feat: add to favorites in preview app](https://github.com/opencloud-eu/web/pull/2251), GitHub
+- [feat: move favorite resource indicator to resource name](https://github.com/opencloud-eu/web/pull/2261), GitHub
+- [Favorites (user docs)](https://github.com/opencloud-eu/docs/blob/main/versioned_docs/version-7.2/user/files-and-folders/favorites.md), GitHub
+- [Change in breadcrumb navigation](https://github.com/opencloud-eu/web/issues/2038), GitHub
+- [feat: add drop with truncated items to oc-breadcrumb](https://github.com/opencloud-eu/web/pull/2309), GitHub
+- [feat: focus global search bar via keyboard shortcut](https://github.com/opencloud-eu/web/pull/2274), GitHub
+- [feat(search): clear on esc keypress + misc fixes](https://github.com/opencloud-eu/web/pull/2423), GitHub
+- [feat: active state for navigation in sidebar](https://github.com/opencloud-eu/web/pull/2374), GitHub
+- [feat: add openFilesInNewTab config option](https://github.com/opencloud-eu/web/pull/2218), GitHub
+- [feat: add openFilesInNewTab web config option](https://github.com/opencloud-eu/opencloud/pull/2522), GitHub

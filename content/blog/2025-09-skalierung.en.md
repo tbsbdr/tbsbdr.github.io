@@ -48,18 +48,18 @@ None of these changes require anything from admins as long as they don't want to
 
 ## Sources
 
-- [Activitylog service creates endless load on the backend after uploading](https://github.com/opencloud-eu/opencloud/issues/716), GitHub, 2026-12-04
-- [Reduce load caused by the activitylog service](https://github.com/opencloud-eu/opencloud/pull/842), GitHub, 2026-12-04
-- [activitylog can not safely be scaled horizontally](https://github.com/opencloud-eu/opencloud/issues/918), GitHub, 2026-12-04
-- [Make activitylog service scalable](https://github.com/opencloud-eu/opencloud/pull/941), GitHub, 2026-12-04
-- [listing a space shared to many users takes too long](https://github.com/opencloud-eu/opencloud/issues/485), GitHub, 2026-12-04
-- [do not automatically expand drive root permissions](https://github.com/opencloud-eu/opencloud/pull/495), GitHub, 2026-12-04
-- [graph: Add support for counting permissions](https://github.com/opencloud-eu/opencloud/pull/989), GitHub, 2026-12-04
-- [graph: Add $filter to only list (and/or count) member permissions](https://github.com/opencloud-eu/opencloud/pull/996), GitHub, 2026-12-04
-- [Expose metrics for nats consumer queues length](https://github.com/opencloud-eu/opencloud/issues/1097), GitHub, 2026-12-04
-- [Metrics](https://github.com/opencloud-eu/opencloud/pull/1242), GitHub, 2026-12-04
-- [Improve indexing performance using batches](https://github.com/opencloud-eu/opencloud/pull/1306), GitHub, 2026-12-04
-- [Search-service: add opensearch as distributed search backend](https://github.com/opencloud-eu/opencloud/pull/1290), GitHub, 2026-12-04
-- [Release 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
-- [Release 3.4.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.4.0), GitHub, 2026-12-04
-- [Search Service, Environment Variables](https://docs.opencloud.eu/docs/dev/server/services/search/env-vars), OpenCloud Docs, 2026-12-04
+- [Activitylog service creates endless load on the backend after uploading](https://github.com/opencloud-eu/opencloud/issues/716), GitHub
+- [Reduce load caused by the activitylog service](https://github.com/opencloud-eu/opencloud/pull/842), GitHub
+- [activitylog can not safely be scaled horizontally](https://github.com/opencloud-eu/opencloud/issues/918), GitHub
+- [Make activitylog service scalable](https://github.com/opencloud-eu/opencloud/pull/941), GitHub
+- [listing a space shared to many users takes too long](https://github.com/opencloud-eu/opencloud/issues/485), GitHub
+- [do not automatically expand drive root permissions](https://github.com/opencloud-eu/opencloud/pull/495), GitHub
+- [graph: Add support for counting permissions](https://github.com/opencloud-eu/opencloud/pull/989), GitHub
+- [graph: Add $filter to only list (and/or count) member permissions](https://github.com/opencloud-eu/opencloud/pull/996), GitHub
+- [Expose metrics for nats consumer queues length](https://github.com/opencloud-eu/opencloud/issues/1097), GitHub
+- [Metrics](https://github.com/opencloud-eu/opencloud/pull/1242), GitHub
+- [Improve indexing performance using batches](https://github.com/opencloud-eu/opencloud/pull/1306), GitHub
+- [Search-service: add opensearch as distributed search backend](https://github.com/opencloud-eu/opencloud/pull/1290), GitHub
+- [Release 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub
+- [Release 3.4.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.4.0), GitHub
+- [Search Service, Environment Variables](https://docs.opencloud.eu/docs/dev/server/services/search/env-vars), OpenCloud Docs

@@ -75,31 +75,31 @@ Elsewhere the redesign helps directly. In grid view, the area for selecting a ti
 
 ## Sources
 
-- [Make the topbar less prominent](https://github.com/opencloud-eu/web/issues/2348), GitHub, 2026-04-10
-- [feat: adjust theme chrome colors and logos](https://github.com/opencloud-eu/opencloud/pull/2599), GitHub, 2026-07-01
-- [feat: add gradient to new fab button](https://github.com/opencloud-eu/web/pull/2783), GitHub, 2026-07-01
-- [feat: redesign app top bar](https://github.com/opencloud-eu/web/pull/2797), GitHub, 2026-07-03
-- [feat: remove unnecessary white spaces](https://github.com/opencloud-eu/web/pull/2806), GitHub, 2026-07-07
-- [feat: new file type icons](https://github.com/opencloud-eu/web/pull/2822), GitHub, 2026-07-07
-- [feat: redesign batch actions](https://github.com/opencloud-eu/web/pull/2589), GitHub, 2026-06-29
-- [fix: batch actions space issues](https://github.com/opencloud-eu/web/pull/2852), GitHub, 2026-07-13
-- [feat: update more resource icons](https://github.com/opencloud-eu/web/pull/2898), GitHub, 2026-08-11
-- [feat: add filters to favorites view](https://github.com/opencloud-eu/web/pull/3087), GitHub, 2026-08-14
-- [feat: make space header more compact](https://github.com/opencloud-eu/web/pull/3173), GitHub, 2026-08-20
-- [[FR] Space description optional / compact space view](https://github.com/opencloud-eu/web/issues/588), GitHub, 2025-04-24
-- [feat: redesign plain layout pages](https://github.com/opencloud-eu/web/pull/3232), GitHub, 2026-08-27
-- [feat: redesign secret file drop](https://github.com/opencloud-eu/web/pull/3238), GitHub, 2026-08-27
-- [UI Improvements](https://github.com/opencloud-eu/web/issues/1891), GitHub, 2025-11-11
-- [feat: improve shares navigation, checkbox contrast, search drop](https://github.com/opencloud-eu/web/pull/3290), GitHub, 2026-09-02
-- [feat: create a space with quota, subtitle, description, image and members](https://github.com/opencloud-eu/web/pull/3413), GitHub, 2026-09-22
-- [feat: harmonize the right sidebar panels](https://github.com/opencloud-eu/web/pull/3470), GitHub, 2026-09-28
-- [feat: remove actions panel from right sidebar](https://github.com/opencloud-eu/web/pull/3484), GitHub, 2026-09-29
-- [feat: improve readability of the activities and versions timelines](https://github.com/opencloud-eu/web/pull/3423), GitHub, 2026-09-25
-- [feat: add hoverable selection zone to tile checkboxes](https://github.com/opencloud-eu/web/pull/3471), GitHub, 2026-09-28
-- [feat: always sort folders above files](https://github.com/opencloud-eu/web/pull/3411), GitHub, 2026-09-21
-- [feat: rename view mode labels to grid and list](https://github.com/opencloud-eu/web/pull/3486), GitHub, 2026-09-29
-- [feat: explain why the new button is disabled in unsupported views](https://github.com/opencloud-eu/web/pull/3443), GitHub, 2026-09-30
-- [Release Notes OpenCloud 7.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.3.0), GitHub, 2026-07-14
-- [Release Notes OpenCloud 7.5.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.5.0), GitHub, 2026-08-25
-- [Release Notes OpenCloud 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub, 2026-09-15
-- [Release Notes OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-10-05
+- [Make the topbar less prominent](https://github.com/opencloud-eu/web/issues/2348), GitHub
+- [feat: adjust theme chrome colors and logos](https://github.com/opencloud-eu/opencloud/pull/2599), GitHub
+- [feat: add gradient to new fab button](https://github.com/opencloud-eu/web/pull/2783), GitHub
+- [feat: redesign app top bar](https://github.com/opencloud-eu/web/pull/2797), GitHub
+- [feat: remove unnecessary white spaces](https://github.com/opencloud-eu/web/pull/2806), GitHub
+- [feat: new file type icons](https://github.com/opencloud-eu/web/pull/2822), GitHub
+- [feat: redesign batch actions](https://github.com/opencloud-eu/web/pull/2589), GitHub
+- [fix: batch actions space issues](https://github.com/opencloud-eu/web/pull/2852), GitHub
+- [feat: update more resource icons](https://github.com/opencloud-eu/web/pull/2898), GitHub
+- [feat: add filters to favorites view](https://github.com/opencloud-eu/web/pull/3087), GitHub
+- [feat: make space header more compact](https://github.com/opencloud-eu/web/pull/3173), GitHub
+- [[FR] Space description optional / compact space view](https://github.com/opencloud-eu/web/issues/588), GitHub
+- [feat: redesign plain layout pages](https://github.com/opencloud-eu/web/pull/3232), GitHub
+- [feat: redesign secret file drop](https://github.com/opencloud-eu/web/pull/3238), GitHub
+- [UI Improvements](https://github.com/opencloud-eu/web/issues/1891), GitHub
+- [feat: improve shares navigation, checkbox contrast, search drop](https://github.com/opencloud-eu/web/pull/3290), GitHub
+- [feat: create a space with quota, subtitle, description, image and members](https://github.com/opencloud-eu/web/pull/3413), GitHub
+- [feat: harmonize the right sidebar panels](https://github.com/opencloud-eu/web/pull/3470), GitHub
+- [feat: remove actions panel from right sidebar](https://github.com/opencloud-eu/web/pull/3484), GitHub
+- [feat: improve readability of the activities and versions timelines](https://github.com/opencloud-eu/web/pull/3423), GitHub
+- [feat: add hoverable selection zone to tile checkboxes](https://github.com/opencloud-eu/web/pull/3471), GitHub
+- [feat: always sort folders above files](https://github.com/opencloud-eu/web/pull/3411), GitHub
+- [feat: rename view mode labels to grid and list](https://github.com/opencloud-eu/web/pull/3486), GitHub
+- [feat: explain why the new button is disabled in unsupported views](https://github.com/opencloud-eu/web/pull/3443), GitHub
+- [Release Notes OpenCloud 7.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.3.0), GitHub
+- [Release Notes OpenCloud 7.5.0](https://github.com/opencloud-eu/opencloud/releases/tag/v7.5.0), GitHub
+- [Release Notes OpenCloud 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub
+- [Release Notes OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub

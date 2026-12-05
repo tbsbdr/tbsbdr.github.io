@@ -30,14 +30,14 @@ Im Texteditor stand bisher alle zwei Minuten unten rechts eine Meldung, dass aut
 
 ## Quellen
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub, 2026-09-29
-- [feat: add quick-create buttons above the file list](https://github.com/opencloud-eu/web/pull/4655), GitHub, 2026-12-02
-- [feat: add favorites for project spaces and share roots](https://github.com/opencloud-eu/web/pull/4547), GitHub, 2026-11-18
-- [feat: drag files and folders into the trash](https://github.com/opencloud-eu/web/pull/4643), GitHub, 2026-11-27
-- [feat: add duplicate action for files and folders](https://github.com/opencloud-eu/web/pull/4534), GitHub, 2026-11-18
-- [feat: files infinite scroll](https://github.com/opencloud-eu/web/pull/4429), GitHub, 2026-11-25
-- [feat: show details for public links](https://github.com/opencloud-eu/web/pull/4654), GitHub, 2026-11-27
-- [feat: reload resources on item-metadata-changed SSE events](https://github.com/opencloud-eu/web/pull/3973), GitHub, 2026-12-03
-- [feat: show a save indicator instead of a toast when saving](https://github.com/opencloud-eu/web/pull/4644), GitHub, 2026-11-27
-- [feat: show the editor sync state as a presence pill](https://github.com/opencloud-eu/web/pull/4653), GitHub, 2026-11-27
-- [feat: add inline code to the ocnote toolbar](https://github.com/opencloud-eu/web/pull/4649), GitHub, 2026-11-27
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/261b9b475c4e896eb94bbe6d76e25b4f6ff701ee/SCOPE.md), GitHub
+- [feat: add quick-create buttons above the file list](https://github.com/opencloud-eu/web/pull/4655), GitHub
+- [feat: add favorites for project spaces and share roots](https://github.com/opencloud-eu/web/pull/4547), GitHub
+- [feat: drag files and folders into the trash](https://github.com/opencloud-eu/web/pull/4643), GitHub
+- [feat: add duplicate action for files and folders](https://github.com/opencloud-eu/web/pull/4534), GitHub
+- [feat: files infinite scroll](https://github.com/opencloud-eu/web/pull/4429), GitHub
+- [feat: show details for public links](https://github.com/opencloud-eu/web/pull/4654), GitHub
+- [feat: reload resources on item-metadata-changed SSE events](https://github.com/opencloud-eu/web/pull/3973), GitHub
+- [feat: show a save indicator instead of a toast when saving](https://github.com/opencloud-eu/web/pull/4644), GitHub
+- [feat: show the editor sync state as a presence pill](https://github.com/opencloud-eu/web/pull/4653), GitHub
+- [feat: add inline code to the ocnote toolbar](https://github.com/opencloud-eu/web/pull/4649), GitHub

@@ -48,13 +48,13 @@ Dass Apollon eine Erweiterung ist und nicht Teil des Kerns, folgt dem Grundsatz,
 
 ## Quellen
 
-- [OpenCloud 9.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub, 2026-10-27
-- [feat(apollon): add collaborative Apollon UML editor app](https://github.com/opencloud-eu/web-extensions/pull/598), GitHub, 2026-10-13
-- [feat(apollon): grouped gallery for picking the diagram type](https://github.com/opencloud-eu/web-extensions/pull/636), GitHub, 2026-10-26
-- [web-app-apollon README](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-apollon), GitHub, 2026-12-04
-- [web-app-excalidraw README, Setup for collaboration](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-excalidraw#setup-for-collaboration), GitHub, 2026-12-04
-- [OpenCloud 8.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-10-05
-- [Apollon, UML Modeling Editor](https://github.com/ls1intum/Apollon), GitHub, 2026-12-04
-- [Web Applications](https://docs.opencloud.eu/docs/admin/configuration/web-interface/web-applications), OpenCloud Docs, 2026-12-04
-- [Collaborative Editing with the Yjs Server](https://docs.opencloud.eu/docs/admin/configuration/office-and-editing/collaborative-editing), OpenCloud Docs, 2026-12-04
-- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub, 2026-12-04
+- [OpenCloud 9.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub
+- [feat(apollon): add collaborative Apollon UML editor app](https://github.com/opencloud-eu/web-extensions/pull/598), GitHub
+- [feat(apollon): grouped gallery for picking the diagram type](https://github.com/opencloud-eu/web-extensions/pull/636), GitHub
+- [web-app-apollon README](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-apollon), GitHub
+- [web-app-excalidraw README, Setup for collaboration](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-excalidraw#setup-for-collaboration), GitHub
+- [OpenCloud 8.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub
+- [Apollon, UML Modeling Editor](https://github.com/ls1intum/Apollon), GitHub
+- [Web Applications](https://docs.opencloud.eu/docs/admin/configuration/web-interface/web-applications), OpenCloud Docs
+- [Collaborative Editing with the Yjs Server](https://docs.opencloud.eu/docs/admin/configuration/office-and-editing/collaborative-editing), OpenCloud Docs
+- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub

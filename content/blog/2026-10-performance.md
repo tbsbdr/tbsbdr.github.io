@@ -56,31 +56,31 @@ Bei einer Glasfaserleitung fallen ein paar hundert Kilobyte kaum auf. Über eine
 
 ## Quellen
 
-- [Release Notes OpenCloud 5.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v5.1.0), GitHub, 2026-12-04
-- [feat: adjust preview app loading](https://github.com/opencloud-eu/web/pull/1921), GitHub, 2026-12-04
-- [feat: only request photo roll thumbnails, when item is in viewport](https://github.com/opencloud-eu/web/pull/1927), GitHub, 2026-12-04
-- [perf: improve initial loading times](https://github.com/opencloud-eu/web/pull/2414), GitHub, 2026-12-04
-- [File selection is slow with many files](https://github.com/opencloud-eu/web/issues/2937), GitHub, 2026-12-04
-- [perf: improve file selection in tiles view](https://github.com/opencloud-eu/web/pull/2939), GitHub, 2026-12-04
-- [perf: improve file selection in table view](https://github.com/opencloud-eu/web/pull/2940), GitHub, 2026-12-04
-- [Tiles view folder loading is slow](https://github.com/opencloud-eu/web/issues/2944), GitHub, 2026-12-04
-- [perf: improve folder loading times in tiles view](https://github.com/opencloud-eu/web/pull/2945), GitHub, 2026-12-04
-- [perf: improve render times with lots of paginated items](https://github.com/opencloud-eu/web/pull/2958), GitHub, 2026-12-04
-- [perf: improve user and groups list loading in admin-settings](https://github.com/opencloud-eu/web/pull/2963), GitHub, 2026-12-04
-- [perf: use pagination in sidebar user lists](https://github.com/opencloud-eu/web/pull/2965), GitHub, 2026-12-04
-- [Massive regression in file UI performance](https://github.com/opencloud-eu/web/issues/3159), GitHub, 2026-12-04
-- [Tiles view: previews are fetched at 1000x1000 and never released](https://github.com/opencloud-eu/web/issues/3167), GitHub, 2026-12-04
-- [File list: one IntersectionObserver and one shimmer animation per item](https://github.com/opencloud-eu/web/issues/3169), GitHub, 2026-12-04
-- [perf: dynamic tile preview dimensions](https://github.com/opencloud-eu/web/pull/3192), GitHub, 2026-12-04
-- [feat(thumbnails): extend list of default resolutions](https://github.com/opencloud-eu/opencloud/pull/3386), GitHub, 2026-12-04
-- [perf: preview cache optimizations](https://github.com/opencloud-eu/web/pull/3194), GitHub, 2026-12-04
-- [perf: drop queued previews leaving the viewport](https://github.com/opencloud-eu/web/pull/3198), GitHub, 2026-12-04
-- [perf: decode thumbnails asynchronously](https://github.com/opencloud-eu/web/pull/3204), GitHub, 2026-12-04
-- [perf!: one shared intersection observer](https://github.com/opencloud-eu/web/pull/3281), GitHub, 2026-12-04
-- [fix: safari file list performance](https://github.com/opencloud-eu/web/pull/3283), GitHub, 2026-12-04
-- [Release Notes OpenCloud 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub, 2026-12-04
-- [perf: load the editor chunk lazily](https://github.com/opencloud-eu/web/pull/3373), GitHub, 2026-12-04
-- [perf: optimize chunk sizes](https://github.com/opencloud-eu/web/pull/3378), GitHub, 2026-12-04
-- [perf: subset and preload inter font](https://github.com/opencloud-eu/web/pull/3500), GitHub, 2026-12-04
-- [perf: lazy load translations](https://github.com/opencloud-eu/web/pull/3522), GitHub, 2026-12-04
-- [Release Notes OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-12-04
+- [Release Notes OpenCloud 5.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v5.1.0), GitHub
+- [feat: adjust preview app loading](https://github.com/opencloud-eu/web/pull/1921), GitHub
+- [feat: only request photo roll thumbnails, when item is in viewport](https://github.com/opencloud-eu/web/pull/1927), GitHub
+- [perf: improve initial loading times](https://github.com/opencloud-eu/web/pull/2414), GitHub
+- [File selection is slow with many files](https://github.com/opencloud-eu/web/issues/2937), GitHub
+- [perf: improve file selection in tiles view](https://github.com/opencloud-eu/web/pull/2939), GitHub
+- [perf: improve file selection in table view](https://github.com/opencloud-eu/web/pull/2940), GitHub
+- [Tiles view folder loading is slow](https://github.com/opencloud-eu/web/issues/2944), GitHub
+- [perf: improve folder loading times in tiles view](https://github.com/opencloud-eu/web/pull/2945), GitHub
+- [perf: improve render times with lots of paginated items](https://github.com/opencloud-eu/web/pull/2958), GitHub
+- [perf: improve user and groups list loading in admin-settings](https://github.com/opencloud-eu/web/pull/2963), GitHub
+- [perf: use pagination in sidebar user lists](https://github.com/opencloud-eu/web/pull/2965), GitHub
+- [Massive regression in file UI performance](https://github.com/opencloud-eu/web/issues/3159), GitHub
+- [Tiles view: previews are fetched at 1000x1000 and never released](https://github.com/opencloud-eu/web/issues/3167), GitHub
+- [File list: one IntersectionObserver and one shimmer animation per item](https://github.com/opencloud-eu/web/issues/3169), GitHub
+- [perf: dynamic tile preview dimensions](https://github.com/opencloud-eu/web/pull/3192), GitHub
+- [feat(thumbnails): extend list of default resolutions](https://github.com/opencloud-eu/opencloud/pull/3386), GitHub
+- [perf: preview cache optimizations](https://github.com/opencloud-eu/web/pull/3194), GitHub
+- [perf: drop queued previews leaving the viewport](https://github.com/opencloud-eu/web/pull/3198), GitHub
+- [perf: decode thumbnails asynchronously](https://github.com/opencloud-eu/web/pull/3204), GitHub
+- [perf!: one shared intersection observer](https://github.com/opencloud-eu/web/pull/3281), GitHub
+- [fix: safari file list performance](https://github.com/opencloud-eu/web/pull/3283), GitHub
+- [Release Notes OpenCloud 8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub
+- [perf: load the editor chunk lazily](https://github.com/opencloud-eu/web/pull/3373), GitHub
+- [perf: optimize chunk sizes](https://github.com/opencloud-eu/web/pull/3378), GitHub
+- [perf: subset and preload inter font](https://github.com/opencloud-eu/web/pull/3500), GitHub
+- [perf: lazy load translations](https://github.com/opencloud-eu/web/pull/3522), GitHub
+- [Release Notes OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub

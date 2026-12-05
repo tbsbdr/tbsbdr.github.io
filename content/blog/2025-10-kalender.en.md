@@ -74,14 +74,14 @@ If you run your own cloud at home, in a club or in a small office, all you need 
 
 ## Sources
 
-- [Calendar and Contacts Backend Integration (opencloud#206)](https://github.com/opencloud-eu/opencloud/issues/206), GitHub, 2026-12-04
-- [deployment: Adapt opencloud_full to include radicale (opencloud#773)](https://github.com/opencloud-eu/opencloud/pull/773), GitHub, 2026-12-04
-- [proxy(router): Allow to set some outgoing headers (opencloud#756)](https://github.com/opencloud-eu/opencloud/pull/756), GitHub, 2026-12-04
-- [feat: Added CalDAV URL to the Accountpage (web#693)](https://github.com/opencloud-eu/web/pull/693), GitHub, 2026-12-04
-- [Make Calendar feature easier to find in the interface (web#1119)](https://github.com/opencloud-eu/web/issues/1119), GitHub, 2026-12-04
-- [enhancement: redesign account page (web#1200)](https://github.com/opencloud-eu/web/pull/1200), GitHub, 2026-12-04
-- [Calendar and Contacts Integration with Radicale](https://github.com/opencloud-eu/docs/blob/be5f0bc3313e40c0b54c03e4fe6bc925361ce236/docs/admin/configuration/radicale-integration.md), OpenCloud Docs (as of 2025-10-29), 2026-12-04
-- [opencloud-compose README](https://github.com/opencloud-eu/opencloud-compose/blob/f5df55fedc4d6b02ecd3b7dd9b87a0f8eba3702a/README.md), GitHub, 2026-12-04
-- [Release notes OpenCloud 2.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v2.3.0), GitHub, 2026-12-04
-- [Release notes OpenCloud 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
-- [Release notes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
+- [Calendar and Contacts Backend Integration (opencloud#206)](https://github.com/opencloud-eu/opencloud/issues/206), GitHub
+- [deployment: Adapt opencloud_full to include radicale (opencloud#773)](https://github.com/opencloud-eu/opencloud/pull/773), GitHub
+- [proxy(router): Allow to set some outgoing headers (opencloud#756)](https://github.com/opencloud-eu/opencloud/pull/756), GitHub
+- [feat: Added CalDAV URL to the Accountpage (web#693)](https://github.com/opencloud-eu/web/pull/693), GitHub
+- [Make Calendar feature easier to find in the interface (web#1119)](https://github.com/opencloud-eu/web/issues/1119), GitHub
+- [enhancement: redesign account page (web#1200)](https://github.com/opencloud-eu/web/pull/1200), GitHub
+- [Calendar and Contacts Integration with Radicale](https://github.com/opencloud-eu/docs/blob/be5f0bc3313e40c0b54c03e4fe6bc925361ce236/docs/admin/configuration/radicale-integration.md), OpenCloud Docs
+- [opencloud-compose README](https://github.com/opencloud-eu/opencloud-compose/blob/f5df55fedc4d6b02ecd3b7dd9b87a0f8eba3702a/README.md), GitHub
+- [Release notes OpenCloud 2.3.0](https://github.com/opencloud-eu/opencloud/releases/tag/v2.3.0), GitHub
+- [Release notes OpenCloud 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub
+- [Release notes OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub

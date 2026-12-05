@@ -72,16 +72,16 @@ The three places where OpenCloud shows Markdown, the editor, the space descripti
 
 ## Sources
 
-- [Allow edit and display of text files with non .txt extension (Issue #839)](https://github.com/opencloud-eu/web/issues/839), GitHub, 2026-12-04
-- [Add toolbar with undo and next to text editor (#306)](https://github.com/opencloud-eu/web/pull/306), GitHub, 2026-12-04
-- [feat: add more supported formats to text editor (#848)](https://github.com/opencloud-eu/web/pull/848), GitHub, 2026-12-04
-- [feat: show line numbers in text/markdown editor, fix lists not rendered correctly (#1449)](https://github.com/opencloud-eu/web/pull/1449), GitHub, 2026-12-04
-- [feat: markdown editor add line numbers toggle button (#1468)](https://github.com/opencloud-eu/web/pull/1468), GitHub, 2026-12-04
-- [feat: render readme.md file at the top of folder (#1708)](https://github.com/opencloud-eu/web/pull/1708), GitHub, 2026-12-04
-- [TextEditor.vue as of Web 4.3.0](https://github.com/opencloud-eu/web/blob/v4.3.0/packages/web-pkg/src/components/TextEditor/TextEditor.vue), GitHub, 2026-12-04
-- [Text editor app registration as of Web 4.3.0](https://github.com/opencloud-eu/web/blob/v4.3.0/packages/web-app-text-editor/src/index.ts), GitHub, 2026-12-04
-- [Release notes OpenCloud 1.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v1.1.0), GitHub, 2026-12-04
-- [Release notes OpenCloud 3.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub, 2026-12-04
-- [Release notes OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
-- [Release notes OpenCloud 4.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v4.1.0), GitHub, 2026-12-04
-- [md-editor-v3](https://github.com/imzbf/md-editor-v3), GitHub, 2026-12-04
+- [Allow edit and display of text files with non .txt extension (Issue #839)](https://github.com/opencloud-eu/web/issues/839), GitHub
+- [Add toolbar with undo and next to text editor (#306)](https://github.com/opencloud-eu/web/pull/306), GitHub
+- [feat: add more supported formats to text editor (#848)](https://github.com/opencloud-eu/web/pull/848), GitHub
+- [feat: show line numbers in text/markdown editor, fix lists not rendered correctly (#1449)](https://github.com/opencloud-eu/web/pull/1449), GitHub
+- [feat: markdown editor add line numbers toggle button (#1468)](https://github.com/opencloud-eu/web/pull/1468), GitHub
+- [feat: render readme.md file at the top of folder (#1708)](https://github.com/opencloud-eu/web/pull/1708), GitHub
+- [TextEditor.vue as of Web 4.3.0](https://github.com/opencloud-eu/web/blob/v4.3.0/packages/web-pkg/src/components/TextEditor/TextEditor.vue), GitHub
+- [Text editor app registration as of Web 4.3.0](https://github.com/opencloud-eu/web/blob/v4.3.0/packages/web-app-text-editor/src/index.ts), GitHub
+- [Release notes OpenCloud 1.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v1.1.0), GitHub
+- [Release notes OpenCloud 3.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub
+- [Release notes OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub
+- [Release notes OpenCloud 4.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v4.1.0), GitHub
+- [md-editor-v3](https://github.com/imzbf/md-editor-v3), GitHub

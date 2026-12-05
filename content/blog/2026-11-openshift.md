@@ -42,8 +42,8 @@ Laut der Funktionsübersicht in der Dokumentation gehört der Betrieb auf Kubern
 
 ## Quellen
 
-- [Release 9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub, 2026-10-27
-- [Features: Kubernetes Deployment](https://docs.opencloud.eu/docs/admin/features/), OpenCloud Docs, 2026-11-12
+- [Release 9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub
+- [Features: Kubernetes Deployment](https://docs.opencloud.eu/docs/admin/features/), OpenCloud Docs
 - [Managing security context constraints](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/authentication_and_authorization/managing-pod-security-policies), Red Hat Documentation
 - [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/), Kubernetes Documentation
 - [Validating Admission Policy](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/), Kubernetes Documentation

@@ -78,18 +78,18 @@ You can't use it yet in 3.7.0, though. Collabora only shows the “from the clou
 
 ## Sources
 
-- [Release OpenCloud 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
-- [Release OpenCloud 3.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub, 2026-12-04
-- [Release OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
-- [feat: hide close button in collabora](https://github.com/opencloud-eu/opencloud/pull/828), GitHub, 2026-12-04
-- [Collabora: Closing an office document using the right top close button doesn't work](https://github.com/opencloud-eu/web/issues/458), GitHub, 2026-12-04
-- [feat: re-enable Save As and Export in collabora](https://github.com/opencloud-eu/opencloud/pull/1119), GitHub, 2026-12-04
-- [feat: Collabora Save As and Export](https://github.com/opencloud-eu/web/pull/859), GitHub, 2026-12-04
-- [Collabora Save As](https://github.com/opencloud-eu/web/issues/422), GitHub, 2026-12-04
-- [Collabora Export As](https://github.com/opencloud-eu/web/issues/708), GitHub, 2026-12-04
-- [feat: add open with context menu item](https://github.com/opencloud-eu/web/pull/820), GitHub, 2026-12-04
-- [Extend "open" option as context menu for files](https://github.com/opencloud-eu/web/issues/773), GitHub, 2026-12-04
-- [fix: collabora use metrics instead of imperial metric system](https://github.com/opencloud-eu/opencloud/pull/1086), GitHub, 2026-12-04
-- [feat: collabora insert images from opencloud](https://github.com/opencloud-eu/web/pull/924), GitHub, 2026-12-04
-- [Collabora: Insert images from cloud](https://github.com/opencloud-eu/web/issues/704), GitHub, 2026-12-04
-- [Collabora Online PostMessage API](https://sdk.collaboraonline.com/docs/postmessage_api.html), Collabora, 2026-12-04
+- [Release OpenCloud 3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub
+- [Release OpenCloud 3.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub
+- [Release OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub
+- [feat: hide close button in collabora](https://github.com/opencloud-eu/opencloud/pull/828), GitHub
+- [Collabora: Closing an office document using the right top close button doesn't work](https://github.com/opencloud-eu/web/issues/458), GitHub
+- [feat: re-enable Save As and Export in collabora](https://github.com/opencloud-eu/opencloud/pull/1119), GitHub
+- [feat: Collabora Save As and Export](https://github.com/opencloud-eu/web/pull/859), GitHub
+- [Collabora Save As](https://github.com/opencloud-eu/web/issues/422), GitHub
+- [Collabora Export As](https://github.com/opencloud-eu/web/issues/708), GitHub
+- [feat: add open with context menu item](https://github.com/opencloud-eu/web/pull/820), GitHub
+- [Extend "open" option as context menu for files](https://github.com/opencloud-eu/web/issues/773), GitHub
+- [fix: collabora use metrics instead of imperial metric system](https://github.com/opencloud-eu/opencloud/pull/1086), GitHub
+- [feat: collabora insert images from opencloud](https://github.com/opencloud-eu/web/pull/924), GitHub
+- [Collabora: Insert images from cloud](https://github.com/opencloud-eu/web/issues/704), GitHub
+- [Collabora Online PostMessage API](https://sdk.collaboraonline.com/docs/postmessage_api.html), Collabora

@@ -57,16 +57,16 @@ Die Kachelansicht ist für Bilder, Präsentationen und Dokumente mit Vorschau ge
 
 ## Quellen
 
-- [Make tiles view default across the web ui](https://github.com/opencloud-eu/web/issues/1160), GitHub, 2026-12-04
-- [feat: set tiles view as default view option](https://github.com/opencloud-eu/web/pull/1159), GitHub, 2026-12-04
-- [Add tiles view to Shares and Deleted files and make the view setting global](https://github.com/opencloud-eu/web/issues/1304), GitHub, 2026-12-04
-- [feat: set view mode e.G tiles or table view globally, add condensed view to Spaces view](https://github.com/opencloud-eu/web/pull/1306), GitHub, 2026-12-04
-- [feat: tiles view for trash](https://github.com/opencloud-eu/web/pull/1310), GitHub, 2026-12-04
-- [feat: add tiles view for shared via link view](https://github.com/opencloud-eu/web/pull/1343), GitHub, 2026-12-04
-- [feat: add tiles view for shared with others view](https://github.com/opencloud-eu/web/pull/1346), GitHub, 2026-12-04
-- [feat: add tiles view for shared with me view](https://github.com/opencloud-eu/web/pull/1352), GitHub, 2026-12-04
-- [Tiles view: Search result page](https://github.com/opencloud-eu/web/issues/1351), GitHub, 2026-12-04
-- [feat: add tiles view to search result page](https://github.com/opencloud-eu/web/pull/1389), GitHub, 2026-12-04
-- [OpenCloud 3.5.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.5.0), GitHub, 2026-12-04
-- [OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub, 2026-12-04
-- [OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub, 2026-12-04
+- [Make tiles view default across the web ui](https://github.com/opencloud-eu/web/issues/1160), GitHub
+- [feat: set tiles view as default view option](https://github.com/opencloud-eu/web/pull/1159), GitHub
+- [Add tiles view to Shares and Deleted files and make the view setting global](https://github.com/opencloud-eu/web/issues/1304), GitHub
+- [feat: set view mode e.G tiles or table view globally, add condensed view to Spaces view](https://github.com/opencloud-eu/web/pull/1306), GitHub
+- [feat: tiles view for trash](https://github.com/opencloud-eu/web/pull/1310), GitHub
+- [feat: add tiles view for shared via link view](https://github.com/opencloud-eu/web/pull/1343), GitHub
+- [feat: add tiles view for shared with others view](https://github.com/opencloud-eu/web/pull/1346), GitHub
+- [feat: add tiles view for shared with me view](https://github.com/opencloud-eu/web/pull/1352), GitHub
+- [Tiles view: Search result page](https://github.com/opencloud-eu/web/issues/1351), GitHub
+- [feat: add tiles view to search result page](https://github.com/opencloud-eu/web/pull/1389), GitHub
+- [OpenCloud 3.5.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.5.0), GitHub
+- [OpenCloud 3.6.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.6.0), GitHub
+- [OpenCloud 3.7.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.7.0), GitHub

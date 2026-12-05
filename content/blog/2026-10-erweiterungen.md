@@ -71,16 +71,16 @@ Im Katalog stehen inzwischen auch Apps, die nicht aus dem OpenCloud-Repository s
 
 ## Quellen
 
-- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/12b89488c42cecfd4754c2a4c8c2ea144b4034c4/SCOPE.md), GitHub, 2026-12-04
-- [Release OpenCloud 6.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.0.0), GitHub, 2026-12-04
-- [Release OpenCloud 6.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.2.0), GitHub, 2026-12-04
-- [Release OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-12-04
-- [opencloud-eu/web-extensions](https://github.com/opencloud-eu/web-extensions), GitHub, 2026-12-04
-- [feat(calculator): add calculator search provider](https://github.com/opencloud-eu/web-extensions/pull/384), GitHub, 2026-12-04
-- [feat(pastebin): add pastebin web app](https://github.com/opencloud-eu/web-extensions/pull/268), GitHub, 2026-12-04
-- [feat: add module federation support for external apps](https://github.com/opencloud-eu/web/pull/2213), GitHub, 2026-12-04
-- [feat!: remove amd app loading](https://github.com/opencloud-eu/web/pull/2405), GitHub, 2026-12-04
-- [feat(admin-settings): extension overview](https://github.com/opencloud-eu/web/pull/2889), GitHub, 2026-12-04
-- [Rename extensions to apps in admin and account settings](https://github.com/opencloud-eu/web/pull/3190), GitHub, 2026-12-04
-- [awesome-apps: webApps/apps.json](https://github.com/opencloud-eu/awesome-apps/blob/main/webApps/apps.json), GitHub, 2026-12-04
-- [Web Applications](https://docs.opencloud.eu/docs/admin/configuration/web-interface/web-applications), OpenCloud Docs, 2026-12-04
+- [Product Scope: What OpenCloud Is and What It Isn't](https://github.com/opencloud-eu/.github/blob/12b89488c42cecfd4754c2a4c8c2ea144b4034c4/SCOPE.md), GitHub
+- [Release OpenCloud 6.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.0.0), GitHub
+- [Release OpenCloud 6.2.0](https://github.com/opencloud-eu/opencloud/releases/tag/v6.2.0), GitHub
+- [Release OpenCloud 8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub
+- [opencloud-eu/web-extensions](https://github.com/opencloud-eu/web-extensions), GitHub
+- [feat(calculator): add calculator search provider](https://github.com/opencloud-eu/web-extensions/pull/384), GitHub
+- [feat(pastebin): add pastebin web app](https://github.com/opencloud-eu/web-extensions/pull/268), GitHub
+- [feat: add module federation support for external apps](https://github.com/opencloud-eu/web/pull/2213), GitHub
+- [feat!: remove amd app loading](https://github.com/opencloud-eu/web/pull/2405), GitHub
+- [feat(admin-settings): extension overview](https://github.com/opencloud-eu/web/pull/2889), GitHub
+- [Rename extensions to apps in admin and account settings](https://github.com/opencloud-eu/web/pull/3190), GitHub
+- [awesome-apps: webApps/apps.json](https://github.com/opencloud-eu/awesome-apps/blob/main/webApps/apps.json), GitHub
+- [Web Applications](https://docs.opencloud.eu/docs/admin/configuration/web-interface/web-applications), OpenCloud Docs

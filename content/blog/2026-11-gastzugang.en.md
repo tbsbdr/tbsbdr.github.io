@@ -101,17 +101,17 @@ Also, 9.0.0 is a rolling release. The documentation advises against running such
 
 ## Sources
 
-- [Release v9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub, 2026-10-27
-- [Release v9.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.1.0), GitHub, 2026-11-11
-- [Epic: Share with externals via Mail-temp Pin](https://github.com/opencloud-eu/opencloud/issues/2513), GitHub, 2026-03-23
-- [Discuss/Define authentication mechanism for "magiclinks"](https://github.com/opencloud-eu/opencloud/issues/2517), GitHub, 2026-03-24
-- [feat(guestlinks)!: auth-guest service](https://github.com/opencloud-eu/opencloud/pull/3609), GitHub, 2026-10-06
-- [Guest invite](https://github.com/opencloud-eu/web/pull/2915), GitHub, 2026-09-29
-- [feat: Guest auth](https://github.com/opencloud-eu/web/pull/3338), GitHub, 2026-10-14
-- [Add "guestlinks" authmanager](https://github.com/opencloud-eu/reva/pull/822), GitHub, 2026-10-01
-- [auth-guest README](https://github.com/opencloud-eu/opencloud/blob/main/services/auth-guest/README.md), GitHub, 2026-12-04
-- [Set Up the Guest Feature](https://docs.opencloud.eu/docs/admin/configuration/sharing-and-federation/guest-feature), OpenCloud Docs, 2026-12-04
-- [Guest Access](https://docs.opencloud.eu/docs/user/sharing/guest-access), OpenCloud Docs, 2026-12-04
-- [Upgrading to OpenCloud 9.x.x](https://docs.opencloud.eu/docs/next/admin/maintenance/upgrade/rolling/upgrade-9.x.x), OpenCloud Docs, 2026-12-04
-- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub, 2026-12-04
-- [Static Website Authentication with Magic Link Made Easy](https://schlomo.schapiro.org/2025/05/static-website-authentication-with.html), Schlomo Schapiro, 2025-05-12
+- [Release v9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub
+- [Release v9.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.1.0), GitHub
+- [Epic: Share with externals via Mail-temp Pin](https://github.com/opencloud-eu/opencloud/issues/2513), GitHub
+- [Discuss/Define authentication mechanism for "magiclinks"](https://github.com/opencloud-eu/opencloud/issues/2517), GitHub
+- [feat(guestlinks)!: auth-guest service](https://github.com/opencloud-eu/opencloud/pull/3609), GitHub
+- [Guest invite](https://github.com/opencloud-eu/web/pull/2915), GitHub
+- [feat: Guest auth](https://github.com/opencloud-eu/web/pull/3338), GitHub
+- [Add "guestlinks" authmanager](https://github.com/opencloud-eu/reva/pull/822), GitHub
+- [auth-guest README](https://github.com/opencloud-eu/opencloud/blob/main/services/auth-guest/README.md), GitHub
+- [Set Up the Guest Feature](https://docs.opencloud.eu/docs/admin/configuration/sharing-and-federation/guest-feature), OpenCloud Docs
+- [Guest Access](https://docs.opencloud.eu/docs/user/sharing/guest-access), OpenCloud Docs
+- [Upgrading to OpenCloud 9.x.x](https://docs.opencloud.eu/docs/next/admin/maintenance/upgrade/rolling/upgrade-9.x.x), OpenCloud Docs
+- [SCOPE.md](https://github.com/opencloud-eu/.github/blob/main/SCOPE.md), GitHub
+- [Static Website Authentication with Magic Link Made Easy](https://schlomo.schapiro.org/2025/05/static-website-authentication-with.html), Schlomo Schapiro

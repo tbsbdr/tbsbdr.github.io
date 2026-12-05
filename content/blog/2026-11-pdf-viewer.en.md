@@ -32,5 +32,5 @@ For operators there is nothing to set up after the update, because the new viewe
 
 ## Sources
 
-- [feat(pdf-viewer): view, annotate and edit PDFs based on PDF.js](https://github.com/opencloud-eu/web/pull/4614), GitHub, 2026-11-26
-- [feat: show a save indicator instead of a toast when saving](https://github.com/opencloud-eu/web/pull/4644), GitHub, 2026-11-27
+- [feat(pdf-viewer): view, annotate and edit PDFs based on PDF.js](https://github.com/opencloud-eu/web/pull/4614), GitHub
+- [feat: show a save indicator instead of a toast when saving](https://github.com/opencloud-eu/web/pull/4644), GitHub

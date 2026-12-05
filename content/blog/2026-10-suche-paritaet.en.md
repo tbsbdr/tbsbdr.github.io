@@ -68,17 +68,17 @@ What was added to search after 8.1.0, namely tags in search and bounded memory w
 
 ## Sources
 
-- [Release v8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub, 2026-09-15
-- [Release v8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub, 2026-10-05
-- [fix(search): make openSearch and bleve behave the same](https://github.com/opencloud-eu/opencloud/pull/3408), GitHub, 2026-08-31
-- [test(search): engine parity suite for bleve and opensearch](https://github.com/opencloud-eu/opencloud/pull/3418), GitHub, 2026-08-31
-- [test(search): fail the parity suite when the committed matrix is stale](https://github.com/opencloud-eu/opencloud/pull/3423), GitHub, 2026-09-01
-- [test(search): cover chinese search in the parity suite](https://github.com/opencloud-eu/opencloud/pull/3435), GitHub, 2026-09-01
-- [OpenSearch does not support Chinese search](https://github.com/opencloud-eu/opencloud/issues/3430), GitHub, 2026-08-18
-- [feat(search): check the index schema on startup and refuse breaking changes](https://github.com/opencloud-eu/opencloud/pull/3197), GitHub, 2026-09-01
-- [fix(search): bound memory of the bleve descendant lookup](https://github.com/opencloud-eu/opencloud/pull/3485), GitHub, 2026-09-08
-- [fix(search): hierarchy tokenizer for bleve path fields](https://github.com/opencloud-eu/opencloud/pull/3510), GitHub, 2026-09-11
-- [refactor(search): stream bleve descendants](https://github.com/opencloud-eu/opencloud/pull/3495), GitHub, 2026-09-25
-- [OpenCloud process grows to ~6 GB anonymous RSS](https://github.com/opencloud-eu/opencloud/issues/3469), GitHub, 2026-09-06
-- [Engine parity (report, as of v8.0.0)](https://github.com/opencloud-eu/opencloud/blob/v8.0.0/services/search/pkg/parity/README.md), GitHub, 2026-12-04
-- [Upgrading to OpenCloud 8.x.x](https://docs.opencloud.eu/docs/admin/maintenance/upgrade/upgrade-8.x.x), OpenCloud Docs, 2026-12-04
+- [Release v8.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.0.0), GitHub
+- [Release v8.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub
+- [fix(search): make openSearch and bleve behave the same](https://github.com/opencloud-eu/opencloud/pull/3408), GitHub
+- [test(search): engine parity suite for bleve and opensearch](https://github.com/opencloud-eu/opencloud/pull/3418), GitHub
+- [test(search): fail the parity suite when the committed matrix is stale](https://github.com/opencloud-eu/opencloud/pull/3423), GitHub
+- [test(search): cover chinese search in the parity suite](https://github.com/opencloud-eu/opencloud/pull/3435), GitHub
+- [OpenSearch does not support Chinese search](https://github.com/opencloud-eu/opencloud/issues/3430), GitHub
+- [feat(search): check the index schema on startup and refuse breaking changes](https://github.com/opencloud-eu/opencloud/pull/3197), GitHub
+- [fix(search): bound memory of the bleve descendant lookup](https://github.com/opencloud-eu/opencloud/pull/3485), GitHub
+- [fix(search): hierarchy tokenizer for bleve path fields](https://github.com/opencloud-eu/opencloud/pull/3510), GitHub
+- [refactor(search): stream bleve descendants](https://github.com/opencloud-eu/opencloud/pull/3495), GitHub
+- [OpenCloud process grows to ~6 GB anonymous RSS](https://github.com/opencloud-eu/opencloud/issues/3469), GitHub
+- [Engine parity (report, as of v8.0.0)](https://github.com/opencloud-eu/opencloud/blob/v8.0.0/services/search/pkg/parity/README.md), GitHub
+- [Upgrading to OpenCloud 8.x.x](https://docs.opencloud.eu/docs/admin/maintenance/upgrade/upgrade-8.x.x), OpenCloud Docs

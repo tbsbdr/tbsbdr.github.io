@@ -92,17 +92,17 @@ Eine Subscription ist für keine der Funktionen nötig. Alles steckt in den Roll
 
 ## Quellen
 
-- [Release v3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub, 2026-12-04
-- [Release v3.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub, 2026-12-04
-- [Add profile photo (opencloud#864)](https://github.com/opencloud-eu/opencloud/pull/864), GitHub, 2026-12-04
-- [[Server] persist user profile pictures (opencloud#732)](https://github.com/opencloud-eu/opencloud/issues/732), GitHub, 2026-12-04
-- [feat: add profile pictures (web#626)](https://github.com/opencloud-eu/web/pull/626), GitHub, 2026-12-04
-- [feat: show avatars across the webui (web#757)](https://github.com/opencloud-eu/web/pull/757), GitHub, 2026-12-04
-- [feat: show avatars in shares view (web#767)](https://github.com/opencloud-eu/web/pull/767), GitHub, 2026-12-04
-- [feat: add cropping to space images (web#722)](https://github.com/opencloud-eu/web/pull/722), GitHub, 2026-12-04
-- [feat: add keyboard support for space image and user avatar cropping (web#805)](https://github.com/opencloud-eu/web/pull/805), GitHub, 2026-12-04
-- [cant crop image via keyboard (web#804)](https://github.com/opencloud-eu/web/issues/804), GitHub, 2026-12-04
-- [feat: add context menu action to remove space image (web#829)](https://github.com/opencloud-eu/web/pull/829), GitHub, 2026-12-04
-- [feat: brand color default space image (web#849)](https://github.com/opencloud-eu/web/pull/849), GitHub, 2026-12-04
-- [feat: adjust space template image to match brand color (opencloud#1098)](https://github.com/opencloud-eu/opencloud/pull/1098), GitHub, 2026-12-04
-- [WCAG 2.1, 2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard), W3C, 2026-12-04
+- [Release v3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub
+- [Release v3.1.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.1.0), GitHub
+- [Add profile photo (opencloud#864)](https://github.com/opencloud-eu/opencloud/pull/864), GitHub
+- [[Server] persist user profile pictures (opencloud#732)](https://github.com/opencloud-eu/opencloud/issues/732), GitHub
+- [feat: add profile pictures (web#626)](https://github.com/opencloud-eu/web/pull/626), GitHub
+- [feat: show avatars across the webui (web#757)](https://github.com/opencloud-eu/web/pull/757), GitHub
+- [feat: show avatars in shares view (web#767)](https://github.com/opencloud-eu/web/pull/767), GitHub
+- [feat: add cropping to space images (web#722)](https://github.com/opencloud-eu/web/pull/722), GitHub
+- [feat: add keyboard support for space image and user avatar cropping (web#805)](https://github.com/opencloud-eu/web/pull/805), GitHub
+- [cant crop image via keyboard (web#804)](https://github.com/opencloud-eu/web/issues/804), GitHub
+- [feat: add context menu action to remove space image (web#829)](https://github.com/opencloud-eu/web/pull/829), GitHub
+- [feat: brand color default space image (web#849)](https://github.com/opencloud-eu/web/pull/849), GitHub
+- [feat: adjust space template image to match brand color (opencloud#1098)](https://github.com/opencloud-eu/opencloud/pull/1098), GitHub
+- [WCAG 2.1, 2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard), W3C
