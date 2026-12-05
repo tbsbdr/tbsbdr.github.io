@@ -1,15 +1,6 @@
 {{ define "main" }}
 <h1 class="page-title">{{ .Title }}</h1>
-{{- $years := .Pages.GroupByDate "2006" }}
-<nav class="year-index" aria-label="{{ i18n "years" }}">
-  {{ range $years }}<a href="#jahr-{{ .Key }}">{{ .Key }}</a>{{ end }}
-</nav>
-{{ range $years }}
-<section class="year" id="jahr-{{ .Key }}" aria-labelledby="jahr-{{ .Key }}-h">
-  <h2 id="jahr-{{ .Key }}-h">{{ .Key }}</h2>
-  <ul>
-    {{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></li>{{ end }}
-  </ul>
-</section>
-{{ end }}
+<ul class="post-list">
+  {{ range .Pages }}{{ partial "post-teaser.html" (dict "page" . "h" 2) }}{{ end }}
+</ul>
 {{ end }}

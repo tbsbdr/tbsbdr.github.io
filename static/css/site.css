@@ -220,16 +220,6 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 
 /* Übersichtsseiten (Alle Posts, Suche, 404) */
 .page-title { padding-top: 56px; font-size: var(--fs-h1); line-height: 1.1; letter-spacing: -0.02em; }
-.year-index { display: flex; flex-wrap: wrap; gap: 0 8px; margin-top: 24px; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: var(--fs-ui); font-weight: var(--fw-ui); }
-.year-index a { min-height: var(--target); display: flex; align-items: center; padding: 0 12px; margin-left: -12px; }
-.year { display: flex; flex-wrap: wrap; gap: 16px 40px; padding: 36px 0; border-bottom: 1px solid var(--line); }
-.year h2 { flex: 1 1 10rem; font-size: var(--fs-h2); line-height: 1.2; }
-.year ul { flex: 3 1 22rem; list-style: none; margin: 0; padding: 0; }
-.year li { padding: 10px 0; border-top: 1px solid var(--line); }
-.year li:first-child { border-top: 0; padding-top: 0; }
-.year a { font-size: var(--fs-body); line-height: 1.35; font-weight: var(--fw-ui); text-decoration: none; }
-.year a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
-.year time { display: block; margin-top: 2px; font-size: var(--fs-meta); color: var(--text-muted); }
 .page-text { margin: 24px 0 32px; max-width: 66ch; font-size: var(--fs-body); line-height: var(--lh-teaser); color: var(--text-soft); }
 
 /* Suche */
