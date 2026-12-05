@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{- /* Suche mit Pagefind: Index entsteht beim Build (npx pagefind --site public), keine Fremdserver.
+   Einzige Seite mit Such-Skript; ohne JS bleibt der Hinweis mit Link auf alle Posts. */ -}}
+<h1 class="page-title">{{ .Title }}</h1>
+<form class="search" role="search" action="">
+  <label for="q">{{ i18n "searchLabel" }}</label>
+  <input id="q" name="q" type="search" autocomplete="off" disabled>
+</form>
+<p class="search__status" id="search-status" role="status">{{ i18n "searchNoJS" }} {{ with site.GetPage "/blog" }}<a href="{{ .RelPermalink }}">{{ i18n "allPostsLink" }}</a>{{ end }}</p>
+<ul class="search__results" id="search-results"></ul>
+<script type="module">
+const input = document.getElementById("q"), status = document.getElementById("search-status"), list = document.getElementById("search-results");
+const t = {{ dict "ready" (i18n "searchReady") "none" (i18n "searchNone") "results" (i18n "searchResults") | jsonify | safeJS }};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+input.form.addEventListener("submit", e => e.preventDefault());
+try {
+  const pagefind = await import({{ "pagefind/pagefind.js" | relURL }});
+  input.disabled = false;
+  status.textContent = t.ready;
+  let timer;
+  const run = async () => {
+    const q = input.value.trim();
+    history.replaceState(null, "", q ? "?q=" + encodeURIComponent(q) : location.pathname);
+    if (!q) { list.innerHTML = ""; status.textContent = t.ready; return; }
+    const res = await pagefind.search(q);
+    const data = await Promise.all(res.results.slice(0, 20).map(r => r.data()));
+    status.textContent = data.length ? t.results.replace("{n}", res.results.length) : t.none;
+    list.innerHTML = data.map(d => `<li class="card">${d.meta.kicker ? `<p class="kicker">${esc(d.meta.kicker)}</p>` : ""}<h2 class="card__title"><a class="card__link" href="${esc(d.url)}">${esc(d.meta.title)}</a></h2><p class="card__teaser">${d.excerpt}</p>${d.meta.date ? `<p class="meta">${esc(d.meta.date)}</p>` : ""}</li>`).join("");
+  };
+  input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 200); });
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) { input.value = q; run(); }
+} catch (e) { /* Kein Index (z. B. hugo server): Hinweis bleibt stehen */ }
+</script>
+{{ end }}

@@ -1,0 +1,8 @@
+{{- /* TODO(phosphor-social): Sobald assets/icons/mastodon-logo.svg und linkedin-logo.svg (Phosphor Regular) liegen,
+   hier partial "icon.html" nutzen und die PNGs in static/images/icons/ löschen. */ -}}
+{{- $file := printf "icons/%s-logo.svg" . -}}
+{{- if resources.Get $file -}}
+{{ partial "icon.html" (dict "name" (printf "%s-logo" .) "size" 20) }}
+{{- else -}}
+<picture><source srcset="{{ printf "images/icons/%s-dark-mode.png" . | relURL }}" media="(prefers-color-scheme: dark)"><img src="{{ printf "images/icons/%s-light-mode.png" . | relURL }}" alt="" width="20" height="20" class="icon"></picture>
+{{- end -}}

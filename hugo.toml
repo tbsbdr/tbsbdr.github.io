@@ -8,7 +8,7 @@ enableRobotsTXT = true
   author = 'Tobias Baader'
   image = 'images/og-image.png'
   mainSections = ['blog']
-  homePosts = 50
+  homePosts = 5
 
   # Kontakt. Leere Werte werden nicht angezeigt.
   github = 'https://github.com/tbsbdr'
@@ -25,26 +25,11 @@ enableRobotsTXT = true
     [languages.de.params]
       tagline = 'Produkt, Open Source, Organisation und Chaos'
       description = 'Tobias Baader schreibt über Produktmanagement, Organisation, Open Source und digitale Souveränität.'
-      # Klarnamen für Themen-Abkürzungen auf /themen/. Themen ohne Eintrag zeigen nur die Anzahl.
-      [languages.de.params.themenNamen]
-        PM = 'Produktmanagement'
-        Org = 'Organisation'
-        KI = 'Künstliche Intelligenz'
-        'Souveränität' = 'Digitale Souveränität'
-        Tech = 'Technologie'
-        OpenCloud = 'OpenCloud'
-        a11y = 'Barrierefreiheit'
-        UX = 'User Experience'
     [[languages.de.menus.main]]
       identifier = 'blog'
       name = 'Blog'
       pageRef = '/'
       weight = 1
-    [[languages.de.menus.main]]
-      identifier = 'themen'
-      name = 'Themen'
-      pageRef = '/themen'
-      weight = 2
     [[languages.de.menus.main]]
       identifier = 'ueber-mich'
       name = 'Über mich'
@@ -57,34 +42,42 @@ enableRobotsTXT = true
     [languages.en.params]
       tagline = 'Product, open source, organization and chaos'
       description = 'Tobias Baader writes about product management, organization, open source and digital sovereignty.'
-      [languages.en.params.themenNamen]
-        PM = 'Product management'
-        Org = 'Organization'
-        AI = 'Artificial intelligence'
-        Sovereignty = 'Digital sovereignty'
-        Tech = 'Technology'
-        OpenCloud = 'OpenCloud'
-        a11y = 'Accessibility'
-        UX = 'User experience'
     [[languages.en.menus.main]]
       identifier = 'blog'
       name = 'Blog'
       pageRef = '/'
       weight = 1
     [[languages.en.menus.main]]
-      identifier = 'themen'
-      name = 'Topics'
-      pageRef = '/themen'
-      weight = 2
-    [[languages.en.menus.main]]
       identifier = 'ueber-mich'
       name = 'About'
       pageRef = '/ueber-mich'
       weight = 3
 
-# Einzelseiten pro Thema werden nicht gerendert, die Hashtags springen auf /themen/#thema.
+# Themen bleiben im Front Matter (für „Weiterlesen“), eigene Seiten gibt es nicht mehr.
+# /themen/ leitet per Alias in content/blog/_index.md auf /blog/ um.
 [outputs]
+  home = ['html', 'rss']
+  section = ['html']
+  taxonomy = []
   term = []
+
+[services.rss]
+  limit = -1
+
+# „Weiterlesen“ unter Artikeln: verwandt über gemeinsame Themen
+[related]
+  includeNewer = true
+  threshold = 10
+  toLower = true
+  [[related.indices]]
+    name = 'themen'
+    weight = 100
+
+# Inhaltsverzeichnis: nur H2, nummeriert
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+  ordered = true
 
 [permalinks.page]
   blog = '/:year/:month/:slug/'

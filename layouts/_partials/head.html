@@ -2,7 +2,9 @@
 {{- $img := site.Params.image | absURL -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#07090f">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
@@ -11,7 +13,7 @@
 {{- range .AllTranslations }}{{ if eq .Language.Lang "de" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
 {{- end }}
 {{- if and .IsHome (eq site.Language.Lang "de") }}
-{{- /* Einziges Skript der Seite: Browser ohne Deutsch als erste Sprache landen beim ersten Aufruf auf /en/. Kein Cookie, kein Speicher; wer von tbaader.de selbst kommt (Umschalter), bleibt. */}}
+{{- /* Einziges Skript außer der Suchseite: Browser ohne Deutsch als erste Sprache landen beim ersten Aufruf auf /en/. Kein Cookie, kein Speicher; wer von tbaader.de selbst kommt (Umschalter), bleibt. */}}
 <script>(function(){var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(!/^de\b/i.test(l)&&!/bot|crawl|spider|slurp/i.test(navigator.userAgent)&&document.referrer.indexOf(location.origin)!==0)location.replace("{{ "/en/" | relURL }}")})()</script>
 {{- end }}
 <link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
@@ -19,8 +21,7 @@
 <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
-<link rel="stylesheet" href="{{ "css/anpassungen.css" | relURL }}">
-{{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
+{{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="tbaader.de">{{ end }}
 
 <meta property="og:site_name" content="{{ site.Title }}">
 <meta property="og:locale" content="{{ replace site.Language.Locale "-" "_" }}">

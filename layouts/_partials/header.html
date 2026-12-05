@@ -1,20 +1,39 @@
-{{- /* Aktiver Menüpunkt: Blog gilt für Startseite, Archiv und Artikel, Themen für die Taxonomie-Seite. */ -}}
-{{- $current := "" -}}
-{{- if or .IsHome (eq .Section "blog") }}{{ $current = "blog" }}
-{{- else if eq .Type "themen" }}{{ $current = "themen" }}
+{{- /* Blog ist aktiv auf Startseite und Archiv (page) und in Artikeln (true: Bereich, nicht die Seite selbst). */ -}}
+{{- $current := "" -}}{{- $currentVal := "page" -}}
+{{- if or .IsHome (and (eq .Section "blog") (not .IsPage)) }}{{ $current = "blog" }}
+{{- else if and .IsPage (eq .Section "blog") }}{{ $current = "blog" }}{{ $currentVal = "true" }}
 {{- else }}{{ range site.Menus.main }}{{ if $.IsMenuCurrent "main" . }}{{ $current = .Identifier }}{{ end }}{{ end }}
-{{- end }}
+{{- end -}}
+{{- /* Sprachweiche: Übersetzung, sonst Startseite der anderen Sprache, nie eine 404 */ -}}
+{{- $other := cond (eq site.Language.Lang "de") "en" "de" -}}
+{{- $target := "" -}}
+{{- range .Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end -}}
+{{- if not $target }}{{ range site.Home.Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end }}{{ end -}}
+{{- $langName := cond (eq $other "en") "English" "Deutsch" -}}
+{{- $lang := printf `<a class="lang" href="%s" lang="%s" hreflang="%s">%s<span>%s</span></a>` $target $other $other (partial "icon.html" "globe-simple") $langName | safeHTML -}}
+{{- $search := "" -}}
+{{- with site.GetPage "/suche" }}{{ $search = printf `<a class="icon-link icon-link--search" href="%s" aria-label="%s" title="%s">%s</a>` .RelPermalink (i18n "search") (i18n "search") (partial "icon.html" "magnifying-glass") | safeHTML }}{{ end -}}
+<a class="skip" href="#inhalt">{{ i18n "skipToContent" }}</a>
+<div class="meta-bar">
+  {{ partial "follow.html" "" }}
+  <span class="meta-bar__sep" aria-hidden="true"></span>
+  {{ $lang }}
+  {{ $search }}
+</div>
 <header class="site-header">
-  <div class="site-brand">
-    <a href="{{ "/" | relURL }}" class="site-title plain">{{ site.Title }}</a>  </div>
-  <nav class="site-nav" aria-label="{{ i18n "mainMenu" }}">
-    {{- range site.Menus.main }}
-    <a href="{{ .URL }}" class="plain"{{ if eq .Identifier $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
-    {{- end }}
-    {{- $other := cond (eq site.Language.Lang "de") "en" "de" -}}
-    {{- $target := "" -}}
-    {{- range .Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end -}}
-    {{- if not $target }}{{ range site.Home.Translations }}{{ if eq .Language.Lang $other }}{{ $target = .RelPermalink }}{{ end }}{{ end }}{{ end }}
-    <a href="{{ $target }}" class="plain lang-switch" hreflang="{{ $other }}" lang="{{ $other }}" aria-label="{{ i18n "languageSwitch" }}">{{ upper $other }}</a>
-  </nav>
+  <div class="site-header__row">
+    <a href="{{ "/" | relLangURL }}" class="site-title">{{ site.Title }}</a>
+    {{ $lang }}
+    {{ $search }}
+  </div>
+  <div class="site-header__row site-header__row--nav">
+    <nav class="nav" aria-label="{{ i18n "mainMenu" }}">
+      <ul>
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL }}"{{ if eq .Identifier $current }} aria-current="{{ $currentVal }}"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+    {{ partial "follow.html" "follow--mobile" }}
+  </div>
 </header>

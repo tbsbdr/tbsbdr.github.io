@@ -1,10 +1,15 @@
 {{- $p := site.Params -}}
 <footer class="site-footer">
   <nav aria-label="Footer">
-    {{- with $p.github }}<a href="{{ . }}">GitHub</a>{{ end }}
-    {{- with $p.linkedin }}<a href="{{ . }}">LinkedIn</a>{{ end }}
-    {{- with $p.mastodon }}<a href="{{ . }}" rel="me">Mastodon</a>{{ end }}
-    {{- with site.GetPage "/ueber-mich" }}<a href="{{ .RelPermalink }}#kontakt">{{ i18n "contact" }}</a>{{ end }}
-    {{- with site.GetPage "/datenschutz" }}<a href="{{ .RelPermalink }}">{{ i18n "privacy" }}</a>{{ end }}
+    <ul>
+      {{- with site.GetPage "/blog" }}<li><a href="{{ .RelPermalink }}">{{ i18n "allPostsLink" }}</a></li>{{ end }}
+      {{- with $p.github }}<li><a href="{{ . }}">GitHub</a></li>{{ end }}
+      {{- with $p.linkedin }}<li><a href="{{ . }}">LinkedIn</a></li>{{ end }}
+      {{- with $p.mastodon }}<li><a href="{{ . }}" rel="me">Mastodon</a></li>{{ end }}
+      {{- with site.Home.OutputFormats.Get "rss" }}<li><a href="{{ .RelPermalink }}" type="application/rss+xml">{{ i18n "rssFeed" }}</a></li>{{ end }}
+      {{- with site.GetPage "/ueber-mich" }}<li><a href="{{ .RelPermalink }}#kontakt">{{ i18n "contact" }}</a></li>{{ end }}
+      {{- with site.GetPage "/datenschutz" }}<li><a href="{{ .RelPermalink }}">{{ i18n "privacy" }}</a></li>{{ end }}
+    </ul>
   </nav>
+  <a href="#top">{{ i18n "toTop" }} {{ partial "icon.html" (dict "name" "arrow-up" "size" 18) }}</a>
 </footer>

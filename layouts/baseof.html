@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="{{ site.Language.Locale }}">
+<html lang="{{ site.Language.Locale }}" id="top">
 <head>
 {{ partial "head.html" . }}
 </head>
 <body>
 <div class="container">
   {{ partial "header.html" . }}
+  <main id="inhalt">
   {{ block "main" . }}{{ end }}
+  </main>
   {{ partial "footer.html" . }}
 </div>
 </body>

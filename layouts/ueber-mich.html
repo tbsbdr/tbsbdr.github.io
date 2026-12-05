@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $p := site.Params -}}
-<main class="about">
+<div class="about">
   <section class="profile">
     <img src="{{ "images/portrait.jpg" | relURL }}" alt="{{ i18n "portrait" }} {{ site.Title }}" width="192" height="192">
     <div class="profile__text">
@@ -18,11 +18,11 @@
   <section class="cta-box" id="kontakt" aria-labelledby="kontakt-titel">
     <h2 id="kontakt-titel" lang="en">Let's connect</h2>
     <div class="cta-box__actions">
-      {{ with $p.email }}<a href="mailto:{{ . }}" class="btn btn--primary">{{ i18n "writeEmail" }} <span aria-hidden="true">→</span></a>{{ end }}
+      {{ with $p.email }}<a href="mailto:{{ . }}" class="btn btn--primary">{{ i18n "writeEmail" }} {{ partial "icon.html" (dict "name" "arrow-right" "size" 18) }}</a>{{ end }}
       {{ with $p.linkedin }}<a href="{{ . }}" class="btn">LinkedIn</a>{{ end }}
       {{ with $p.github }}<a href="{{ . }}" class="btn">GitHub</a>{{ end }}
       {{ with $p.mastodon }}<a href="{{ . }}" class="btn" rel="me">Mastodon</a>{{ end }}
     </div>
   </section>
-</main>
+</div>
 {{ end }}
