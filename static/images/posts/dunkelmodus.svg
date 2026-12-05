@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Browserfenster, links hell mit Sonne, rechts dunkel mit Mond; darunter ein Dokument, das dem dunklen Modus folgt">
-<rect width="1200" height="400" fill="#0e121b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Browserfenster, links hell mit Sonne, rechts dunkel mit Mond; darunter ein Dokument, das dem dunklen Modus folgt"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#2f63d0"]{stroke:#5b8def}[stroke="#8a93a3"]{stroke:#4f586a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="280" y="60" width="640" height="280" rx="14" stroke="#3a4252" stroke-width="5"/>
-  <path d="M280 105 h640" stroke="#3a4252" stroke-width="5"/>
-  <circle cx="310" cy="83" r="5" stroke="#3a4252" stroke-width="5"/>
-  <circle cx="332" cy="83" r="5" stroke="#3a4252" stroke-width="5"/>
-  <path d="M600 105 v235" stroke="#3a4252" stroke-width="5"/>
-  <circle cx="440" cy="185" r="32" stroke="#5fd0bc" stroke-width="6"/>
-  <path d="M440 132 v-12 M440 238 v12 M387 185 h-12 M493 185 h12 M403 148 l-9 -9 M477 222 l9 9 M477 148 l9 -9 M403 222 l-9 9" stroke="#5fd0bc" stroke-width="6"/>
-  <path d="M360 285 h160 M360 312 h100" stroke="#3a4252" stroke-width="10"/>
-  <path d="M780 145 a42 42 0 1 0 44 58 a36 36 0 0 1 -44 -58 z" stroke="#5b8def" stroke-width="6"/>
-  <rect x="680" y="262" width="140" height="62" rx="8" stroke="#5b8def" stroke-width="5"/>
-  <path d="M700 284 h80 M700 304 h50" stroke="#5b8def" stroke-width="10"/>
+  <rect x="280" y="60" width="640" height="280" rx="14" stroke="#8a93a3" stroke-width="5"/>
+  <path d="M280 105 h640" stroke="#8a93a3" stroke-width="5"/>
+  <circle cx="310" cy="83" r="5" stroke="#8a93a3" stroke-width="5"/>
+  <circle cx="332" cy="83" r="5" stroke="#8a93a3" stroke-width="5"/>
+  <path d="M600 105 v235" stroke="#8a93a3" stroke-width="5"/>
+  <circle cx="440" cy="185" r="32" stroke="#0a8a76" stroke-width="6"/>
+  <path d="M440 132 v-12 M440 238 v12 M387 185 h-12 M493 185 h12 M403 148 l-9 -9 M477 222 l9 9 M477 148 l9 -9 M403 222 l-9 9" stroke="#0a8a76" stroke-width="6"/>
+  <path d="M360 285 h160 M360 312 h100" stroke="#8a93a3" stroke-width="10"/>
+  <path d="M780 145 a42 42 0 1 0 44 58 a36 36 0 0 1 -44 -58 z" stroke="#2f63d0" stroke-width="6"/>
+  <rect x="680" y="262" width="140" height="62" rx="8" stroke="#2f63d0" stroke-width="5"/>
+  <path d="M700 284 h80 M700 304 h50" stroke="#2f63d0" stroke-width="10"/>
 </g>
 </svg>

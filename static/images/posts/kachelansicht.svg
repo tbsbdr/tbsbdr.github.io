@@ -1,53 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Drei Fenster für Dateien, Freigaben und Suche zeigen dieselben Kacheln, oben verbindet ein Kachel-Symbol alle drei">
-<rect width="1200" height="400" fill="#0e121b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Drei Fenster für Dateien, Freigaben und Suche zeigen dieselben Kacheln, oben verbindet ein Kachel-Symbol alle drei"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[fill="#8a93a3"]{fill:#4f586a}[fill="#ffffff"]{fill:#0d1117}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#6a55e0"]{stroke:#9b8cff}[stroke="#8a93a3"]{stroke:#4f586a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M290 110 v-35 h620 v35 M600 75 v35" stroke="#9b8cff" stroke-width="5"/>
-  <rect x="560" y="28" width="80" height="50" rx="10" fill="#0e121b" stroke="#9b8cff" stroke-width="6"/>
-  <path d="M582 42 h14 v10 h-14 z M604 42 h14 v10 h-14 z M582 58 h14 v8 h-14 z M604 58 h14 v8 h-14 z" stroke="#9b8cff" stroke-width="5"/>
-  <rect x="170" y="110" width="240" height="230" rx="14" stroke="#3a4252" stroke-width="5"/>
-  <path d="M170 150 h240" stroke="#3a4252" stroke-width="5"/>
-  <rect x="195" y="170" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M195 214 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M209 226 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="300" y="170" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M300 214 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M314 226 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="195" y="252" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M195 296 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M209 308 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="300" y="252" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M300 296 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M314 308 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="480" y="110" width="240" height="230" rx="14" stroke="#3a4252" stroke-width="5"/>
-  <path d="M480 150 h240" stroke="#3a4252" stroke-width="5"/>
-  <rect x="505" y="170" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M505 214 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M519 226 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="610" y="170" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M610 214 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M624 226 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="505" y="252" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M505 296 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M519 308 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="610" y="252" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M610 296 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M624 308 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="790" y="110" width="240" height="230" rx="14" stroke="#3a4252" stroke-width="5"/>
-  <path d="M790 150 h240" stroke="#3a4252" stroke-width="5"/>
-  <rect x="815" y="170" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M815 214 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M829 226 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="920" y="170" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M920 214 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M934 226 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="815" y="252" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M815 296 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M829 308 h40" stroke="#3a4252" stroke-width="10"/>
-  <rect x="920" y="252" width="85" height="66" rx="8" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M920 296 h85" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M934 308 h40" stroke="#3a4252" stroke-width="10"/>
+  <path d="M290 110 v-35 h620 v35 M600 75 v35" stroke="#6a55e0" stroke-width="5"/>
+  <rect x="560" y="28" width="80" height="50" rx="10" fill="#ffffff" stroke="#6a55e0" stroke-width="6"/>
+  <path d="M582 42 h14 v10 h-14 z M604 42 h14 v10 h-14 z M582 58 h14 v8 h-14 z M604 58 h14 v8 h-14 z" stroke="#6a55e0" stroke-width="5"/>
+  <rect x="170" y="110" width="240" height="230" rx="14" stroke="#8a93a3" stroke-width="5"/>
+  <path d="M170 150 h240" stroke="#8a93a3" stroke-width="5"/>
+  <rect x="195" y="170" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M195 214 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M209 226 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="300" y="170" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M300 214 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M314 226 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="195" y="252" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M195 296 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M209 308 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="300" y="252" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M300 296 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M314 308 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="480" y="110" width="240" height="230" rx="14" stroke="#8a93a3" stroke-width="5"/>
+  <path d="M480 150 h240" stroke="#8a93a3" stroke-width="5"/>
+  <rect x="505" y="170" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M505 214 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M519 226 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="610" y="170" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M610 214 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M624 226 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="505" y="252" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M505 296 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M519 308 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="610" y="252" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M610 296 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M624 308 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="790" y="110" width="240" height="230" rx="14" stroke="#8a93a3" stroke-width="5"/>
+  <path d="M790 150 h240" stroke="#8a93a3" stroke-width="5"/>
+  <rect x="815" y="170" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M815 214 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M829 226 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="920" y="170" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M920 214 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M934 226 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="815" y="252" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M815 296 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M829 308 h40" stroke="#8a93a3" stroke-width="10"/>
+  <rect x="920" y="252" width="85" height="66" rx="8" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M920 296 h85" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M934 308 h40" stroke="#8a93a3" stroke-width="10"/>
 </g>
-<text x="290" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="26" fill="#3a4252">Dateien</text>
-<text x="600" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="26" fill="#3a4252">Freigaben</text>
-<text x="910" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="26" fill="#3a4252">Suche</text>
+<text x="290" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="26" fill="#8a93a3">Dateien</text>
+<text x="600" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="26" fill="#8a93a3">Freigaben</text>
+<text x="910" y="380" text-anchor="middle" font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="26" fill="#8a93a3">Suche</text>
 </svg>

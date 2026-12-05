@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Links ein Ordner, der an einer einzelnen Person hängt und über dünne, gestrichelte Linien mit drei Empfängern verbunden ist. Ein Pfeil führt nach rechts zu einem großen Space, in dem der Ordner liegt, umgeben von vier Mitgliedern mit festen Verbindungen.">
-  <rect width="1200" height="400" fill="#0e121b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Links ein Ordner, der an einer einzelnen Person hängt und über dünne, gestrichelte Linien mit drei Empfängern verbunden ist. Ein Pfeil führt nach rechts zu einem großen Space, in dem der Ordner liegt, umgeben von vier Mitgliedern mit festen Verbindungen."><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#6a55e0"]{stroke:#9b8cff}[stroke="#8a93a3"]{stroke:#4f586a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+  
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <!-- links: persönliche Freigabe -->
     <g transform="translate(40 -46)">
-    <g stroke="#3a4252" stroke-width="5">
+    <g stroke="#8a93a3" stroke-width="5">
       <circle cx="200" cy="150" r="22"/>
       <path d="M162 222c6-26 20-38 38-38s32 12 38 38"/>
       <path d="M200 236v22"/>
       <path d="M150 262h44l12 14h50v70h-106z"/>
     </g>
-    <g stroke="#3a4252" stroke-width="3" stroke-dasharray="3 10">
+    <g stroke="#8a93a3" stroke-width="3" stroke-dasharray="3 10">
       <path d="M262 300C310 300 320 120 362 112"/>
       <path d="M262 312H362"/>
       <path d="M262 324C310 324 320 360 362 362"/>
     </g>
-    <g stroke="#3a4252" stroke-width="5">
+    <g stroke="#8a93a3" stroke-width="5">
       <circle cx="384" cy="104" r="14"/>
       <circle cx="384" cy="312" r="14"/>
       <circle cx="384" cy="356" r="10" stroke-width="4"/>
     </g>
     </g>
     <!-- Pfeil -->
-    <path d="M480 210H630" stroke="#5fd0bc" stroke-width="6"/>
-    <path d="M608 188 632 210 608 232" stroke="#5fd0bc" stroke-width="6"/>
+    <path d="M480 210H630" stroke="#0a8a76" stroke-width="6"/>
+    <path d="M608 188 632 210 608 232" stroke="#0a8a76" stroke-width="6"/>
     <!-- rechts: Space -->
-    <rect x="740" y="92" width="300" height="236" rx="34" stroke="#5fd0bc" stroke-width="6"/>
-    <path d="M820 172h52l14 16h70v90H820z" stroke="#5fd0bc" stroke-width="6"/>
-    <path d="M846 226h80M846 248h52" stroke="#5fd0bc" stroke-width="10" stroke-opacity="0.45"/>
-    <g stroke="#9b8cff" stroke-width="5">
+    <rect x="740" y="92" width="300" height="236" rx="34" stroke="#0a8a76" stroke-width="6"/>
+    <path d="M820 172h52l14 16h70v90H820z" stroke="#0a8a76" stroke-width="6"/>
+    <path d="M846 226h80M846 248h52" stroke="#0a8a76" stroke-width="10" stroke-opacity="0.45"/>
+    <g stroke="#6a55e0" stroke-width="5">
       <path d="M740 140H702M740 280H702M1040 140H1078M1040 280H1078"/>
       <circle cx="682" cy="140" r="18"/>
       <circle cx="682" cy="280" r="18"/>

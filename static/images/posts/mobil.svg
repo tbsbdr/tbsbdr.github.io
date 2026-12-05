@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Smartphone, in dem von unten ein Menü mit Zurück-Pfeil und Schließen-Kreuz aufgezogen ist, links daneben ein App-Symbol mit Pfeil zum Startbildschirm">
-<rect width="1200" height="400" fill="#0e121b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Ein Smartphone, in dem von unten ein Menü mit Zurück-Pfeil und Schließen-Kreuz aufgezogen ist, links daneben ein App-Symbol mit Pfeil zum Startbildschirm"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#8a93a3"]{stroke:#4f586a}[stroke="#c43c3c"]{stroke:#f08a8a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
 <g transform="translate(120 0)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="270" y="150" width="100" height="100" rx="22" stroke="#5fd0bc" stroke-width="6"/>
-  <path d="M320 172 l26 15 v26 l-26 15 l-26 -15 v-26 z" stroke="#5fd0bc" stroke-width="5"/>
-  <path d="M400 200 h80 M458 178 l22 22 l-22 22" stroke="#3a4252" stroke-width="5"/>
-  <rect x="510" y="30" width="180" height="340" rx="26" stroke="#3a4252" stroke-width="6"/>
-  <path d="M580 50 h40" stroke="#3a4252" stroke-width="5"/>
-  <path d="M540 85 h120 M540 115 h90 M540 145 h110" stroke="#3a4252" stroke-width="10"/>
-  <path d="M513 340 v-140 a20 20 0 0 1 20 -20 h134 a20 20 0 0 1 20 20 v140" stroke="#f08a8a" stroke-width="6"/>
-  <path d="M552 205 l-12 12 l12 12" stroke="#f08a8a" stroke-width="5"/>
-  <path d="M652 207 l18 18 M670 207 l-18 18" stroke="#f08a8a" stroke-width="5"/>
-  <path d="M582 217 h44" stroke="#f08a8a" stroke-width="10"/>
-  <path d="M545 262 h110 M545 297 h80 M545 332 h95" stroke="#5fd0bc" stroke-width="10"/>
+  <rect x="270" y="150" width="100" height="100" rx="22" stroke="#0a8a76" stroke-width="6"/>
+  <path d="M320 172 l26 15 v26 l-26 15 l-26 -15 v-26 z" stroke="#0a8a76" stroke-width="5"/>
+  <path d="M400 200 h80 M458 178 l22 22 l-22 22" stroke="#8a93a3" stroke-width="5"/>
+  <rect x="510" y="30" width="180" height="340" rx="26" stroke="#8a93a3" stroke-width="6"/>
+  <path d="M580 50 h40" stroke="#8a93a3" stroke-width="5"/>
+  <path d="M540 85 h120 M540 115 h90 M540 145 h110" stroke="#8a93a3" stroke-width="10"/>
+  <path d="M513 340 v-140 a20 20 0 0 1 20 -20 h134 a20 20 0 0 1 20 20 v140" stroke="#c43c3c" stroke-width="6"/>
+  <path d="M552 205 l-12 12 l12 12" stroke="#c43c3c" stroke-width="5"/>
+  <path d="M652 207 l18 18 M670 207 l-18 18" stroke="#c43c3c" stroke-width="5"/>
+  <path d="M582 217 h44" stroke="#c43c3c" stroke-width="10"/>
+  <path d="M545 262 h110 M545 297 h80 M545 332 h95" stroke="#0a8a76" stroke-width="10"/>
 </g>
 </svg>
