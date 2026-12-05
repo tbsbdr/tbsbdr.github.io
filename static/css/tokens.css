@@ -1,71 +1,72 @@
-/* tbaader.de Design-Tokens
-   Immer Darkmode. Palette "02 reduziert" mit Türkis-Akzent.
-   Schrift: Atkinson Hyperlegible Next (Fallback: Atkinson Hyperlegible). */
+/* tbaader.de Design-Tokens, Redesign Dezember 2026
+   Light ist der Standard. Dark greift über prefers-color-scheme.
+   Alle Textfarben erreichen auf bg, surface und surface-hover mindestens 7:1 (WCAG AAA).
+   Bedienelement-Ränder und Fokus mindestens 3:1 (WCAG 1.4.11). */
 
 :root {
-  color-scheme: dark;
+  color-scheme: light dark;
 
-  /* Farben */
-  --color-bg: #07090f;            /* Seitenhintergrund, fast schwarz */
-  --color-surface: #0e121b;       /* Zitat, Footer, CTA-Kasten */
-  --color-surface-hover: #121826; /* Hover auf Links/Buttons ohne Füllung */
-  --color-text: #e6eaf0;          /* Fließtext, Überschriften (kein reines Weiß) */
-  --color-text-strong: #ffffff;   /* <strong> im Fließtext */
-  --color-text-soft: #c9cfd8;     /* Anreißer, Lead, Rolle */
-  --color-text-muted: #9aa3b2;    /* Datum, Hashtags, Meta, Unterzeile */
-  --color-accent: #5fd0bc;        /* Türkis: Dachzeile, Links im Text, Fokus, CTA */
-  --color-accent-hover: #7fe0cf;
-  --color-on-accent: #07090f;     /* Text auf Türkis */
-  --color-border: #232a38;        /* Trennlinien, Kartenrahmen */
-  --color-border-strong: #3a4252; /* Rahmen inaktiver Nav-/Sekundärbuttons */
-  --color-border-subtle: #1a2030; /* feine Listen-Trennlinien (Themenseite) */
+  /* Farben: Light */
+  --bg: #ffffff;
+  --surface: #f2f4f7;          /* Karten, Zitatbox */
+  --surface-hover: #e9edf2;
+  --text: #1f2733;             /* 15,0:1 Fließtext UI, Links */
+  --text-strong: #0f141c;      /* 18,5:1 Überschriften */
+  --text-prose: #2b3442;       /* 12,6:1 Artikeltext */
+  --text-soft: #343d4c;        /* 11,0:1 Teaser, Lead, Icons */
+  --text-muted: #454f60;       /* 8,3:1 Meta (min. 7,0:1 auf surface-hover) */
+  --accent: #05584a;           /* 8,4:1 Kicker, Links im Text, Fokus */
+  --accent-hover: #033d33;
+  --on-accent: #ffffff;        /* Skip-Link */
+  --border-strong: #6b7588;    /* 4,6:1 Button-Rahmen, Hover-Unterstrich */
+  --line: #dde1e7;             /* Trennlinien, dekorativ */
+  --brand-gradient: linear-gradient(90deg, #355ba8, #3f9384); /* Header-Linie, beide Modi */
 
-  /* Verlauf der alten Seite, gedämpft. Nur als Trennlinie unter dem Header. */
-  --gradient-rule: linear-gradient(90deg, #355ba8, #3f9384);
-  /* Original zum Vergleich: linear-gradient(90deg, #4a86f4, #5fd0bc) auf #111827 */
-
-  /* Schrift */
-  --font-sans: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif;
-  --weight-regular: 400;
-  --weight-medium: 500;   /* Grundgewicht Fließtext */
-  --weight-bold: 800;     /* Überschriften, Titel, Buttons */
-
-  /* Schriftgrößen (rem, Basis 16px) */
-  --fs-xs: 0.9375rem;   /* 15 */
-  --fs-sm: 1rem;        /* 16 Meta, Hashtags */
-  --fs-meta: 1.0625rem; /* 17 Datum, Footer */
-  --fs-nav: 1.125rem;   /* 18 Navigation, Buttons */
-  --fs-kicker: 1.1875rem; /* 19 Dachzeile */
-  --fs-body: 1.3125rem; /* 21 Fließtext Artikel */
-  --fs-lead: 1.5rem;    /* 24 Anreißer, Zitat */
-  --fs-claim: 1.75rem;  /* 28 Claim, Logo */
-  --fs-h2: 1.875rem;    /* 30 */
-  --fs-list-title: 2.125rem; /* 34 Posttitel Startseite */
-  --fs-cta: 2.25rem;    /* 36 CTA-Überschrift */
-  --fs-h1: 3.25rem;     /* 52 */
-
-  --lh-tight: 1.1;
-  --lh-heading: 1.2;
-  --lh-lead: 1.45;
-  --lh-body: 1.65;
-
-  --tracking-heading: -0.01em;
+  /* Typografie */
+  --font: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --fs-meta: 1rem;      /* 16 */
+  --fs-ui: 1.125rem;    /* 18 Navigation, Buttons */
+  --fs-body: 1.25rem;   /* 20 */
+  --fs-lead: 1.5625rem; /* 25 Lead, Logo, H2 klein */
+  --fs-h2: 1.9375rem;   /* 31 */
+  --fs-h3: 2.4375rem;   /* 39 Teaser-Titel Desktop */
+  --fs-h1: 3.0625rem;   /* 49 Artikel-H1 Desktop */
+  --fw-text: 400;
+  --fw-ui: 600;
+  --fw-head: 800;
+  --lh-body: 1.7;       /* Artikel */
+  --lh-teaser: 1.6;
 
   /* Layout */
-  --container: 55rem;   /* 880px Seitenbreite */
-  --measure: 38rem;     /* Lesebreite Artikel */
-  --gutter: 1.5rem;
+  --container: 880px;
+  --measure: 680px;     /* Lesespalte Artikel */
+  --gutter: 24px;
+  --radius-s: 6px;
+  --radius-m: 8px;
+  --target: 44px;       /* Mindest-Klickfläche */
+}
 
-  /* Radien: leicht rund */
-  --radius-sm: 4px;     /* Buttons, Nav, Links */
-  --radius-md: 6px;     /* Karten, Zitat, Footer, Foto, CTA-Kasten */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --surface: #151b26;
+    --surface-hover: #1b2230;
+    --text: #e6eaf0;
+    --text-strong: #ffffff;
+    --text-prose: #d6dbe3;
+    --text-soft: #c9cfd8;
+    --text-muted: #a8b0bd;     /* min. 7,3:1 auf surface-hover */
+    --accent: #5fd0bc;
+    --accent-hover: #7fe0cf;
+    --on-accent: #0d1117;
+    --border-strong: #7a8498;
+    --line: #262e3d;
+  }
+}
 
-  /* Linien */
-  --rule-header: 3px;
-  --rule: 2px;
-
-  /* Interaktion */
-  --touch-min: 3rem;    /* 48px Mindesthöhe Nav */
-  --touch-cta: 3.5rem;  /* 56px CTA */
-  --transition: .15s ease-out;
+/* Fokus für alle interaktiven Elemente (WCAG 2.4.7) */
+:where(a, button, input):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
 }

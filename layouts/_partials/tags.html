@@ -1,5 +1,0 @@
-{{- with .Params.themen }}
-<span class="tags">
-  {{- range . }}<a href="{{ (site.GetPage "/themen").RelPermalink }}#{{ anchorize . }}" class="plain">#{{ . }}</a>{{ end -}}
-</span>
-{{- end }}
