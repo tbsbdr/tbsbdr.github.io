@@ -80,9 +80,9 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
   /* Mobil nur der Globus, damit Name, Sprache, Farbmodus und Suche in eine Zeile passen; der Name bleibt für Screenreader */
   .site-header__row .lang span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .site-header__row .icon-link--search { margin-right: -12px; }
-  .site-header__row--nav { justify-content: space-between; }
+  .site-header__row--nav { flex-wrap: wrap; justify-content: space-between; } /* unter ca. 350 px rutschen die Icons in eine eigene Zeile */
   .nav ul { gap: 4px; margin-left: -12px; }
-  .follow--mobile { margin-right: -12px; }
+  .follow--mobile { margin-left: auto; margin-right: -12px; }
 }
 @media (min-width: 640px) {
   .site-header__row .lang, .site-header__row .theme-toggle, .site-header__row .icon-link--search, .follow--mobile { display: none; }
@@ -251,6 +251,8 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .facts { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: var(--fs-meta); color: var(--text-muted); }
 .facts li { display: flex; align-items: center; gap: 8px; }
 .facts svg { stroke: var(--accent); }
+.about__intro { max-width: var(--measure); }
+.about__intro > :last-child { margin-bottom: 0; }
 .cta-box { padding: 40px; background: var(--surface); border-radius: var(--radius-m); display: flex; flex-direction: column; gap: 24px; }
 .cta-box h2 { font-size: var(--fs-h2); line-height: 1.15; }
 .cta-box__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }

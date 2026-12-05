@@ -15,6 +15,8 @@
     </div>
   </section>
 
+  {{ with .Content }}<div class="prose about__intro">{{ . }}</div>{{ end }}
+
   <section class="cta-box" id="kontakt" aria-labelledby="kontakt-titel">
     <h2 id="kontakt-titel" lang="en">Let's connect</h2>
     <div class="cta-box__actions">

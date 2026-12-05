@@ -11,3 +11,5 @@ facts:
   - icon: sprache
     text: German, English
 ---
+
+I'm a product manager for OpenCloud, a sovereign, collaborative file cloud. What do I do as a PM? In short: I triage market signals into a single product that creates customer pull and stickiness.
