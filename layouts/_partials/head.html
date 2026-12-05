@@ -12,10 +12,14 @@
 {{- range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}
 {{- range .AllTranslations }}{{ if eq .Language.Lang "de" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
 {{- end }}
-{{- if and .IsHome (eq site.Language.Lang "de") }}
-{{- /* Einziges Skript außer der Suchseite: Browser ohne Deutsch als erste Sprache landen beim ersten Aufruf auf /en/. Kein Cookie, kein Speicher; wer von tbaader.de selbst kommt (Umschalter), bleibt. */}}
-<script>(function(){var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(!/^de\b/i.test(l)&&!/bot|crawl|spider|slurp/i.test(navigator.userAgent)&&document.referrer.indexOf(location.origin)!==0)location.replace("{{ "/en/" | relURL }}")})()</script>
-{{- end }}
+{{- /* Sprachweiche. Auf jeder Seite: Kommt man von einer Seite der anderen Sprache auf tbaader.de
+   (geht nur über den Umschalter), wird die Wahl in localStorage "lang" gemerkt. Kein Cookie, nichts wird gesendet.
+   Auf der deutschen Startseite: gemerkte Wahl zuerst, sonst Browser ohne Deutsch als erste Sprache nach /en/. */}}
+<script>(function(){try{var o=location.origin,r=document.referrer,l="{{ site.Language.Lang }}";if(r.indexOf(o)===0){if((/^\/en(\/|$)/.test(r.slice(o.length))?"en":"de")!==l)localStorage.setItem("lang",l);return}
+{{- if and .IsHome (eq site.Language.Lang "de") -}}
+var s=localStorage.getItem("lang"),b=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;if(s==="en"||(s!=="de"&&!/^de\b/i.test(b)))location.replace("{{ "/en/" | relURL }}")
+{{- end -}}
+}catch(e){}})()</script>
 <link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
 <link rel="preload" href="{{ "fonts/atkinson-next-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">

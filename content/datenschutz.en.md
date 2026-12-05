@@ -20,11 +20,11 @@ The legal basis is my legitimate interest in providing the site reliably and sec
 
 ## What you won't find here
 
-- no cookies and no local storage in your browser
+- no cookies. Local storage in your browser only for your language choice, see below
 - no tracking, no analytics, no ads
 - no embedded third-party content: fonts, images and styles are hosted on this site
 - no comments, no forms
-- no JavaScript, with two exceptions: a short script on the German homepage reads your browser's preferred language and redirects to the English version if it isn't German. If you switch to German with the language switcher, you stay there. The search page loads a search script (Pagefind) and a search index, both from tbaader.de itself. Your search terms are processed in your browser only and are not sent to the server. Neither script stores or sends anything.
+- no JavaScript, with two exceptions. First, the language switch: on the German homepage, a short script reads your browser's preferred language and redirects to the English version if it isn't German. If you change the language with the language switcher, your browser remembers that choice in local storage (localStorage, entry “lang” with the value “de” or “en”), so the homepage opens in your language next time. The entry stays in your browser, is never sent to the server, and is removed when you clear the site data. Second, search: the search page loads a search script (Pagefind) and a search index, both from tbaader.de itself. Your search terms are processed in your browser only and are not sent to the server.
 
 Links to GitHub, LinkedIn or Mastodon are plain links. Only when you click one do that service's privacy rules apply.
 

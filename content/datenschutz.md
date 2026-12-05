@@ -17,11 +17,11 @@ Rechtsgrundlage ist mein berechtigtes Interesse, die Seite zuverlässig und sich
 
 ## Was es hier nicht gibt
 
-- keine Cookies und keinen lokalen Speicher im Browser
+- keine Cookies. Lokaler Speicher im Browser nur für deine Sprachwahl, siehe unten
 - kein Tracking, keine Statistik, keine Werbung
 - keine eingebundenen Inhalte von Dritten: Schriften, Bilder und Styles liegen auf dieser Seite selbst
 - keine Kommentare, keine Formulare
-- kein JavaScript, mit zwei Ausnahmen: Ein kurzes Skript auf der deutschen Startseite liest die bevorzugte Sprache deines Browsers und leitet zur englischen Fassung weiter, wenn sie nicht Deutsch ist. Wer über den Sprachumschalter auf die deutsche Seite wechselt, bleibt dort. Die Suchseite lädt ein Such-Skript (Pagefind) und einen Suchindex, beide von tbaader.de selbst. Deine Suchbegriffe werden nur in deinem Browser ausgewertet und nicht an den Server geschickt. Beide Skripte speichern nichts und senden nichts.
+- kein JavaScript, mit zwei Ausnahmen. Erstens die Sprachweiche: Auf der deutschen Startseite liest ein kurzes Skript die bevorzugte Sprache deines Browsers und leitet zur englischen Fassung weiter, wenn sie nicht Deutsch ist. Wechselst du über den Sprachumschalter die Sprache, merkt sich dein Browser diese Wahl im lokalen Speicher (localStorage, Eintrag „lang“ mit dem Wert „de“ oder „en“), damit die Startseite beim nächsten Besuch in deiner Sprache erscheint. Der Eintrag bleibt in deinem Browser, wird nicht an den Server geschickt und lässt sich über das Löschen der Websitedaten entfernen. Zweitens die Suche: Die Suchseite lädt ein Such-Skript (Pagefind) und einen Suchindex, beide von tbaader.de selbst. Deine Suchbegriffe werden nur in deinem Browser ausgewertet und nicht an den Server geschickt.
 
 Links zu GitHub, LinkedIn oder Mastodon sind normale Links. Erst wenn du einen anklickst, gelten die Datenschutzregeln des jeweiligen Dienstes.
 
