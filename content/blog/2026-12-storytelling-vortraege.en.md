@@ -6,6 +6,7 @@ description: "Most work presentations are made of claims, buzzwords, and adjecti
 themen: [Org]
 image: images/posts/storytelling-vortraege.svg
 slug: storytelling-presentations
+aliases: [/2026/12/storytelling-presentations/]
 ---
 
 When there's something to present, I often get sent up front. That's not because of some special talent. I stick to three simple techniques, and anyone can learn them: show, sense, count.
@@ -72,7 +73,7 @@ In "Resonate," Nancy Duarte describes a related principle: good talks move back 
 
 ## What about bottom line first?
 
-My post on [better emails](/en/2026/12/better-emails/) says: bottom line first. The two fit together. An email gets skimmed, so the request has to be at the top. A talk is heard from start to finish, so the audience needs a reason to stay with you. If you're speaking to decision-makers, put the result up front in one sentence, then tell how you got there.
+My post on [better emails](/en/better-emails/) says: bottom line first. The two fit together. An email gets skimmed, so the request has to be at the top. A talk is heard from start to finish, so the audience needs a reason to stay with you. If you're speaking to decision-makers, put the result up front in one sentence, then tell how you got there.
 
 ## Limitations
 

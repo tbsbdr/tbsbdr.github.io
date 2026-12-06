@@ -2,10 +2,11 @@
 date: 2025-11-06
 title: "Collabora: Save As und Export als PDF"
 kicker: "OpenCloud · Collabora"
-description: "Wer in OpenCloud mit Collabora arbeitet, musste für eine Kopie oder ein PDF bisher zurück in die Dateiliste oder den Umweg über den Download nehmen. Seit 3.1.0 funktionieren „Save As“ und „Export As“ direkt im Editor, die neue Datei landet im selben Ordner. Das Kontextmenü hat einen Eintrag „Open“ für die Standard-App und darunter „Open with...“ für alle anderen, und seit 3.0.0 gibt es im Editor nur noch einen Schließen-Button. Bilder aus OpenCloud einfügen kann man in 3.7.0 noch nicht."
+description: "Wer in OpenCloud mit Collabora arbeitet, musste für eine Kopie oder ein PDF bisher zurück in die Dateiliste oder den Umweg über den Download nehmen. Seit 3.1.0 funktionieren „Save As“ und „Export As“ direkt im Editor, die neue Datei landet im selben Ordner. Das Kontextmenü hat einen Eintrag „Open“ für die Standard-App und darunter „Open with...“ für alle anderen und seit 3.0.0 gibt es im Editor nur noch einen Schließen-Button. Bilder aus OpenCloud einfügen kann man in 3.7.0 noch nicht."
 themen: [OpenCloud, UX]
 image: images/posts/collabora.svg
 slug: collabora
+aliases: [/2025/11/collabora/]
 ---
 
 Ein Angebot entsteht selten in einem Zug. Man öffnet die Vorlage vom letzten Mal, ändert Kunde und Positionen, speichert unter neuem Namen und schickt am Ende ein PDF hinaus. Jeder dieser Schritte war in OpenCloud mit Collabora bisher ein kleiner Ausflug: die Kopie vorher in der Dateiliste anlegen, für das PDF das Dokument herunterladen und lokal umwandeln oder in der Dateiliste nach dem richtigen Programm suchen. Für Menschen, die den halben Tag in Dokumenten verbringen, kommen so viele Klicks zusammen, die mit der eigentlichen Arbeit nichts zu tun haben. Die Releases 3.0.0 bis 3.7.0 haben mehrere dieser Umwege entfernt.
@@ -44,7 +45,7 @@ Wählt man „Save As“, öffnet OpenCloud ein eigenes Fenster mit der Übersch
 
 {{< /klickstrecke >}}
 
-Zwei Grenzen gibt es. Collabora nimmt nur einen Dateinamen entgegen, keinen Pfad. Kopie und Export landen deshalb immer im Ordner des Originals; wer sie woanders haben will, verschiebt sie danach in der Dateiliste. Und in der geschützten Ansicht, in der ein Dokument nur angesehen und nicht heruntergeladen werden darf, bleibt der Export abgeschaltet, ebenso wie Kopieren und Drucken. Eine Freigabe mit dieser Rolle lässt sich also nicht über den Export umgehen.
+2 Grenzen gibt es. Collabora nimmt nur einen Dateinamen entgegen, keinen Pfad. Kopie und Export landen deshalb immer im Ordner des Originals; wer sie woanders haben will, verschiebt sie danach in der Dateiliste. Und in der geschützten Ansicht, in der ein Dokument nur angesehen und nicht heruntergeladen werden darf, bleibt der Export abgeschaltet, ebenso wie Kopieren und Drucken. Eine Freigabe mit dieser Rolle lässt sich also nicht über den Export umgehen.
 
 {{< figure src="/images/posts/collabora/geschuetzte-ansicht-datei.png" width="720" alt="Collabora in der geschützten Ansicht für die Demo-Nutzerin Mary: Wasserzeichen mit Name und Mail-Adresse über dem Dokument, Menü „File“ geöffnet, darin nur „Digital Signatures...“." caption="Geschützte Ansicht: Im Menü „File“ bleibt nur „Digital Signatures...“, Export, Download und Drucken fehlen (OpenCloud 3.7.0, Freigabe mit der Rolle „Secure View“)." >}}
 
@@ -52,7 +53,7 @@ Zwei Grenzen gibt es. Collabora nimmt nur einen Dateinamen entgegen, keinen Pfad
 
 Wer bisher mit der rechten Maustaste auf ein Dokument klickte, sah oben im Kontextmenü eine Reihe von Einträgen „Open with...“, je einen für jede App, die mit dem Dateityp umgehen kann. Seit 3.1.0 steht dort ein einziger Eintrag „Open“, der die Datei mit der Standard-App öffnet. Direkt darunter klappt „Open with...“ ein Untermenü mit allen anderen Apps auf. Das entspricht dem, was man aus dem Dateimanager von Windows, macOS oder Linux kennt, und bei Dateitypen mit vielen passenden Apps wird das Menü deutlich kürzer. Das Untermenü lässt sich vollständig mit der Tastatur bedienen.
 
-{{< figure src="/images/posts/collabora/oeffnen-mit-3.0.png" width="510" alt="Kontextmenü der Datei „Readme.txt“ in OpenCloud 3.0.0: oben zwei Einträge „Open in Text Editor“ und „Open in CollaboraOnline“, jeweils mit dem Hinweis „Hold ⌘ and click to open in new tab“." caption="Bis 3.0: je ein Eintrag pro App (OpenCloud 3.0.0)." >}}
+{{< figure src="/images/posts/collabora/oeffnen-mit-3.0.png" width="510" alt="Kontextmenü der Datei „Readme.txt“ in OpenCloud 3.0.0: oben 2 Einträge „Open in Text Editor“ und „Open in CollaboraOnline“, jeweils mit dem Hinweis „Hold ⌘ and click to open in new tab“." caption="Bis 3.0: je ein Eintrag pro App (OpenCloud 3.0.0)." >}}
 
 {{< figure src="/images/posts/collabora/oeffnen-mit-3.7.png" width="483" alt="Kontextmenü derselben Datei in OpenCloud 3.7.0: „Open“ und „Open with...“, dessen Untermenü „Text Editor“ und „CollaboraOnline“ zeigt." caption="Seit 3.1.0: „Open“ und darunter „Open with...“ mit den übrigen Apps (OpenCloud 3.7.0)." >}}
 
@@ -60,7 +61,7 @@ Am anderen Ende der Arbeit stand bisher eine kleine Falle. Collabora zeigt oben 
 
 {{< figure src="/images/posts/collabora/titelleiste-3.7.png" width="720" alt="Oberer Rand des Editors in OpenCloud 3.7.0: In der Titelleiste von OpenCloud steht der Dateiname mit einem X, die Menüleiste von Collabora darunter hat kein eigenes X." caption="Seit 3.0.0 gibt es nur noch das X in der Titelleiste von OpenCloud (OpenCloud 3.7.0)." >}}
 
-Eine Kleinigkeit für alle, die OpenCloud auf Englisch nutzen: Collabora übernimmt die Sprache aus den Einstellungen von OpenCloud. Bis 3.0.0 wurde aus „Englisch“ amerikanisches Englisch, und Seitenränder und Einzüge erschienen in Zoll. Seit 3.1.0 übergibt OpenCloud britisches Englisch, die Maße stehen in Zentimetern.
+Eine Kleinigkeit für alle, die OpenCloud auf Englisch nutzen: Collabora übernimmt die Sprache aus den Einstellungen von OpenCloud. Bis 3.0.0 wurde aus „Englisch“ amerikanisches Englisch und Seitenränder und Einzüge erschienen in Zoll. Seit 3.1.0 übergibt OpenCloud britisches Englisch, die Maße stehen in Zentimetern.
 
 {{< figure src="/images/posts/collabora/einheiten-3.0.png" width="465" alt="Seitenleiste „Paragraph“ in Collabora unter OpenCloud 3.0.0: Abstände und Einzüge in Zoll, etwa „0,17 ″“." caption="Bis 3.0.0: Abstände und Einzüge in Zoll (OpenCloud 3.0.0)." >}}
 
@@ -72,7 +73,7 @@ Wer in einen Bericht ein Diagramm oder ein Foto einfügen will, das bereits in O
 
 Der Web-Client von OpenCloud 3.7.0 bringt diese Auswahl mit. Fragt Collabora nach einem Bild, öffnet sich ein Fenster „Insert image“, in dem man durch den eigenen Bereich, die mit einem geteilten Dateien und die Projekt-Spaces navigiert. Angeboten werden PNG, GIF, JPEG und SVG. Das Bild landet als Kopie an der Cursorposition im Dokument, ein Link auf die Datei entsteht dabei nicht.
 
-Benutzen lässt sich das in 3.7.0 allerdings noch nicht. Collabora zeigt die Quelle „aus der Cloud“ nur an, wenn der Server sie beim Öffnen des Dokuments ausdrücklich freigibt, und das tut der Collaboration-Dienst in 3.7.0 nicht. In der Praxis bleibt es deshalb vorerst beim Einfügen vom eigenen Gerät. Für Administratoren kommt hinzu, dass Collabora das Bild selbst vom OpenCloud-Server lädt. Der Hostname von OpenCloud muss dafür in der Collabora-Konfiguration unter `lok_allow` stehen, und in den Tests funktionierte der Abruf nur mit gültigen TLS-Zertifikaten, nicht mit selbst signierten.
+Benutzen lässt sich das in 3.7.0 allerdings noch nicht. Collabora zeigt die Quelle „aus der Cloud“ nur an, wenn der Server sie beim Öffnen des Dokuments ausdrücklich freigibt, und das tut der Collaboration-Dienst in 3.7.0 nicht. In der Praxis bleibt es deshalb vorerst beim Einfügen vom eigenen Gerät. Für Administratoren kommt hinzu, dass Collabora das Bild selbst vom OpenCloud-Server lädt. Der Hostname von OpenCloud muss dafür in der Collabora-Konfiguration unter `lok_allow` stehen und in den Tests funktionierte der Abruf nur mit gültigen TLS-Zertifikaten, nicht mit selbst signierten.
 
 {{< figure src="/images/posts/collabora/einfuegen-bild.png" width="700" alt="Collabora-Registerkarte „Insert“ mit der hervorgehobenen Schaltfläche „Image“ ohne Auswahlpfeil." caption="In 3.7.0 öffnet „Insert“ → „Image“ direkt die Dateiauswahl des eigenen Geräts, eine Quelle in der Cloud wird nicht angeboten." >}}
 

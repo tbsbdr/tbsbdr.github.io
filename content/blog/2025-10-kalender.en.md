@@ -6,6 +6,7 @@ description: "If you move your files away from the big providers, your appointme
 themen: [OpenCloud, Sovereignty, Tech]
 image: images/posts/kalender.svg
 slug: calendar
+aliases: [/2025/10/calendar/]
 ---
 
 If you run your own cloud to be independent, you soon notice that files are only part of the picture. For many people, the dentist appointment, parent-teacher evenings and colleagues' phone numbers still live in an account with Google, Apple or Microsoft. The wish to bring those onto your own server came up early. The user story [opencloud#206](https://github.com/opencloud-eu/opencloud/issues/206) puts it like this: as a user, I want to use OpenCloud as the backend for calendar and contacts to be independent of Big Tech. It has collected 13 thumbs-up on GitHub.

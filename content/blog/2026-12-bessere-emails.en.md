@@ -6,6 +6,7 @@ description: "Many emails tell their story in order and save the actual request 
 themen: [Org]
 image: images/posts/bessere-emails.svg
 slug: better-emails
+aliases: [/2026/12/better-emails/]
 ---
 
 > **Skip to the skill:** [minto-umbau on GitHub](https://github.com/tbsbdr/tbsbdr-helper-skills/tree/main/minto-umbau). It restructures your emails using the pyramid principle. How it works is [further down](#a-skill-for-restructuring).

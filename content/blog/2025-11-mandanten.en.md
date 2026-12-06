@@ -6,6 +6,7 @@ description: "A hosting provider serving file storage to a hundred schools, club
 themen: [OpenCloud, Tech]
 image: images/posts/mandanten.svg
 slug: multi-tenancy
+aliases: [/2025/11/multi-tenancy/]
 ---
 
 If you offer file storage to many small organizations, the math is different from that of a single company. A tenant often has fewer than ten people, sometimes just one. Setting up a separate OpenCloud instance for each would mean running separate services, separate updates, separate monitoring and separate storage overhead for each one. With a few dozen tenants, that becomes an operating model that pays off neither for the hosting provider nor for the customers. One instance for everyone would be cheaper, as long as nobody sees the people from the other organization or accidentally shares something with them.

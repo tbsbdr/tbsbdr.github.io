@@ -6,6 +6,7 @@ description: "Until now, working with external people meant choosing between an 
 themen: [OpenCloud, UX, Sovereignty]
 image: images/posts/gastzugang.svg
 slug: guest-access
+aliases: [/2026/11/guest-access/]
 ---
 
 An architecture firm sends drawings to the structural engineer, a law firm exchanges drafts with opposing counsel, a public agency collects documents from an outside expert. In each case the other side is not in your own directory, yet they need to work on the same files for weeks. Until now there were two ways to do that, and neither fit well.

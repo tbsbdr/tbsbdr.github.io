@@ -6,6 +6,7 @@ description: "Unterschreiben hieß bisher oft drucken, unterschreiben und einsca
 themen: [OpenCloud, UX]
 image: images/posts/pdf-viewer.svg
 slug: pdf-viewer
+aliases: [/2026/11/pdf-viewer/]
 ---
 
 Ein großer Teil der digitalen Büroarbeit ahmt bis heute das Papier nach, das sie ersetzen sollte. Verträge, Anträge, Reisekostenabrechnungen und Protokolle entstehen als Seiten im Format DIN A4, mit Rändern, Seitenzahlen und einem Feld für die Unterschrift unten rechts. Das PDF ist das Format, das dieses Blatt am treuesten konserviert. Ein Formular auf dem Bildschirm bräuchte keine Seiten und eine Zustimmung keine gemalte Linie. Behörden, Personalabteilungen und Geschäftspartner arbeiten trotzdem so. Daran wird sich so bald nichts ändern.

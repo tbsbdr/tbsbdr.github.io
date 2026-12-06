@@ -6,11 +6,12 @@ description: "In einer Dateiablage sieht man oft nur Namen, Kürzel und graue Kr
 themen: [OpenCloud, UX]
 image: images/posts/profilbilder.svg
 slug: profilbilder
+aliases: [/2025/07/profilbilder/]
 ---
 
-Wer einen Ordner mit einer Kollegin teilen will, tippt ihren Namen ins Suchfeld und bekommt eine Liste. Heißen drei Leute im Haus Müller, beginnt das Rätseln: welche E-Mail-Adresse, welche Abteilung? In der Übersicht der Spaces sieht es ähnlich aus. Zwanzig Projekte mit ähnlichen Namen sind nur dann schnell zu unterscheiden, wenn jedes ein Bild hat, das man wiedererkennt. Ein Bild, das beim Hochladen ungünstig beschnitten wird, zeigt dann eine halbe Stirn oder den Himmel über dem Firmengebäude.
+Wer einen Ordner mit einer Kollegin teilen will, tippt ihren Namen ins Suchfeld und bekommt eine Liste. Heißen 3 Leute im Haus Müller, beginnt das Rätseln: welche E-Mail-Adresse, welche Abteilung? In der Übersicht der Spaces sieht es ähnlich aus. 20 Projekte mit ähnlichen Namen sind nur dann schnell zu unterscheiden, wenn jedes ein Bild hat, das man wiedererkennt. Ein Bild, das beim Hochladen ungünstig beschnitten wird, zeigt dann eine halbe Stirn oder den Himmel über dem Firmengebäude.
 
-Ein Gesicht erkennt man schneller als einen Namen, ein vertrautes Bild schneller als einen Projekttitel. OpenCloud will ohne Handbuch benutzbar sein, und dazu gehört, dass man auf einen Blick sieht, mit wem man es zu tun hat und wo man gerade ist.
+Ein Gesicht erkennt man schneller als einen Namen, ein vertrautes Bild schneller als einen Projekttitel. OpenCloud will ohne Handbuch benutzbar sein und dazu gehört, dass man auf einen Blick sieht, mit wem man es zu tun hat und wo man gerade ist.
 
 ## Profilbild für alle Ansichten
 
@@ -33,23 +34,23 @@ Zu sehen ist das Bild danach überall, wo bisher nur Initialen standen:
 - in der Liste der geteilten Dateien und in den Aktivitäten einer Datei,
 - in der Benutzerverwaltung für Admins, bei den Mitgliedern von Gruppen und Spaces.
 
-{{< figure src="/images/posts/profilbilder/teilen-vorschlaege-initialen.png" width="624" alt="Teilen-Dialog in OpenCloud 3.1.0, Suchfeld mit „Müll“: drei Vorschläge Anna, Lena und Max Müller, alle nur mit Initialen auf farbigem Kreis." caption="Vorher: Drei „Müller“ beim Teilen, nur an den Initialen zu unterscheiden." >}}
+{{< figure src="/images/posts/profilbilder/teilen-vorschlaege-initialen.png" width="624" alt="Teilen-Dialog in OpenCloud 3.1.0, Suchfeld mit „Müll“: 3 Vorschläge Anna, Lena und Max Müller, alle nur mit Initialen auf farbigem Kreis." caption="Vorher: 3 „Müller“ beim Teilen, nur an den Initialen zu unterscheiden." >}}
 
 {{< figure src="/images/posts/profilbilder/teilen-vorschlaege-fotos.png" width="624" alt="Derselbe Teilen-Dialog, nachdem Anna und Max Müller ein Profilbild hochgeladen haben: Anna und Max mit Foto, Lena weiter mit den Initialen LM." caption="Nachher: Wer ein Profilbild hat, erscheint mit Foto in den Vorschlägen, die anderen weiter mit Initialen (OpenCloud 3.1.0)." >}}
 
-Ohne hochgeladenes Bild erscheint eine Person weiter mit ihren Initialen auf farbigem Grund, und solange ein Bild noch lädt, stehen ebenfalls die Initialen da. Damit eine lange Liste von Mitgliedern den Server nicht mit Anfragen überschüttet, lädt die Oberfläche höchstens vier Bilder gleichzeitig und fragt für jede Person nur einmal nach, auch wenn sie keins hat.
+Ohne hochgeladenes Bild erscheint eine Person weiter mit ihren Initialen auf farbigem Grund und solange ein Bild noch lädt, stehen ebenfalls die Initialen da. Damit eine lange Liste von Mitgliedern den Server nicht mit Anfragen überschüttet, lädt die Oberfläche höchstens 4 Bilder gleichzeitig und fragt für jede Person nur einmal nach, auch wenn sie keins hat.
 
 Auf dem Server liegt das Bild über die Graph-API unter `/me/photo/$value`. Angelehnt ist sie an die Profilfoto-Schnittstelle von Microsoft Graph. Jede Person kann nur ihr eigenes Bild setzen oder löschen; lesen lassen sich die Bilder anderer über `/users/{id}/photo/$value`. Gespeichert wird es im internen Metadatenspeicher, nicht im persönlichen Space der Person.
 
 ## Zuschnitt für Space-Bilder
 
-Ein Space ist der gemeinsame Ort eines Teams oder Projekts, und sein Bild ist das Erste, was man in der Übersicht sieht. Bisher übernahm OpenCloud ein hochgeladenes Bild so, wie es war, und die Kacheln zeigten davon, was gerade hineinpasste. Seit 3.0.0 öffnet sich beim Hochladen ein Dialog, in dem Space-Manager den sichtbaren Bereich wählen. Der Rahmen hat das feste Seitenverhältnis 16:9, das auch die Übersicht und die Details des Spaces verwenden. Was man im Dialog sieht, erscheint später auch in der Kachel.
+Ein Space ist der gemeinsame Ort eines Teams oder Projekts und sein Bild ist das Erste, was man in der Übersicht sieht. Bisher übernahm OpenCloud ein hochgeladenes Bild so, wie es war, und die Kacheln zeigten davon, was gerade hineinpasste. Seit 3.0.0 öffnet sich beim Hochladen ein Dialog, in dem Space-Manager den sichtbaren Bereich wählen. Der Rahmen hat das feste Seitenverhältnis 16:9, das auch die Übersicht und die Details des Spaces verwenden. Was man im Dialog sieht, erscheint später auch in der Kachel.
 
 {{< figure src="/images/posts/profilbilder/hochformat-2.3.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 2.3.0 mit einem hochformatigen Teamfoto: Die Kachel zeigt die Bildmitte, die Köpfe stoßen an den oberen Rand." caption="Bis 2.x: Die Kachel zeigt vom Hochformat-Foto, was in der Mitte liegt (OpenCloud 2.3.0)." >}}
 
 {{< figure src="/images/posts/profilbilder/hochformat-3.1.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 3.1.0 mit demselben Foto: Der gewählte Ausschnitt zeigt die Gesichter mit etwas Raum darüber." caption="Seit 3.0.0: Der Ausschnitt ist im Dialog gewählt und landet genau so in der Kachel (OpenCloud 3.1.0)." >}}
 
-Den Dialog gibt es auf zwei Wegen. Über das Kontextmenü des Spaces lädt man ein Bild vom eigenen Rechner hoch, JPG oder PNG. Liegt das gewünschte Bild schon im Space, wählt man in dessen Kontextmenü „Set as space image“, und derselbe Zuschnitt-Dialog öffnet sich. Gespeichert wird der Ausschnitt als PNG im versteckten Ordner des Spaces, in dem OpenCloud auch Bild und Beschreibung ablegt.
+Den Dialog gibt es auf 2 Wegen. Über das Kontextmenü des Spaces lädt man ein Bild vom eigenen Rechner hoch, JPG oder PNG. Liegt das gewünschte Bild schon im Space, wählt man in dessen Kontextmenü „Set as space image“ und derselbe Zuschnitt-Dialog öffnet sich. Gespeichert wird der Ausschnitt als PNG im versteckten Ordner des Spaces, in dem OpenCloud auch Bild und Beschreibung ablegt.
 
 {{< klickstrecke "Space-Bild hochladen und zuschneiden" >}}
 
@@ -84,7 +85,7 @@ Unter dem Bild steht ein kurzer Hinweis auf diese Tasten, damit niemand sie in d
 
 ## Grenzen
 
-Das Profilbild kommt nur auf einem Weg in OpenCloud: Man lädt es selbst in der Weboberfläche hoch. Wer sich über einen externen Identity Provider per OpenID Connect anmeldet und dort schon ein Bild hinterlegt hat, muss es in OpenCloud ein zweites Mal hochladen; OpenCloud übernimmt es nicht aus dem Login. Ebenso wenig liest es Bilder aus einem LDAP-Verzeichnis. Admins können Profilbilder anderer Personen nicht setzen oder entfernen, und es gibt keine Einstellung, mit der sich die Funktion abschalten ließe.
+Das Profilbild kommt nur auf einem Weg in OpenCloud: Man lädt es selbst in der Weboberfläche hoch. Wer sich über einen externen Identity Provider per OpenID Connect anmeldet und dort schon ein Bild hinterlegt hat, muss es in OpenCloud ein zweites Mal hochladen; OpenCloud übernimmt es nicht aus dem Login. Ebenso wenig liest es Bilder aus einem LDAP-Verzeichnis. Admins können Profilbilder anderer Personen nicht setzen oder entfernen und es gibt keine Einstellung, mit der sich die Funktion abschalten ließe.
 
 Die Grenze von 10 MB und die Formate JPG und PNG prüft die Weboberfläche. Der Server selbst verlangt nur, dass die hochgeladenen Daten ein Bild sind, rechnet sie aber nicht um. Wer die API direkt anspricht, kann also auch größere Bilder ablegen. Über die Weboberfläche ist das ausgeschlossen, weil sie immer den zugeschnittenen Ausschnitt mit 256 × 256 Pixeln sendet.
 

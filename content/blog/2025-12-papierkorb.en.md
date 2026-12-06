@@ -6,6 +6,7 @@ description: "When you clean up, you delete quickly, and sometimes you hit the w
 themen: [OpenCloud, UX]
 image: images/posts/papierkorb.en.svg
 slug: trash-bin
+aliases: [/2025/12/trash-bin/]
 ---
 
 Sorting vacation photos means clicking through hundreds of pictures and keeping the best ones. Cleaning up a project folder means throwing out old drafts. Either way you work fast, and that is exactly when the wrong photo disappears, or the folder a colleague still needs. In OpenCloud, deleted files do go to the trash bin and can be restored from there, but only after a detour: open “Deleted files” in the sidebar, pick the right space, find the file, restore it and go back to the folder. After doing that a few times, people delete more carefully. They click more slowly, ask first, or just leave old files where they are.

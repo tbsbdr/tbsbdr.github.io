@@ -6,6 +6,7 @@ description: "Barriers usually hide in small things like a button without a name
 themen: [OpenCloud, a11y]
 image: images/posts/barrierefreiheit.svg
 slug: accessibility
+aliases: [/2025/11/accessibility/]
 ---
 
 If you work with a screen reader, a keyboard or magnification, you notice quickly whether a piece of software was built with you in mind. Usually it fails on small things. A button that consists only of an icon gets announced as “button” with no name. A form only tells you after submitting which field you should have filled in. A dialog for cropping an image can only be operated with a mouse. Public sector bodies have an additional obligation: under EU Directive 2016/2102, their websites and applications must be accessible, and they must publish an accessibility statement that says how far they meet that requirement and where to report shortcomings.

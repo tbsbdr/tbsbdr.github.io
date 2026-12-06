@@ -6,23 +6,24 @@ description: "Bei einem Cloud-Dienst zum Mieten kümmert sich der Anbieter um Up
 themen: [OpenCloud, Tech]
 image: images/posts/update-check.svg
 slug: update-check
+aliases: [/2025/11/update-check/]
 ---
 
-Wer Dateien bei einem großen Anbieter ablegt, denkt über Updates nicht nach. Der Anbieter spielt sie ein, und am nächsten Morgen sieht die Oberfläche etwas anders aus. Im Verein, in der Familie oder im kleinen Büro, wo die Cloud auf eigenen Servern läuft, liegt diese Arbeit bei den Betreibern. Updates vergisst man leicht, weil nichts kaputtgeht, wenn man sie liegen lässt. Ein Server, der seit Monaten nicht aktualisiert wurde, funktioniert weiter, nur fehlen ihm Fehlerbehebungen und Sicherheitskorrekturen. Ohne regelmäßigen Blick auf die Release-Seite bei GitHub oder einen abonnierten Feed bleibt das unbemerkt.
+Wer Dateien bei einem großen Anbieter ablegt, denkt über Updates nicht nach. Der Anbieter spielt sie ein und am nächsten Morgen sieht die Oberfläche etwas anders aus. Im Verein, in der Familie oder im kleinen Büro, wo die Cloud auf eigenen Servern läuft, liegt diese Arbeit bei den Betreibern. Updates vergisst man leicht, weil nichts kaputtgeht, wenn man sie liegen lässt. Ein Server, der seit Monaten nicht aktualisiert wurde, funktioniert weiter, nur fehlen ihm Fehlerbehebungen und Sicherheitskorrekturen. Ohne regelmäßigen Blick auf die Release-Seite bei GitHub oder einen abonnierten Feed bleibt das unbemerkt.
 
 Damit Selbstbetrieb nicht mehr Aufwand macht als ein gemieteter Dienst, muss OpenCloud selbst Bescheid geben, wenn eine neue Version bereitsteht.
 
-## Zwei Kanäle: Rolling und Production
+## 2 Kanäle: Rolling und Production
 
-Seit Version 1.0.0 vom Februar 2025 erscheint OpenCloud als Rolling Release im Abstand von drei Wochen. Die Release Notes zu 1.0.0 nennen diesen Rhythmus und weisen darauf hin, dass Rolling Releases nicht für den Produktivbetrieb gedacht sind. Für den Produktivbetrieb gibt es den Kanal Production, dessen erste Version 2.0.0 im März 2025 erschien und der laut Release-Lifecycle in der Dokumentation etwa alle sechs Monate eine neue Hauptversion bekommt, dazwischen Patch-Releases. Rolling bringt neue Funktionen früh und wird automatisiert getestet, Production durchläuft die volle Qualitätssicherung und wird professionell unterstützt.
+Seit Version 1.0.0 vom Februar 2025 erscheint OpenCloud als Rolling Release im Abstand von 3 Wochen. Die Release Notes zu 1.0.0 nennen diesen Rhythmus und weisen darauf hin, dass Rolling Releases nicht für den Produktivbetrieb gedacht sind. Für den Produktivbetrieb gibt es den Kanal Production, dessen erste Version 2.0.0 im März 2025 erschien und der laut Release-Lifecycle in der Dokumentation etwa alle 6 Monate eine neue Hauptversion bekommt, dazwischen Patch-Releases. Rolling bringt neue Funktionen früh und wird automatisiert getestet, Production durchläuft die volle Qualitätssicherung und wird professionell unterstützt.
 
-Zwischen 1.0.0 und 3.7.0 sind so 14 Rolling Releases erschienen. Wer auf diesem Kanal bleiben will, sollte also ungefähr alle drei Wochen aktualisieren. Genau dafür ist ein Hinweis in der Oberfläche nützlich.
+Zwischen 1.0.0 und 3.7.0 sind so 14 Rolling Releases erschienen. Wer auf diesem Kanal bleiben will, sollte also ungefähr alle 3 Wochen aktualisieren. Genau dafür ist ein Hinweis in der Oberfläche nützlich.
 
 ## Anzeige in der Web UI
 
 Mit OpenCloud 3.6.0 steht unten in der linken Seitenleiste unter der Versionsnummer, ob es etwas Neues gibt. Während der Abfrage erscheint „Checking for updates“, danach entweder „Up to date“ mit einem Häkchen oder „Version x.y.z available“. Ein Klick auf diesen Hinweis öffnet die Release Notes der neuen Version. Banner, Pop-ups oder Erinnerungen per E-Mail gibt es nicht, die Information steht dort, wo man auch die eigene Version abliest.
 
-{{< klickstrecke "Die drei Zustände in der Seitenleiste" >}}
+{{< klickstrecke "Die 3 Zustände in der Seitenleiste" >}}
 {{< schritt src="/images/posts/update-check/seitenleiste-1-checking.png" alt="Unten in der Seitenleiste: „OpenCloud 3.7.0“, darunter „Checking for updates“ mit einem Ladekreis." >}}Während der Abfrage: „Checking for updates“.{{< /schritt >}}
 {{< schritt src="/images/posts/update-check/seitenleiste-aktuell.png" alt="Unten in der Seitenleiste: „OpenCloud 3.7.0“, darunter „Up to date“ mit einem Häkchen." >}}Keine neuere Version: „Up to date“. So sah es am 18. November 2025 mit 3.7.0 aus (Antwort des Update-Servers nachgestellt).{{< /schritt >}}
 {{< schritt src="/images/posts/update-check/seitenleiste-verfuegbar.png" alt="Unten in der Seitenleiste: „OpenCloud 3.7.0“, darunter „Version 4.0.0 available“ mit einem Aktualisieren-Symbol." >}}Gibt es eine neuere Version, steht sie als Link da, ein Klick öffnet die Release Notes. Simuliert: Die Antwort des Update-Servers ist für das Bild nachgestellt, mit 4.0.0 als der nächsten echten Version.{{< /schritt >}}
@@ -36,7 +37,7 @@ Die Abfrage läuft einmal beim Laden der Oberfläche, nicht in regelmäßigen Ab
 
 ## Datenschutz: Version, Edition, Hash
 
-Die Anfrage geht an `https://update.opencloud.eu/server.json` und enthält drei Parameter:
+Die Anfrage geht an `https://update.opencloud.eu/server.json` und enthält 3 Parameter:
 
 - `version`: die Versionsnummer des Servers, etwa `3.7.0`
 - `edition`: den Kanal, ohne eigene Einstellung `rolling`

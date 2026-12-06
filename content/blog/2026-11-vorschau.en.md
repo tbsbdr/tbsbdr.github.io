@@ -6,6 +6,7 @@ description: "OpenCloud doesn't want to be a photo manager, but photos should be
 themen: [OpenCloud, UX]
 image: images/posts/vorschau.svg
 slug: previews
+aliases: [/2026/11/previews/]
 ---
 
 An iPhone saves photos as HEIC by default. If you put such a photo into a project folder, say a picture of a whiteboard sketch or of damage on a construction site, you expect your colleagues to see it with one click. Up to OpenCloud 9.0.0, the only option for these files was downloading them. The issue about it dates from April 2025 and puts it briefly: HEIC images have no thumbnail, can't be displayed and can only be downloaded. And some e-books didn't open at all: if a book started with an image page, the reader's loading indicator spun forever.

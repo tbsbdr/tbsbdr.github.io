@@ -80,7 +80,7 @@ enableRobotsTXT = true
   ordered = true
 
 [permalinks.page]
-  blog = '/:year/:month/:slug/'
+  blog = '/:slug/'
 
 [taxonomies]
   thema = 'themen'

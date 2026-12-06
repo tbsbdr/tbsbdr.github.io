@@ -6,6 +6,7 @@ description: "With a rented cloud service, the provider takes care of updates; i
 themen: [OpenCloud, Tech]
 image: images/posts/update-check.svg
 slug: update-check
+aliases: [/2025/11/update-check/]
 ---
 
 If you store files with a large provider, you don't think about updates. The provider rolls them out, and the next morning the interface looks a little different. In a club, a family or a small office where the cloud runs on its own servers, that work falls to the operators. Updates are easy to forget, because nothing breaks if you put them off. A server that hasn't been updated for months keeps working, it just lacks bug fixes and security patches. Without regularly checking the release page on GitHub or subscribing to a feed, nobody notices.

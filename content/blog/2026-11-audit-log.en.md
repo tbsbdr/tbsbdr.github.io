@@ -6,6 +6,7 @@ description: "If you run OpenCloud yourself, certifications and incident investi
 themen: [OpenCloud, Tech, Sovereignty]
 image: images/posts/audit-log.svg
 slug: audit-log
+aliases: [/2026/11/audit-log/]
 ---
 
 An organization that stores its files on its own servers instead of with a large provider is choosing control: it knows where the data lives, who maintains the machines and what code runs on them. That control stays incomplete, though, as long as it can't be proven. When a certification comes up, an auditor asks for the logs or an incident has to be investigated, having the servers in your own data center is not enough. The questions then are who opened, shared or deleted which file and when, who tried to log in without success, and from where. For many organizations, contracts or eligibility for public tenders depend on these answers.

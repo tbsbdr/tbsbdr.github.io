@@ -6,6 +6,7 @@ description: "Files hold a lot of knowledge that nobody finds, because you have 
 themen: [OpenCloud, AI, Sovereignty]
 image: images/posts/mcp-server.svg
 slug: mcp-server
+aliases: [/2026/11/mcp-server/]
 ---
 
 After a few years, a team's file storage holds more knowledge than any one member can keep in their head: minutes recording the reasons behind decisions, quotes with prices that were already negotiated once, concepts that were dropped and later needed after all. Little of it gets used, because knowledge in files only opens up if you know where it is and what the file is called. Coming back from three weeks of vacation, you open one document after another to understand what happened. The question of why a project was decided differently two years ago ends up, if in doubt, with someone who was there at the time, provided that person still works at the organization.

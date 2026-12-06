@@ -6,6 +6,7 @@ description: "If you run OpenShift, new applications either run under the defaul
 themen: [OpenCloud, Tech]
 image: images/posts/openshift.svg
 slug: openshift
+aliases: [/2026/11/openshift/]
 ---
 
 In large companies and public agencies, the team that needs a new application often doesn't decide where it runs. The existing platform does, and that platform is often OpenShift. A platform team operates the clusters, has set rules for all workloads and agreed them with information security. Every new application has to fit these rules. If it requires a fixed user ID, root privileges or extra Linux capabilities, it needs an exception: a request, a justification, an approval and documentation that comes back up in every audit. An installation turns into an approval process.

@@ -6,6 +6,7 @@ description: "Between rolling releases 5.1.0 and 8.1.0, the OpenCloud web team m
 themen: [OpenCloud, Tech]
 image: images/posts/performance.svg
 slug: performance
+aliases: [/2026/10/performance/]
 ---
 
 Whether a web interface feels fast is rarely decided on the machine it is developed on. That machine has a current processor, plenty of memory and a good connection to the test server. Every unnecessary request only becomes noticeable on an older laptop, a budget smartphone or on a train with a weak mobile connection. OpenCloud wants to make collaboration possible regardless of budget. That includes an interface that responds in reasonable time on devices like these.

@@ -6,9 +6,10 @@ description: "OpenCloud soll sich ohne Handbuch bedienen lassen. Version 9.3.0 b
 themen: [OpenCloud, UX]
 image: images/posts/files-und-editor.svg
 slug: files-und-editor
+aliases: [/2026/12/files-und-editor/]
 ---
 
-Das Handbuch einer Dateiablage liest kaum jemand. Wer es doch öffnet, sucht meist einen Handgriff, der offensichtlich hätte sein sollen. OpenCloud hat sich deshalb vorgenommen, ohne Handbuch benutzbar zu sein. Gemeint ist eine Oberfläche, die sich so verhält, wie man es aus dem Dateimanager des eigenen Rechners kennt. An jeder Stelle soll sie zeigen, was im Moment geschieht. Messen lässt sich dieser Anspruch an den kleinen Handgriffen, die in einem Team hundertfach am Tag vorkommen, weil jede Abweichung dort zu einer Frage an die Kollegin oder den Support wird. OpenCloud 9.3.0 räumt eine Reihe solcher Stellen auf.
+Das Handbuch einer Dateiablage liest kaum jemand. Wer es doch öffnet, sucht meist einen Handgriff, der offensichtlich hätte sein sollen. OpenCloud hat sich deshalb vorgenommen, ohne Handbuch benutzbar zu sein. Gemeint ist eine Oberfläche, die sich so verhält, wie man es aus dem Dateimanager des eigenen Rechners kennt. An jeder Stelle soll sie zeigen, was im Moment geschieht. Messen lässt sich dieser Anspruch an den kleinen Handgriffen, die in einem Team 100-fach am Tag vorkommen, weil jede Abweichung dort zu einer Frage an die Kollegin oder den Support wird. OpenCloud 9.3.0 räumt eine Reihe solcher Stellen auf.
 
 ## Schnellanlage über der Dateiliste und mehr
 
@@ -16,7 +17,7 @@ Wer eine neue Notiz anlegen will, fand den Weg bisher über das Menü „New“,
 
 Aus dem Dateimanager des Betriebssystems ist man gewohnt, Dinge in den Papierkorb zu ziehen. In OpenCloud funktioniert das jetzt ebenso: Wer Dateien auf „Deleted files“ in der linken Seitenleiste zieht, verschiebt sie in den Papierkorb ihres Spaces, mit denselben Rechten und derselben Möglichkeit zum Rückgängigmachen wie über das Kontextmenü. Ein neuer Eintrag „Duplicate“ legt eine Kopie im selben Ordner an, was dort hilft, wo Teams mit Vorlagen für Angebote oder Protokolle arbeiten.
 
-Favoriten waren bisher nur für Dateien und Ordner im eigenen Bereich möglich, sodass ausgerechnet die Orte, an denen Zusammenarbeit stattfindet, aus der Liste herausfielen. Wer täglich in drei von zwanzig Projekt-Spaces arbeitet, kann diese jetzt als Favoriten markieren, ebenso wie Ordner, die andere mit ihm geteilt haben. Spaces erscheinen dort mit ihrem Bild, ein Klick öffnet sie.
+Favoriten waren bisher nur für Dateien und Ordner im eigenen Bereich möglich, sodass ausgerechnet die Orte, an denen Zusammenarbeit stattfindet, aus der Liste herausfielen. Wer täglich in 3 von 20 Projekt-Spaces arbeitet, kann diese jetzt als Favoriten markieren, ebenso wie Ordner, die andere mit ihm geteilt haben. Spaces erscheinen dort mit ihrem Bild, ein Klick öffnet sie.
 
 In Ordnern mit Hunderten oder Tausenden Dateien lässt sich die Seitennavigation durch fortlaufendes Scrollen ersetzen, wie man es von Webseiten und Apps kennt, indem man in den Ansichtsoptionen bei „Items per page“ die Option „All“ wählt. Standard bleibt die Seitennavigation, weil Screenreader mit ihr besser zurechtkommen. Der Beitrag kam aus der Community, von @eriktews.
 
@@ -26,7 +27,7 @@ Ein Handbuch wird auch dort nötig, wo eine Software Informationen hat, sie aber
 
 Metadaten, die der Server nach einem Upload ausliest, etwa der Aufnahmeort eines Fotos, erscheinen in der Dateiliste und in der Detailansicht, sobald sie vorliegen. Bisher erschienen sie erst nach dem Neuladen der Seite. Dasselbe gilt für Tags, die eine andere Person setzt.
 
-Im Texteditor stand bisher alle zwei Minuten unten rechts eine Meldung, dass automatisch gespeichert wurde. Sie verdeckte gelegentlich genau den Text, an dem man arbeitete. Jetzt läuft beim Speichern oben ein schmaler Fortschrittsbalken durch. Das Symbol für die Verbindung zum Server, das viele für eine WLAN-Anzeige hielten, ist in eine Anzeige übergegangen, die den Verbindungsstatus mit den Avataren der Mitbearbeitenden zusammenfasst: Ein Punkt zeigt an, dass gemeinsames Bearbeiten läuft, bei einer Unterbrechung erscheint in Rot „Offline“. Dazu kommt ein Button, der ausgewählten Text als Code markiert; in technischen Notizen ging das bisher nur über Codeblöcke oder Markdown-Zeichen, die man kennen musste.
+Im Texteditor stand bisher alle 2 Minuten unten rechts eine Meldung, dass automatisch gespeichert wurde. Sie verdeckte gelegentlich genau den Text, an dem man arbeitete. Jetzt läuft beim Speichern oben ein schmaler Fortschrittsbalken durch. Das Symbol für die Verbindung zum Server, das viele für eine WLAN-Anzeige hielten, ist in eine Anzeige übergegangen, die den Verbindungsstatus mit den Avataren der Mitbearbeitenden zusammenfasst: Ein Punkt zeigt an, dass gemeinsames Bearbeiten läuft, bei einer Unterbrechung erscheint in Rot „Offline“. Dazu kommt ein Button, der ausgewählten Text als Code markiert; in technischen Notizen ging das bisher nur über Codeblöcke oder Markdown-Zeichen, die man kennen musste.
 
 ## Quellen
 

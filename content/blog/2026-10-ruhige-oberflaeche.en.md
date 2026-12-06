@@ -6,6 +6,7 @@ description: "OpenCloud used to have a dark top bar, and frames and spacing surr
 themen: [OpenCloud, UX, a11y]
 image: images/posts/ruhige-oberflaeche.svg
 slug: calmer-interface
+aliases: [/2026/10/calmer-interface/]
 ---
 
 If you work with a file store every day, you look at file names, not at frames, colored areas and bars. Every element that competes for attention costs a brief moment of orientation, and over a hundred actions a day that adds up. OpenCloud also got a concrete piece of feedback: users overlooked the “New” button or took it for a navigation item, because the dark top bar and the frame around the content visually tied it to the navigation. In editors the top bar felt too tall, even though it was barely taller than OneDrive's; the heavy color made it look bigger. Over several releases this led to a series of changes that all point in the same direction.

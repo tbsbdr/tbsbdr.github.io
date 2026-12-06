@@ -6,6 +6,7 @@ description: "The OpenCloud web UI showed files as tiles on some pages and as a 
 themen: [OpenCloud, UX]
 image: images/posts/kachelansicht.en.svg
 slug: tile-view
+aliases: [/2025/12/tile-view/]
 ---
 
 When you're looking for a file, you often recognize it faster by how it looks than by its name: the photo from the construction site, the slide with the blue title image, the PDF with the supplier's logo. A table shows size, modification date and sharing status instead, which you don't need in that moment. OpenCloud had a tile view for a while, but only on some pages and not as the default. Switching from your own files to “Shared with me” dropped you into a table, and so did a look into the trash bin. The issue about unifying this describes it from the users' point of view: switching from tiles to a table breaks the rhythm and forces you to reorient yourself.

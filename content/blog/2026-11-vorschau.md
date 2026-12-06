@@ -6,6 +6,7 @@ description: "OpenCloud will keine Fotoverwaltung sein, Fotos sollen sich aber o
 themen: [OpenCloud, UX]
 image: images/posts/vorschau.svg
 slug: vorschau
+aliases: [/2026/11/vorschau/]
 ---
 
 Ein iPhone speichert Fotos standardmäßig als HEIC. Wer so ein Foto in einen Projektordner legt, etwa das Bild einer Whiteboard-Skizze oder eines Schadens auf der Baustelle, erwartet, dass die Kollegen es mit einem Klick sehen. Bis OpenCloud 9.0.0 blieb für solche Dateien nur der Download. Das Issue dazu stammt vom April 2025 und lautet knapp: HEIC-Bilder haben kein Vorschaubild, lassen sich nicht anzeigen, man kann sie nur herunterladen. Und manches E-Book öffnete sich gar nicht: Begann es mit einer Bildseite, drehte sich im Reader endlos die Ladeanzeige.
@@ -14,7 +15,7 @@ Ein iPhone speichert Fotos standardmäßig als HEIC. Wer so ein Foto in einen Pr
 
 Das Scope-Dokument von OpenCloud ist bei Fotos eindeutig. Im Fokus stehen Office-Dokumente, PDFs und Textformate. Mediendateien, also Audio, Video und Fotos, stehen ausdrücklich nicht im Fokus: Man kann sie ablegen, aber OpenCloud will ihre Verwaltung nicht optimieren. Für Fotos verweist das Dokument auf Immich, für Videos auf Jellyfin. Daran ändern die Releases 9.0.0 bis 9.2.0 nichts. Alben, Gesichtserkennung oder eine Zeitleiste kommen nicht dazu.
 
-Die Grenze verläuft beim Öffnen. Ein Foto, ein Video oder ein Buch, das jemand in einen Ordner legt, gehört dort zu einem Vorgang, und wer den Vorgang bearbeitet, will die Datei ansehen. Dafür soll man weder etwas herunterladen noch vorher ein Format umwandeln müssen.
+Die Grenze verläuft beim Öffnen. Ein Foto, ein Video oder ein Buch, das jemand in einen Ordner legt, gehört dort zu einem Vorgang und wer den Vorgang bearbeitet, will die Datei ansehen. Dafür soll man weder etwas herunterladen noch vorher ein Format umwandeln müssen.
 
 ## HEIC, HEIF und AVIF mit imagor
 
@@ -22,11 +23,11 @@ Seit 9.0.0 öffnet die Vorschau-App HEIC-, HEIF- und AVIF-Dateien, einschließli
 
 Standardmäßig ist das aus. Das OpenCloud-Image enthält bewusst keinen HEIC-Decoder; im Issue wurde als Grund die Lizenzlage des Formats genannt. Der eingebaute Generator liest JPEG, PNG, GIF, BMP, TIFF und WebP. Möglich wurde die Erweiterung durch eine neue Thumbnail-Architektur in 9.0.0: Der webdav-Dienst schickt das Bild an einen Generator und bekommt das verkleinerte Bild zurück. Dieser Generator kann der eingebaute Dienst sein oder ein [imagor](https://github.com/cshum/imagor), der dieselbe Schnittstelle spricht.
 
-In einer Installation mit opencloud-compose genügt es, `thumbnails/imagor.yml` an die Variable `COMPOSE_FILE` in der `.env` anzuhängen und `docker compose up -d` auszuführen. Das Modul startet imagor in einem internen Netz ohne Internetzugang und setzt zwei Werte: `WEBDAV_THUMBNAILS_GENERATOR_URL` zeigt auf imagor, `OC_THUMBNAILS_ADDITIONAL_SOURCE_TYPES` nennt die zusätzlichen Formate. Wer OpenCloud anders betreibt, setzt diese beiden Variablen selbst. Vorschaubilder entstehen beim ersten Aufruf, also auch für HEIC-Dateien, die schon vorher hochgeladen wurden.
+In einer Installation mit opencloud-compose genügt es, `thumbnails/imagor.yml` an die Variable `COMPOSE_FILE` in der `.env` anzuhängen und `docker compose up -d` auszuführen. Das Modul startet imagor in einem internen Netz ohne Internetzugang und setzt 2 Werte: `WEBDAV_THUMBNAILS_GENERATOR_URL` zeigt auf imagor, `OC_THUMBNAILS_ADDITIONAL_SOURCE_TYPES` nennt die zusätzlichen Formate. Wer OpenCloud anders betreibt, setzt diese beiden Variablen selbst. Vorschaubilder entstehen beim ersten Aufruf, also auch für HEIC-Dateien, die schon vorher hochgeladen wurden.
 
-{{< figure src="/images/posts/vorschau/heic-ohne-imagor.png" width="680" alt="Kachelansicht des Ordners „Site North“ mit vier Dateien IMG_4711.HEIC bis IMG_4714.HEIC. Statt Vorschaubildern zeigt jede Kachel nur ein allgemeines Bildsymbol." caption="Ohne imagor (Standard): HEIC-Dateien erscheinen nur mit Symbol (9.1.0)." >}}
+{{< figure src="/images/posts/vorschau/heic-ohne-imagor.png" width="680" alt="Kachelansicht des Ordners „Site North“ mit 4 Dateien IMG_4711.HEIC bis IMG_4714.HEIC. Statt Vorschaubildern zeigt jede Kachel nur ein allgemeines Bildsymbol." caption="Ohne imagor (Standard): HEIC-Dateien erscheinen nur mit Symbol (9.1.0)." >}}
 
-{{< figure src="/images/posts/vorschau/heic-mit-imagor.png" width="680" alt="Derselbe Ordner mit imagor als Generator: Die vier HEIC-Kacheln zeigen Vorschaubilder von Whiteboard-Skizzen, etwa einen Grundriss und eine Zeitleiste." caption="Mit thumbnails/imagor.yml: dieselben Dateien mit Vorschaubildern (9.1.0, Testbilder)." >}}
+{{< figure src="/images/posts/vorschau/heic-mit-imagor.png" width="680" alt="Derselbe Ordner mit imagor als Generator: Die 4 HEIC-Kacheln zeigen Vorschaubilder von Whiteboard-Skizzen, etwa einen Grundriss und eine Zeitleiste." caption="Mit thumbnails/imagor.yml: dieselben Dateien mit Vorschaubildern (9.1.0, Testbilder)." >}}
 
 Die Grenzen: Bilder über 7680 × 7680 Pixel verarbeitet der Generator nicht, Animationen mit mehr als 100 Bildern ebenfalls nicht. Beim eingebauten Generator sind das die Standardwerte von `THUMBNAILS_MAX_INPUT_WIDTH` und `THUMBNAILS_MAX_INPUT_HEIGHT`, im compose-Modul sind sie für imagor fest eingetragen. Hat der Server keinen Generator, der ein Format lesen kann, bietet OpenCloud die Datei wie bisher zum Download an, statt einen leeren Viewer zu öffnen. In Tresoren mit Ende-zu-Ende-Verschlüsselung hat der Server nur verschlüsselte Daten, dort dekodiert der Browser das Bild. HEIC zeigt in diesem Fall nur Safari an, andere Browser melden, dass sie die Datei nicht darstellen können.
 
@@ -34,7 +35,7 @@ Die Grenzen: Bilder über 7680 × 7680 Pixel verarbeitet der Generator nicht, An
 
 ## Live Photos, E-Books und mehr im Viewer
 
-Motion Photos von Android-Geräten spielt OpenCloud seit 8.0.0 ab. Mit 9.0.0 kamen Apple Live Photos dazu. Ein Live Photo besteht aus zwei Dateien, einem Standbild und einem `.mov`-Video, die über eine gemeinsame Kennung in den Metadaten zusammengehören. Ausgelesen wird diese Kennung bei der Indexierung durch Apache Tika ab Version 4. Das Standbild bekommt in der Dateiliste ein Abspielsymbol und spielt in der Kachelansicht, der Seitenleiste und der Vorschau ab. Das Video bleibt eine eigene Datei: Wer das Foto verschiebt, verschiebt das Video nicht mit. Die Standard-Sicherheitsrichtlinie des Proxys hat die Wiedergabe in 9.0.0 noch blockiert, erst seit 9.1.0 funktioniert sie ohne Anpassung.
+Motion Photos von Android-Geräten spielt OpenCloud seit 8.0.0 ab. Mit 9.0.0 kamen Apple Live Photos dazu. Ein Live Photo besteht aus 2 Dateien, einem Standbild und einem `.mov`-Video, die über eine gemeinsame Kennung in den Metadaten zusammengehören. Ausgelesen wird diese Kennung bei der Indexierung durch Apache Tika ab Version 4. Das Standbild bekommt in der Dateiliste ein Abspielsymbol und spielt in der Kachelansicht, der Seitenleiste und der Vorschau ab. Das Video bleibt eine eigene Datei: Wer das Foto verschiebt, verschiebt das Video nicht mit. Die Standard-Sicherheitsrichtlinie des Proxys hat die Wiedergabe in 9.0.0 noch blockiert, erst seit 9.1.0 funktioniert sie ohne Anpassung.
 
 Der EPUB-Reader hatte Vollbild, Suche und eine eigene Mobilansicht schon vor 9.0.0. In 9.1.0 wurde er überarbeitet. Auf dem Smartphone blättert man jetzt per Wischgeste, die Kapitelliste lässt sich ein- und ausblenden und zeigt verschachtelte Kapitel eingerückt. Bücher, die er nicht darstellen kann, zeigen eine Fehlermeldung statt der endlosen Ladeanzeige; beginnt ein Buch mit einer Bildseite, setzt der Reader bei der ersten darstellbaren Seite ein. Behoben wurden unter anderem falsch markierte Kapitel, eine Leseposition, die eine Seite zu früh wieder einsetzte, und Seitenumbrüche, die sich beim Öffnen der Seitenleiste verschoben.
 

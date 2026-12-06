@@ -2,19 +2,20 @@
 date: 2025-11-11
 title: "Darkmode"
 kicker: "OpenCloud · Dunkelmodus"
-description: "Seit OpenCloud 3.2.0 bringt das Standard-Theme eine dunkle Variante mit, die sich nach der Einstellung des Betriebssystems richtet oder im Konto fest gewählt wird. In 3.6.0 wird auch die Datumsauswahl dunkel, und mit 3.7.0 öffnet Collabora Dokumente im selben Modus wie OpenCloud. Wer dunkel arbeitet, wird beim Öffnen einer Tabelle oder beim Setzen eines Ablaufdatums nicht mehr von einer weißen Fläche geblendet."
+description: "Seit OpenCloud 3.2.0 bringt das Standard-Theme eine dunkle Variante mit, die sich nach der Einstellung des Betriebssystems richtet oder im Konto fest gewählt wird. In 3.6.0 wird auch die Datumsauswahl dunkel und mit 3.7.0 öffnet Collabora Dokumente im selben Modus wie OpenCloud. Wer dunkel arbeitet, wird beim Öffnen einer Tabelle oder beim Setzen eines Ablaufdatums nicht mehr von einer weißen Fläche geblendet."
 themen: [OpenCloud, UX, a11y]
 image: images/posts/dunkelmodus.svg
 slug: dunkelmodus
+aliases: [/2025/11/dunkelmodus/]
 ---
 
-Viele Menschen haben ihr Betriebssystem auf dunkel gestellt. Die einen arbeiten abends oder in schwach beleuchteten Räumen und empfinden helle Flächen als anstrengend. Für andere ist es keine Geschmacksfrage: Bei Lichtempfindlichkeit, Migräne oder manchen Sehbeeinträchtigungen ist ein großes weißes Fenster unangenehm oder macht längeres Arbeiten schwer. Aus anderen Programmen kennen diese Menschen eine dunkle Oberfläche, und sie erwarten sie auch in jedem neuen.
+Viele Menschen haben ihr Betriebssystem auf dunkel gestellt. Die einen arbeiten abends oder in schwach beleuchteten Räumen und empfinden helle Flächen als anstrengend. Für andere ist es keine Geschmacksfrage: Bei Lichtempfindlichkeit, Migräne oder manchen Sehbeeinträchtigungen ist ein großes weißes Fenster unangenehm oder macht längeres Arbeiten schwer. Aus anderen Programmen kennen diese Menschen eine dunkle Oberfläche und sie erwarten sie auch in jedem neuen.
 
-Ein dunkles Design hilft allerdings nur, wenn es durchgehalten wird. Eine dunkle Dateiliste, die beim Klick auf ein Kalenderfeld oder beim Öffnen eines Dokuments auf Weiß springt, kann für empfindliche Augen unangenehmer sein als eine durchgehend helle Oberfläche, weil das Auge sich bei jedem Wechsel neu einstellen muss. OpenCloud hat den Dunkelmodus deshalb in drei Schritten eingeführt, vom Rahmen der Anwendung bis in den Office-Editor.
+Ein dunkles Design hilft allerdings nur, wenn es durchgehalten wird. Eine dunkle Dateiliste, die beim Klick auf ein Kalenderfeld oder beim Öffnen eines Dokuments auf Weiß springt, kann für empfindliche Augen unangenehmer sein als eine durchgehend helle Oberfläche, weil das Auge sich bei jedem Wechsel neu einstellen muss. OpenCloud hat den Dunkelmodus deshalb in 3 Schritten eingeführt, vom Rahmen der Anwendung bis in den Office-Editor.
 
 ## Light, Dark oder System
 
-Mit OpenCloud 3.2.0 enthält das mitgelieferte Theme neben dem hellen ein dunkles Design (opencloud#1188). Unter Konto und dem Punkt „Theme“ stehen drei Optionen zur Wahl: „Auto (same as system)“, „Light Theme“ und „Dark Theme“. Voreingestellt ist die automatische Variante. Sie liest beim Laden der Seite aus, ob Betriebssystem oder Browser einen dunklen Modus bevorzugen, und wählt danach das passende Design. Wer nichts einstellt, bekommt also die Darstellung, die er von seinem Gerät gewohnt ist. Eine feste Wahl wird im Browser gespeichert und gilt damit für dieses Gerät, nicht für das Konto auf allen Geräten.
+Mit OpenCloud 3.2.0 enthält das mitgelieferte Theme neben dem hellen ein dunkles Design (opencloud#1188). Unter Konto und dem Punkt „Theme“ stehen 3 Optionen zur Wahl: „Auto (same as system)“, „Light Theme“ und „Dark Theme“. Voreingestellt ist die automatische Variante. Sie liest beim Laden der Seite aus, ob Betriebssystem oder Browser einen dunklen Modus bevorzugen, und wählt danach das passende Design. Wer nichts einstellt, bekommt also die Darstellung, die er von seinem Gerät gewohnt ist. Eine feste Wahl wird im Browser gespeichert und gilt damit für dieses Gerät, nicht für das Konto auf allen Geräten.
 
 {{< klickstrecke "Theme wählen" >}}
 
@@ -60,7 +61,7 @@ Weil der Modus beim Öffnen übergeben wird, wirkt ein Wechsel des Themes in Col
 
 Mit 3.7.0 stellt man einmal ein, ob man hell oder dunkel arbeiten will, oder überlässt es dem Betriebssystem. Die Wahl gilt dann in der Dateiliste, in den Dialogen und im Office-Dokument. Einschalten muss dafür niemand etwas: Betreiber, die das mitgelieferte Theme verwenden, bekommen den Dunkelmodus mit dem Update. Wer ein eigenes Theme pflegt, ergänzt einen dunklen Eintrag in der `theme.json`.
 
-Zwei Lücken bleiben. Der Kalender in Firefox ist weiterhin hell, und die feste Auswahl eines Themes gilt nur für den Browser, in dem sie getroffen wurde.
+2 Lücken bleiben. Der Kalender in Firefox ist weiterhin hell und die feste Auswahl eines Themes gilt nur für den Browser, in dem sie getroffen wurde.
 
 ## Quellen
 

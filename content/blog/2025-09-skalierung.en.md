@@ -6,6 +6,7 @@ description: "If you copied large amounts of data into OpenCloud or ran spaces w
 themen: [OpenCloud, Tech]
 image: images/posts/skalierung.svg
 slug: scaling
+aliases: [/2025/09/scaling/]
 ---
 
 In April 2025, an operator reported that after copying a larger amount of data, their OpenCloud kept one CPU core fully busy for days. Others confirmed the picture: about 200 GB copied directly into the file system, eight cores busy for hours, a log that kept scrolling every second. The issue is a good starting point for this look back because it shows what matters in operations. A system with few files and users behaves differently from one with millions of files and spaces where hundreds of people work. If you run OpenCloud, you should notice as little of that as possible. A large import should succeed without special knowledge, and when something hangs, you need measurements instead of guesses.

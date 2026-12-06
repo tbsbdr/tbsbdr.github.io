@@ -6,6 +6,7 @@ description: "OpenCloud ships Bleve as a built-in search index and supports Open
 themen: [OpenCloud, Tech]
 image: images/posts/suche-paritaet.svg
 slug: search-parity
+aliases: [/2026/10/search-parity/]
 ---
 
 A small organization starts OpenCloud with what comes along without extra services: Bleve, a search index that runs in the same process as everything else. When the installation grows, OpenSearch joins as a separate service with clustering and replication. The switch is meant to change operations and scaling, not what people find. If `report` found the file `Report.txt` yesterday, it should find it tomorrow too.

@@ -6,6 +6,7 @@ description: "OpenCloud keeps every version of a file so that any mistake can be
 themen: [OpenCloud, Tech, Sovereignty]
 image: images/posts/versionen-aufraeumen.en.svg
 slug: version-cleanup
+aliases: [/2026/11/version-cleanup/]
 ---
 
 As long as everyone kept their own copy of a document on their own computer and sent changes around as email attachments, the risk of a mistake was spread across many copies: if you accidentally deleted a paragraph, you only damaged your own file, while an older version existed somewhere else. Shared file stores have turned that around. Today a team works on a single file that counts as the source of truth. Because everyone relies on it, a mistake in it weighs more. An overwritten sheet, an accidentally emptied presentation or a wrong formula in a budget then hits everyone at once.

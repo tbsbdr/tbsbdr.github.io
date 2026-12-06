@@ -2,15 +2,16 @@
 date: 2026-12-05T12:00:00+01:00
 title: "Liebe Kolleginnen, eure E-Mails sind furchtbar, nutzt das hier"
 kicker: "Schreiben"
-description: "Viele Mails erzählen der Reihe nach und bringen die Bitte erst im letzten Absatz. Gelesen werden sie aber im Vorbeigehen: Im Schnitt kommen 117 Mails am Tag, die meisten bekommen weniger als eine Minute. Drei Regeln helfen: Betreff mit Handlung, im ersten Satz die Antwort oder Bitte, kurz bleiben. Wer eine fertige Mail umbauen will, findet unten meinen Claude-Skill „minto-umbau“."
+description: "Viele Mails erzählen der Reihe nach und bringen die Bitte erst im letzten Absatz. Gelesen werden sie aber im Vorbeigehen: Im Schnitt kommen 117 Mails am Tag, die meisten bekommen weniger als eine Minute. 3 Regeln helfen: Betreff mit Handlung, im ersten Satz die Antwort oder Bitte, kurz bleiben. Wer eine fertige Mail umbauen will, findet unten meinen Claude-Skill „minto-umbau“."
 themen: [Org]
 image: images/posts/bessere-emails.svg
 slug: bessere-emails
+aliases: [/2026/12/bessere-emails/]
 ---
 
 > **Direkt zum Skill:** [minto-umbau auf GitHub](https://github.com/tbsbdr/tbsbdr-helper-skills/tree/main/minto-umbau). Er stellt eure Mails nach dem Pyramidenprinzip um. Wie das funktioniert, steht [weiter unten](#skill-zum-umbauen).
 
-Liebe Kolleginnen und Kollegen, dieser Post ist für euch. Ich bekomme jeden Tag Mails, bei denen ich bis zum letzten Absatz lesen muss, um zu erfahren, was ich tun soll. Oft steht dort: „Könnt ihr mir bis Freitag Bescheid geben?“ Davor kommen drei Absätze Vorgeschichte.
+Liebe Kolleginnen und Kollegen, dieser Post ist für euch. Ich bekomme jeden Tag Mails, bei denen ich bis zum letzten Absatz lesen muss, um zu erfahren, was ich tun soll. Oft steht dort: „Könnt ihr mir bis Freitag Bescheid geben?“ Davor kommen 3 Absätze Vorgeschichte.
 
 Das ist kein Vorwurf. Wir haben in der Schule gelernt, Texte mit Einleitung, Hauptteil und Schluss zu schreiben, und genau so sehen viele Mails aus. Für einen Aufsatz passt das. Eine Mail liest niemand von vorn bis hinten.
 
@@ -40,11 +41,11 @@ Kabir Sehgal, ein ehemaliger Offizier der US Navy, empfiehlt in der Harvard Busi
 
 ## Kurz bleiben
 
-Todd Rogers und Jessica Lasky-Fink von der Harvard Kennedy School haben 7.002 Schulratsmitgliedern in den USA eine Umfrage geschickt, in zwei Fassungen: 127 Wörter und 49 Wörter. Auf die kurze Mail antworteten 4,8 Prozent, auf die lange 2,7 Prozent. Kürzer heißt hier: fast doppelt so viele Antworten. Mehr dazu steht in ihrem Buch „Writing for Busy Readers“.
+Todd Rogers und Jessica Lasky-Fink von der Harvard Kennedy School haben 7.002 Schulratsmitgliedern in den USA eine Umfrage geschickt, in 2 Fassungen: 127 Wörter und 49 Wörter. Auf die kurze Mail antworteten 4,8 Prozent, auf die lange 2,7 Prozent. Kürzer heißt hier: fast doppelt so viele Antworten. Mehr dazu steht in ihrem Buch „Writing for Busy Readers“.
 
-Zwei Faustregeln:
+2 Faustregeln:
 
-- Eine Bitte pro Mail. Zwei Bitten in einer Mail heißt oft, dass nur eine erledigt wird.
+- Eine Bitte pro Mail. 2 Bitten in einer Mail heißt oft, dass nur eine erledigt wird.
 - Was der Leser nicht für seine Antwort braucht, fliegt raus oder kommt in einen Anhang.
 
 ## Vorher und nachher
@@ -53,7 +54,7 @@ Eine erfundene Mail, wie sie so oder ähnlich jeden Tag verschickt wird:
 
 > **Betreff:** Projekt Atlas
 >
-> Hallo zusammen, wie ihr wisst, haben wir im Oktober mit der Migration der Dateiablage begonnen. Anfangs lief alles nach Plan, im November hat sich aber gezeigt, dass der Altbestand mit etwa 4 TB doppelt so groß ist wie geschätzt. Wir haben zwei Optionen geprüft: eine zweite Migrationswelle im Januar, die das Projektende um einen Monat verschieben würde, oder zusätzliche Kapazität beim Dienstleister für 3.000 Euro. Ich würde die zweite Option vorschlagen. Könnt ihr mir bis Freitag Bescheid geben, ob das okay ist?
+> Hallo zusammen, wie ihr wisst, haben wir im Oktober mit der Migration der Dateiablage begonnen. Anfangs lief alles nach Plan, im November hat sich aber gezeigt, dass der Altbestand mit etwa 4 TB doppelt so groß ist wie geschätzt. Wir haben 2 Optionen geprüft: eine zweite Migrationswelle im Januar, die das Projektende um einen Monat verschieben würde, oder zusätzliche Kapazität beim Dienstleister für 3.000 Euro. Ich würde die zweite Option vorschlagen. Könnt ihr mir bis Freitag Bescheid geben, ob das okay ist?
 {.mail}
 
 Dieselbe Mail, umgebaut:
@@ -72,7 +73,7 @@ Der Inhalt ist derselbe. Neu sind nur die Reihenfolge und der Betreff. Die Bitte
 - Sagt der Betreff, was zu tun ist und bis wann?
 - Steht die Bitte oder Antwort im ersten Satz?
 - Kommt die Mail mit einer Bitte aus?
-- Würde der Empfänger sie verstehen, wenn er nur die ersten zwei Zeilen liest?
+- Würde der Empfänger sie verstehen, wenn er nur die ersten 2 Zeilen liest?
 - Steht am Ende, wer was bis wann tut?
 
 ## Skill zum Umbauen

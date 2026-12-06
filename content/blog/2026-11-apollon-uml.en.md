@@ -6,6 +6,7 @@ description: "Class diagrams, workflows and business processes are rarely create
 themen: [OpenCloud, UX]
 image: images/posts/apollon-uml.svg
 slug: apollon-uml
+aliases: [/2026/11/apollon-uml/]
 ---
 
 A diagram is rarely the work of a single person. The class model for a new module takes shape in a meeting where three developers argue about where a relationship belongs. A business department draws the ordering process after sorting out with purchasing and accounting who approves what and when. In a seminar, students model a use case diagram in groups. Still, the result often ends up somewhere only one person can comfortably work on it.

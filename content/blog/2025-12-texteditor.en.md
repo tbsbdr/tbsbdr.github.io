@@ -6,6 +6,7 @@ description: "Many files in a shared storage are plain text: notes, minutes, how
 themen: [OpenCloud, UX]
 image: images/posts/texteditor.svg
 slug: text-editor
+aliases: [/2025/12/text-editor/]
 ---
 
 Much of what teams store is text without layout: the minutes of the Monday meeting, a checklist for new colleagues, notes from a customer call, a `docker-compose.yml` or an `.env` file. Starting an office application for files like these is overkill. Downloading them, editing locally and uploading them again is tedious and creates copies, and later nobody knows which one is current. That's why OpenCloud ships a text editor that runs in the browser and changes files where they are. With 4.1.0 it has matured in several places.

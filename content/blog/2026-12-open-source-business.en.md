@@ -6,6 +6,7 @@ description: "How do you sell software anyone can download for free, and why doe
 themen: [Org, Tech]
 image: images/posts/open-source-business.svg
 slug: open-source-business
+aliases: [/2026/12/open-source-business/]
 ---
 
 Anyone can download the code of an open source project for free. So how do you sell it? Companies pay for what they need on top: someone who fixes bugs and closes security holes, runs the product if they want, and is accountable for it under contract.

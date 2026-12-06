@@ -2,13 +2,14 @@
 date: 2025-12-17
 title: "Löschen ohne Risiko"
 kicker: "OpenCloud · Papierkorb"
-description: "Wer aufräumt, löscht zügig und erwischt dabei manchmal die falsche Datei. Seit OpenCloud 3.7.0 hat die Meldung nach dem Löschen eine Schaltfläche „Undo“, und für einige Sekunden holt auch Strg+Z (am Mac ⌘+Z) die Dateien zurück. Seit 3.0.0 lässt sich direkt in der Bildvorschau und im Editor löschen, seit 3.2.0 zeigt die Übersicht der Papierkörbe, wo überhaupt etwas liegt, und leert sie auf Wunsch einzeln. Endgültig weg ist etwas erst, wenn man den Papierkorb leert und das noch einmal bestätigt."
+description: "Wer aufräumt, löscht zügig und erwischt dabei manchmal die falsche Datei. Seit OpenCloud 3.7.0 hat die Meldung nach dem Löschen eine Schaltfläche „Undo“ und für einige Sekunden holt auch Strg+Z (am Mac ⌘+Z) die Dateien zurück. Seit 3.0.0 lässt sich direkt in der Bildvorschau und im Editor löschen, seit 3.2.0 zeigt die Übersicht der Papierkörbe, wo überhaupt etwas liegt, und leert sie auf Wunsch einzeln. Endgültig weg ist etwas erst, wenn man den Papierkorb leert und das noch einmal bestätigt."
 themen: [OpenCloud, UX]
 image: images/posts/papierkorb.svg
 slug: papierkorb
+aliases: [/2025/12/papierkorb/]
 ---
 
-Wer Urlaubsfotos sortiert, klickt sich durch Hunderte Bilder und behält die besten. Wer einen Projektordner aufräumt, wirft alte Entwürfe weg. In beiden Fällen ist man schnell, und gerade dann passiert es, dass das falsche Bild verschwindet oder der Ordner, den die Kollegin noch braucht. Dateien landen in OpenCloud zwar im Papierkorb und lassen sich von dort wiederherstellen, aber erst nach einem Umweg: In der Seitenleiste „Deleted files“ öffnen, den richtigen Space wählen, die Datei suchen, wiederherstellen und zurück zum Ordner. Wer das ein paarmal gemacht hat, löscht vorsichtiger. Er klickt langsamer, fragt lieber nach oder lässt die alten Dateien liegen.
+Wer Urlaubsfotos sortiert, klickt sich durch Hunderte Bilder und behält die besten. Wer einen Projektordner aufräumt, wirft alte Entwürfe weg. In beiden Fällen ist man schnell und gerade dann passiert es, dass das falsche Bild verschwindet oder der Ordner, den die Kollegin noch braucht. Dateien landen in OpenCloud zwar im Papierkorb und lassen sich von dort wiederherstellen, aber erst nach einem Umweg: In der Seitenleiste „Deleted files“ öffnen, den richtigen Space wählen, die Datei suchen, wiederherstellen und zurück zum Ordner. Wer das ein paarmal gemacht hat, löscht vorsichtiger. Er klickt langsamer, fragt lieber nach oder lässt die alten Dateien liegen.
 
 {{< klickstrecke "Der alte Umweg über „Deleted files“" >}}
 
@@ -18,7 +19,7 @@ Wer Urlaubsfotos sortiert, klickt sich durch Hunderte Bilder und behält die bes
 
 {{< schritt src="/images/posts/papierkorb/umweg-3-kontextmenue.png" alt="Kontextmenü der gelöschten Datei mit den Einträgen „Delete“ und „Restore“." >}}Im Kontextmenü „Restore“ wählen.{{< /schritt >}}
 
-{{< schritt src="/images/posts/papierkorb/umweg-4-wiederhergestellt.png" alt="Leerer Papierkorb „This trash bin is empty“ und die Meldung „Draft-old.jpg was restored successfully“." >}}Die Datei ist zurück, und man muss selbst wieder zum Ordner navigieren (OpenCloud 4.1.0).{{< /schritt >}}
+{{< schritt src="/images/posts/papierkorb/umweg-4-wiederhergestellt.png" alt="Leerer Papierkorb „This trash bin is empty“ und die Meldung „Draft-old.jpg was restored successfully“." >}}Die Datei ist zurück und man muss selbst wieder zum Ordner navigieren (OpenCloud 4.1.0).{{< /schritt >}}
 
 {{< /klickstrecke >}}
 
@@ -26,21 +27,21 @@ Seit 3.0.0 haben mehrere Rolling Releases die Bedingungen fürs Löschen verbess
 
 ## Löschen in Vorschau und Apps
 
-Bis Version 3.0.0 musste man zum Löschen eine geöffnete Datei schließen, sie in der Dateiliste wiederfinden und dort löschen. Wer Fotos sortiert, verliert dabei den Vergleich mit dem vorigen Bild, und in einer langen Liste erwischt man leicht die Nachbardatei. Der Vorschlag, direkt in der Vorschau zu löschen, kam aus der Community. Seit 3.0.0 gibt es „Delete“ im Kontextmenü der oberen Leiste jeder App, in den Aktionen der rechten Seitenleiste und in der Bildvorschau als Schaltfläche in der Steuerleiste. Dort reicht auch die Tastatur: Entf, Strg+Rücktaste oder am Mac ⌘+Rücktaste schieben das angezeigte Bild in den Papierkorb, und die Vorschau zeigt das nächste Bild. Man darf die Datei dafür allerdings löschen. Fehlt dieses Recht, erscheint die Schaltfläche nicht.
+Bis Version 3.0.0 musste man zum Löschen eine geöffnete Datei schließen, sie in der Dateiliste wiederfinden und dort löschen. Wer Fotos sortiert, verliert dabei den Vergleich mit dem vorigen Bild und in einer langen Liste erwischt man leicht die Nachbardatei. Der Vorschlag, direkt in der Vorschau zu löschen, kam aus der Community. Seit 3.0.0 gibt es „Delete“ im Kontextmenü der oberen Leiste jeder App, in den Aktionen der rechten Seitenleiste und in der Bildvorschau als Schaltfläche in der Steuerleiste. Dort reicht auch die Tastatur: Entf, Strg+Rücktaste oder am Mac ⌘+Rücktaste schieben das angezeigte Bild in den Papierkorb und die Vorschau zeigt das nächste Bild. Man darf die Datei dafür allerdings löschen. Fehlt dieses Recht, erscheint die Schaltfläche nicht.
 
 {{< figure src="/images/posts/papierkorb/vorschau-steuerleiste.png" width="470" alt="Steuerleiste der Bildvorschau: Blättern, „5 of 12“, Ansichts- und Zoom-Knöpfe, Drehen und rechts das Papierkorb-Symbol, rot eingerahmt." caption="In der Bildvorschau sitzt „Löschen“ als Papierkorb-Symbol rechts in der Steuerleiste (Rahmen nachträglich eingezeichnet)." >}}
 
-{{< video src="/images/posts/papierkorb/vorschau-entf.mp4" poster="/images/posts/papierkorb/vorschau-entf-poster.png" >}}In der Vorschau löscht Entf das angezeigte Bild, und sofort erscheint das nächste. Die eingeblendete Taste ist für das Video ergänzt (OpenCloud 4.1.0).{{< /video >}}
+{{< video src="/images/posts/papierkorb/vorschau-entf.mp4" poster="/images/posts/papierkorb/vorschau-entf-poster.png" >}}In der Vorschau löscht Entf das angezeigte Bild und sofort erscheint das nächste. Die eingeblendete Taste ist für das Video ergänzt (OpenCloud 4.1.0).{{< /video >}}
 
-Eine Ausnahme gilt für Dokumente, die gerade in Collabora geöffnet sind. Sie sind gesperrt, und der Versuch, sie zu löschen, schlug bisher mit einer Fehlermeldung fehl. Seit 3.7.0 ist „Delete“ bei einer einzelnen gesperrten Datei ausgegraut, und ein Tooltip sagt warum: „Datei kann nicht gelöscht werden, da sie momentan gesperrt ist.“ Ein Nutzer hatte das gemeldet, nachdem er aus dem Tab-Menü von Collabora heraus löschen wollte.
+Eine Ausnahme gilt für Dokumente, die gerade in Collabora geöffnet sind. Sie sind gesperrt und der Versuch, sie zu löschen, schlug bisher mit einer Fehlermeldung fehl. Seit 3.7.0 ist „Delete“ bei einer einzelnen gesperrten Datei ausgegraut und ein Tooltip sagt warum: „Datei kann nicht gelöscht werden, da sie momentan gesperrt ist.“ Ein Nutzer hatte das gemeldet, nachdem er aus dem Tab-Menü von Collabora heraus löschen wollte.
 
 ## Undo nach dem Löschen
 
-Nach dem Löschen meldet OpenCloud, dass etwa „Urlaub-017.jpg“ in den Papierkorb verschoben wurde. In dieser Meldung steht seit 3.7.0 die Schaltfläche „Undo“. Ein Klick stellt die Dateien an ihrem alten Ort wieder her, und im geöffneten Ordner erscheinen sie ohne Neuladen. Solange die Meldung sichtbar ist, also sieben Sekunden lang, funktioniert auch Strg+Z oder ⌘+Z. Das gilt auch, wenn man mehrere Dateien auf einmal gelöscht hat. Damit verhält sich OpenCloud wie der Dateimanager des eigenen Rechners. Der Wunsch kam aus dem Alltag: Wer Fotos durchsieht und dabei eines zu viel löscht, will nicht erst in den Papierkorb navigieren. In 4.1.0 kamen zwei Korrekturen dazu. Seitdem lässt sich dieselbe Löschung nicht mehr zweimal zurücknehmen, und auch in Projekt-Spaces erscheint die zurückgeholte Datei sofort wieder in der Liste.
+Nach dem Löschen meldet OpenCloud, dass etwa „Urlaub-017.jpg“ in den Papierkorb verschoben wurde. In dieser Meldung steht seit 3.7.0 die Schaltfläche „Undo“. Ein Klick stellt die Dateien an ihrem alten Ort wieder her und im geöffneten Ordner erscheinen sie ohne Neuladen. Solange die Meldung sichtbar ist, also 7 Sekunden lang, funktioniert auch Strg+Z oder ⌘+Z. Das gilt auch, wenn man mehrere Dateien auf einmal gelöscht hat. Damit verhält sich OpenCloud wie der Dateimanager des eigenen Rechners. Der Wunsch kam aus dem Alltag: Wer Fotos durchsieht und dabei eines zu viel löscht, will nicht erst in den Papierkorb navigieren. In 4.1.0 kamen 2 Korrekturen dazu. Seitdem lässt sich dieselbe Löschung nicht mehr 2-mal zurücknehmen und auch in Projekt-Spaces erscheint die zurückgeholte Datei sofort wieder in der Liste.
 
 {{< video src="/images/posts/papierkorb/rueckgaengig.mp4" poster="/images/posts/papierkorb/rueckgaengig-poster.png" >}}„Vacation-017.jpg“ markieren und löschen, in der Meldung „Undo“ klicken: Die Datei steht ohne Neuladen wieder in der Liste. Die Klickziele sind für das Video rot hervorgehoben (OpenCloud 4.1.0).{{< /video >}}
 
-{{< video src="/images/posts/papierkorb/mehrere-cmd-z.mp4" poster="/images/posts/papierkorb/mehrere-cmd-z-poster.png" >}}Drei Fotos löschen, dann ⌘+Z drücken, solange die Meldung „3 items were moved to trash bin“ zu sehen ist: Alle drei sind zurück (OpenCloud 4.1.0).{{< /video >}}
+{{< video src="/images/posts/papierkorb/mehrere-cmd-z.mp4" poster="/images/posts/papierkorb/mehrere-cmd-z-poster.png" >}}3 Fotos löschen, dann ⌘+Z drücken, solange die Meldung „3 items were moved to trash bin“ zu sehen ist: Alle 3 sind zurück (OpenCloud 4.1.0).{{< /video >}}
 
 Die Funktion hat Grenzen. Sie steht im persönlichen Bereich und in Projekt-Spaces zur Verfügung, aber nicht in Ordnern, die andere mit einem geteilt haben. Auf Servern ohne Papierkorb fehlt sie ebenfalls. Ist die Meldung verschwunden, liegen die Dateien weiter im Papierkorb ihres Spaces und lassen sich über „Deleted files“ und „Restore“ zurückholen.
 
@@ -48,15 +49,15 @@ Die Funktion hat Grenzen. Sie steht im persönlichen Bereich und in Projekt-Spac
 
 Unter „Deleted files“ hat jeder Space seinen eigenen Papierkorb. Wer in vielen Spaces mitarbeitet, sah dort bis 3.2.0 eine lange Liste und musste jeden Eintrag öffnen, um herauszufinden, ob überhaupt etwas darin lag. Mit 3.2.0 meldet der Server für jeden Space, ob sein Papierkorb gelöschte Elemente enthält, und die Übersicht zeigt das an. Oberhalb der Liste steht, wie viele Papierkörbe es insgesamt gibt und wie viele davon leer sind. In den Ansichtsoptionen lässt sich „Show empty trash bins“ abschalten, sodass nur noch die übrig bleiben, die etwas enthalten. Standardmäßig ist die Option eingeschaltet. In 4.1.0 bekam ein leerer Papierkorb zusätzlich ein eigenes Symbol, weil der bisherige kleine Farbunterschied kaum auffiel.
 
-{{< figure src="/images/posts/papierkorb/uebersicht-vorher-3.1.png" width="560" alt="OpenCloud 3.1.0: Liste der Papierkörbe Personal, Accounting, Engineering, Events, HR, Legal, Marketing, Sales, Support ohne Hinweis auf den Inhalt, darunter „9 trashes in total“." caption="Vorher (3.1.0): neun Papierkörbe, alle gleich, ob etwas darin liegt oder nicht." >}}
+{{< figure src="/images/posts/papierkorb/uebersicht-vorher-3.1.png" width="560" alt="OpenCloud 3.1.0: Liste der Papierkörbe Personal, Accounting, Engineering, Events, HR, Legal, Marketing, Sales, Support ohne Hinweis auf den Inhalt, darunter „9 trashes in total“." caption="Vorher (3.1.0): 9 Papierkörbe, alle gleich, ob etwas darin liegt oder nicht." >}}
 
-{{< figure src="/images/posts/papierkorb/uebersicht-nachher-3.2.png" width="560" alt="OpenCloud 3.2.0: dieselbe Liste mit Papierkorb-Symbolen in der Spalte „Actions“, bei Events, Marketing und Sales dunkel, darunter „9 trash bins in total (including 6 empty)“." caption="Nachher (3.2.0): Volle Papierkörbe sind erkennbar, und unter der Liste steht „9 trash bins in total (including 6 empty)“." >}}
+{{< figure src="/images/posts/papierkorb/uebersicht-nachher-3.2.png" width="560" alt="OpenCloud 3.2.0: dieselbe Liste mit Papierkorb-Symbolen in der Spalte „Actions“, bei Events, Marketing und Sales dunkel, darunter „9 trash bins in total (including 6 empty)“." caption="Nachher (3.2.0): Volle Papierkörbe sind erkennbar und unter der Liste steht „9 trash bins in total (including 6 empty)“." >}}
 
 {{< klickstrecke "Nur volle Papierkörbe anzeigen" >}}
 
 {{< schritt src="/images/posts/papierkorb/ansicht-1-optionen.png" alt="Geöffnete Ansichtsoptionen über der Liste der Papierkörbe mit dem eingeschalteten Schalter „Show empty trash bins“." >}}Das Zahnrad öffnet die Ansichtsoptionen mit dem Schalter „Show empty trash bins“.{{< /schritt >}}
 
-{{< schritt src="/images/posts/papierkorb/ansicht-2-nur-volle.png" alt="Liste mit nur noch zwei Papierkörben, Events und Sales, darunter „9 trash bins in total (including 7 empty)“." >}}Ausgeschaltet bleiben nur die Papierkörbe übrig, die etwas enthalten. Leere tragen seit 4.1.0 ein eigenes, helles Symbol (OpenCloud 4.1.0).{{< /schritt >}}
+{{< schritt src="/images/posts/papierkorb/ansicht-2-nur-volle.png" alt="Liste mit nur noch 2 Papierkörben, Events und Sales, darunter „9 trash bins in total (including 7 empty)“." >}}Ausgeschaltet bleiben nur die Papierkörbe übrig, die etwas enthalten. Leere tragen seit 4.1.0 ein eigenes, helles Symbol (OpenCloud 4.1.0).{{< /schritt >}}
 
 {{< /klickstrecke >}}
 

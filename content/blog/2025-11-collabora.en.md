@@ -6,6 +6,7 @@ description: "If you work with Collabora in OpenCloud, making a copy or a PDF us
 themen: [OpenCloud, UX]
 image: images/posts/collabora.svg
 slug: collabora
+aliases: [/2025/11/collabora/]
 ---
 
 A quote is rarely written in one go. You open last time's template, change the customer and line items, save it under a new name and finally send out a PDF. In OpenCloud with Collabora, each of these steps used to be a small detour: create the copy in the file list beforehand, download the document and convert it locally for the PDF, or hunt for the right app in the file list. For people who spend half the day in documents, that adds up to a lot of clicks that have nothing to do with the actual work. Releases 3.0.0 through 3.7.0 removed several of these detours.

@@ -6,6 +6,7 @@ description: "Between 5.2.0 and 6.2.0, OpenCloud cleaned up the paths through it
 themen: [OpenCloud, UX]
 image: images/posts/navigation.svg
 slug: navigation
+aliases: [/2026/05/navigation/]
 ---
 
 A large part of working with file storage has little to do with content. You look for the upload button, click through five folder levels to the same project folder for the third time that day, and get stuck in a deep path because the way one level up has vanished behind three dots. Each of these costs seconds. For people who don't use the interface every day, they are the points where they end up asking someone. OpenCloud aims to be usable without a manual, and releases 5.2.0 to 6.2.0 worked on exactly these points.

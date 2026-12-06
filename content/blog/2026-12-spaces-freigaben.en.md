@@ -6,6 +6,7 @@ description: "Many teams work in a folder that one person shared from their own 
 themen: [OpenCloud, Org, UX]
 image: images/posts/spaces-freigaben.svg
 slug: spaces-vs-shares
+aliases: [/2026/12/spaces-vs-shares/]
 ---
 
 A project folder often starts small. Anna creates a folder called “Offers” in her personal space and shares it with two colleagues. A year later, eight people work in it, templates and price lists live there, and the sales team links to the folder from its wiki. Then Anna moves to another company, IT deletes her account, and the folder is gone for everyone.

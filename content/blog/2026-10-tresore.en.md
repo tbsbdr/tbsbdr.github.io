@@ -6,6 +6,7 @@ description: "If you store files on a server, you also expose their contents to 
 themen: [OpenCloud, Sovereignty, Tech]
 image: images/posts/tresore.svg
 slug: vaults
+aliases: [/2026/10/vaults/]
 ---
 
 A self-hosted cloud solves one problem, but not every problem. If you run OpenCloud in-house, you know where the data lives and who maintains the servers. For the people using the cloud, that changes little: they still have to trust that nobody with access to the server, the storage or the backups opens their files. For most documents, that trust is appropriate. For research material and sources, health data, personnel files or client records, it often isn't enough. Anyone who wanted to store such files in the cloud anyway had to pack them into an encrypted archive and download, extract and re-upload it for every change.

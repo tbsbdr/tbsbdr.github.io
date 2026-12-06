@@ -6,6 +6,7 @@ description: "In a file store you often see nothing but names, initials and gray
 themen: [OpenCloud, UX]
 image: images/posts/profilbilder.svg
 slug: profile-pictures
+aliases: [/2025/07/profile-pictures/]
 ---
 
 If you want to share a folder with a colleague, you type her name into the search field and get a list. If three people in your organization are named Müller, the guessing starts: which email address, which department? The spaces overview looks similar. Twenty projects with similar names are only quick to tell apart if each one has an image you recognize. And an image that gets cropped badly on upload shows half a forehead or the sky above the office building.

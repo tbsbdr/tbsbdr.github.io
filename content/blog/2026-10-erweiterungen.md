@@ -2,16 +2,16 @@
 date: 2026-10-06
 title: "Schlanker Kern, viele Apps: Erweiterungen in OpenCloud"
 kicker: "OpenCloud · Erweiterungen"
-description: "Seit OpenCloud 6.0.0 gibt es zwei kleine Erweiterungen: einen Rechner in der Suchleiste und ein Pastebin zum Teilen von Textschnipseln per Link. Beide sind nicht im Kern, sondern werden über den App Store heruntergeladen und vom Admin installiert. Bis 8.1.0 hat sich das Fundament dafür geändert: Erweiterungen laden jetzt als ES-Module, alte AMD-Builds laufen seit 6.2.0 nicht mehr, und Admins sehen in den Einstellungen, welche Apps in welcher Version aktiv sind."
+description: "Seit OpenCloud 6.0.0 gibt es 2 kleine Erweiterungen: einen Rechner in der Suchleiste und ein Pastebin zum Teilen von Textschnipseln per Link. Beide sind nicht im Kern, sondern werden über den App Store heruntergeladen und vom Admin installiert. Bis 8.1.0 hat sich das Fundament dafür geändert: Erweiterungen laden jetzt als ES-Module, alte AMD-Builds laufen seit 6.2.0 nicht mehr und Admins sehen in den Einstellungen, welche Apps in welcher Version aktiv sind."
 themen: [OpenCloud, Tech]
 image: images/posts/erweiterungen.svg
 slug: erweiterungen
-aliases: [/2026/04/erweiterungen/]
+aliases: [/2026/10/erweiterungen/, /2026/04/erweiterungen/]
 ---
 
-Jede Organisation hat ihre Wünsche an eine Dateiablage. Die eine Abteilung möchte BPMN-Diagramme bearbeiten, die nächste GPX-Tracks auf einer Karte sehen, die IT will Logauszüge schnell an einen Dienstleister schicken. Jeder dieser Wünsche ist für sich vernünftig. Landet alles davon im Kern, muss jede Installation jede Funktion mittragen, jedes Update jede Funktion mittesten, und die Oberfläche wächst mit Menüpunkten, die die meisten nie brauchen.
+Jede Organisation hat ihre Wünsche an eine Dateiablage. Die eine Abteilung möchte BPMN-Diagramme bearbeiten, die nächste GPX-Tracks auf einer Karte sehen, die IT will Logauszüge schnell an einen Dienstleister schicken. Jeder dieser Wünsche ist für sich vernünftig. Landet alles davon im Kern, muss jede Installation jede Funktion mittragen, jedes Update jede Funktion mittesten und die Oberfläche wächst mit Menüpunkten, die die meisten nie brauchen.
 
-OpenCloud hat dafür eine Regel in seinem Produktumfang festgeschrieben: Wo es sinnvoll ist, andere Werkzeuge einzubinden, geschieht das über Erweiterungen, damit die Kernanwendung stabil und beherrschbar bleibt. Die offiziell gepflegten Erweiterungen liegen im Repository `opencloud-eu/web-extensions`, das sie selbst als Sammlung von Apps beschreibt, die „aus verschiedenen Gründen“ nicht im Haupt-Repository stehen. Jede hat ein eigenes Changelog und eine eigene Versionsnummer, alle stehen unter AGPL-3.0. Zwei kleine Beispiele kamen mit OpenCloud 6.0.0 vom 31. März 2026 dazu.
+OpenCloud hat dafür eine Regel in seinem Produktumfang festgeschrieben: Wo es sinnvoll ist, andere Werkzeuge einzubinden, geschieht das über Erweiterungen, damit die Kernanwendung stabil und beherrschbar bleibt. Die offiziell gepflegten Erweiterungen liegen im Repository `opencloud-eu/web-extensions`, das sie selbst als Sammlung von Apps beschreibt, die „aus verschiedenen Gründen“ nicht im Haupt-Repository stehen. Jede hat ein eigenes Changelog und eine eigene Versionsnummer, alle stehen unter AGPL-3.0. 2 kleine Beispiele kamen mit OpenCloud 6.0.0 vom 31. März 2026 dazu.
 
 ## Calculator in der Suchleiste
 
@@ -23,11 +23,11 @@ Ausgewertet wird mit der Bibliothek mathjs, und zwar in ihrer Variante nur für 
 
 {{< figure src="/images/posts/erweiterungen/durch-null.png" width="260" alt="Suchleiste mit „=1/0“, darunter im Bereich „Calculator“ die Meldung „Cannot divide by zero“." caption="Bei einer Division durch null meldet der Rechner einen Fehler." >}}
 
-Das ist wenig Code für eine kleine Bequemlichkeit, die man aus KRunner unter KDE oder aus der macOS-Suche kennt. Für den Kern wäre das zu wenig, als Erweiterung passt es: Wer sie nicht will, installiert sie nicht, und der Kern bleibt davon unberührt.
+Das ist wenig Code für eine kleine Bequemlichkeit, die man aus KRunner unter KDE oder aus der macOS-Suche kennt. Für den Kern wäre das zu wenig, als Erweiterung passt es: Wer sie nicht will, installiert sie nicht und der Kern bleibt davon unberührt.
 
 ## Pastebin
 
-Das Pastebin löst ein Alltagsproblem: Ein Konfigurationsausschnitt, ein Logauszug oder ein Stück Code soll an jemanden gehen, und Chat oder E-Mail zerlegen die Formatierung. Öffentliche Pastebin-Dienste sind dafür bequem, aber man gibt den Inhalt an einen fremden Anbieter.
+Das Pastebin löst ein Alltagsproblem: Ein Konfigurationsausschnitt, ein Logauszug oder ein Stück Code soll an jemanden gehen und Chat oder E-Mail zerlegen die Formatierung. Öffentliche Pastebin-Dienste sind dafür bequem, aber man gibt den Inhalt an einen fremden Anbieter.
 
 Die Erweiterung legt im App-Menü den Eintrag „Pastebin“ an. Dort gibt man einen optionalen Titel und einen oder mehrere Textblöcke mit Dateinamen ein. Beim Speichern legt die App im eigenen persönlichen Bereich unter `.space/pastebin/` einen Ordner mit Zeitstempel, Titel und der Endung `.pastebin` an, schreibt die Texte als Dateien hinein und erzeugt einen öffentlichen Link. Der Link landet direkt in der Zwischenablage. Wer ihn öffnet, sieht die Dateien mit Syntaxhervorhebung, kann einzelne Dateien kopieren, herunterladen und per Anker direkt auf eine Datei verlinken. Eine Liste „Your Pastebins“ zeigt die eigenen Einträge, die man dort bearbeiten oder löschen kann.
 
@@ -35,7 +35,7 @@ Die Erweiterung legt im App-Menü den Eintrag „Pastebin“ an. Dort gibt man e
 
 {{< schritt src="/images/posts/erweiterungen/pastebin-1-umschalter.png" alt="Geöffneter App-Umschalter mit Files, Text Editor, Pastebin und Calendar, Pastebin rot eingerahmt." >}}Im App-Umschalter „Pastebin“ öffnen.{{< /schritt >}}
 
-{{< schritt src="/images/posts/erweiterungen/pastebin-2-formular.png" alt="Formular „Your Pastebins / New“ mit Titel „nginx error“ und zwei Textblöcken nginx.conf und error.log, unten „Add file“ und der rot eingerahmte Knopf „Create Pastebin“." >}}Titel und Textblöcke mit Dateinamen eintragen, weitere Blöcke kommen über „Add file“ dazu.{{< /schritt >}}
+{{< schritt src="/images/posts/erweiterungen/pastebin-2-formular.png" alt="Formular „Your Pastebins / New“ mit Titel „nginx error“ und 2 Textblöcken nginx.conf und error.log, unten „Add file“ und der rot eingerahmte Knopf „Create Pastebin“." >}}Titel und Textblöcke mit Dateinamen eintragen, weitere Blöcke kommen über „Add file“ dazu.{{< /schritt >}}
 
 {{< schritt src="/images/posts/erweiterungen/pastebin-3-erstellt.png" alt="Ansicht „nginx error“ mit error.log und nginx.conf in Syntaxhervorhebung, rechts unten die Meldung „Pastebin created and link copied to clipboard!“ mit dem Link." >}}Nach „Create Pastebin“ liegt der öffentliche Link schon in der Zwischenablage (OpenCloud 6.0.0, Pastebin 1.0.0).{{< /schritt >}}
 
@@ -67,7 +67,7 @@ Mit 7.4.0 haben Admins eine Übersicht in den Admin-Einstellungen bekommen. Sie 
 
 Rechner und Pastebin sind nicht die einzigen neuen Erweiterungen dieses Jahres. Im Juli 2026 erschien ein BPMN-Editor auf Basis von bpmn-js, mit Eigenschaftsfenster, Minikarte und SVG-Export. Der Importer, der Dateien aus Google Drive, OneDrive und über öffentliche Links aus OpenCloud und Nextcloud übernimmt, steht seit August 2026 in Version 2.0.0 im App Store; er braucht einen eigenen Uppy-Companion-Server. Mit 8.1.0 kam Excalidraw als gemeinsames Whiteboard dazu, ebenfalls als Erweiterung. Es nutzt den Yjs-Dienst, den OpenCloud seit 8.0.0 für das gemeinsame Bearbeiten im Editor mitbringt; dazu gibt es einen eigenen Beitrag.
 
-Im Katalog stehen inzwischen auch Apps, die nicht aus dem OpenCloud-Repository stammen, etwa ein RSS-Reader, eine Notiz-App und eine Fotozeitleiste, die im September 2026 aufgenommen wurden. Für diese gelten die Angaben der jeweiligen Autoren. Ob eine Organisation den Rechner, das Pastebin oder ein Whiteboard anbietet, entscheidet so der Admin für die eigene Installation, und wer eine davon nicht braucht, hat sie auch nicht auf dem Server.
+Im Katalog stehen inzwischen auch Apps, die nicht aus dem OpenCloud-Repository stammen, etwa ein RSS-Reader, eine Notiz-App und eine Fotozeitleiste, die im September 2026 aufgenommen wurden. Für diese gelten die Angaben der jeweiligen Autoren. Ob eine Organisation den Rechner, das Pastebin oder ein Whiteboard anbietet, entscheidet so der Admin für die eigene Installation und wer eine davon nicht braucht, hat sie auch nicht auf dem Server.
 
 ## Quellen
 

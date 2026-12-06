@@ -6,6 +6,7 @@ description: "Arabic, Persian, Hebrew and Uyghur could be selected in OpenCloud,
 themen: [OpenCloud, a11y, UX]
 image: images/posts/right-to-left.svg
 slug: right-to-left
+aliases: [/2026/11/right-to-left/]
 ---
 
 Accessibility is usually about screen readers, contrast and keyboard navigation. But barriers also appear where an interface is built against its users' reading direction. Hundreds of millions of people read and write from right to left, in Arabic, Persian, Hebrew or Uyghur. For them, an interface built from left to right is more than a matter of taste: the eye looks for the start of a line on the wrong side, arrows point the wrong way, and the navigation sits where the eye looks last. Working with such an interface every day means constant translation, which costs concentration and leaves the impression that the software wasn't made for you.

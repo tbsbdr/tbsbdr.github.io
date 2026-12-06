@@ -2,16 +2,16 @@
 date: 2026-10-09
 title: "Ultraperformante Dateisuche mit Bleve und OpenSearch"
 kicker: "OpenCloud · Suche"
-description: "OpenCloud bringt mit Bleve einen eingebauten Suchindex mit und unterstützt für große Installationen OpenSearch. Bis 7.x lieferten beide für dieselbe Anfrage oft unterschiedliche Treffer. Seit 8.0.0 läuft jede Suchanfrage in über 300 Testfällen gegen beide Engines, mehr als 50 Fehler sind behoben, und ein offener Bericht im Code zeigt, was die Suche kann. Dazu kommt eine Korrektur, die beim Löschen oder Verschieben eines Ordners mit 100.000 Dateien den Speicherbedarf von Bleve von 1,2 GB auf 133 MB senkt."
+description: "OpenCloud bringt mit Bleve einen eingebauten Suchindex mit und unterstützt für große Installationen OpenSearch. Bis 7.x lieferten beide für dieselbe Anfrage oft unterschiedliche Treffer. Seit 8.0.0 läuft jede Suchanfrage in über 300 Testfällen gegen beide Engines, mehr als 50 Fehler sind behoben und ein offener Bericht im Code zeigt, was die Suche kann. Dazu kommt eine Korrektur, die beim Löschen oder Verschieben eines Ordners mit 100.000 Dateien den Speicherbedarf von Bleve von 1,2 GB auf 133 MB senkt."
 themen: [OpenCloud, Tech]
 image: images/posts/suche-paritaet.svg
 slug: suche-paritaet
-aliases: [/2026/09/suche-paritaet/]
+aliases: [/2026/10/suche-paritaet/, /2026/09/suche-paritaet/]
 ---
 
 Eine kleine Organisation startet OpenCloud mit dem, was ohne weitere Dienste mitkommt: Bleve, ein Suchindex, der im selben Prozess läuft wie der Rest. Wächst die Installation, kommt OpenSearch dazu, als eigener Dienst mit Clustering und Replikation. Der Wechsel soll Betrieb und Skalierung ändern, nicht das, was Menschen finden. Wer gestern mit `report` die Datei `Report.txt` gefunden hat, soll sie auch morgen finden.
 
-Bis 7.x war das nicht so. Beide Engines übersetzen die Suchsprache KQL in ihre eigenen Abfragen, und diese Übersetzungen waren über die Zeit auseinandergelaufen. Je nach Engine fehlten Treffer oder es gab einen Fehler.
+Bis 7.x war das nicht so. Beide Engines übersetzen die Suchsprache KQL in ihre eigenen Abfragen und diese Übersetzungen waren über die Zeit auseinandergelaufen. Je nach Engine fehlten Treffer oder es gab einen Fehler.
 
 ## Unterschiedliche Treffer je Engine
 
@@ -29,9 +29,9 @@ Der Pull Request, mit dem 8.0.0 die beiden Engines angleicht, beginnt mit einer 
 
 Ähnlich sah es bei Groß- und Kleinschreibung in Feldnamen und Werten aus (`type:File`, `hidden:TRUE`), bei `?` als Platzhalter, beim abschließenden Schrägstrich im Pfad und bei verneinten Gruppen in Bleve. Die Release Notes zählen für 8.0.0 mehr als 50 behobene Suchfehler, einige davon von Kunden gemeldet.
 
-Drei Bereiche fallen besonders auf. Die Suche im Pfad, also alles unterhalb eines Ordners, liefert in beiden Engines den Ordner und seinen Inhalt. Pfade unterscheiden in beiden Engines gleichermaßen Groß- und Kleinschreibung: `./Documents`, `./documents` und `./DOCUMENTS` sind drei verschiedene Ordner, und wer `Documents` löscht oder verschiebt, nimmt im Index auch dessen Inhalt mit.
+3 Bereiche fallen besonders auf. Die Suche im Pfad, also alles unterhalb eines Ordners, liefert in beiden Engines den Ordner und seinen Inhalt. Pfade unterscheiden in beiden Engines gleichermaßen Groß- und Kleinschreibung: `./Documents`, `./documents` und `./DOCUMENTS` sind 3 verschiedene Ordner und wer `Documents` löscht oder verschiebt, nimmt im Index auch dessen Inhalt mit.
 
-Der dritte Bereich ist Chinesisch. Ein Nutzer meldete im August, dass OpenSearch unter 7.4.0 chinesische Begriffe nicht fand, englische dagegen schon. Chinesisch kennt keine Leerzeichen zwischen Wörtern, OpenSearch zerlegt den Text deshalb in einzelne Schriftzeichen, und die Abfragen aus KQL passten nicht dazu. Seit 8.0.0 finden beide Engines `报告.txt` über den Namen und über Begriffe im Inhalt. Eine Grenze nennen die Entwickler selbst: Im Inhalt funktioniert ein Platzhalter neben einem einzelnen Zeichen, `Content:销*` findet also etwas, `Content:*销售*` mit zwei Zeichen dagegen nicht.
+Der dritte Bereich ist Chinesisch. Ein Nutzer meldete im August, dass OpenSearch unter 7.4.0 chinesische Begriffe nicht fand, englische dagegen schon. Chinesisch kennt keine Leerzeichen zwischen Wörtern, OpenSearch zerlegt den Text deshalb in einzelne Schriftzeichen und die Abfragen aus KQL passten nicht dazu. Seit 8.0.0 finden beide Engines `报告.txt` über den Namen und über Begriffe im Inhalt. Eine Grenze nennen die Entwickler selbst: Im Inhalt funktioniert ein Platzhalter neben einem einzelnen Zeichen, `Content:销*` findet also etwas, `Content:*销售*` mit 2 Zeichen dagegen nicht.
 
 ## Parity-Tests für Bleve und OpenSearch
 
@@ -51,7 +51,7 @@ Wird ein Ordner gelöscht, verschoben, wiederhergestellt oder endgültig entfern
 
 Seit 8.1.0 arbeiten Löschen, Verschieben, Wiederherstellen und endgültiges Entfernen den Ordner außerdem in Abschnitten von 20.000 Einträgen ab, statt alle auf einmal zu sammeln. Bei 100.000 Dateien sinkt die Spitze damit weiter auf 19 MB.
 
-Wichtig ist das, weil ein Speicherabsturz von Bleve den ganzen Prozess beendet. In der Docker-Installation läuft NATS im selben Container, und ein abgebrochener Schreibvorgang kann dort Daten beschädigen.
+Wichtig ist das, weil ein Speicherabsturz von Bleve den ganzen Prozess beendet. In der Docker-Installation läuft NATS im selben Container und ein abgebrochener Schreibvorgang kann dort Daten beschädigen.
 
 ## Reindex beim Update auf 8.0.0
 

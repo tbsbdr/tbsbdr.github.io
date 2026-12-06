@@ -6,6 +6,7 @@ description: "During uploads of ten thousand files, the OpenCloud web interface 
 themen: [OpenCloud, Tech]
 image: images/posts/upload-performance.svg
 slug: upload-performance
+aliases: [/2026/11/upload-performance/]
 ---
 
 It started with an issue from November: when you dragged a folder with ten thousand files into OpenCloud, the transfer ran through and was followed by a page that didn't respond for seconds, as if it had crashed. The network and server weren't the problem. The time was lost in the browser, in code that ran alongside the actual upload and whose cost grew quadratically, not linearly, with every additional file. None of the spots found in the end was an obvious bug. With a few dozen files they all ran unnoticed.

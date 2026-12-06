@@ -2,15 +2,16 @@
 date: 2025-11-25
 title: "Barrierefreiheitstests automatisiert"
 kicker: "OpenCloud · Barrierefreiheit"
-description: "Barrieren stecken meist in Kleinigkeiten wie einem Knopf ohne Namen oder einem Dialog, der nur mit der Maus geht. Zwischen OpenCloud 2.3.0 und 3.6.0 sind Pflichtfelder einheitlich markiert, Bildausschnitte und das neue „Open“-Menü per Tastatur bedienbar, und Betreiber können einen Link zu ihrer Erklärung zur Barrierefreiheit ins Benutzermenü setzen. Seit 3.6.0 lässt die Testumgebung der Weboberfläche keine Änderung mehr durch, bei der das Prüfwerkzeug axe einen Verstoß gegen WCAG 2.1 A/AA findet."
+description: "Barrieren stecken meist in Kleinigkeiten wie einem Knopf ohne Namen oder einem Dialog, der nur mit der Maus geht. Zwischen OpenCloud 2.3.0 und 3.6.0 sind Pflichtfelder einheitlich markiert, Bildausschnitte und das neue „Open“-Menü per Tastatur bedienbar und Betreiber können einen Link zu ihrer Erklärung zur Barrierefreiheit ins Benutzermenü setzen. Seit 3.6.0 lässt die Testumgebung der Weboberfläche keine Änderung mehr durch, bei der das Prüfwerkzeug axe einen Verstoß gegen WCAG 2.1 A/AA findet."
 themen: [OpenCloud, a11y]
 image: images/posts/barrierefreiheit.svg
 slug: barrierefreiheit
+aliases: [/2025/11/barrierefreiheit/]
 ---
 
-Wer mit Screenreader, Tastatur oder Vergrößerung arbeitet, merkt schnell, ob eine Software an ihn gedacht hat. Meist scheitert es an Kleinigkeiten. Ein Knopf, der nur aus einem Symbol besteht, wird als „Schaltfläche“ ohne Namen vorgelesen. Ein Formular verrät erst nach dem Absenden, welches Feld man hätte ausfüllen müssen. Ein Dialog zum Zuschneiden eines Bildes lässt sich nur mit der Maus bedienen. Für öffentliche Stellen kommt eine Pflicht hinzu: Nach der EU-Richtlinie 2016/2102 müssen ihre Websites und Anwendungen barrierefrei sein, und sie müssen eine Erklärung zur Barrierefreiheit veröffentlichen, die sagt, wie weit das gelingt und wo man Mängel melden kann.
+Wer mit Screenreader, Tastatur oder Vergrößerung arbeitet, merkt schnell, ob eine Software an ihn gedacht hat. Meist scheitert es an Kleinigkeiten. Ein Knopf, der nur aus einem Symbol besteht, wird als „Schaltfläche“ ohne Namen vorgelesen. Ein Formular verrät erst nach dem Absenden, welches Feld man hätte ausfüllen müssen. Ein Dialog zum Zuschneiden eines Bildes lässt sich nur mit der Maus bedienen. Für öffentliche Stellen kommt eine Pflicht hinzu: Nach der EU-Richtlinie 2016/2102 müssen ihre Websites und Anwendungen barrierefrei sein und sie müssen eine Erklärung zur Barrierefreiheit veröffentlichen, die sagt, wie weit das gelingt und wo man Mängel melden kann.
 
-OpenCloud hat sich vorgenommen, dass Barrierefreiheit zum Kern gehört und kein Nachtrag wird. In den Rolling Releases von 2.3.0 bis 3.6.0 zeigt sich das an drei Stellen: an Formularen und Bedienelementen, an einem Platz für die Erklärung und an Tests, die verhindern, dass neue Barrieren unbemerkt hineinkommen.
+OpenCloud hat sich vorgenommen, dass Barrierefreiheit zum Kern gehört und kein Nachtrag wird. In den Rolling Releases von 2.3.0 bis 3.6.0 zeigt sich das an 3 Stellen: an Formularen und Bedienelementen, an einem Platz für die Erklärung und an Tests, die verhindern, dass neue Barrieren unbemerkt hineinkommen.
 
 ## Pflichtfelder und Tastaturbedienung
 
@@ -26,7 +27,7 @@ Seit 3.0.0 lassen sich Space-Bilder und Profilbilder zuschneiden. Kurz nach der 
 
 Mit 3.1.0 hat das Kontextmenü für Dateien statt mehrerer Einträge „Open with...“ einen einzigen Eintrag „Open“, an dem ein Untermenü mit den passenden Apps hängt (web#820). In der Anforderung dazu stand ausdrücklich, dass das Untermenü per Tastatur und mit Screenreader bedienbar sein muss. Auf dem Desktop öffnet es sich deshalb nicht nur beim Überfahren mit der Maus, sondern auch, wenn der Eintrag den Tastaturfokus bekommt.
 
-{{< video src="/images/posts/barrierefreiheit/kontextmenue-tastatur.mp4" poster="/images/posts/barrierefreiheit/kontextmenue-tastatur-poster.png" >}}Kontextmenü nur mit der Tastatur: Mit Tab auf das Drei-Punkte-Menü von „Readme.txt“, Enter öffnet es, und sobald „Open with...“ den Fokus bekommt, klappt das Untermenü mit „Text Editor“ und „CollaboraOnline“ auf. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.7.0).{{< /video >}}
+{{< video src="/images/posts/barrierefreiheit/kontextmenue-tastatur.mp4" poster="/images/posts/barrierefreiheit/kontextmenue-tastatur-poster.png" >}}Kontextmenü nur mit der Tastatur: Mit Tab auf das Drei-Punkte-Menü von „Readme.txt“, Enter öffnet es und sobald „Open with...“ den Fokus bekommt, klappt das Untermenü mit „Text Editor“ und „CollaboraOnline“ auf. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.7.0).{{< /video >}}
 
 ## Link zur Barrierefreiheitserklärung
 
@@ -52,7 +53,7 @@ Einzelne Verbesserungen helfen wenig, wenn die nächste Änderung an anderer Ste
 
 Mit 3.5.0 wurden die Tests auf große Teile der Oberfläche ausgedehnt (web#1164): auf eigene Dateien und Spaces, geteilte Inhalte, Papierkorb, Suche, die rechte Seitenleiste mit Freigaben, Versionen und Aktivitäten, öffentliche Links, das Kontomenü und die Verwaltung von Benutzern, Gruppen und Spaces, dazu die Anmeldeseite. Der erste vollständige Durchlauf fand 13 kritische, 19 schwerwiegende und 6 geringe Verstöße. Am häufigsten waren Knöpfe ohne erkennbaren Namen, etwa das Stiftsymbol zum Umbenennen in der Dateiliste, Links ohne Text, leere Tabellenköpfe und fokussierbare Elemente, die für Screenreader ausgeblendet waren.
 
-In OpenCloud 3.6.0 sind diese Funde behoben. Knöpfe und Tabellenköpfe in der Dateiliste und in der Verwaltung haben jetzt Namen, die Avatar-Gruppen bei Freigaben lesen die Namen der Personen vor, und ein Ladekreisel ohne Beschriftung ist für Screenreader ausgeblendet (web#1296). Auf der Anmeldeseite tragen Benutzername und Passwort jetzt gültige `autocomplete`-Werte (opencloud#1588). Das hilft auch Passwortmanagern und Browsern beim Ausfüllen. Danach wurde die Testumgebung umgestellt: Bisher meldeten die Tests Verstöße nur, jetzt schlägt die Prüfung bei jedem Verstoß fehl (web#1319). Wer eine neue, von axe erkennbare Barriere in eine der geprüften Ansichten einbaut, kommt damit nicht mehr durch.
+In OpenCloud 3.6.0 sind diese Funde behoben. Knöpfe und Tabellenköpfe in der Dateiliste und in der Verwaltung haben jetzt Namen, die Avatar-Gruppen bei Freigaben lesen die Namen der Personen vor und ein Ladekreisel ohne Beschriftung ist für Screenreader ausgeblendet (web#1296). Auf der Anmeldeseite tragen Benutzername und Passwort jetzt gültige `autocomplete`-Werte (opencloud#1588). Das hilft auch Passwortmanagern und Browsern beim Ausfüllen. Danach wurde die Testumgebung umgestellt: Bisher meldeten die Tests Verstöße nur, jetzt schlägt die Prüfung bei jedem Verstoß fehl (web#1319). Wer eine neue, von axe erkennbare Barriere in eine der geprüften Ansichten einbaut, kommt damit nicht mehr durch.
 
 Automatische Prüfungen finden allerdings nur einen Teil der Probleme. Ob eine Reihenfolge beim Vorlesen sinnvoll ist, ob ein Ablauf mit Tastatur zügig gelingt oder ob eine Meldung verständlich ist, lässt sich so nicht feststellen. Die Tests ersetzen keine Prüfung mit Screenreader und Tastatur durch Menschen. Sie decken außerdem nur die Weboberfläche ab. Eingebundene Editoren wie Collabora bringen ihre eigene Barrierefreiheit mit.
 

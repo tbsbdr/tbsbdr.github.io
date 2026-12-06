@@ -6,6 +6,7 @@ description: "Since OpenCloud 6.0.0, there are two small extensions: a calculato
 themen: [OpenCloud, Tech]
 image: images/posts/erweiterungen.svg
 slug: extensions
+aliases: [/2026/10/extensions/]
 ---
 
 Every organization has its own wishes for a file platform. One department wants to edit BPMN diagrams, the next wants to see GPX tracks on a map, and IT wants to send log excerpts to a service provider quickly. Each of these wishes is reasonable on its own. If all of them end up in the core, every installation has to carry every feature, every update has to test every feature, and the interface grows menu items most people never need.

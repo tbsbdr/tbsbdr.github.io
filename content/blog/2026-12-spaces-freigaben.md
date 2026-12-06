@@ -6,23 +6,24 @@ description: "Viele Teams arbeiten in einem Ordner, den eine Person aus ihrem ei
 themen: [OpenCloud, Org, UX]
 image: images/posts/spaces-freigaben.svg
 slug: spaces-freigaben
+aliases: [/2026/12/spaces-freigaben/]
 ---
 
-Ein Projektordner beginnt oft klein. Anna legt in ihrem persönlichen Bereich einen Ordner „Angebote“ an und gibt ihn für zwei Kollegen frei. Ein Jahr später arbeiten acht Personen darin, Vorlagen und Preislisten liegen dort, und der Vertrieb verlinkt den Ordner in seinem Wiki. Dann wechselt Anna das Unternehmen, die IT löscht ihr Konto, und der Ordner ist für alle weg.
+Ein Projektordner beginnt oft klein. Anna legt in ihrem persönlichen Bereich einen Ordner „Angebote“ an und gibt ihn für 2 Kollegen frei. Ein Jahr später arbeiten 8 Personen darin, Vorlagen und Preislisten liegen dort und der Vertrieb verlinkt den Ordner in seinem Wiki. Dann wechselt Anna das Unternehmen, die IT löscht ihr Konto und der Ordner ist für alle weg.
 
-Das folgt aus dem Modell: Eine Freigabe lässt Dateien dort, wo sie liegen, im Bereich der Person, die freigibt. Sie gehören dieser Person, sie zählen gegen ihre Quota, und sie teilen ihr Schicksal. OpenCloud bietet für gemeinsame Arbeit deshalb einen zweiten Ort: Project Spaces, die keiner Person gehören.
+Das folgt aus dem Modell: Eine Freigabe lässt Dateien dort, wo sie liegen, im Bereich der Person, die freigibt. Sie gehören dieser Person, sie zählen gegen ihre Quota und sie teilen ihr Schicksal. OpenCloud bietet für gemeinsame Arbeit deshalb einen zweiten Ort: Project Spaces, die keiner Person gehören.
 
 ## Freigabe und Space im Vergleich
 
 Jede Person hat in OpenCloud einen persönlichen Bereich, in der Navigation „Personal“. Von dort aus lassen sich Dateien und Ordner mit einzelnen Personen oder Gruppen teilen, mit den Rollen „Can view“, „Can upload“ und „Can edit“, auf Wunsch mit Ablaufdatum. Wer etwas erhält, findet es unter „Shares“ im Reiter „Shared with me“. Weitergeben kann er es nicht, OpenCloud kennt keine Weiterfreigabe.
 
-{{< figure src="/images/posts/spaces-freigaben/freigabe-dialog.png" width="552" alt="Seitenleiste von „Q3 report“ mit „Share with people“ und der Liste „Shared with“: Dennis Ritchie mit „Can view“ und dem Tooltip „Expires in 26 days (Dec 31, 2026, 11:59 PM)“, Mary Kenneth Keller mit „Can edit“." caption="Ein Ordner aus dem persönlichen Bereich, freigegeben an zwei Personen, eine davon mit Ablaufdatum (OpenCloud 9.2.0, Demodaten)." >}}
+{{< figure src="/images/posts/spaces-freigaben/freigabe-dialog.png" width="552" alt="Seitenleiste von „Q3 report“ mit „Share with people“ und der Liste „Shared with“: Dennis Ritchie mit „Can view“ und dem Tooltip „Expires in 26 days (Dec 31, 2026, 11:59 PM)“, Mary Kenneth Keller mit „Can edit“." caption="Ein Ordner aus dem persönlichen Bereich, freigegeben an 2 Personen, eine davon mit Ablaufdatum (OpenCloud 9.2.0, Demodaten)." >}}
 
 {{< figure src="/images/posts/spaces-freigaben/geteilt-mit-mir.png" width="1044" alt="Reiter „Shared with me“ in der Listenansicht mit den Ordnern „Contracts“ und „Q3 report“; der Tooltip am Avatar in der Spalte „Shared by“ zeigt „Alan Turing“." caption="Bei den Empfängern landet die Freigabe unter „Shares“ › „Shared with me“, die Person dahinter steht unter „Shared by“." >}}
 
-Ein Project Space ist ein eigener Speicherbereich neben den persönlichen, in der Navigation unter „Spaces“. Er hat Mitglieder statt Empfänger, mit drei Rollen: „Can view“ zum Lesen, „Can edit“ zum Bearbeiten und Löschen einschließlich Versionen und Papierkorb, „Can manage“ zusätzlich zum Verwalten der Mitglieder. Ein Space hat einen Namen, ein Bild, eine Beschreibung, eine eigene Quota und einen eigenen Papierkorb. Technisch hat er keinen menschlichen Eigentümer: Wer ihn anlegt, wird Mitglied mit „Can manage“, Eigentümer ist der Space selbst. Die Dokumentation fasst das so zusammen: Spaces gehören der Organisation, nicht einzelnen Personen.
+Ein Project Space ist ein eigener Speicherbereich neben den persönlichen, in der Navigation unter „Spaces“. Er hat Mitglieder statt Empfänger, mit 3 Rollen: „Can view“ zum Lesen, „Can edit“ zum Bearbeiten und Löschen einschließlich Versionen und Papierkorb, „Can manage“ zusätzlich zum Verwalten der Mitglieder. Ein Space hat einen Namen, ein Bild, eine Beschreibung, eine eigene Quota und einen eigenen Papierkorb. Technisch hat er keinen menschlichen Eigentümer: Wer ihn anlegt, wird Mitglied mit „Can manage“, Eigentümer ist der Space selbst. Die Dokumentation fasst das so zusammen: Spaces gehören der Organisation, nicht einzelnen Personen.
 
-{{< figure src="/images/posts/spaces-freigaben/spaces-uebersicht.png" width="1033" alt="Seite „Spaces“ mit drei Kacheln „Board“, „Marketing“ und „Project Atlas“, zwei davon mit Bild, alle mit Beschreibung." caption="Die Seite „Spaces“ zeigt alle Spaces, in denen man Mitglied ist. Unter „Shared with me“ tauchen sie nicht auf (OpenCloud 9.2.0, Demodaten)." >}}
+{{< figure src="/images/posts/spaces-freigaben/spaces-uebersicht.png" width="1033" alt="Seite „Spaces“ mit 3 Kacheln „Board“, „Marketing“ und „Project Atlas“, 2 davon mit Bild, alle mit Beschreibung." caption="Die Seite „Spaces“ zeigt alle Spaces, in denen man Mitglied ist. Unter „Shared with me“ tauchen sie nicht auf (OpenCloud 9.2.0, Demodaten)." >}}
 
 {{< figure src="/images/posts/spaces-freigaben/space-mitglieder.png" width="538" alt="Seitenleiste von „Project Atlas“ mit „Add members“ und der Liste „Members“: Admin und Alan Turing mit „Can manage“, die Gruppe „Atlas team“ und Mary Kenneth Keller mit „Can edit“, Dennis Ritchie mit „Can view“." caption="Mitglieder eines Space mit ihren Rollen, darunter eine ganze Gruppe." >}}
 
@@ -38,13 +39,13 @@ Hinter allen steht dieselbe Regel aus dem Informationsmanagement. Die NIST-Kontr
 
 ## Konto gelöscht, Freigaben weg
 
-In OpenCloud ist der Unterschied besonders deutlich, weil es keine Übertragung gibt. Löscht ein Admin ein Konto, löscht OpenCloud in der Standardkonfiguration auch den persönlichen Bereich sofort und endgültig, ohne Umweg über einen Papierkorb. Mit ihm verschwinden alle Freigaben, die aus diesem Bereich erstellt wurden. Im Test mit OpenCloud 9.2.0 war der freigegebene Ordner nach dem Löschen sofort aus „Shared with me“ verschwunden, gespeicherte Links auf Dateien führten zu „Resource not found“, und auch der öffentliche Link lief ins Leere. Eine Funktion, um Dateien vorher einer anderen Person zu übergeben, gibt es weder in der Weboberfläche noch auf der Kommandozeile. Wer das vermeiden will, kann Konten erst deaktivieren statt löschen, dann bleiben Bereich und Freigaben bestehen, oder mit `GRAPH_USER_SOFT_DELETE_RETENTION_TIME` ein verzögertes Löschen einschalten. Die Dateien muss trotzdem jemand von Hand in einen Space kopieren.
+In OpenCloud ist der Unterschied besonders deutlich, weil es keine Übertragung gibt. Löscht ein Admin ein Konto, löscht OpenCloud in der Standardkonfiguration auch den persönlichen Bereich sofort und endgültig, ohne Umweg über einen Papierkorb. Mit ihm verschwinden alle Freigaben, die aus diesem Bereich erstellt wurden. Im Test mit OpenCloud 9.2.0 war der freigegebene Ordner nach dem Löschen sofort aus „Shared with me“ verschwunden, gespeicherte Links auf Dateien führten zu „Resource not found“ und auch der öffentliche Link lief ins Leere. Eine Funktion, um Dateien vorher einer anderen Person zu übergeben, gibt es weder in der Weboberfläche noch auf der Kommandozeile. Wer das vermeiden will, kann Konten erst deaktivieren statt löschen, dann bleiben Bereich und Freigaben bestehen, oder mit `GRAPH_USER_SOFT_DELETE_RETENTION_TIME` ein verzögertes Löschen einschalten. Die Dateien muss trotzdem jemand von Hand in einen Space kopieren.
 
 {{< figure src="/images/posts/spaces-freigaben/benutzer-loeschen.png" width="504" alt="Dialog „Delete user “Anna Example”?“ mit der Frage „Are you sure you want to delete this user?“ und den Schaltflächen „Cancel“ und „Delete“." caption="Der Dialog zum Löschen eines Kontos erwähnt weder den persönlichen Bereich noch die Freigaben (OpenCloud 9.2.0, Demodaten)." >}}
 
 {{< figure src="/images/posts/spaces-freigaben/link-nach-loeschen.png" width="416" alt="Meldung „An error occurred while loading the public link“ mit dem Text „The resource could not be located, it may not exist anymore.“" caption="Der öffentliche Link auf einen Ordner der gelöschten Person, direkt nach dem Löschen." >}}
 
-Ein Project Space überlebt dagegen jeden Personalwechsel, weil er niemandem gehört. Damit er handlungsfähig bleibt, lässt OpenCloud das letzte Mitglied mit „Can manage“ nicht entfernen und auch nicht herabstufen. Sinnvoll sind trotzdem zwei Personen mit dieser Rolle oder eine Gruppe, damit nicht ein gelöschtes Konto die einzige verwaltende Stelle ist.
+Ein Project Space überlebt dagegen jeden Personalwechsel, weil er niemandem gehört. Damit er handlungsfähig bleibt, lässt OpenCloud das letzte Mitglied mit „Can manage“ nicht entfernen und auch nicht herabstufen. Sinnvoll sind trotzdem 2 Personen mit dieser Rolle oder eine Gruppe, damit nicht ein gelöschtes Konto die einzige verwaltende Stelle ist.
 
 Auch die Quota spricht für Spaces. Ein freigegebener Ordner zählt gegen den Speicher der Person, die ihn freigibt, und wächst mit jeder Datei, die das Team hineinlegt. Ein Space hat seine eigene Quota, die ein Admin oder Space Admin festlegt. Neue Spaces bekommen standardmäßig 1 GB, einstellbar über `OC_SPACES_DEFAULT_QUOTA`.
 
@@ -70,7 +71,7 @@ Wer einen gewachsenen Ordner umziehen will, markiert ihn im persönlichen Bereic
 
 {{< klickstrecke "Einen Space aus einer Auswahl erstellen" >}}
 
-{{< schritt src="/images/posts/web-ui/space-auswahl-1.png" alt="Ordner „Launch“ mit drei ausgewählten Dateien „Brochure_Draft.txt“, „Event_Plan.txt“ und „Press_Release.txt“." >}}Dateien oder Ordner im persönlichen Bereich auswählen.{{< /schritt >}}
+{{< schritt src="/images/posts/web-ui/space-auswahl-1.png" alt="Ordner „Launch“ mit 3 ausgewählten Dateien „Brochure_Draft.txt“, „Event_Plan.txt“ und „Press_Release.txt“." >}}Dateien oder Ordner im persönlichen Bereich auswählen.{{< /schritt >}}
 
 {{< schritt src="/images/posts/web-ui/space-auswahl-2.png" alt="Kontextmenü mit „Download“, „Delete“, „Copy to“, „Move to“, „Create Space from selection“ (rot markiert), „Add to favorites“ und „Details“." >}}Im Kontextmenü „Create Space from selection“ wählen.{{< /schritt >}}
 

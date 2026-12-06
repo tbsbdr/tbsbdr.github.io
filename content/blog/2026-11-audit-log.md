@@ -6,6 +6,7 @@ description: "Wer OpenCloud selbst betreibt, muss für Zertifizierungen und nach
 themen: [OpenCloud, Tech, Souveränität]
 image: images/posts/audit-log.svg
 slug: audit-log
+aliases: [/2026/11/audit-log/]
 ---
 
 Eine Organisation, die ihre Dateien auf eigenen Servern ablegt statt bei einem großen Anbieter, entscheidet sich für Kontrolle: Sie weiß, wo die Daten liegen, wer die Maschinen wartet und welcher Code auf ihnen läuft. Diese Kontrolle bleibt allerdings unvollständig, solange sie sich nicht belegen lässt. Spätestens wenn eine Zertifizierung ansteht, eine Prüferin nach den Protokollen fragt oder ein Vorfall aufgeklärt werden muss, reicht es nicht, die Server im eigenen Rechenzentrum zu haben. Gefragt ist dann, wer wann welche Datei geöffnet, geteilt oder gelöscht hat, wer sich vergeblich anzumelden versuchte und von wo aus. Für viele Organisationen hängen daran Aufträge oder die Zulassung zu Ausschreibungen.
@@ -32,7 +33,7 @@ Ebenso wichtig für eine Prüfung ist, was nicht im Log steht. Passwörter, Toke
 
 ## Zustellung über NATS und OTLP
 
-Ihre Ereignisse schreiben Proxy, Graph, Frontend, Sharing und Storage-Users in einen Stream in NATS, aus dem der Audit-Dienst sie liest und auf stdout ausgibt oder per OTLP an einen OpenTelemetry Collector sendet. Sieben Tage lang puffert der Stream. Ein Ereignis gilt erst als zugestellt, wenn alle Ausgaben es geschrieben haben, sodass ein Ausfall des Collectors die Zustellung verzögert, aber keinen Datensatz kostet. Weil die Dienste im Hintergrund schreiben, wird kein Request durch das Audit-Log langsamer.
+Ihre Ereignisse schreiben Proxy, Graph, Frontend, Sharing und Storage-Users in einen Stream in NATS, aus dem der Audit-Dienst sie liest und auf stdout ausgibt oder per OTLP an einen OpenTelemetry Collector sendet. 7 Tage lang puffert der Stream. Ein Ereignis gilt erst als zugestellt, wenn alle Ausgaben es geschrieben haben, sodass ein Ausfall des Collectors die Zustellung verzögert, aber keinen Datensatz kostet. Weil die Dienste im Hintergrund schreiben, wird kein Request durch das Audit-Log langsamer.
 
 Eingeschaltet wird das Log mit `OC_AUDIT_ENABLED=true` und `OC_ADD_RUN_SERVICES=audit`; ohne diese Einstellung läuft das bisherige Log unverändert weiter, ist aber abgekündigt. Bei der Einführung hängt viel an der Client-Adresse. OpenCloud übernimmt sie aus `X-Forwarded-For` nur von vertrauenswürdigen Reverse Proxies, standardmäßig aus privaten Netzen. Steht der Reverse Proxy in einem öffentlichen Netz, etwa bei einem CDN oder hinter dem Load Balancer eines Cloud-Anbieters, gehören seine Adressen in `PROXY_TRUSTED_PROXIES`. Sonst scheint jede Anmeldung im SIEM von derselben Adresse zu kommen. Die Frage, von wo aus jemand gehandelt hat, bliebe dann unbeantwortet.
 

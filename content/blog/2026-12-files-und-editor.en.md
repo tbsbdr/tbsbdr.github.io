@@ -6,6 +6,7 @@ description: "OpenCloud should be usable without a manual. Version 9.3.0 adds bu
 themen: [OpenCloud, UX]
 image: images/posts/files-und-editor.svg
 slug: files-and-editor
+aliases: [/2026/12/files-and-editor/]
 ---
 
 Hardly anyone reads the manual for a file storage system. Those who do open it are usually looking for an action that should have been obvious. That's why OpenCloud has set out to be usable without a manual. The goal is an interface that behaves the way you know from the file manager on your own computer. At every point it should show what is happening right now. This goal can be measured by the small actions that come up hundreds of times a day in a team, because every deviation there turns into a question for a colleague or for support. OpenCloud 9.3.0 cleans up a number of these spots.

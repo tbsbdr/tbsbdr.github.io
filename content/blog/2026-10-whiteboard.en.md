@@ -6,6 +6,7 @@ description: "Sketches get made together at a whiteboard, but afterwards they ar
 themen: [OpenCloud, UX]
 image: images/posts/whiteboard.svg
 slug: whiteboard
+aliases: [/2026/10/whiteboard/]
 ---
 
 Many meetings reach the moment when someone stands up and grabs a marker. A few boxes, arrows between them, a cloud for whatever is still unclear. Afterwards the room understands what it has been talking about for twenty minutes. What remains of the sketch is usually a crooked photo of the whiteboard that someone posts in the chat and nobody can find three weeks later.

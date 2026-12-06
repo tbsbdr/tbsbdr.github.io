@@ -6,11 +6,12 @@ description: "Skizzen entstehen gemeinsam am Whiteboard, sind danach aber oft nu
 themen: [OpenCloud, UX]
 image: images/posts/whiteboard.svg
 slug: whiteboard
+aliases: [/2026/10/whiteboard/]
 ---
 
-In vielen Besprechungen kommt der Moment, in dem jemand aufsteht und zum Stift greift. Ein paar Kästen, Pfeile dazwischen, eine Wolke für das, was noch unklar ist. Danach versteht der Raum, worüber er seit zwanzig Minuten redet. Was von dieser Skizze bleibt, ist meist ein schiefes Foto vom Whiteboard, das jemand in den Chat stellt und das in drei Wochen niemand mehr findet.
+In vielen Besprechungen kommt der Moment, in dem jemand aufsteht und zum Stift greift. Ein paar Kästen, Pfeile dazwischen, eine Wolke für das, was noch unklar ist. Danach versteht der Raum, worüber er seit 20 Minuten redet. Was von dieser Skizze bleibt, ist meist ein schiefes Foto vom Whiteboard, das jemand in den Chat stellt und das in 3 Wochen niemand mehr findet.
 
-In verteilten Teams fehlt selbst das Whiteboard. Dort öffnet jemand einen Onlinedienst für Zeichenflächen, teilt den Link im Videocall, und alle zeichnen mit. Das funktioniert, nur liegt die Skizze danach bei diesem Dienst. Für die Bearbeitung braucht man dort meist ein Konto, oft mit Lizenz pro Kopf. Das Projekt selbst hat seine Unterlagen woanders. Wer später dazukommt, muss erst wissen, dass es die Skizze gibt und wo sie liegt.
+In verteilten Teams fehlt selbst das Whiteboard. Dort öffnet jemand einen Onlinedienst für Zeichenflächen, teilt den Link im Videocall und alle zeichnen mit. Das funktioniert, nur liegt die Skizze danach bei diesem Dienst. Für die Bearbeitung braucht man dort meist ein Konto, oft mit Lizenz pro Kopf. Das Projekt selbst hat seine Unterlagen woanders. Wer später dazukommt, muss erst wissen, dass es die Skizze gibt und wo sie liegt.
 
 ## Whiteboards als .excalidraw-Datei
 
@@ -34,11 +35,11 @@ Für Präsentationen und Dokumente bietet Excalidraw den Export als PNG oder SVG
 
 ## Echtzeit-Collaboration und Follow-Modus
 
-Öffnen mehrere Personen dasselbe Whiteboard, sieht jede die Striche der anderen, während sie entstehen, dazu deren Mauszeiger und Auswahl. Oben rechts zeigt Excalidraw die Anwesenden. Ein Klick auf eine Person lässt die eigene Ansicht ihrer folgen. Auf einer großen Fläche zeichnet jede Person schnell in einer anderen Ecke, und wer etwas erklären will, nimmt die anderen auf diese Weise mit, statt „weiter links, nein, darunter“ zu sagen.
+Öffnen mehrere Personen dasselbe Whiteboard, sieht jede die Striche der anderen, während sie entstehen, dazu deren Mauszeiger und Auswahl. Oben rechts zeigt Excalidraw die Anwesenden. Ein Klick auf eine Person lässt die eigene Ansicht ihrer folgen. Auf einer großen Fläche zeichnet jede Person schnell in einer anderen Ecke und wer etwas erklären will, nimmt die anderen auf diese Weise mit, statt „weiter links, nein, darunter“ zu sagen.
 
 {{< video src="/images/posts/whiteboard/gemeinsam-zeichnen.mp4" poster="/images/posts/whiteboard/gemeinsam-zeichnen-poster.png" >}}Links Anna Beispiel, rechts Ben Test auf demselben Whiteboard: Beide zeichnen, jede sieht die Striche und den beschrifteten Zeiger der anderen. Am Ende klickt Ben oben rechts auf Annas Avatar, Excalidraw meldet „Following Anna Beispiel“ (Excalidraw 1.1.0, Yjs-Server 1.1.0, OpenCloud 8.1.0, Demodaten).{{< /video >}}
 
-Die Synchronisation läuft über denselben Yjs-Dienst, der seit OpenCloud 8.0.0 das gemeinsame Schreiben im Texteditor trägt. Yjs ist ein Verfahren, bei dem gleichzeitige Änderungen ohne Sperren zusammengeführt werden. Damit eine Erweiterung diesen Dienst nutzen kann, gibt die Weboberfläche ab 8.1.0 ihre Yjs-Bibliothek an Apps weiter. Zwei Kopien auf derselben Seite würden nicht zusammenarbeiten. Deshalb läuft die Erweiterung erst ab 8.1.0, und deshalb kam sie am selben Tag heraus wie diese Version. Der Yjs-Server prüft jede Verbindung gegen OpenCloud und setzt Schreibrechte pro Datei und Person durch. Über diesen Weg kann also niemand mit reinen Leserechten etwas ändern.
+Die Synchronisation läuft über denselben Yjs-Dienst, der seit OpenCloud 8.0.0 das gemeinsame Schreiben im Texteditor trägt. Yjs ist ein Verfahren, bei dem gleichzeitige Änderungen ohne Sperren zusammengeführt werden. Damit eine Erweiterung diesen Dienst nutzen kann, gibt die Weboberfläche ab 8.1.0 ihre Yjs-Bibliothek an Apps weiter. 2 Kopien auf derselben Seite würden nicht zusammenarbeiten. Deshalb läuft die Erweiterung erst ab 8.1.0 und deshalb kam sie am selben Tag heraus wie diese Version. Der Yjs-Server prüft jede Verbindung gegen OpenCloud und setzt Schreibrechte pro Datei und Person durch. Über diesen Weg kann also niemand mit reinen Leserechten etwas ändern.
 
 Gespeichert wird wie im Texteditor automatisch, standardmäßig alle 120 Sekunden. Der Abstand lässt sich mit `WEB_OPTION_EDITOR_AUTOSAVE_INTERVAL` ändern.
 
@@ -52,7 +53,7 @@ Dass ein Whiteboard als Erweiterung kommt, folgt dem Grundsatz, den OpenCloud in
 
 ## Grenzen
 
-Der Yjs-Server hält keine Daten dauerhaft und schreibt nie selbst in die Datei. Das tun die geöffneten Browser. Schließen alle Beteiligten das Whiteboard zwischen zwei automatischen Speicherungen, sind die Änderungen seit der letzten Speicherung verloren. Der Server hält die Dokumente nur im Speicher, deshalb läuft er als einzelne Instanz.
+Der Yjs-Server hält keine Daten dauerhaft und schreibt nie selbst in die Datei. Das tun die geöffneten Browser. Schließen alle Beteiligten das Whiteboard zwischen 2 automatischen Speicherungen, sind die Änderungen seit der letzten Speicherung verloren. Der Server hält die Dokumente nur im Speicher, deshalb läuft er als einzelne Instanz.
 
 Die Oberfläche von Excalidraw ist in dieser Erweiterung nur auf Englisch, auch wenn OpenCloud auf Deutsch eingestellt ist. Eingefügte Bilder landen eingebettet in der `.excalidraw`-Datei, die dadurch schnell groß werden kann.
 

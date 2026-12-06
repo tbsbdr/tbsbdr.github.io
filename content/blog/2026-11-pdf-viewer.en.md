@@ -6,6 +6,7 @@ description: "Signing used to mean printing, signing and scanning, or uploading 
 themen: [OpenCloud, UX]
 image: images/posts/pdf-viewer.svg
 slug: pdf-viewer
+aliases: [/2026/11/pdf-viewer/]
 ---
 
 A large part of digital office work still imitates the paper it was supposed to replace. Contracts, applications, travel expense reports and minutes are created as A4 pages, with margins, page numbers and a signature field at the bottom right. The PDF is the format that preserves this sheet most faithfully. A form on screen wouldn't need pages, and consent wouldn't need a drawn line. Public agencies, HR departments and business partners work this way anyway. That won't change any time soon.

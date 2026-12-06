@@ -6,6 +6,7 @@ description: "Arabisch, Persisch, Hebräisch und Uigurisch ließen sich in OpenC
 themen: [OpenCloud, a11y, UX]
 image: images/posts/right-to-left.svg
 slug: right-to-left
+aliases: [/2026/11/right-to-left/]
 ---
 
 Bei Barrierefreiheit geht es meist um Screenreader, Kontraste und Tastaturbedienung. Hürden entstehen aber auch dort, wo eine Oberfläche gegen die Leserichtung ihrer Nutzer gebaut ist. Hunderte Millionen Menschen lesen und schreiben von rechts nach links, auf Arabisch, Persisch, Hebräisch oder Uigurisch. Für sie ist eine Oberfläche, die von links nach rechts gebaut ist, mehr als eine Frage des Geschmacks: Der Blick sucht den Anfang einer Zeile auf der falschen Seite, Pfeile zeigen in die falsche Richtung, die Navigation steht dort, wo das Auge zuletzt hinschaut. Wer täglich mit einer solchen Oberfläche arbeitet, leistet eine ständige Übersetzung, die Konzentration kostet und den Eindruck hinterlässt, dass die Software nicht für einen selbst gemacht wurde.

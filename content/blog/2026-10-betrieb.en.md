@@ -6,6 +6,7 @@ description: "Between 6.2.0 and 8.1.0, OpenCloud went through several changes th
 themen: [OpenCloud, Tech]
 image: images/posts/betrieb.svg
 slug: operations
+aliases: [/2026/10/operations/]
 ---
 
 For many operators, an update is the most nerve-racking moment of the year. If you look after OpenCloud on the side for a club or a small office, you have no test environment and no colleague to double-check the changelog. If you run a large installation, you have both, but also millions of files and thousands of spaces that make every migration take longer than expected. Both want the same thing: the update should go through, you should be able to see what's happening, and if something is wrong, you need a tool that finds the problem. The rolling releases from May to October 2026 worked on exactly these points.

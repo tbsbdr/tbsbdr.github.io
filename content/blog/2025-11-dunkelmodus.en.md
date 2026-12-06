@@ -6,6 +6,7 @@ description: "Since OpenCloud 3.2.0, the default theme includes a dark variant t
 themen: [OpenCloud, UX, a11y]
 image: images/posts/dunkelmodus.svg
 slug: dark-mode
+aliases: [/2025/11/dark-mode/]
 ---
 
 Many people have set their operating system to dark. Some work in the evening or in dimly lit rooms and find bright surfaces tiring. For others it isn't a matter of taste: with light sensitivity, migraine or some visual impairments, a large white window is unpleasant or makes longer work difficult. These people know dark interfaces from other software, and they expect one in every new program too.
