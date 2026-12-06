@@ -1,7 +1,7 @@
 ---
 date: 2025-12-10
 title: "Einfaches, zuverlässiges File-Sharing: 3 Lehren aus OpenCloud"
-kicker: "Vortrag · Open Source Experience 2025"
+kicker: "Vortrag · Open Source Experience Paris 2025"
 description: "Auf der Open Source Experience 2025 in Paris hatte ich 20 Minuten für die Lehren hinter OpenCloud. Erstens: die Oberfläche auf das reduzieren, was zählt, und sie schnell machen. Zweitens: Klassische Freigaben schaffen Silos, Spaces gehören dem Team. Drittens: Self-Hosting muss so einfach und zuverlässig sein wie SaaS, deshalb liegen die Metadaten auf dem Storage statt in einer Datenbank. Der Vortrag zum Nachlesen."
 teaser: "Schlanke Oberfläche, Freigaben für Teams, Self-Hosting so zuverlässig wie SaaS: 3 Lehren hinter OpenCloud aus 20 Minuten in Paris."
 themen: [Vortrag, OpenCloud, Tech]
@@ -13,8 +13,6 @@ slug: opencloud-osxp-paris
 {.vortrag}
 
 Wer ist der reichste fiktive Charakter: Dagobert Duck, Smaug, Montgomery Burns oder Batman? Es ist Smaug aus dem Hobbit, sein Schatz wird auf 62 Milliarden Dollar geschätzt. Und trotzdem ist er arm, denn der reichste reale Mensch besitzt fünfmal so viel. Die Zentralisierung der echten Welt hat die Fiktion überholt, sonst ist es meist umgekehrt. Jede Zentralisierung bedroht das freie Internet, wie wir es uns vor Jahrzehnten vorgestellt haben, mit Dezentralisierung, geteiltem Wissen und Netzneutralität. Mehr dazu im [Post zur SFSCON](/open-source-fehler/).
-
-{{< figure src="/images/posts/opencloud-osxp-paris/video-1-freies-internet.jpg" width="800" alt="Folie „Every form of centralization threatens the free internet as we know it“ mit der Liste Decentralization, Open access, Open formats, Freedom of information, Net neutrality, Anonymity and privacy, Collective intelligence and collaboration, Shared Knowledge und einer Nyan Cat; rechts im Kamerabild Tobias Baader am Rednerpult." caption="Zentralisierung bedroht das freie Internet (Screenshot aus der Aufzeichnung, Open Source Experience, YouTube)" >}}
 
 Für mich ist OpenCloud ein Baustein dieses freien Internets. Deshalb ist es zu 100 Prozent freie Software, unter Apache 2 und AGPLv3. Die Entwicklung treibt unsere Firma mit Gewinnabsicht voran, man kann es zu Hause ausprobieren, und Beiträge aus der Community sind willkommen, Issues und Kommentare auf GitHub inklusive.
 
@@ -37,8 +35,6 @@ Die Suche ist schnell und kommt mit, auch auf dem Raspberry Pi, ohne dass man El
 ## Freigaben für Teams
 
 Die zweite Lehre: Klassische Freigaben schaffen Silos, und das muss man beheben. Alan startet ein Projekt, vielleicht für den Nobelpreis, und teilt den Projektordner mit Mary. Irgendwann passiert, was ständig passiert: Alan verlässt die Organisation, und seine Dateien werden gelöscht. Für Mary ist das Datenverlust, und wer eine Dateicloud baut, darf das nie zulassen. Vervielfacht man das Problem, entstehen Spaghetti-Shares: Schon mit 4 Leuten und 5 Ordnern verliert man den Überblick, wer was mit wem geteilt hat.
-
-{{< figure src="/images/posts/opencloud-osxp-paris/video-2-spaghetti-sharing.jpg" width="800" alt="Folie „Spaghetti Sharing“: Eine Person teilt drei Ordner, deren Unterordner kreuz und quer mit vier anderen Personen geteilt sind; rechts im Kamerabild Tobias Baader am Rednerpult." caption="Spaghetti-Shares (Screenshot aus der Aufzeichnung, Open Source Experience, YouTube)" >}}
 
 Deshalb gibt es in OpenCloud einen eigenen Bereich, die Spaces. Die Grundidee: Dateien, die man bei der Arbeit erstellt, gehören der Organisation und nicht einer Person. Ein Space kann mehrere Verwalter haben. Geht Alan, sind andere schon zuständig und kümmern sich um den Space. Und ein Space hat eine eigene Quota, denn ein Projekt sollte nicht das persönliche Kontingent aufbrauchen.
 

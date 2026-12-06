@@ -14,8 +14,6 @@ slug: open-source-fehler
 
 OpenCloud ist eine Dateicloud wie OneDrive, zum Selbstbetreiben, vollständig Open Source unter Apache 2 und AGPLv3. Entwickelt wird sie von einer Firma, die nicht die Software verkauft, sondern Support und Service. Beiträge aus der Community sind willkommen.
 
-{{< figure src="/images/posts/open-source-fehler/video-1-was-ist-opencloud.jpg" width="800" alt="Folie „What is OpenCloud? File Cloud (Your files are where you are, like OneDrive)“ mit den Punkten Focus on self-hosting → privacy & sovereignty, 100% Open Source, Reliable and simple to maintain ♥ admins, daneben Screenshots der OpenCloud-Weboberfläche und der Mobil-App; rechts Tobias Baader am Rednerpult." caption="Was ist OpenCloud? (Screenshot aus der Aufzeichnung, NOI Techpark, YouTube)" >}}
-
 Das Projekt ist knapp 5 Jahre alt. Bis Anfang 2025 hieß es Infinite Scale, dann haben wir unser eigenes Projekt geforkt. Wie es dazu kam, ist eine eigene Geschichte. Hier zählt eine Zahl: OpenCloud hat auf GitHub in 6 Monaten so viele Sterne bekommen wie Infinite Scale in den 5 Jahren davor. Die Frage ist also: Was haben wir vorher falsch gemacht?
 
 {{< diagramm src="/images/posts/open-source-fehler/folie-1-github-sterne.svg" alt="Das Projekt hat in 6 Monaten mehr Sterne bekommen als in den 5 Jahren davor. Diagramm der GitHub-Sterne 2020 bis 2025: Infinite Scale wächst über 5 Jahre stetig auf gut 1.700, OpenCloud steigt ab 2025 fast senkrecht auf rund 2.400 und überholt es." >}}Folie aus dem Vortrag: GitHub-Sterne von Infinite Scale und OpenCloud{{< /diagramm >}}
@@ -80,8 +78,6 @@ Unsere Lösung: OpenCloud speichert die Metadaten nicht mehr dauerhaft in einer 
 Und die Geschwindigkeit? Eine Datenbank ist schließlich schnell. OpenCloud nutzt weiterhin einen schnellen Zwischenspeicher, NATS, ähnlich wie Redis. Der dient aber nur als Cache. Dauerhaft gespeichert wird dort nichts.
 
 {{< diagramm src="/images/posts/open-source-fehler/folie-6-metadaten-storage.svg" alt="Lösung: Metadaten auf dem Storage speichern. Keine Datenbank mehr. System gewinnt massiv an Zuverlässigkeit; Kein Datenbankwissen mehr notwendig; System skaliert mit dem Storage; Eine Quelle der Wahrheit (man kann Dateien z. B. über die Kommandozeile bearbeiten und sieht die Änderungen in allen Clients). Massive Reduktion der Komplexität für Admins. Skizze: Kisten im Lager, an jede ist ein Zettel mit den Metadaten geheftet." >}}Folie aus dem Vortrag: Metadaten auf dem Storage statt in der Datenbank{{< /diagramm >}}
-
-{{< figure src="/images/posts/open-source-fehler/video-2-metadaten-storage.jpg" width="800" alt="Folie „Solution: Saving metadata on storage“ mit dem Punkt System gains massive reliability und dem Foto eines langen Lagergangs voller Kartons; rechts Tobias Baader am Rednerpult." caption="Die Lösung: Metadaten auf dem Storage (Screenshot aus der Aufzeichnung, NOI Techpark, YouTube)" >}}
 
 ## 3 Lehren
 

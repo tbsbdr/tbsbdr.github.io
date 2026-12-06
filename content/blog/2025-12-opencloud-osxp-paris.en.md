@@ -1,7 +1,7 @@
 ---
 date: 2025-12-10
 title: "Simple, Reliable File Sharing: 3 Lessons from OpenCloud"
-kicker: "Talk · Open Source Experience 2025"
+kicker: "Talk · Open Source Experience Paris 2025"
 description: "At Open Source Experience 2025 in Paris, I had 20 minutes for the lessons behind OpenCloud. First: strip the UI down to what matters and make it fast. Second: classic sharing creates silos, Spaces belong to the team. Third: self-hosting has to be as simple and reliable as SaaS, which is why metadata lives on the storage instead of in a database. The talk, written up."
 teaser: "A lean UI, sharing for teams, self-hosting as reliable as SaaS: 3 lessons behind OpenCloud from 20 minutes in Paris."
 themen: [Talk, OpenCloud, Tech]
@@ -13,8 +13,6 @@ slug: opencloud-at-osxp
 {.vortrag}
 
 Who's the richest fictional character: Scrooge McDuck, Smaug, Montgomery Burns or Batman? It's Smaug from The Hobbit, whose hoard is estimated at 62 billion dollars. And yet he's poor, because the richest real person owns five times as much. Real-world centralization has overtaken fiction, when it's usually the other way around. Any centralization threatens the free internet as we imagined it decades ago, with decentralization, shared knowledge and net neutrality. More on that in my [post on SFSCON](/en/open-source-mistakes/).
-
-{{< figure src="/images/posts/opencloud-osxp-paris/video-1-freies-internet.jpg" width="800" alt="Slide “Every form of centralization threatens the free internet as we know it” listing Decentralization, Open access, Open formats, Freedom of information, Net neutrality, Anonymity and privacy, Collective intelligence and collaboration, Shared Knowledge, with a Nyan Cat; on the right, the camera view of Tobias Baader at the lectern." caption="Centralization threatens the free internet (Screenshot from the recording, Open Source Experience, YouTube)" >}}
 
 To me, OpenCloud is a building block of that free internet. That's why it's 100 percent free software, under Apache 2 and AGPLv3. Development is driven by our for-profit company, you can try it at home, and community contributions are welcome, including issues and comments on GitHub.
 
@@ -37,8 +35,6 @@ Search is fast and comes out of the box, even on a Raspberry Pi, without install
 ## Sharing for teams
 
 The second lesson: classic sharing creates silos, and that needs fixing. Alan starts a project, maybe one headed for a Nobel Prize, and shares the project folder with Mary. Eventually, what always happens happens: Alan leaves the organization, and his files are deleted. For Mary that's data loss, and if you build a file cloud, you can never let that happen. Multiply the problem and you get spaghetti shares: with just 4 people and 5 folders, you lose track of who shared what with whom.
-
-{{< figure src="/images/posts/opencloud-osxp-paris/video-2-spaghetti-sharing.jpg" width="800" alt="Slide “Spaghetti Sharing”: one person shares three folders whose subfolders are shared criss-cross with four other people; on the right, the camera view of Tobias Baader at the lectern." caption="Spaghetti shares (Screenshot from the recording, Open Source Experience, YouTube)" >}}
 
 That's why OpenCloud has a separate area called Spaces. The basic idea: files you create at work belong to the organization, not to a person. A Space can have several managers. When Alan leaves, others are already in charge and take care of the Space. And a Space has its own quota, because a project shouldn't use up your personal quota.
 

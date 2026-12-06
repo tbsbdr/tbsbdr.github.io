@@ -14,8 +14,6 @@ slug: open-source-mistakes
 
 OpenCloud is a file cloud like OneDrive that you host yourself. It is fully open source under Apache 2 and AGPLv3. It is developed by a company that doesn't sell the software, it sells support and services. Community contributions are welcome.
 
-{{< figure src="/images/posts/open-source-fehler/video-1-was-ist-opencloud.jpg" width="800" alt="Slide “What is OpenCloud? File Cloud (Your files are where you are, like OneDrive)” with the points Focus on self-hosting → privacy & sovereignty, 100% Open Source, Reliable and simple to maintain ♥ admins, next to screenshots of the OpenCloud web interface and mobile app; on the right, Tobias Baader at the lectern." caption="What is OpenCloud? (Screenshot from the recording, NOI Techpark, YouTube)" >}}
-
 The project is almost 5 years old. Until early 2025 it was called Infinite Scale, then we forked our own project. How that happened is a story of its own. What matters here is a number: on GitHub, OpenCloud got as many stars in 6 months as Infinite Scale got in the 5 years before. So the question is: what did we do wrong before?
 
 {{< diagramm src="/images/posts/open-source-fehler/folie-1-github-sterne.en.svg" alt="The project gained more stars in 6 months than in the previous 5 years. Chart of GitHub stars 2020 to 2025: Infinite Scale grows steadily over 5 years to about 1,700, OpenCloud rises almost vertically from 2025 to about 2,400 and overtakes it." >}}Slide from the talk: GitHub stars of Infinite Scale and OpenCloud{{< /diagramm >}}
@@ -80,8 +78,6 @@ Our solution: OpenCloud no longer keeps metadata permanently in a database. It s
 What about speed? Databases are fast, after all. OpenCloud still uses a fast in-memory store, NATS, similar to Redis. It only serves as a cache. Nothing is stored there permanently.
 
 {{< diagramm src="/images/posts/open-source-fehler/folie-6-metadaten-storage.en.svg" alt="Solution: saving metadata on storage. No more database. System gains massive reliability; No database knowledge required; System scales with storage; Single source of truth (you can edit files e.g. via command line and see changes in all clients). Massive reduction of complexity for admins. Sketch: boxes in a warehouse, each with a note of metadata attached." >}}Slide from the talk: Metadata on storage instead of in a database{{< /diagramm >}}
-
-{{< figure src="/images/posts/open-source-fehler/video-2-metadaten-storage.jpg" width="800" alt="Slide “Solution: Saving metadata on storage” with the point System gains massive reliability and a photo of a long warehouse aisle full of boxes; on the right, Tobias Baader at the lectern." caption="The solution: metadata on storage (Screenshot from the recording, NOI Techpark, YouTube)" >}}
 
 ## 3 lessons
 
