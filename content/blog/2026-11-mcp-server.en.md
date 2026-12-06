@@ -1,7 +1,7 @@
 ---
 date: 2026-11-24
 title: "Connecting AI assistants to OpenCloud: the MCP server"
-kicker: "OpenCloud · MCP server"
+kicker: "OpenCloud Feature Drop · MCP server"
 description: "Files hold a lot of knowledge that nobody finds, because you have to know where it is. The OpenCloud MCP server connects an AI assistant to OpenCloud, which can then search, read, summarize and, when asked, store or share files. It always works with the permissions of the person asking, makes no copy of the data and also works with locally hosted models."
 teaser: "Ask your files instead of searching them. The OpenCloud MCP server connects AI assistants to OpenCloud, with your permissions and no copy of your data."
 themen: [OpenCloud, AI, Sovereignty]

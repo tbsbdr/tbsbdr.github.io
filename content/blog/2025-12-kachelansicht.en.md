@@ -1,7 +1,7 @@
 ---
 date: 2025-12-16
 title: "Tiles instead of tables"
-kicker: "OpenCloud · Tile view"
+kicker: "OpenCloud Feature Drop · Tile view"
 description: "The OpenCloud web UI showed files as tiles on some pages and as a table on others, and remembered your choice separately for each page. Since 3.5.0, tile view is the default; since 3.6.0, the view you pick applies to every page of the file management, and shares and the trash bin have gained tiles. With 3.7.0, search results follow. If you prefer working with tables, you switch once and keep it everywhere."
 teaser: "Pick tiles or table once and get the same view everywhere. Since OpenCloud 3.6.0, the web UI remembers your choice on every page."
 themen: [OpenCloud, UX]

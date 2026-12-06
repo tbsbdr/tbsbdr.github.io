@@ -92,7 +92,7 @@ Für den Value-Market-Fit gibt es 3 Geschäftsmodelle, jedes mit einem Haken.
 
 {{< diagramm src="/images/posts/open-source-business/modelle.svg" schmal="/images/posts/open-source-business/modelle-schmal.svg" alt="3 Geschäftsmodelle. Support, Beispiel Red Hat: skaliert schlecht, Red Hat wird schnell Konkurrent. Open Core, Beispiele Confluent und Elastic: passt zu On-Premises, aber Streit, was offen bleibt. SaaS, Beispiele Automattic und Databricks: Nutzern ist der Code egal, aber große Clouds können nachziehen." >}}3 Geschäftsmodelle mit Beispielen, Vor- und Nachteilen.{{< /diagramm >}}
 
-**Support und Services.** Die Software ist kostenlos, Geld kommt aus dem Support, wie bei Red Hat. Das Modell skaliert schlecht. Wer es wählt, hat außerdem schnell Red Hat als Konkurrenten, denn Red Hat hat genau dafür eine große Organisation aufgebaut.
+**Support und Services.** Die Software ist kostenlos, Geld kommt aus dem Support, wie bei Red Hat. Das Modell skaliert schlecht. Wer es wählt, hat außerdem schnell Red Hat als Konkurrenten, denn Red Hat hat dafür eine große Organisation aufgebaut.
 
 **Open Core.** Um einen offenen Kern liegen Teile unter einer anderen Lizenz. Das passt zu Software, die On-Premises läuft. Die Frage, was offen bleibt und was proprietär wird, kommt dabei immer wieder auf und kann die Community vergraulen.
 
@@ -151,11 +151,11 @@ In der ersten Stufe geht es um Aufmerksamkeit und Interesse, also um Entwickler 
 
 Die zweite Stufe heißt Abwägen. Entwickler sollen das Produkt mögen, nutzen und darin einen Wert sehen. Das ist Sache des Produktmanagements, einer Schlüsselrolle in jeder Softwarefirma. In Open-Source-Firmen verbindet es Entwicklung und Vertrieb und dazu die Community mit den Roadmaps.
 
-{{< diagramm src="/images/posts/open-source-business/stufe-2.svg" schmal="/images/posts/open-source-business/stufe-2-schmal.svg" alt="Stufe 2, Abwägen: 2 Roadmaps auf einer Folie mit klarer Regel für kostenlos und bezahlt; offen sagen, wie viel in Open Source fließt; Analytics und Telemetrie mit Nutzungsdaten, die spätere Verkäufe vorhersagen." >}}Stufe 2: Abwägen.{{< /diagramm >}}
+{{< diagramm src="/images/posts/open-source-business/stufe-2.svg" schmal="/images/posts/open-source-business/stufe-2-schmal.svg" alt="Stufe 2, Abwägen: 2 Roadmaps auf einer Folie mit klarer Regel für kostenlos und bezahlt; öffentlich sagen, wie viel in Open Source fließt; Analytics und Telemetrie mit Nutzungsdaten, die spätere Verkäufe vorhersagen." >}}Stufe 2: Abwägen.{{< /diagramm >}}
 
 **2 Roadmaps.** Typisch sind eine offene Roadmap für die Kernfunktionen und eine geschlossene für die bezahlten. Am besten legt man beide auf eine einzige Folie. Dann sieht man, was aus einem Open-Source-Release ins kommerzielle Produkt wandert und wie beides zusammenpasst. Dazu gehört ein klarer Rahmen, was kostenlos ist und was kostet. CEOs, die aus der Projektleitung kommen, verbringen damit oft den größten Teil ihrer Zeit. Abgeben sollten sie es trotzdem nicht.
 
-**Kommunikation.** Die Firma sollte offen sagen, wie viel sie in Forschung und Entwicklung steckt und welcher Anteil davon in Open Source fließt.
+**Kommunikation.** Die Firma sollte öffentlich sagen, wie viel sie in Forschung und Entwicklung steckt und welcher Anteil davon in Open Source fließt.
 
 **Analytics und Telemetrie.** Das Produkt muss leicht zu finden und zu installieren sein und gut dokumentiert. Vor allem braucht es eingebaute Analysen, wie Nutzer es verwenden und aktualisieren. Daran erkennt man, wo aus Product-Market-Fit ein Value-Market-Fit wird. Gesucht sind Nutzungskennzahlen, die spätere Verkäufe vorhersagen, und die zu finden ist schwer. Auf Dauer will man für jede Stufe die Conversion kennen. Wie viel Umsatz kommt unten an, wenn oben eine bestimmte Zahl an Entwicklern hineingeht? Bei den Produktpaketen hilft ausprobieren: Funktionen bündeln, wieder trennen, bis die Grenze zwischen kostenlos und bezahlt passt. Fertig wird man damit nie.
 

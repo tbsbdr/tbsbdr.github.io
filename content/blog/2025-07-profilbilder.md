@@ -1,7 +1,7 @@
 ---
 date: 2025-07-02
 title: "Profilbilder und Space-Bilder zuschneiden"
-kicker: "OpenCloud · Profilbilder"
+kicker: "OpenCloud Feature Drop · Profilbilder"
 description: "In einer Dateiablage sieht man oft nur Namen, Kürzel und graue Kreise. Seit OpenCloud 3.0.0 kann jede Person ein Profilbild hochladen, das danach überall erscheint, wo die Oberfläche Menschen zeigt: in der Kopfleiste, beim Teilen, in den Aktivitäten, in der Benutzerverwaltung. Space-Manager wählen beim Hochladen eines Space-Bildes den sichtbaren Ausschnitt im Format 16:9, mit Maus oder Tastatur. Mit 3.1.0 lässt sich ein Space-Bild auch wieder entfernen."
 teaser: "Gesichter statt grauer Kreise: Seit OpenCloud 3.0.0 lädt jede Person ein Profilbild hoch, Space-Bilder schneidet man im Format 16:9 zu."
 themen: [OpenCloud, UX]
@@ -49,7 +49,7 @@ Ein Space ist der gemeinsame Ort eines Teams oder Projekts und sein Bild ist das
 
 {{< figure src="/images/posts/profilbilder/hochformat-2.3.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 2.3.0 mit einem hochformatigen Teamfoto: Die Kachel zeigt die Bildmitte, die Köpfe stoßen an den oberen Rand." caption="Bis 2.x: Die Kachel zeigt vom Hochformat-Foto, was in der Mitte liegt (OpenCloud 2.3.0)." >}}
 
-{{< figure src="/images/posts/profilbilder/hochformat-3.1.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 3.1.0 mit demselben Foto: Der gewählte Ausschnitt zeigt die Gesichter mit etwas Raum darüber." caption="Seit 3.0.0: Der Ausschnitt ist im Dialog gewählt und landet genau so in der Kachel (OpenCloud 3.1.0)." >}}
+{{< figure src="/images/posts/profilbilder/hochformat-3.1.png" width="360" alt="Kachel des Spaces „Events“ in OpenCloud 3.1.0 mit demselben Foto: Der gewählte Ausschnitt zeigt die Gesichter mit etwas Raum darüber." caption="Seit 3.0.0: Der Ausschnitt ist im Dialog gewählt und landet so in der Kachel (OpenCloud 3.1.0)." >}}
 
 Den Dialog gibt es auf 2 Wegen. Über das Kontextmenü des Spaces lädt man ein Bild vom eigenen Rechner hoch, JPG oder PNG. Liegt das gewünschte Bild schon im Space, wählt man in dessen Kontextmenü „Set as space image“ und derselbe Zuschnitt-Dialog öffnet sich. Gespeichert wird der Ausschnitt als PNG im versteckten Ordner des Spaces, in dem OpenCloud auch Bild und Beschreibung ablegt.
 
@@ -59,7 +59,7 @@ Den Dialog gibt es auf 2 Wegen. Über das Kontextmenü des Spaces lädt man ein 
 
 {{< schritt src="/images/posts/profilbilder/space-zuschnitt-16-9.png" alt="Dialog „Crop your Space image“ mit einem breiten Teamfoto und dem festen 16:9-Rahmen, darunter der Hinweis „Zoom via +-, pan via ↑↓←→“ und die Schaltflächen „Cancel“ und „Confirm“." >}}Im Dialog „Crop your Space image“ legt man den Ausschnitt im festen 16:9-Rahmen fest und bestätigt mit „Confirm“.{{< /schritt >}}
 
-{{< schritt src="/images/posts/profilbilder/space-kachel-bild.png" alt="Kachel des Spaces „Marketing“ in der Übersicht mit dem gewählten Ausschnitt des Teamfotos." >}}Die Kachel in der Übersicht zeigt genau diesen Ausschnitt.{{< /schritt >}}
+{{< schritt src="/images/posts/profilbilder/space-kachel-bild.png" alt="Kachel des Spaces „Marketing“ in der Übersicht mit dem gewählten Ausschnitt des Teamfotos." >}}Die Kachel in der Übersicht zeigt diesen Ausschnitt.{{< /schritt >}}
 
 {{< /klickstrecke >}}
 

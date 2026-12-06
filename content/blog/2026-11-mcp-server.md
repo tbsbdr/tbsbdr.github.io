@@ -1,7 +1,7 @@
 ---
 date: 2026-11-24
 title: "KI-Assistenten mit OpenCloud verbinden: der MCP Server"
-kicker: "OpenCloud · MCP-Server"
+kicker: "OpenCloud Feature Drop · MCP-Server"
 description: "In Dateien steckt viel Wissen, das niemand findet, weil man dafür wissen muss, wo es liegt. Der OpenCloud MCP Server verbindet einen KI-Assistenten mit OpenCloud, der dann sucht, liest, zusammenfasst und auf Wunsch Dateien ablegt oder teilt. Er arbeitet immer mit den Rechten der fragenden Person, legt keine Kopie der Daten an und funktioniert auch mit lokal betriebenen Modellen."
 teaser: "Frag deine Dateien, statt sie zu suchen. Der OpenCloud MCP Server verbindet KI-Assistenten mit OpenCloud, mit deinen Rechten und ohne Datenkopie."
 themen: [OpenCloud, KI, Souveränität]
@@ -24,7 +24,7 @@ Als Gegenstelle kommen Claude, Chat-Oberflächen wie LibreChat und Open WebUI so
 
 ## Keine Kopie, eigene Rechte, Read-only
 
-Einem Assistenten die eigene Ablage zu öffnen, kommt nur in Frage, wenn dabei die über Jahre gepflegten Berechtigungen gelten. Manche KI-Dienste laden Dokumente in einen Index des KI-Anbieters, wo sie als Kopie mit eigenen Zugriffsregeln weiterleben, getrennt von den Berechtigungen der Organisation. Der OpenCloud MCP Server legt weder einen Index noch einen Cache noch eine Hintergrundkopie an. Er ruft OpenCloud in dem Moment auf, in dem eine Frage es erfordert, immer als die Person, die fragt, weshalb der Assistent genau das sieht, was diese Person in der Weboberfläche sehen würde. Ein Space, auf den sie keinen Zugriff hat, bleibt auch für das Modell unsichtbar.
+Einem Assistenten die eigene Ablage zu öffnen, kommt nur in Frage, wenn dabei die über Jahre gepflegten Berechtigungen gelten. Manche KI-Dienste laden Dokumente in einen Index des KI-Anbieters, wo sie als Kopie mit eigenen Zugriffsregeln weiterleben, getrennt von den Berechtigungen der Organisation. Der OpenCloud MCP Server legt weder einen Index noch einen Cache noch eine Hintergrundkopie an. Er ruft OpenCloud in dem Moment auf, in dem eine Frage es erfordert, immer als die Person, die fragt, weshalb der Assistent nur das sieht, was diese Person in der Weboberfläche sehen würde. Ein Space, auf den sie keinen Zugriff hat, bleibt auch für das Modell unsichtbar.
 
 Betreiber können den Spielraum weiter begrenzen. Mit `--read-only` beschränkt sich der Server auf Werkzeuge, die nichts verändern, mit `--toolsets` auf einzelne Gruppen, etwa nur Suche und Lesen. Diese Grenzen setzt der Server selbst, sodass ein Client sie nicht umgehen kann. Jedes Werkzeug trägt eine Kennzeichnung, ob es liest, hinzufügt oder löscht, damit der Chat-Client vor jeder Änderung um Bestätigung bitten kann. Ausgelassen sind die Verwaltung von Benutzern und Gruppen, App-Tokens, Passwörter und Sperren, weil ein Assistent weder Konten anlegen noch Zugangsdaten verändern soll. Aufrufe mit dem Token einer Person gehen ausschließlich an die konfigurierte OpenCloud, Weiterleitungen zu anderen Hosts verwirft der Server, bevor sie ihn verlassen.
 

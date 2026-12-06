@@ -1,7 +1,7 @@
 ---
 date: 2025-07-02
 title: "Cropping for profile pictures and space images"
-kicker: "OpenCloud · Profile pictures"
+kicker: "OpenCloud Feature Drop · Profile pictures"
 description: "In a file store you often see nothing but names, initials and gray circles. Since OpenCloud 3.0.0, everyone can upload a profile picture that then appears wherever the interface shows people: in the top bar, when sharing, in activities, in user management. When uploading a space image, space managers choose the visible 16:9 area with mouse or keyboard. With 3.1.0 you can also remove a space image again."
 teaser: "Faces instead of gray circles. Since OpenCloud 3.0.0, everyone can upload a profile picture, and space images get a 16:9 crop."
 themen: [OpenCloud, UX]

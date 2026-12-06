@@ -1,7 +1,7 @@
 ---
 date: 2025-11-11
 title: "Dark mode"
-kicker: "OpenCloud · Dark mode"
+kicker: "OpenCloud Feature Drop · Dark mode"
 description: "Since OpenCloud 3.2.0, the default theme includes a dark variant that follows the operating system setting or can be chosen explicitly in your account. In 3.6.0 the date picker turns dark too, and with 3.7.0 Collabora opens documents in the same mode as OpenCloud. If you work in dark mode, you're no longer blinded by a white surface when you open a spreadsheet or set an expiration date."
 teaser: "No more white flash when you open a spreadsheet. OpenCloud goes dark, including the date picker and Collabora."
 themen: [OpenCloud, UX, a11y]

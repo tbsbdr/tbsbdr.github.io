@@ -1,7 +1,7 @@
 ---
 date: 2026-11-23
 title: "Mehr Vorschauformate: HEIC, AVIF und Motion Photos"
-kicker: "OpenCloud · Vorschau"
+kicker: "OpenCloud Feature Drop · Vorschau"
 description: "OpenCloud will keine Fotoverwaltung sein, Fotos sollen sich aber ohne Umweg ansehen lassen. Seit 9.0.0 zeigt die Vorschau HEIC-, HEIF- und AVIF-Bilder an, wenn der Admin einen imagor-Container als Thumbnail-Generator einrichtet; standardmäßig ist das aus. Apple Live Photos spielen wie Motion Photos ab, mit der Standardkonfiguration ab 9.1.0. In 9.1.0 kamen außerdem ein überarbeiteter EPUB-Reader und eine SVG-Vorschau, in der eingebetteter Code nicht mehr ausgeführt wird."
 teaser: "iPhone-Fotos ohne Umwandeln im Browser ansehen. OpenCloud zeigt HEIC, AVIF und Live Photos an, dazu kommt ein neuer EPUB-Reader."
 themen: [OpenCloud, UX]
@@ -22,7 +22,7 @@ Die Grenze verläuft beim Öffnen. Ein Foto, ein Video oder ein Buch, das jemand
 
 Seit 9.0.0 öffnet die Vorschau-App HEIC-, HEIF- und AVIF-Dateien, einschließlich der Bildfolgen-Varianten von HEIC und HEIF. Dateilisten und Seitenleiste zeigen Vorschaubilder. Die Datei selbst bleibt unverändert, der Browser bekommt ein vom Server berechnetes Vorschaubild. Auch die Endung `.hif`, die Kameras von Canon und Sony für HEIF verwenden, wird erkannt.
 
-Standardmäßig ist das aus. Das OpenCloud-Image enthält bewusst keinen HEIC-Decoder; im Issue wurde als Grund die Lizenzlage des Formats genannt. Der eingebaute Generator liest JPEG, PNG, GIF, BMP, TIFF und WebP. Möglich wurde die Erweiterung durch eine neue Thumbnail-Architektur in 9.0.0: Der webdav-Dienst schickt das Bild an einen Generator und bekommt das verkleinerte Bild zurück. Dieser Generator kann der eingebaute Dienst sein oder ein [imagor](https://github.com/cshum/imagor), der dieselbe Schnittstelle spricht.
+Standardmäßig ist das aus. Das OpenCloud-Image enthält keinen HEIC-Decoder; im Issue wurde als Grund die Lizenzlage des Formats genannt. Der eingebaute Generator liest JPEG, PNG, GIF, BMP, TIFF und WebP. Möglich wurde die Erweiterung durch eine neue Thumbnail-Architektur in 9.0.0: Der webdav-Dienst schickt das Bild an einen Generator und bekommt das verkleinerte Bild zurück. Dieser Generator kann der eingebaute Dienst sein oder ein [imagor](https://github.com/cshum/imagor), der dieselbe Schnittstelle spricht.
 
 In einer Installation mit opencloud-compose genügt es, `thumbnails/imagor.yml` an die Variable `COMPOSE_FILE` in der `.env` anzuhängen und `docker compose up -d` auszuführen. Das Modul startet imagor in einem internen Netz ohne Internetzugang und setzt 2 Werte: `WEBDAV_THUMBNAILS_GENERATOR_URL` zeigt auf imagor, `OC_THUMBNAILS_ADDITIONAL_SOURCE_TYPES` nennt die zusätzlichen Formate. Wer OpenCloud anders betreibt, setzt diese beiden Variablen selbst. Vorschaubilder entstehen beim ersten Aufruf, also auch für HEIC-Dateien, die schon vorher hochgeladen wurden.
 

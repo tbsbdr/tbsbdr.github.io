@@ -1,7 +1,7 @@
 ---
 date: 2025-11-18
 title: "In-App-Hinweis für Updates"
-kicker: "OpenCloud · Update-Check"
+kicker: "OpenCloud Feature Drop · Update-Check"
 description: "Bei einem Cloud-Dienst zum Mieten kümmert sich der Anbieter um Updates, wer selbst betreibt, muss sie bemerken. Seit OpenCloud 3.6.0 fragt die Weboberfläche beim Laden ab, ob es eine neuere Version gibt, und zeigt das Ergebnis unauffällig unter der Versionsnummer an. Übertragen werden Versionsnummer, Release-Kanal und ein SHA-256-Hash der Server-URL. Der Check ist standardmäßig eingeschaltet und lässt sich mit `FRONTEND_CHECK_FOR_UPDATES=false` abschalten."
 teaser: "Wer selbst betreibt, verpasst leicht ein Update. Seit 3.6.0 zeigt OpenCloud neue Versionen an. Was dabei übertragen wird und wie man es abschaltet."
 themen: [OpenCloud, Tech]
@@ -18,7 +18,7 @@ Damit Selbstbetrieb nicht mehr Aufwand macht als ein gemieteter Dienst, muss Ope
 
 Seit Version 1.0.0 vom Februar 2025 erscheint OpenCloud als Rolling Release im Abstand von 3 Wochen. Die Release Notes zu 1.0.0 nennen diesen Rhythmus und weisen darauf hin, dass Rolling Releases nicht für den Produktivbetrieb gedacht sind. Für den Produktivbetrieb gibt es den Kanal Production, dessen erste Version 2.0.0 im März 2025 erschien und der laut Release-Lifecycle in der Dokumentation etwa alle 6 Monate eine neue Hauptversion bekommt, dazwischen Patch-Releases. Rolling bringt neue Funktionen früh und wird automatisiert getestet, Production durchläuft die volle Qualitätssicherung und wird professionell unterstützt.
 
-Zwischen 1.0.0 und 3.7.0 sind so 14 Rolling Releases erschienen. Wer auf diesem Kanal bleiben will, sollte also ungefähr alle 3 Wochen aktualisieren. Genau dafür ist ein Hinweis in der Oberfläche nützlich.
+Zwischen 1.0.0 und 3.7.0 sind so 14 Rolling Releases erschienen. Wer auf diesem Kanal bleiben will, sollte also ungefähr alle 3 Wochen aktualisieren. Dafür ist ein Hinweis in der Oberfläche nützlich.
 
 ## Anzeige in der Web UI
 

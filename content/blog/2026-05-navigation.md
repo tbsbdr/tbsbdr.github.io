@@ -1,7 +1,7 @@
 ---
 date: 2026-05-12
 title: "Schneller ans Ziel: Aufgeräumte Wege durch die OpenCloud Web UI"
-kicker: "OpenCloud · Navigation"
+kicker: "OpenCloud Feature Drop · Navigation"
 description: "Zwischen 5.2.0 und 6.2.0 hat OpenCloud die Wege durch die Weboberfläche aufgeräumt. Alles, was man neu anlegt oder hochlädt, sitzt jetzt hinter einem einzigen Button an immer derselben Stelle. Häufig gebrauchte Dateien und Ordner lassen sich als Favoriten markieren, die der Server speichert. Die Brotkrumen führen auch in tiefen Ordnern einen Schritt zurück und die Suche erreicht man mit `s` oder `/`, ohne zur Maus zu greifen."
 teaser: "1 Button für alles Neue, Favoriten vom Server, Suche per Taste: So kommst du in OpenCloud mit weniger Klicks an deine Dateien."
 themen: [OpenCloud, UX]
@@ -10,7 +10,7 @@ slug: navigation
 aliases: [/2026/05/navigation/, /2026/04/navigation/]
 ---
 
-Ein großer Teil der Arbeit mit einer Dateiablage hat mit Inhalt wenig zu tun. Man sucht den Knopf zum Hochladen, klickt sich zum dritten Mal am Tag durch 5 Ordnerebenen zum selben Projektordner und bleibt in einem tiefen Pfad hängen, weil der Weg eine Ebene höher hinter 3 Punkten verschwunden ist. Einzeln sind das Sekunden. Für Menschen, die nicht jeden Tag mit der Oberfläche arbeiten, sind es die Stellen, an denen sie nachfragen. OpenCloud hat sich vorgenommen, ohne Handbuch benutzbar zu sein, und die Releases 5.2.0 bis 6.2.0 haben an genau diesen Stellen gearbeitet.
+Ein großer Teil der Arbeit mit einer Dateiablage hat mit Inhalt wenig zu tun. Man sucht den Knopf zum Hochladen, klickt sich zum dritten Mal am Tag durch 5 Ordnerebenen zum selben Projektordner und bleibt in einem tiefen Pfad hängen, weil der Weg eine Ebene höher hinter 3 Punkten verschwunden ist. Einzeln sind das Sekunden. Für Menschen, die nicht jeden Tag mit der Oberfläche arbeiten, sind es die Stellen, an denen sie nachfragen. OpenCloud hat sich vorgenommen, ohne Handbuch benutzbar zu sein, und die Releases 5.2.0 bis 6.2.0 haben an diesen Stellen gearbeitet.
 
 ## Floating Action Button „New“
 

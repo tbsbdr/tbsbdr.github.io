@@ -1,7 +1,7 @@
 ---
 date: 2025-11-11
 title: "Darkmode"
-kicker: "OpenCloud · Dunkelmodus"
+kicker: "OpenCloud Feature Drop · Dunkelmodus"
 description: "Seit OpenCloud 3.2.0 bringt das Standard-Theme eine dunkle Variante mit, die sich nach der Einstellung des Betriebssystems richtet oder im Konto fest gewählt wird. In 3.6.0 wird auch die Datumsauswahl dunkel und mit 3.7.0 öffnet Collabora Dokumente im selben Modus wie OpenCloud. Wer dunkel arbeitet, wird beim Öffnen einer Tabelle oder beim Setzen eines Ablaufdatums nicht mehr von einer weißen Fläche geblendet."
 teaser: "Beim Öffnen einer Tabelle blendet keine weiße Fläche mehr. OpenCloud wird dunkel, samt Datumsauswahl und Collabora."
 themen: [OpenCloud, UX, a11y]

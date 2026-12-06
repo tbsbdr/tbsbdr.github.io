@@ -1,7 +1,7 @@
 ---
 date: 2026-11-14
 title: "Version Cleanup: alte Versionen automatisch ausdünnen"
-kicker: "OpenCloud · Versionen aufräumen"
+kicker: "OpenCloud Feature Drop · Versionen aufräumen"
 description: "OpenCloud hebt jede Fassung einer Datei auf, damit sich jeder Fehler zurücknehmen lässt, bisher allerdings ohne Grenze. Ab Version 9.3.0 dünnt eine Strategie alte Versionen aus: In der letzten Stunde bleibt eine pro Minute, später eine pro Stunde, Tag und Woche, auf Wunsch kombiniert mit festen Altersgrenzen. Ein Probelauf zeigt vorab, was gelöscht würde und wie viel Speicher frei wird."
 teaser: "Alle Versionen behalten, ohne dass der Speicher volläuft: OpenCloud 9.3.0 dünnt alte Versionen nach Regeln aus. Ein Probelauf zeigt vorher, was wegfällt."
 themen: [OpenCloud, Tech, Souveränität]
@@ -12,7 +12,7 @@ aliases: [/2026/11/versionen-aufraeumen/]
 
 Solange jede Person ihre eigene Fassung eines Dokuments auf dem eigenen Rechner pflegte und Änderungen per Mail-Anhang verschickte, war das Risiko eines Fehlers über viele Kopien verteilt: Wer versehentlich einen Absatz löschte, beschädigte nur die eigene Datei, während irgendwo eine ältere Fassung existierte. Mit gemeinsamen Ablagen hat sich das umgekehrt. Ein Team arbeitet heute an einer einzigen Datei, die als Quelle der Wahrheit gilt. Weil sich alle auf sie verlassen, wiegt ein Fehler darin schwerer. Ein überschriebenes Tabellenblatt, eine versehentlich geleerte Präsentation oder eine falsche Formel in der Kalkulation trifft dann alle zugleich.
 
-Eine solche Quelle muss deshalb belastbar sein, technisch ebenso wie im Erleben derer, die mit ihr arbeiten. Wer befürchtet, mit einer Änderung etwas kaputt zu machen, das sich nicht reparieren lässt, fasst ein gemeinsames Dokument im Zweifel nicht an, legt sich lieber eine private Kopie an und kehrt damit zu genau dem Zustand zurück, den gemeinsame Ablagen überwinden sollten. Dagegen helfen Versionen. Jedes Speichern hält den vorherigen Stand fest, sodass sich jeder Schritt zurücknehmen lässt, ob er vor einer Minute oder vor einem halben Jahr geschah. OpenCloud formuliert diesen Anspruch in seinem Produktverständnis knapp: Jede Änderung ist sichtbar und wiederherstellbar, kaputt machen kann man nichts.
+Eine solche Quelle muss deshalb belastbar sein, technisch ebenso wie im Erleben derer, die mit ihr arbeiten. Wer befürchtet, mit einer Änderung etwas kaputt zu machen, das sich nicht reparieren lässt, fasst ein gemeinsames Dokument im Zweifel nicht an, legt sich lieber eine private Kopie an und kehrt damit zu dem Zustand zurück, den gemeinsame Ablagen überwinden sollten. Dagegen helfen Versionen. Jedes Speichern hält den vorherigen Stand fest, sodass sich jeder Schritt zurücknehmen lässt, ob er vor einer Minute oder vor einem halben Jahr geschah. OpenCloud formuliert diesen Anspruch in seinem Produktverständnis knapp: Jede Änderung ist sichtbar und wiederherstellbar, kaputt machen kann man nichts.
 
 ## Speicherbedarf unbegrenzter Versionen
 

@@ -1,7 +1,7 @@
 ---
 date: 2025-12-17
 title: "Deleting without risk"
-kicker: "OpenCloud · Trash bin"
+kicker: "OpenCloud Feature Drop · Trash bin"
 description: "When you clean up, you delete quickly, and sometimes you hit the wrong file. Since OpenCloud 3.7.0, the notification after deleting has an “Undo” button, and for a few seconds Ctrl+Z (⌘+Z on a Mac) brings the files back as well. Since 3.0.0 you can delete right in the image preview and in the editor, and since 3.2.0 the trash bin overview shows where anything is actually lying around and empties bins one at a time if you want. Something is only gone for good once you empty the trash bin and confirm it a second time."
 teaser: "Deleted the wrong file? Since OpenCloud 3.7.0, Undo and Ctrl+Z bring it back in seconds. Plus deleting from the preview and an overview of all trash bins."
 themen: [OpenCloud, UX]

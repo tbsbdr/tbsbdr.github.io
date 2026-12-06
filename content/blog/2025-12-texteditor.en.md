@@ -1,7 +1,7 @@
 ---
 date: 2025-12-18
 title: "Text editor for 36 formats"
-kicker: "OpenCloud · Text editor"
+kicker: "OpenCloud Feature Drop · Text editor"
 description: "Many files in a shared storage are plain text: notes, minutes, how-tos, configurations. OpenCloud ships an editor for them that edits Markdown with a preview and a toolbar, and other text files as plain text. Between 1.1.0 and 4.1.0 it gained undo and redo for all text files, 27 more file extensions, line numbers, and a README.md that appears above a folder's file list. The editor is part of the open source core and needs no subscription."
 teaser: "Markdown with preview, YAML with line numbers, a README above the file list. The OpenCloud text editor now handles 36 formats."
 themen: [OpenCloud, UX]

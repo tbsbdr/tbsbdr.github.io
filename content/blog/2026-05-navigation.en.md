@@ -1,7 +1,7 @@
 ---
 date: 2026-05-12
 title: "Shorter paths through the OpenCloud Web UI"
-kicker: "OpenCloud · Navigation"
+kicker: "OpenCloud Feature Drop · Navigation"
 description: "Between 5.2.0 and 6.2.0, OpenCloud cleaned up the paths through its web UI. Everything you create or upload now sits behind a single button that is always in the same place. Files and folders you use often can be marked as favorites, which the server stores. Breadcrumbs take you one step back even in deep folders, and you reach search with `s` or `/` without touching the mouse."
 teaser: "1 button for everything new, favorites stored on the server, search with a keystroke. Fewer clicks to your files in OpenCloud."
 themen: [OpenCloud, UX]

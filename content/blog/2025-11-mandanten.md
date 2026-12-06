@@ -1,7 +1,7 @@
 ---
 date: 2025-11-20
 title: "Mandantenfähigkeit: Viele Organisationen, eine OpenCloud"
-kicker: "OpenCloud · Mandanten"
+kicker: "OpenCloud Feature Drop · Mandanten"
 description: "Ein Hoster, der 100 Schulen, Vereine oder Kanzleien mit Dateiablage versorgt, will dafür nicht 100 Instanzen warten. Zwischen OpenCloud 3.3.0 und 3.7.0 ist das Grundgerüst für Mandanten auf einer gemeinsamen Instanz entstanden: Benutzer tragen eine Mandanten-ID, sehen nur noch ihren eigenen Mandanten und können nur innerhalb davon teilen. Die Mandantenfähigkeit ist standardmäßig aus und noch nicht dokumentiert; dazu kommen für Admins mit externem Benutzerverzeichnis eine ausblendbare Login-Freigabe und ein Soft-Delete, das Konten erst stilllegt."
 teaser: "100 Organisationen auf 1 Instanz statt 100 Instanzen: Was die Mandantenfähigkeit in OpenCloud schon kann und was noch fehlt."
 themen: [OpenCloud, Tech]
@@ -16,7 +16,7 @@ Bis OpenCloud 3.2 gab es dieses Konzept nicht. Jeder, der sich an einer Instanz 
 
 ## Tenant-ID am Benutzerkonto
 
-Wie die Trennung aussehen soll, hat das Team im Sommer 2025 in einem Architektur-Dokument festgehalten (ADR 0001, opencloud#896). Die Leitlinien sind bewusst eng: wenig zusätzlicher Ressourcenverbrauch pro Mandant, wenig Code und niemand darf etwas aus einem anderen Mandanten sehen. Jeder Benutzer gehört zu genau einem Mandanten, ein Umzug in einen anderen ist nicht vorgesehen. Die Benutzerverwaltung liegt außerhalb von OpenCloud, es gibt einen gemeinsamen Identity Provider und ein gemeinsames LDAP-Verzeichnis, in dem jeder Benutzer ein Attribut mit seiner Mandanten-ID trägt. Getrennte Speicher je Mandant und Gruppen innerhalb eines Mandanten gehören ausdrücklich nicht dazu.
+Wie die Trennung aussehen soll, hat das Team im Sommer 2025 in einem Architektur-Dokument festgehalten (ADR 0001, opencloud#896). Die Leitlinien sind eng: wenig zusätzlicher Ressourcenverbrauch pro Mandant, wenig Code und niemand darf etwas aus einem anderen Mandanten sehen. Jeder Benutzer gehört zu genau einem Mandanten, ein Umzug in einen anderen ist nicht vorgesehen. Die Benutzerverwaltung liegt außerhalb von OpenCloud, es gibt einen gemeinsamen Identity Provider und ein gemeinsames LDAP-Verzeichnis, in dem jeder Benutzer ein Attribut mit seiner Mandanten-ID trägt. Getrennte Speicher je Mandant und Gruppen innerhalb eines Mandanten gehören ausdrücklich nicht dazu.
 
 Seit 3.3.0 liest OpenCloud diese Kennung. Welches LDAP-Attribut sie enthält, legt `OC_LDAP_USER_SCHEMA_TENANT_ID` fest, ein Standardwert ist nicht gesetzt. Hat ein Benutzer eine Mandanten-ID, liefert die Personensuche nur noch Benutzer desselben Mandanten (reva#297) und eine Freigabe an jemanden aus einem anderen Mandanten lehnt der Server ab (reva#295). Die Trennung sitzt damit auf dem Server und nicht nur in der Oberfläche.
 

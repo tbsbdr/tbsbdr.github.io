@@ -1,7 +1,7 @@
 ---
 date: 2025-12-17
 title: "Löschen ohne Risiko"
-kicker: "OpenCloud · Papierkorb"
+kicker: "OpenCloud Feature Drop · Papierkorb"
 description: "Wer aufräumt, löscht zügig und erwischt dabei manchmal die falsche Datei. Seit OpenCloud 3.7.0 hat die Meldung nach dem Löschen eine Schaltfläche „Undo“ und für einige Sekunden holt auch Strg+Z (am Mac ⌘+Z) die Dateien zurück. Seit 3.0.0 lässt sich direkt in der Bildvorschau und im Editor löschen, seit 3.2.0 zeigt die Übersicht der Papierkörbe, wo überhaupt etwas liegt, und leert sie auf Wunsch einzeln. Endgültig weg ist etwas erst, wenn man den Papierkorb leert und das noch einmal bestätigt."
 teaser: "Falsche Datei gelöscht? Seit OpenCloud 3.7.0 holen „Undo“ und Strg+Z sie in Sekunden zurück. Dazu: löschen in der Vorschau, Papierkörbe im Überblick."
 themen: [OpenCloud, UX]

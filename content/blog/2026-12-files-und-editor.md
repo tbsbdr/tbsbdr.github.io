@@ -1,7 +1,7 @@
 ---
 date: 2026-12-03
 title: "Schnellanlage, Link-Details und mehr: 10 Verbesserungen"
-kicker: "OpenCloud · Files und Editor"
+kicker: "OpenCloud Feature Drop · Files und Editor"
 description: "OpenCloud soll sich ohne Handbuch bedienen lassen. Version 9.3.0 bringt dafür Schaltflächen zum direkten Anlegen von Dateien, Favoriten für Spaces und geteilte Ordner, Löschen per Ziehen in den Papierkorb, Duplizieren und fortlaufendes Scrollen. Dazu zeigt die Oberfläche mehr von dem, was sie weiß: wer einen Link erstellt hat, neue Metadaten ohne Neuladen und im Editor einen unauffälligen Speicherstatus."
 teaser: "Dateien mit 1 Klick anlegen, Spaces als Favoriten, per Ziehen löschen und 7 weitere Verbesserungen in OpenCloud 9.3.0."
 themen: [OpenCloud, UX]
@@ -28,7 +28,7 @@ Ein Handbuch wird auch dort nötig, wo eine Software Informationen hat, sie aber
 
 Metadaten, die der Server nach einem Upload ausliest, etwa der Aufnahmeort eines Fotos, erscheinen in der Dateiliste und in der Detailansicht, sobald sie vorliegen. Bisher erschienen sie erst nach dem Neuladen der Seite. Dasselbe gilt für Tags, die eine andere Person setzt.
 
-Im Texteditor stand bisher alle 2 Minuten unten rechts eine Meldung, dass automatisch gespeichert wurde. Sie verdeckte gelegentlich genau den Text, an dem man arbeitete. Jetzt läuft beim Speichern oben ein schmaler Fortschrittsbalken durch. Das Symbol für die Verbindung zum Server, das viele für eine WLAN-Anzeige hielten, ist in eine Anzeige übergegangen, die den Verbindungsstatus mit den Avataren der Mitbearbeitenden zusammenfasst: Ein Punkt zeigt an, dass gemeinsames Bearbeiten läuft, bei einer Unterbrechung erscheint in Rot „Offline“. Dazu kommt ein Button, der ausgewählten Text als Code markiert; in technischen Notizen ging das bisher nur über Codeblöcke oder Markdown-Zeichen, die man kennen musste.
+Im Texteditor stand bisher alle 2 Minuten unten rechts eine Meldung, dass automatisch gespeichert wurde. Sie verdeckte gelegentlich den Text, an dem man arbeitete. Jetzt läuft beim Speichern oben ein schmaler Fortschrittsbalken durch. Das Symbol für die Verbindung zum Server, das viele für eine WLAN-Anzeige hielten, ist in eine Anzeige übergegangen, die den Verbindungsstatus mit den Avataren der Mitbearbeitenden zusammenfasst: Ein Punkt zeigt an, dass gemeinsames Bearbeiten läuft, bei einer Unterbrechung erscheint in Rot „Offline“. Dazu kommt ein Button, der ausgewählten Text als Code markiert; in technischen Notizen ging das bisher nur über Codeblöcke oder Markdown-Zeichen, die man kennen musste.
 
 ## Quellen
 

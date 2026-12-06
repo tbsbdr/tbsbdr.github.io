@@ -14,7 +14,7 @@ aliases: [/2026/12/bessere-emails/]
 
 Liebe Kolleginnen und Kollegen, dieser Post ist für euch. Ich bekomme jeden Tag Mails, bei denen ich bis zum letzten Absatz lesen muss, um zu erfahren, was ich tun soll. Oft steht dort: „Könnt ihr mir bis Freitag Bescheid geben?“ Davor kommen 3 Absätze Vorgeschichte.
 
-Das ist kein Vorwurf. Wir haben in der Schule gelernt, Texte mit Einleitung, Hauptteil und Schluss zu schreiben, und genau so sehen viele Mails aus. Für einen Aufsatz passt das. Eine Mail liest niemand von vorn bis hinten.
+Das ist kein Vorwurf. Wir haben in der Schule gelernt, Texte mit Einleitung, Hauptteil und Schluss zu schreiben, und so sehen viele Mails aus. Für einen Aufsatz passt das. Eine Mail liest niemand von vorn bis hinten.
 
 ## Wie Mails gelesen werden
 

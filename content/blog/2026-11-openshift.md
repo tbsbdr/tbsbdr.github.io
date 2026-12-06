@@ -1,7 +1,7 @@
 ---
 date: 2026-11-05
 title: "OpenCloud auf OpenShift unter restricted-v2"
-kicker: "OpenCloud · OpenShift"
+kicker: "OpenCloud Feature Drop · OpenShift"
 description: "Wer OpenShift betreibt, lässt neue Anwendungen nur unter der Standardregel `restricted-v2` laufen oder muss eine Ausnahme begründen. Der Helm-Chart von OpenCloud kommt seit 9.0.0 mit dieser Regel aus: Benutzer- und Gruppen-IDs vergibt die Plattform, eine zusätzliche Security Context Constraint ist nicht nötig. Eine Testumgebung bildet die Regeln von OpenShift nach und prüft bei jeder Änderung am Chart, dass OpenCloud zugelassen wird und Verstöße abgelehnt werden."
 teaser: "Der Helm-Chart von OpenCloud läuft unter restricted-v2. Das Plattform-Team muss keine Ausnahme mehr genehmigen."
 themen: [OpenCloud, Tech]
@@ -18,11 +18,11 @@ Eine Dateiplattform, die auf eigenen Servern laufen soll, darf diesen Aufwand ni
 
 OpenShift lässt Pods über Security Context Constraints (SCCs) zu. Für gewöhnliche Workloads gilt `restricted-v2`, die strengste der mitgelieferten SCCs. Sie verbietet, dass ein Prozess seine Rechte ausweitet, entfernt alle Linux-Capabilities, verlangt einen Benutzer ohne Root-Rechte und das Seccomp-Profil `RuntimeDefault`. Das entspricht weitgehend dem Pod Security Standard `restricted` von Kubernetes.
 
-Ein Unterschied bringt viele Helm-Charts zu Fall: Unter OpenShift gehört zu jedem Namespace ein Bereich von Benutzer-IDs, aus dem die Plattform jedem Pod seine UID und seine `fsGroup` zuteilt. Fordert ein Pod eine ID außerhalb dieses Bereichs an, etwa die verbreitete `1000`, wird er abgelehnt. Zugelassene Pods laufen mit einer UID, die im Image gar nicht vorkommt, und mit der Gruppe 0. Software, die einen bestimmten Benutzer erwartet, scheitert daran. Das Plattform-Team kann ihr dann nur eine großzügigere SCC wie `anyuid` gewähren und genau diese Ausnahme soll vermieden werden.
+Ein Unterschied bringt viele Helm-Charts zu Fall: Unter OpenShift gehört zu jedem Namespace ein Bereich von Benutzer-IDs, aus dem die Plattform jedem Pod seine UID und seine `fsGroup` zuteilt. Fordert ein Pod eine ID außerhalb dieses Bereichs an, etwa die verbreitete `1000`, wird er abgelehnt. Zugelassene Pods laufen mit einer UID, die im Image gar nicht vorkommt, und mit der Gruppe 0. Software, die einen bestimmten Benutzer erwartet, scheitert daran. Das Plattform-Team kann ihr dann nur eine großzügigere SCC wie `anyuid` gewähren und diese Ausnahme soll vermieden werden.
 
 ## Neue Werte im Helm-Chart
 
-Bisher standen die Sicherheitseinstellungen fest in den Templates des Charts, darunter `fsGroup: 1000` für alle Pods. Seit der Umstellung liegen sie in 2 Werten: `podSecurityContext` für den Pod und `containerSecurityContext` für die Container. Die Standardwerte erfüllen den Pod Security Standard `restricted`, OpenCloud läuft also auch in Kubernetes-Namespaces, die ihn erzwingen. Eine UID legt `containerSecurityContext` bewusst nicht fest, weil das OpenCloud-Image bereits einen numerischen Benutzer ohne Root-Rechte mitbringt.
+Bisher standen die Sicherheitseinstellungen fest in den Templates des Charts, darunter `fsGroup: 1000` für alle Pods. Seit der Umstellung liegen sie in 2 Werten: `podSecurityContext` für den Pod und `containerSecurityContext` für die Container. Die Standardwerte erfüllen den Pod Security Standard `restricted`, OpenCloud läuft also auch in Kubernetes-Namespaces, die ihn erzwingen. Eine UID legt `containerSecurityContext` nicht fest, weil das OpenCloud-Image bereits einen numerischen Benutzer ohne Root-Rechte mitbringt.
 
 Für OpenShift setzt man `podSecurityContext` auf `null`. Ein leeres `{}` reicht nicht, weil Helm Werte zusammenführt und dabei die `fsGroup` aus den Standardwerten behielte. Einige Container verwenden Images, die als Root starten oder ihren Benutzer nur mit Namen angeben: der Server für gemeinsames Bearbeiten (yjs), der Init-Container für ein eigenes Theme, die Init-Container, die auf die NATS-Streams warten, und der Pod für `helm test`. Diese Container legen standardmäßig eine UID fest. Für OpenShift wird sie mit `null` entfernt, damit die Plattform sie vergibt. Der Chart enthält die nötigen Einstellungen als Beispiel-Datei, die man nach den eigenen Werten an `helm install` übergibt.
 

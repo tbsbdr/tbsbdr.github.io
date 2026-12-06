@@ -1,7 +1,7 @@
 ---
 date: 2026-10-06
 title: "Schlanker Kern, viele Apps: Erweiterungen in OpenCloud"
-kicker: "OpenCloud · Erweiterungen"
+kicker: "OpenCloud Feature Drop · Erweiterungen"
 description: "Seit OpenCloud 6.0.0 gibt es 2 kleine Erweiterungen: einen Rechner in der Suchleiste und ein Pastebin zum Teilen von Textschnipseln per Link. Beide sind nicht im Kern, sondern werden über den App Store heruntergeladen und vom Admin installiert. Bis 8.1.0 hat sich das Fundament dafür geändert: Erweiterungen laden jetzt als ES-Module, alte AMD-Builds laufen seit 6.2.0 nicht mehr und Admins sehen in den Einstellungen, welche Apps in welcher Version aktiv sind."
 teaser: "Rechner in der Suchleiste, Pastebin per Link und ein App Store: Warum OpenCloud Funktionen als Erweiterungen ausliefert statt im Kern."
 themen: [OpenCloud, Tech]
@@ -20,7 +20,7 @@ Die Erweiterung „Calculator“ ist ein zusätzlicher Suchanbieter. Wer in der 
 
 {{< video src="/images/posts/erweiterungen/rechner.mp4" poster="/images/posts/erweiterungen/rechner-poster.png" >}}„=(1200*0.19)“ in die Suchleiste tippen, das Ergebnis 228 erscheint sofort. Ein Klick auf das Kopiersymbol legt es in die Zwischenablage (OpenCloud 6.0.0, Calculator 1.0.0, englische Oberfläche).{{< /video >}}
 
-Ausgewertet wird mit der Bibliothek mathjs, und zwar in ihrer Variante nur für Zahlen. Grundrechenarten, Klammern, Potenzen und die gängigen mathematischen Funktionen gehen damit, Einheiten oder Matrizen sind nicht vorgesehen. Teilt man durch null, erscheint eine Fehlermeldung statt „Infinity“. Ein Ausdruck, den mathjs nicht versteht, liefert einfach kein Ergebnis, die normale Dateisuche läuft daneben weiter. Gerechnet wird vollständig im Browser, es geht dafür nichts an den Server.
+Ausgewertet wird mit der Bibliothek mathjs, und zwar in ihrer Variante nur für Zahlen. Grundrechenarten, Klammern, Potenzen und die gängigen mathematischen Funktionen gehen damit, Einheiten oder Matrizen sind nicht vorgesehen. Teilt man durch null, erscheint eine Fehlermeldung statt „Infinity“. Ein Ausdruck, den mathjs nicht versteht, liefert kein Ergebnis, die normale Dateisuche läuft daneben weiter. Gerechnet wird vollständig im Browser, es geht dafür nichts an den Server.
 
 {{< figure src="/images/posts/erweiterungen/durch-null.png" width="260" alt="Suchleiste mit „=1/0“, darunter im Bereich „Calculator“ die Meldung „Cannot divide by zero“." caption="Bei einer Division durch null meldet der Rechner einen Fehler." >}}
 

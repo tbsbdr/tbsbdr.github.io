@@ -1,8 +1,8 @@
 ---
 date: 2026-10-20
 title: "Hell, ruhig, aufgeräumt: Das neue Gesicht der OpenCloud Web UI"
-kicker: "OpenCloud · Web UI"
-description: "In OpenCloud war die Kopfleiste bisher dunkel und Rahmen und Abstände umgaben den eigentlichen Inhalt. Den wichtigsten Knopf, „New“, übersahen manche. Zwischen 7.3.0 und 8.1.0 ist die Weboberfläche deshalb ruhiger geworden: helle Kopfleiste, ein deutlich sichtbarer Neu-Knopf, Stapelaktionen an einer festen Stelle, ein deutlich flacherer Space-Kopf und neue Seiten für alle, die über einen öffentlichen Link kommen. In 8.1.0 lässt sich ein Space mit Bild, Beschreibung, Quota und Mitgliedern in einem einzigen Dialog anlegen."
+kicker: "OpenCloud Feature Drop · Web UI"
+description: "In OpenCloud war die Kopfleiste bisher dunkel und Rahmen und Abstände umgaben den eigentlichen Inhalt. Den wichtigsten Knopf, „New“, übersahen manche. Zwischen 7.3.0 und 8.1.0 ist die Weboberfläche deshalb ruhiger geworden: helle Kopfleiste, ein Neu-Knopf, den man nicht übersieht, Stapelaktionen an einer festen Stelle, ein flacherer Space-Kopf und neue Seiten für alle, die über einen öffentlichen Link kommen. In 8.1.0 lässt sich ein Space mit Bild, Beschreibung, Quota und Mitgliedern in einem einzigen Dialog anlegen."
 teaser: "Helle Kopfleiste, ein Neu-Knopf, den man nicht übersieht, Spaces in 1 Dialog: So sieht die neue Weboberfläche von OpenCloud aus."
 themen: [OpenCloud, UX, a11y]
 image: images/posts/ruhige-oberflaeche.svg
@@ -71,7 +71,7 @@ Daneben hat 8.1.0 viele kleine Unterschiede zwischen den Teilen der Oberfläche 
 
 ## Barrierefreiheit
 
-Eine ruhigere Oberfläche darf nicht auf Kosten der Lesbarkeit gehen. In 8.0.0 wurden Rahmen von Kontrollkästchen und Platzhaltertexte bewusst etwas blasser gestellt. Nachgerechnet mit den Farben des mitgelieferten hellen Themes liegt der Rahmen eines Kontrollkästchens auf weißem Grund bei etwa 3,1:1. Das ist knapp über den 3:1, die WCAG für Bedienelemente verlangt. Platzhaltertext im Suchfeld erreicht 4,5:1, genau die Grenze für normalen Text. Spielraum nach unten gibt es damit nicht.
+Eine ruhigere Oberfläche darf nicht auf Kosten der Lesbarkeit gehen. In 8.0.0 wurden Rahmen von Kontrollkästchen und Platzhaltertexte etwas blasser gestellt. Nachgerechnet mit den Farben des mitgelieferten hellen Themes liegt der Rahmen eines Kontrollkästchens auf weißem Grund bei etwa 3,1:1. Das ist knapp über den 3:1, die WCAG für Bedienelemente verlangt. Platzhaltertext im Suchfeld erreicht 4,5:1, genau die Grenze für normalen Text. Spielraum nach unten gibt es damit nicht.
 
 An anderer Stelle hilft die Überarbeitung direkt. In der Rasteransicht ist der Bereich zum Auswählen einer Kachel auf 44 mal 44 Pixel gewachsen und wird beim Überfahren sichtbar; ein knapper Fehlklick öffnet nicht mehr die Datei. Das entspricht der Zielgröße, die WCAG auf der strengsten Stufe AAA für Klickziele nennt. Der Knopf zum Aufheben der Auswahl hat eine Beschriftung für Screenreader, die Erfolgsmeldung der Dateiablage wird vorgelesen und gestapelte Dialoge beim Anlegen eines Space halten den Tastaturfokus im jeweils obersten Fenster.
 

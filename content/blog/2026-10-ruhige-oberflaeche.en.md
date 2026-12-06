@@ -1,7 +1,7 @@
 ---
 date: 2026-10-20
 title: "A lighter, calmer OpenCloud Web UI"
-kicker: "OpenCloud · Web UI"
+kicker: "OpenCloud Feature Drop · Web UI"
 description: "OpenCloud used to have a dark top bar, and frames and spacing surrounded the actual content. Some people missed the most important button, “New”. Between 7.3.0 and 8.1.0 the web interface became calmer: a light top bar, a clearly visible New button, batch actions in a fixed place, a much flatter space header and new pages for everyone who arrives through a public link. In 8.1.0 you can create a space with image, description, quota and members in a single dialog."
 teaser: "A light top bar, a New button you can't miss, and spaces created in 1 dialog. This is the new OpenCloud web UI."
 themen: [OpenCloud, UX, a11y]

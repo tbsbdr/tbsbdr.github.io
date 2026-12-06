@@ -1,7 +1,7 @@
 ---
 date: 2026-11-20
 title: "PDF viewer: filling in and signing forms"
-kicker: "OpenCloud · PDF viewer"
+kicker: "OpenCloud Feature Drop · PDF viewer"
 description: "Signing used to mean printing, signing and scanning, or uploading the document to an unknown online service. The new PDF viewer in OpenCloud 9.3.0 is built on PDF.js and lets you sign, fill in, comment and reorder pages right where the PDF is stored. It doesn't run scripts from PDFs and only saves when you ask it to, so form templates don't get overwritten."
 teaser: "The PDF viewer in OpenCloud 9.3.0 fills in forms and signs documents where they're stored, with no printer and no third-party service."
 themen: [OpenCloud, UX]

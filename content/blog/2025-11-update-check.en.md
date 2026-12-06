@@ -1,7 +1,7 @@
 ---
 date: 2025-11-18
 title: "In-app update notice"
-kicker: "OpenCloud · Update check"
+kicker: "OpenCloud Feature Drop · Update check"
 description: "With a rented cloud service, the provider takes care of updates; if you run it yourself, you have to notice them. Since OpenCloud 3.6.0, the web interface checks on load whether a newer version exists and shows the result unobtrusively below the version number. It transmits the version number, the release channel and a SHA-256 hash of the server URL. The check is on by default and can be switched off with `FRONTEND_CHECK_FOR_UPDATES=false`."
 teaser: "If you run it yourself, updates are easy to miss. Since 3.6.0, OpenCloud shows new versions. What it sends and how to turn it off."
 themen: [OpenCloud, Tech]

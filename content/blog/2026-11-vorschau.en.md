@@ -1,7 +1,7 @@
 ---
 date: 2026-11-23
 title: "More preview formats: HEIC, AVIF and Motion Photos"
-kicker: "OpenCloud · Previews"
+kicker: "OpenCloud Feature Drop · Previews"
 description: "OpenCloud doesn't want to be a photo manager, but photos should be viewable without a detour. Since 9.0.0, the preview shows HEIC, HEIF and AVIF images when the admin sets up an imagor container as the thumbnail generator; this is off by default. Apple Live Photos play like Motion Photos, with the default configuration from 9.1.0 on. 9.1.0 also brought a reworked EPUB reader and an SVG preview in which embedded code no longer runs."
 teaser: "View iPhone photos in the browser without converting them. OpenCloud shows HEIC, AVIF, and Live Photos, plus a new EPUB reader."
 themen: [OpenCloud, UX]
