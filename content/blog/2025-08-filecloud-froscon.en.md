@@ -12,7 +12,7 @@ slug: file-cloud-froscon
 > **Talk:** “OpenCloud: Unsere Learnings für eine einfache, stabile Filecloud” (Our lessons for a simple, stable file cloud), FrOSCon 2025, Sankt Augustin, Germany, August 16, 2025, with Klaas Freitag, about 60 minutes, in German. [Video on media.ccc.de](https://media.ccc.de/v/froscon2025-3287-opencloud_unsere_learnings_fur_eine_einfache_stabile_filecloud) · [Video on YouTube](https://www.youtube.com/watch?v=mryL22AgXaI)
 {.vortrag}
 
-Klaas is CTO of OpenCloud; I'm the product manager. I wrote up the opening, with Smaug as the richest fictional character, in my [SFSCON post](/en/open-source-mistakes/). At FrOSCon the audience first shouted Scrooge McDuck and Lara Croft. In short: reality has overtaken fiction, this kind of centralization threatens a free, decentralized internet, and to me OpenCloud is one of many building blocks against it. That is a political statement, too.
+Klaas is CTO of OpenCloud; I'm the product manager. What Smaug, the richest fictional character, has to do with it is in my [SFSCON post](/en/open-source-mistakes/). In short: reality has overtaken fiction, this kind of centralization threatens a free, decentralized internet, and to me OpenCloud is one of many building blocks against it. That is a political statement, too.
 
 That's why OpenCloud is under free licenses. We make money with support and services. Recently someone on Mastodon apologized for “only” testing and giving feedback. That is exactly the kind of contribution we need, not just code.
 
@@ -26,13 +26,13 @@ The most common question: OpenCloud is brand new, can I use it in production? Ye
 
 The first lesson: open source “saved” my job. When a company gets sold, it's suddenly no longer the company you applied to. Because the code is open, we could copy it and keep working, under the roof of Heinlein, who also run mailbox.org and OpenTalk. Today that's more than 20 developers, plus support, product management and sales.
 
-Klaas interrupted me here, because the founder of ownCloud was in the room. He first talked about the idea in 2010, and at least four companies have come out of it. For Klaas that's proof that a tiny core can grow into something that makes a difference.
+The founder of ownCloud first talked about the idea in 2010, and at least four companies have come out of it. For Klaas that's proof that a tiny core can grow into something that makes a difference.
 
 ## Details on click
 
 Lesson two is KISS, keep it simple, stupid. When sharing, the list shows that Mary can see a file with “Can view.” What that means, namely view and download, appears only on click. The principle is called progressive disclosure: what a regular user needs on her first visit comes first, more is a click away, for example behind the three dots of the context menu.
 
-Someone in the audience asked about power users. They can turn on things like WebDAV paths in their settings. But the default assumes you're not a power user.
+Power users can turn on things like WebDAV paths in their settings. But the default assumes you're not a power user.
 
 Secure by design is part of KISS. Public links end up in log files or browser history, so the BSI, Germany's federal cybersecurity agency, requires a password. No user thanks you for that, so OpenCloud generates one at the click of a button that meets the rules.
 
@@ -50,7 +50,7 @@ Lesson four: users hate change, and so do I. You can argue forever about a custo
 
 ## Accessibility affects everyone
 
-Lesson five: accessibility is your friend. That means things like high contrast or using the app without a mouse. The most common reaction, mine included: a lot of effort for a few people. What helped was distinguishing permanent, temporary and situational impairments. A broken arm is temporary, a baby on your arm is situational. Anyone in the room with glasses who zooms with Ctrl and plus is using accessibility features. The WCAG describe how to do it, so there's no need to reinvent the wheel.
+Lesson five: accessibility is your friend. That means things like high contrast or using the app without a mouse. The most common reaction, mine included: a lot of effort for a few people. What helped was distinguishing permanent, temporary and situational impairments. A broken arm is temporary, a baby on your arm is situational. Anyone with glasses who zooms with Ctrl and plus is using accessibility features. The WCAG describe how to do it, so there's no need to reinvent the wheel.
 
 ## Spaces against spaghetti shares
 
@@ -64,11 +64,11 @@ Do we really need another file cloud? We plotted load against total cost, from h
 
 The component causing the most problems was clearly the database. On upload, metadata goes into the database and the file itself onto storage. If the two get out of sync, the file is lost as far as the application is concerned. So we store metadata directly on storage. There is still a database, but only as a cache that can be rebuilt. You no longer need database expertise, the system grows with its storage, and there is a single source of truth.
 
-Afterwards someone asked how mature all this is. My answer from the beginning: the codebase is almost 5 years old, and the large deployment has been running since 2022.
+And it is mature: the codebase is almost 5 years old, and the large deployment has been running since 2022.
 
 ## Microservices instead of a monolith
 
-Klaas took over from here. Lesson nine: our monolithic architecture had its problems. In PHP, every request builds a shared code tree in memory, and every code path can reach everything. A bug in a plugin can disrupt the whole system. OpenCloud splits tasks into separate services. If one has a problem, only that one fails, which is relative for a central service, as Klaas admitted. And because the services are long-lived, asynchronous work gets easier.
+Lesson nine: our monolithic architecture had its problems. In PHP, every request builds a shared code tree in memory, and every code path can reach everything. A bug in a plugin can disrupt the whole system. OpenCloud splits tasks into separate services. If one has a problem, only that one fails, which is relative for a central service, of course. And because the services are long-lived, asynchronous work gets easier.
 
 ## File observer
 
@@ -76,7 +76,7 @@ In ownCloud days, messing around in the file system was “forbidden on pain of 
 
 Locally, inotify reports the changes, though recognizing a move from those events takes some tinkering. GPFS and CephFS send their events via Kafka. That's how Klaas moved his old ownCloud in minutes. Backups get easier: a file system snapshot is enough, and to restore you copy the file back. Line-of-business applications or devices that can only write files can be connected the same way.
 
-Earlier, someone had asked about migrating from PHP clouds. Klaas: it depends on data volume, number of users and how they're organized. You can go through WebDAV or copy into the new file tree, but you have to look at both systems.
+What about migrating from PHP clouds? It depends on data volume, number of users and how they're organized. You can go through WebDAV or copy into the new file tree, but you have to look at both systems.
 
 ## Compose, Helm and a Raspberry Pi
 
@@ -92,7 +92,7 @@ Production releases come out twice a year with full quality assurance, optionall
 
 ## Sovereign groupware
 
-To close, the outlook: a sovereign groupware suite built as one piece, as a replacement for Outlook and Teams. Mail, calendar, contacts, video calls, files and chat should fit together technically and in the interface, sharing one data foundation, instead of being bolted together like Frankenstein's monster. OpenCloud is the bottom layer for that. That left 15 seconds for questions.
+The next goal is a sovereign groupware suite built as one piece, as a replacement for Outlook and Teams. Mail, calendar, contacts, video calls, files and chat should fit together technically and in the interface, sharing one data foundation, instead of being bolted together like Frankenstein's monster. OpenCloud is the bottom layer for that.
 
 I also gave this talk [at Chemnitzer Linux-Tage 2026](/en/file-cloud-lessons/) and [at WICMP11 in Erlangen](/en/file-cloud-wicmp/).
 

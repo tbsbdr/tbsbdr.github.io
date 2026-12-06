@@ -12,7 +12,7 @@ slug: barrierefreiheit-lehren
 > **Vortrag:** „4 Lessons learned from implementing accessibility“, ownCloud Conference 2021, online, 27. September 2021, 40 Minuten, Englisch, mit Benedikt Kulmann. [Video auf YouTube](https://www.youtube.com/watch?v=fv2fN2GBpm4)
 {.vortrag}
 
-Damals bei ownCloud haben wir eine neue Weboberfläche gebaut, ownCloud Web, als Nachfolger der klassischen Oberfläche. Sie sollte für alle nutzbar sein, auch für Menschen, die schlecht oder gar nicht sehen oder keine Maus bedienen können. Auf der ownCloud Conference 2021 habe ich unsere Erfahrungen zusammen mit Benedikt Kulmann vorgestellt. Wir waren beide im Web-Team. Ich habe erklärt, warum wir uns mit Barrierefreiheit befassen, Benedikt hat gezeigt, was wir konkret geändert haben.
+Damals bei ownCloud haben wir eine neue Weboberfläche gebaut, ownCloud Web, als Nachfolger der klassischen Oberfläche. Sie sollte für alle nutzbar sein, auch für Menschen, die schlecht oder gar nicht sehen oder keine Maus bedienen können. Unsere Erfahrungen damit haben Benedikt Kulmann und ich, beide im Web-Team, auf der ownCloud Conference 2021 vorgestellt: warum wir uns mit Barrierefreiheit befassen und was wir konkret geändert haben.
 
 ## Rampe und Richtlinie
 
@@ -41,21 +41,21 @@ Mein Vorschlag für einen Schnellstart:
 
 ## Zertifizierung nach BITV 2.0
 
-Benedikt erzählte dann, wie wir vorgegangen sind. Anfang 2021 setzten wir uns das Ziel, die Web Content Accessibility Guidelines (WCAG 2.1) und die deutsche BITV 2.0 zu erfüllen und uns das zertifizieren zu lassen. Ein Accessibility-Experte prüfte ownCloud Web und hinterließ eine lange Liste von GitHub-Issues. Danach folgten zwei Arbeitssitzungen mit einer Prüfagentur, jeweils mit neuer To-do-Liste. Den eigentlichen Test macht die Agentur in einem Durchgang auf einem Demosystem, ohne dass man eingreifen kann.
+Anfang 2021 setzten wir uns das Ziel, die Web Content Accessibility Guidelines (WCAG 2.1) und die deutsche BITV 2.0 zu erfüllen und uns das zertifizieren zu lassen. Zuerst prüfte ein Accessibility-Experte ownCloud Web und hinterließ eine lange Liste von GitHub-Issues. Danach folgten zwei Arbeitssitzungen mit einer Prüfagentur, jeweils mit neuer To-do-Liste. Den eigentlichen Test macht die Agentur in einem Durchgang auf einem Demosystem, ohne dass man eingreifen kann.
 
-Im Bericht standen 89 Prozent der Kriterien als erfüllt. Für ein Zertifikat braucht man 100 Prozent. Der zweite Versuch stand zum Zeitpunkt des Vortrags noch aus, weil andere Prioritäten dazwischenkamen. Benedikts Rat: Nicht alles auf einmal versuchen, sondern mit den leichten Punkten anfangen und das Thema dabei kennenlernen. Vier davon zeigte er, jeweils als Vergleich zwischen dem Stand vom Jahresanfang und dem zum Zeitpunkt des Vortrags.
+Im Bericht standen 89 Prozent der Kriterien als erfüllt. Für ein Zertifikat braucht man 100 Prozent. Der zweite Versuch stand zum Zeitpunkt des Vortrags noch aus, weil andere Prioritäten dazwischenkamen. Unser Rat daraus: Nicht alles auf einmal versuchen, sondern mit den leichten Punkten anfangen und das Thema dabei kennenlernen. Die folgenden Punkte zeigen jeweils den Stand vom Jahresanfang und den vom September 2021.
 
 ## Eindeutige Seitentitel
 
 In einer Testversion von Januar 2021 trugen alle Tabs von ownCloud Web denselben Titel. Wer den Ordner „Marketing“, den Papierkorb und die mit ihm geteilten Dateien in drei Tabs öffnete, konnte sie nicht unterscheiden. Das trifft nicht nur Menschen mit Screenreader, sondern alle, die viele Tabs offen haben, und manche haben 40.
 
-Die Lösung war ein festes Schema: aktives Element, Seite, Marke, also etwa „Marketing - All files - ownCloud“. Die Marke kommt aus dem Theming. Technisch war das einfach, weil jede App im Erweiterungssystem einen Titel für die H1 angeben muss. Ein Watcher auf die Route setzt bei jedem Wechsel den Dokumenttitel, nach Benedikts Schätzung 30 bis 40 Zeilen Code.
+Die Lösung war ein festes Schema: aktives Element, Seite, Marke, also etwa „Marketing - All files - ownCloud“. Die Marke kommt aus dem Theming. Technisch war das einfach, weil jede App im Erweiterungssystem einen Titel für die H1 angeben muss. Ein Watcher auf die Route setzt bei jedem Wechsel den Dokumenttitel, geschätzt 30 bis 40 Zeilen Code.
 
 ## Hinweise unter dem Formularfeld
 
 Im Freigabedialog stand die Anleitung als Platzhalter im Eingabefeld. Sobald man tippt, ist sie weg. Wer kurz vom Kind im Nebenzimmer abgelenkt wird, weiß danach nicht mehr, was in das Feld gehört. Das betrifft Menschen mit Einschränkungen des Kurzzeitgedächtnisses, aber eben auch alle anderen. Im Web weit verbreitet ist eine schlimmere Variante: Der Platzhalter ersetzt die Beschriftung. Dann muss man bei vorausgefüllten Feldern erst den Wert löschen, um zu sehen, wofür das Feld da ist.
 
-Jetzt steht über dem Feld eine Beschriftung und darunter eine dauerhaft sichtbare Beschreibung. Benedikts überraschendste Erkenntnis: Richtig eingesetztes HTML löst vieles von selbst. Das `label` mit `for` an die ID des Felds hängen, die Beschreibung per `aria-describedby` verbinden. Ein zusätzliches `aria-label` braucht es nicht, es würde nur Vorhandenes überschreiben.
+Jetzt steht über dem Feld eine Beschriftung und darunter eine dauerhaft sichtbare Beschreibung. Die überraschendste Erkenntnis: Richtig eingesetztes HTML löst vieles von selbst. Das `label` mit `for` an die ID des Felds hängen, die Beschreibung per `aria-describedby` verbinden. Ein zusätzliches `aria-label` braucht es nicht, es würde nur Vorhandenes überschreiben.
 
 ## Bestätigung vor dem Löschen
 
@@ -65,7 +65,7 @@ Seitdem fragt ein Dialog nach und sagt dabei auch, dass sich derselbe Link nicht
 
 ## Alles mit der Tastatur
 
-Benedikts Lieblingspunkt: die ganze Anwendung nur mit der Tastatur bedienen. Als wir es versuchten, ging es nicht. Gute Tastaturbedienung brauchen Power-User, die produktiv arbeiten wollen, und Menschen, die keine Maus nutzen können, etwa Blinde mit Screenreader.
+Eigentlich sollte sich die ganze Anwendung nur mit der Tastatur bedienen lassen. Als wir es versuchten, ging es nicht. Gute Tastaturbedienung brauchen Power-User, die produktiv arbeiten wollen, und Menschen, die keine Maus nutzen können, etwa Blinde mit Screenreader.
 
 Die Regeln sind überschaubar. Mit Tab erreicht man jedes bedienbare Element, ohne Ausnahme. Der Fokus ist immer gut sichtbar, bei uns als blaue Umrandung, die das Designsystem für alle Komponenten mitbringt. Wer eine Erweiterung für ownCloud Web schreibt, muss sich darum nicht kümmern. Escape bricht ab, Enter und Leertaste lösen aus, Pfeiltasten in Listen sind ein Bonus.
 
@@ -73,9 +73,7 @@ Auch hier hilft HTML. Am als Button gestalteten `span` funktioniert oft nur der 
 
 ## Kontrast 4,5 zu 1
 
-Im Titel des Vortrags standen 4 Lessons. Da hatten wir geflunkert, Benedikt hängte eine fünfte an. Sie kam zum Schluss, weil sie schwerer umzusetzen ist als die anderen.
-
-Das Kontrastverhältnis vergleicht die Helligkeit von Vorder- und Hintergrund, von 1:1 bei gleichen Farben bis 21:1 bei Schwarz auf Weiß. Benedikt zeigte ein Grün auf Blau, das unterscheidbar aussieht, aber nur 1,12:1 erreicht und kaum lesbar ist. Die WCAG verlangen mindestens 4,5:1 für Text und 3:1 für Bedienelemente gegenüber ihrem Hintergrund. Die Primärfarbe unseres Designsystems kam auf 4,68:1 gegen Weiß.
+Schwerer umzusetzen als die anderen vier ist der fünfte Punkt. Das Kontrastverhältnis vergleicht die Helligkeit von Vorder- und Hintergrund, von 1:1 bei gleichen Farben bis 21:1 bei Schwarz auf Weiß. Ein Grün auf Blau etwa sieht unterscheidbar aus, erreicht aber nur 1,12:1 und ist kaum lesbar. Die WCAG verlangen mindestens 4,5:1 für Text und 3:1 für Bedienelemente gegenüber ihrem Hintergrund. Die Primärfarbe unseres Designsystems kam auf 4,68:1 gegen Weiß.
 
 Schlechte Kontraste treffen Menschen, die bestimmte Farben schlecht sehen, aber auch alle mit dem Laptop auf dem Schoß in der Sonne. Selbst im ruhigen Büro schonen gute Kontraste die Augen.
 

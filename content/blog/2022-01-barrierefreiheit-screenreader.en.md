@@ -12,7 +12,7 @@ slug: accessibility-screen-reader
 > **Talk:** “ownCloud Web UI: Lessons learned from implementing accessibility”, CS3 2022, online, January 27, 2022, 16 minutes, in English. [Video at CERN](https://videos.cern.ch/record/3008848) · [Slides (PDF)](https://indico.cern.ch/event/1075584/contributions/4659068/attachments/2379455/4065364/web%20ui%20accessibility.pdf)
 {.vortrag}
 
-Back then at ownCloud, we were building a new web interface, ownCloud Web, to replace the classic UI. Our goal: it should work for everyone, including people who see poorly or not at all or can't tell colors apart. At CS3 2022 I gave a short talk on what that means in practice, using two examples: someone without a mouse and someone who can't see.
+Back then at ownCloud, we were building a new web interface, ownCloud Web, to replace the classic UI. Our goal: it should work for everyone, including people who see poorly or not at all or can't tell colors apart. Two examples show what that means in practice: someone without a mouse and someone who can't see.
 
 ## Through the file list without a mouse
 
@@ -20,7 +20,7 @@ The first example is a user with a motor impairment. He can't use a mouse and co
 
 When ownCloud Web opens, focus sits at the top left. He presses Tab and moves through the elements of the top bar until he reaches the “Documents” folder. Enter opens it. Then focus jumps back to the top left, where a “Skip to main” link appears. It's only visible when you use the keyboard, and it jumps straight to the file list. That way he doesn't have to tab through the top bar and the sidebar again. In the list he picks the document, adds Marie Curie as a recipient, makes her an editor and shares.
 
-My four takeaways:
+Four takeaways:
 
 - Keyboard navigation is linear. Unlike with a mouse, you can't jump anywhere at will.
 - The expected order runs left to right and top to bottom, at least in Western cultures, like in a book.
@@ -67,9 +67,9 @@ We take on accessibility because we have to: legal requirements are getting more
 
 ## 0.5 versus 25 percent
 
-My slide showed two charts. On the left, the share of blind people worldwide, about 0.5 percent according to WHO figures. On the right, the share of our effort that went into accessibility, about 25 percent. This is where you often hear: it only affects a few people, it's not worth the effort.
+According to WHO figures, blind people make up about 0.5 percent of the world's population. About 25 percent of our effort went into accessibility. This is where you often hear: it only affects a few people, it's not worth the effort.
 
-I strongly disagree, because the chart on the left is misleading. All of us run into digital barriers, it just depends on the situation. New parents might use an interface with the keyboard only, because the baby is on the other arm. That's WCAG Success Criterion 2.1.1: all functionality must be operable through a keyboard. Or you're extremely tired and grateful for plain, understandable language. The W3C has its own guidance on making content usable for people with cognitive disabilities.
+I strongly disagree, because the 0.5 percent is misleading. All of us run into digital barriers, it just depends on the situation. New parents might use an interface with the keyboard only, because the baby is on the other arm. That's WCAG Success Criterion 2.1.1: all functionality must be operable through a keyboard. Or you're extremely tired and grateful for plain, understandable language. The W3C has its own guidance on making content usable for people with cognitive disabilities.
 
 ## A checklist, not a burden
 
@@ -82,7 +82,9 @@ For a quick start:
 3. On your to-do list, start with the barriers that affect you personally.
 4. Tackle the harder items later, once you know the topic better.
 
-Someone in the audience asked whether you could add your own keyboard shortcuts, for example to jump straight to the main menu. My answer: be careful, because you easily override shortcuts of the operating system or the screen reader. Better to stick to the standards, meaning navigation by headings and the structure of the page.
+## Custom keyboard shortcuts?
+
+It's tempting to add your own keyboard shortcuts, for example to jump straight to the main menu. Be careful, because you can easily override shortcuts of the operating system or the screen reader. Better to stick to the standards, meaning navigation by headings and the structure of the page.
 
 I also gave this talk in a longer version together with Benedikt Kulmann at ownCloud Conference 2021: [5 Accessibility Lessons From ownCloud Web](/en/accessibility-lessons/).
 

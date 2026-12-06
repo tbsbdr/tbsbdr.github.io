@@ -12,7 +12,7 @@ slug: accessibility-lessons
 > **Talk:** “4 Lessons learned from implementing accessibility”, ownCloud Conference 2021, online, September 27, 2021, 40 minutes, in English, with Benedikt Kulmann. [Video on YouTube](https://www.youtube.com/watch?v=fv2fN2GBpm4)
 {.vortrag}
 
-Back then at ownCloud, we were building a new web interface, ownCloud Web, to replace the classic UI. It should work for everyone, including people who see poorly or not at all or can't use a mouse. At ownCloud Conference 2021 I presented what we learned together with Benedikt Kulmann. We were both on the web team. I explained why we took on accessibility, and Benedikt showed what we actually changed.
+Back then at ownCloud, we were building a new web interface, ownCloud Web, to replace the classic UI. It should work for everyone, including people who see poorly or not at all or can't use a mouse. Benedikt Kulmann and I, both on the web team, presented what we learned at ownCloud Conference 2021: why we took on accessibility and what we actually changed.
 
 ## Ramps and regulation
 
@@ -41,21 +41,21 @@ My suggestion for a quick start:
 
 ## BITV 2.0 certification
 
-Benedikt then told how we went about it. In early 2021 we set the goal of meeting the Web Content Accessibility Guidelines (WCAG 2.1) and the German BITV 2.0 and getting certified. An accessibility expert reviewed ownCloud Web and left us a long list of GitHub issues. Then came two hands-on sessions with a testing agency, each producing a new to-do list. The actual test is done by the agency in one go on a demo system, with no way to step in.
+In early 2021 we set the goal of meeting the Web Content Accessibility Guidelines (WCAG 2.1) and the German BITV 2.0 and getting certified. An accessibility expert reviewed ownCloud Web and left us a long list of GitHub issues. Then came two hands-on sessions with a testing agency, each producing a new to-do list. The actual test is done by the agency in one go on a demo system, with no way to step in.
 
-The report listed 89 percent of the criteria as met. Certification requires 100 percent. At the time of the talk, the second attempt was still pending because other priorities got in the way. Benedikt's advice: don't try everything at once, start with the easy items and get to know the topic along the way. He showed four of them, each comparing the state at the start of the year with the state at the time of the talk.
+The report listed 89 percent of the criteria as met. Certification requires 100 percent. At the time of the talk, the second attempt was still pending because other priorities got in the way. Our advice from this: don't try everything at once, start with the easy items and get to know the topic along the way. Each of the following items compares the state at the start of the year with the state in September 2021.
 
 ## Unique page titles
 
 In a tech preview from January 2021, every ownCloud Web tab had the same title. If you opened the “Marketing” folder, the trash bin and your shared-with-me files in three tabs, you couldn't tell them apart. That doesn't just hit screen reader users, it hits anyone with lots of tabs open, and some people have 40.
 
-The fix was a fixed pattern: active item, page, brand, for example “Marketing - All files - ownCloud”. The brand comes from theming. Technically it was easy because every app in the extension system already has to provide a title for its H1. A watcher on the route sets the document title on every change, by Benedikt's estimate 30 to 40 lines of code.
+The fix was a fixed pattern: active item, page, brand, for example “Marketing - All files - ownCloud”. The brand comes from theming. Technically it was easy because every app in the extension system already has to provide a title for its H1. A watcher on the route sets the document title on every change, roughly 30 to 40 lines of code.
 
 ## Hints below the form field
 
 In the sharing dialog, the instructions sat in the input as a placeholder. As soon as you type, they're gone. Get distracted by your kid in the next room for a moment, and you no longer know what goes into the field. That affects people with short-term memory impairments, but really everyone else too. A worse variant is common across the web: the placeholder replaces the label. Then you have to clear a prefilled value just to see what the field is for.
 
-Now a label sits above the field and a description that is always visible sits below it. Benedikt's most surprising lesson: HTML used correctly solves a lot on its own. Tie the `label` to the field's ID with `for`, connect the description with `aria-describedby`. You don't need an extra `aria-label`, it would only override what's already there.
+Now a label sits above the field and a description that is always visible sits below it. The most surprising lesson: HTML used correctly solves a lot on its own. Tie the `label` to the field's ID with `for`, connect the description with `aria-describedby`. You don't need an extra `aria-label`, it would only override what's already there.
 
 ## Confirm before deleting
 
@@ -65,7 +65,7 @@ Now a dialog asks first and also says that the same link can't be restored. The 
 
 ## Everything by keyboard
 
-Benedikt's favorite: use the whole application with nothing but the keyboard. When we tried, it didn't work. Good keyboard support matters for power users who want to be productive and for people who can't use a mouse, such as blind people with a screen reader.
+The whole application should work with nothing but the keyboard. When we tried, it didn't. Good keyboard support matters for power users who want to be productive and for people who can't use a mouse, such as blind people with a screen reader.
 
 The rules are manageable. Tab reaches every interactive element, no exceptions. Focus is always clearly visible; for us that's a blue outline the design system provides for every component. If you write an extension for ownCloud Web, you don't have to think about it. Escape cancels, Enter and Space trigger, arrow keys in lists are a bonus.
 
@@ -73,9 +73,7 @@ HTML helps here too. On a `span` styled like a button, often only the click hand
 
 ## Contrast of 4.5 to 1
 
-The talk's title promised 4 lessons. We had fibbed there, and Benedikt added a fifth. It came last because it's harder to implement than the others.
-
-The contrast ratio compares the luminance of foreground and background, from 1:1 for identical colors to 21:1 for black on white. Benedikt showed a green on blue that looks distinguishable but only reaches 1.12:1 and is barely readable. WCAG requires at least 4.5:1 for text and 3:1 for controls against their background. The primary color of our design system came in at 4.68:1 against white.
+The fifth item is harder to implement than the other four. The contrast ratio compares the luminance of foreground and background, from 1:1 for identical colors to 21:1 for black on white. A green on blue, for example, looks distinguishable but only reaches 1.12:1 and is barely readable. WCAG requires at least 4.5:1 for text and 3:1 for controls against their background. The primary color of our design system came in at 4.68:1 against white.
 
 Poor contrast affects people who have trouble seeing certain colors, but also anyone with a laptop on their lap in the sun. Even in a calm office, good contrast is easier on the eyes.
 

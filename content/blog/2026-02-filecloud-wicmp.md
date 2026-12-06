@@ -3,7 +3,7 @@ date: 2026-02-28
 title: "Kalender, Locking, Backups: Filecloud-Learnings aus Erlangen"
 kicker: "Vortrag · WICMP 2026"
 description: "Beim WICMP11 in Erlangen haben Klaas Freitag und ich ein Jahr nach dem Fork erzählt, was wir aus über zehn Jahren Filecloud gelernt haben: Rollen beim Teilen, Live-Updates ohne F5, Spaces statt Spaghetti-Shares, Metadaten auf dem Storage. Klaas erklärte, warum der erste, unlesbare Dateibaum keine Akzeptanz fand und was man beim Backup beachten muss. In 17 Minuten Fragerunde ging es um Kalender und Kontakte mit Radicale und um Locking beim lokalen Bearbeiten."
-teaser: "Radicale für Kalender, Locking beim lokalen Bearbeiten, Backups mit erweiterten Attributen: unsere Filecloud-Learnings und die Fragerunde beim WICMP11."
+teaser: "Radicale für Kalender, Locking beim lokalen Bearbeiten, Backups mit erweiterten Attributen: unsere Filecloud-Learnings vom WICMP11."
 themen: [Vortrag, Tech, OpenCloud]
 image: images/posts/filecloud-wicmp.svg
 slug: filecloud-wicmp
@@ -12,9 +12,9 @@ slug: filecloud-wicmp
 > **Vortrag:** „OpenCloud: Unsere Learnings für eine einfache, stabile Filecloud“, WICMP11, Erlangen, 28. Februar 2026, mit Klaas Freitag, etwa 55 Minuten mit Fragerunde, Deutsch. [Video auf media.ccc.de](https://media.ccc.de/v/wicmp11-65-opencloud-unsere-learnings-fur-eine-einfache-stabile-filecloud) · [Video auf YouTube](https://www.youtube.com/watch?v=D7Y2ISRPEJ8)
 {.vortrag}
 
-Klaas stellte sich selbst vor: lange bei SUSE, lange Entwickler bei KDE, im Herzen C++-Entwickler, seit vielen Jahren bei File Sync and Share und lange verantwortlich für den Desktop-Client, heute CTO von OpenCloud. Ich arbeite seit sechs Jahren daran, Open-Source-Software so zu machen, dass sie für alle gut funktioniert, und werde dafür bezahlt.
+Klaas war lange bei SUSE und lange Entwickler bei KDE, ist im Herzen C++-Entwickler, arbeitet seit vielen Jahren an File Sync and Share, war lange für den Desktop-Client verantwortlich und ist heute CTO von OpenCloud. Ich arbeite seit sechs Jahren daran, Open-Source-Software so zu machen, dass sie für alle gut funktioniert, und werde dafür bezahlt.
 
-Den Einstieg mit Smaug, dem reichsten fiktionalen Charakter, habe ich im [Post zur SFSCON](/open-source-fehler/) aufgeschrieben. In Erlangen rief die erste Reihe Dagobert Duck, Batman, Lara Croft und Mr. Burns. Kurz: Diese Zentralisierung gefährdet ein freies Internet, und das ist mein Antrieb, an OpenCloud als freier Software zu arbeiten.
+Was Smaug, der reichste fiktionale Charakter, damit zu tun hat, steht im [Post zur SFSCON](/open-source-fehler/). Kurz: Diese Zentralisierung gefährdet ein freies Internet, und das ist mein Antrieb, an OpenCloud als freier Software zu arbeiten.
 
 Wenn mich jemand fragt, sage ich: Das ist sowas wie OneDrive, nur ohne Schnüffeleien. Unser Ziel ist, dass Administratorinnen sie einfach betreiben können. Das sind die Leute, die schlecht schlafen, wenn auf dem Server schlechte Software läuft, an der die Dateien von tausend Menschen hängen.
 
@@ -54,7 +54,7 @@ Warum noch eine Filecloud? Trägt man Last gegen Aufwand auf, stieg der Aufwand 
 
 ## Caches, die die Datenbank ersetzen
 
-Klaas übernahm mit der Architektur. In PHP startet jede Anfrage einen Prozess, in dem jeder Code an alles herankommt, auch Plugins. Ein Fehler in einer App führte oft zu Abstürzen. OpenCloud besteht aus gekapselten Diensten mit definierten Schnittstellen. Auch das sei nicht schwarz-weiß, räumte Klaas ein, man kann auch hier unpassende Schnittstellen bauen. Aber die Architektur lässt sich besser beherrschen.
+In PHP startet jede Anfrage einen Prozess, in dem jeder Code an alles herankommt, auch Plugins. Ein Fehler in einer App führte oft zu Abstürzen. OpenCloud besteht aus gekapselten Diensten mit definierten Schnittstellen. Auch das ist nicht schwarz-weiß, man kann auch hier unpassende Schnittstellen bauen. Aber die Architektur lässt sich besser beherrschen.
 
 Für die Benutzerverwaltung nutzt OpenCloud vorhandene Software. Der Nachteil ohne Datenbank: Ein Dateisystem kann man nicht durchsuchen, ein `find` über alles geht nicht. Deshalb baut OpenCloud Caches in NATS und anderen In-Memory-Key-Value-Stores auf.
 
@@ -64,23 +64,21 @@ In ownCloud und Nextcloud kann man Dateien im Dateisystem nicht einfach ändern,
 
 Heute ist der Baum lesbar, und in einer kontrollierten Umgebung kann man live darin arbeiten. Ändert man eine Datei, bekommt sie im Browser einen neuen Zeitstempel und wird auf den Desktop synchronisiert. Lokal hilft inotify, GPFS und CephFS bringen eigene Benachrichtigungen mit. Alle Ereignisse landen in einer Warteschlange, werden entprellt und abgearbeitet, und dabei muss man auf gleichzeitige Änderungen achten.
 
-Für eine Migration aus Nextcloud heißt das: OpenCloud installieren, Dateibaum kopieren. Für Backups reicht ein Snapshot, statt Datenbank und Dateisystem passend zueinander zu sichern. Klaas' wichtigster Hinweis: die erweiterten Attribute mitsichern.
+Für eine Migration aus Nextcloud heißt das: OpenCloud installieren, Dateibaum kopieren. Für Backups reicht ein Snapshot, statt Datenbank und Dateisystem passend zueinander zu sichern. Wichtig ist, die erweiterten Attribute mitzusichern.
 
 ## Compose, Kubernetes, curl
 
-Die Vielfalt an Deployments kann ein Team killen, sagte Klaas. Gut unterstützt ist Docker Compose: alles drin, modular ein- und ausschaltbar, mit Web Office und OCR, in zehn Minuten aufgesetzt, aber ohne Hochverfügbarkeit. Für Kubernetes bekommen Kunden von uns unterstützte Helm-Charts, die Community pflegt eigene. Die Vielfalt der Community-Charts konnten wir nicht mehr managen. Den `curl`-Installer hatte Klaas am Morgen noch repariert.
+Die Vielfalt an Deployments kann ein Team killen. Gut unterstützt ist Docker Compose: alles drin, modular ein- und ausschaltbar, mit Web Office und OCR, in zehn Minuten aufgesetzt, aber ohne Hochverfügbarkeit. Für Kubernetes bekommen Kunden von uns unterstützte Helm-Charts, die Community pflegt eigene. Die Vielfalt der Community-Charts konnten wir nicht mehr managen.
 
 Erweiterungen gibt es als ganze Apps, etwa einen Konsolen-Emulator mit Super Mario, oder als Teil der Oberfläche, etwa Bild-Metadaten in der Vorschau, inzwischen standardmäßig aktiv. Rolling Releases kommen nach jedem dreiwöchigen Sprint, Production Releases alle sechs Monate mit LTS. Dank großer automatischer Tests gab es laut Klaas im ganzen Jahr kein Rolling Release, das ernsthaft kaputt war oder Daten verloren hat.
 
 Alles ist unter Apache 2 oder AGPL lizenziert. Die Helm-Charts für Kunden sind nicht öffentlich, dafür suchen wir noch eine sinnvolle Lösung. Die Roadmap ist öffentlich. Und weil auf der FOSDEM jemand sagte, wer Beiträge wolle, müsse es laut sagen: Wir wollen sie, und es gibt kein CLA.
 
-## Aus der Fragerunde
+## Kalender und lokales Bearbeiten
 
-Eine Installationsparty? Gern, wenn Interesse besteht.
+Für Kalender und Kontakte bringt OpenCloud eine Integration mit Radicale mit, einem Kalender- und Kontakte-Backend in Python. Eine Web-Oberfläche gibt es nicht, aber mit den Kalendern auf Handy und Tablet funktioniert es. Im Compose-Setup schaltet man Radicale in der `.env` dazu. Weil Kalender-Clients kein OpenID Connect können, legt man in OpenCloud ein App-Token an.
 
-Kalender und Kontakte hatten wir im Vortrag vergessen. OpenCloud bringt eine Integration mit Radicale mit, einem Kalender- und Kontakte-Backend in Python. Eine Web-Oberfläche gibt es nicht, aber mit den Kalendern auf Handy und Tablet funktioniert es. Im Compose-Setup schaltet man Radicale in der `.env` dazu. Weil Kalender-Clients kein OpenID Connect können, legt man in OpenCloud ein App-Token an.
-
-Die nächste Frage betraf lokales Bearbeiten: Kann jemand im Web live sehen, was ein anderer lokal ändert? Klaas trennte zwei Schritte. Locking beherrscht OpenCloud über WebDAV, die Clients nutzen es noch nicht, und das wollen wir angehen. Der nächste Schritt wäre, mit lokalen Programmen kollaborativ zu bearbeiten. Klaas vermutete, dass mir diese Variante lieber wäre. Er hält Locking für den richtigen ersten Schritt. Ein Zuhörer hielt dagegen, Dateiformate wie gezippte Office-Dateien gäben das nicht her. Klaas stimmte zu, dass es über das Dateiformat ein Holzweg sei. Konzepte gebe es, das müsse aber von Collabora kommen. Ergänzt wurde: Wer Collabora von früher kennt, sollte es erneut ansehen, das gemeinsame Bearbeiten ist deutlich besser geworden. Wichtig für Admins: Schriften installieren, sonst verzerrt das Layout.
+Kann jemand im Web live sehen, was ein anderer lokal ändert? Das sind zwei Schritte. Locking beherrscht OpenCloud über WebDAV, die Clients nutzen es noch nicht, und das wollen wir angehen. Der zweite Schritt wäre, mit lokalen Programmen kollaborativ zu bearbeiten. Klaas hält Locking für den richtigen Anfang. Über das Dateiformat führt der Weg nicht, gezippte Office-Dateien geben das nicht her. Konzepte gibt es, das muss aber von Collabora kommen. Wer Collabora von früher kennt, sollte es erneut ansehen, das gemeinsame Bearbeiten ist deutlich besser geworden. Wichtig für Admins: Schriften installieren, sonst verzerrt das Layout.
 
 Diesen Vortrag habe ich auch gehalten: [auf der FrOSCon 2025](/filecloud-froscon/) und [bei den Chemnitzer Linux-Tagen 2026](/filecloud-learnings/).
 

@@ -12,9 +12,9 @@ slug: opencloud-at-slac
 > **Talk:** “OpenCloud: Exzellentes File-Management” (Excellent File Management), SLAC 2025, Berlin, June 3, 2025, talk and workshop, 90 minutes, in German, with Klaas Freitag. [Slides (PDF)](https://www.heinlein-support.de/sites/default/files/media/documents/2025-06/SLAC%202025_OpenCloud_Exzellentes_File-Management_Tobias_Baader_Klaas_Freitag.pdf) · [Program](https://www.heinlein-support.de/slac/2025/vortrag/opencloud-exzellentes-file-management)
 {.vortrag}
 
-After 90 minutes, the audience should know three things: who OpenCloud is for, which problem it solves, and what its technical foundation is. There's no recording, so this write-up follows the slides.
+Three questions matter here: Who is OpenCloud for, which problem does it solve, and what's its technical foundation? There's no recording, so this write-up follows the slides.
 
-We started as always with Smaug, the richest fictional character: 62 billion dollars, against 320 billion for the richest real person. Real-world centralization already surpasses any fiction, and every form of it threatens the free internet, with its decentralization, open formats, net neutrality and shared knowledge. More on that in my [post on SFSCON](/en/open-source-mistakes/). We see OpenCloud as a building block of that free internet: 100 percent free software under Apache 2 and AGPLv3, driven by a for-profit company that makes money with support and services. The slide added: everything is political, even forking a software project.
+Smaug, the richest fictional character, is worth 62 billion dollars; the richest real person, 320 billion. Real-world centralization already surpasses any fiction, and every form of it threatens the free internet, with its decentralization, open formats, net neutrality and shared knowledge. More on that in my [post on SFSCON](/en/open-source-mistakes/). We see OpenCloud as a building block of that free internet: 100 percent free software under Apache 2 and AGPLv3, driven by a for-profit company that makes money with support and services. Everything is political, even forking a software project.
 
 ## Who's behind OpenCloud
 
@@ -24,9 +24,9 @@ OpenCloud is for everyone who wants to be digitally self-determined with good so
 
 ## PHP versus Go, point by point
 
-File clouds come from two lineages. One is PHP and monolithic: ownCloud since 2010, Nextcloud since 2016. The other is Go and modular: Infinite Scale since 2019, OpenCloud since 2025. The slide mentioned a large deployment with 2 million users from 2022.
+File clouds come from two lineages. One is PHP and monolithic: ownCloud since 2010, Nextcloud since 2016. The other is Go and modular: Infinite Scale since 2019, OpenCloud since 2025. A large deployment with 2 million users dates back to 2022.
 
-We compared what sets the new architecture apart, point by point:
+What sets the new architecture apart:
 
 - Access control: roles instead of individual permissions.
 - Security: multiple processes instead of a shared one.
@@ -59,13 +59,13 @@ Our solution: the metadata lives on the storage. The system gains massively in r
 
 ## File observer and extensions
 
-We showed two technical highlights. The file observer presents user data as a normal file tree and watches it for changes via file system notifications. That's far more efficient than polling and very fast for users. It enables migration, file-native backup and snapshots, network drives, business applications, automation, and direct access from scanners, microscopes or copiers.
+The file observer presents user data as a normal file tree and watches it for changes via file system notifications. That's far more efficient than polling and very fast for users. It enables migration, file-native backup and snapshots, network drives, business applications, automation, and direct access from scanners, microscopes or copiers.
 
 Web extensions come as full apps or as extensions of the interface. From the community, there were already unzipping archives, an e-book reader, an X-ray image preview (DICOM), a draw.io integration for diagrams, a 3D model viewer, a GPX viewer that shows coordinates on a map, and a Chromecast integration. Plus two fun projects: a Nyan Cat progress bar and Arcade, which lets you play NES games inside OpenCloud.
 
 ## Available since 2025
 
-Is OpenCloud already an alternative? The timeline on the slide ran from the start in 2019 via January 1, 2025, to the status in June 2025: source code public, release 2.0, desktop client and iOS app available, the Android app announced for summer 2025.
+Is OpenCloud already an alternative? Development started in 2019, and OpenCloud launched on January 1, 2025. As of June 2025: source code public, release 2.0, desktop client and iOS app available, the Android app announced for summer 2025.
 
 There are two release types. The production release comes every 6 months, with all features of the previous rolling releases, full quality assurance, commercial support and LTS. The rolling release comes every 3 weeks, with the newest features, automatically tested, without commercial support. Commercially, we offer support by email and phone, 2 years of LTS, branding, early security advisories, Kubernetes charts, integration with storage clusters running CephFS and GPFS, and migration. Contributions are welcome.
 

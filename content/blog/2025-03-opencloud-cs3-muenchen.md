@@ -12,21 +12,21 @@ slug: opencloud-cs3-muenchen
 > **Vortrag:** „Introduction to OpenCloud: Team, Key Features and Plans“, CS3 2025, München, 20. März 2025, 21 Minuten, Englisch. [Video auf CERN CDS](https://cds.cern.ch/record/2933632) · [Video auf videos.cern.ch](https://videos.cern.ch/record/3021392) · [Folien (PDF)](https://indico.cern.ch/event/1467643/contributions/6317021/attachments/3035372/5361189/2025-03-20%20Introduction%20to%20OpenCloud%20Team%20Key%20Features%20Future%20Plans%20-%20cs3.pdf) · [Programm](https://indico.cern.ch/event/1467643/contributions/6317021/)
 {.vortrag}
 
-Bevor es um Software ging, habe ich gefragt, wer der reichste fiktive Charakter ist. Es ist Smaug, der Drache aus dem Hobbit, geschätzt auf 62 Milliarden Dollar. Und doch ist er arm: Er hat nur ein Fünftel dessen, was der reichste reale Mensch besitzt. Für mich ist das ein Zeichen, dass wir auf Zentralisierung zusteuern, und jede Zentralisierung bedroht das freie Internet, wie wir es kennen. Offenheit und Dezentralisierung gehören zu seinen Grundpfeilern. Ausführlicher steht das im [Post zur SFSCON](/open-source-fehler/).
+Der reichste fiktive Charakter ist Smaug, der Drache aus dem Hobbit, geschätzt auf 62 Milliarden Dollar. Und doch ist er arm: Er hat nur ein Fünftel dessen, was der reichste reale Mensch besitzt. Für mich ist das ein Zeichen, dass wir auf Zentralisierung zusteuern, und jede Zentralisierung bedroht das freie Internet, wie wir es kennen. Offenheit und Dezentralisierung gehören zu seinen Grundpfeilern. Ausführlicher steht das im [Post zur SFSCON](/open-source-fehler/).
 
 Deshalb spreche ich gern über OpenCloud als freie Software, frei wie in Freiheit, unter der Apache-2-Lizenz.
 
 ## Team und Mission
 
-Die Heinlein-Gruppe hat OpenCloud gegründet, die Arbeit begann im Januar 2025. Zum Zeitpunkt des Vortrags, nach drei Monaten, waren bereits zwei Releases draußen, Version 1.1.0 war öffentlich. Wir haben mit rund 20 Leuten aus Entwicklung, Support, Produktmanagement und Vertrieb angefangen. Die Grundlage ist ausschließlich ein Fork des freien Codes von ownCloud Infinite Scale auf GitHub. Die Aufmerksamkeit hat mich überrascht: Nach meiner Zählung damals kamen in drei Monaten so viele GitHub-Sterne zusammen wie beim Upstream-Projekt in drei Jahren.
+Die Heinlein-Gruppe hat OpenCloud gegründet, die Arbeit begann im Januar 2025. Nach drei Monaten waren bereits zwei Releases draußen, Version 1.1.0 war öffentlich. Wir haben mit rund 20 Leuten aus Entwicklung, Support, Produktmanagement und Vertrieb angefangen. Die Grundlage ist ausschließlich ein Fork des freien Codes von ownCloud Infinite Scale auf GitHub. Die Aufmerksamkeit hat mich überrascht: Nach meiner Zählung damals kamen in drei Monaten so viele GitHub-Sterne zusammen wie beim Upstream-Projekt in drei Jahren.
 
 Im Kernteam saßen für die CS3-Community viele bekannte Gesichter. OpenCloud ist eine Firma mit Gewinnabsicht, kommerzielle Services und Support sollten bis Ende des ersten Quartals 2025 verfügbar sein. Gemacht ist OpenCloud für alle, die digitale Souveränität, Open-Source-Software, Skalierbarkeit und Datensicherheit brauchen.
 
 ## Eine Sache gut machen
 
-Braucht es noch eine Dateicloud? Vor etwa sechs Jahren, beim Start des Projekts, haben wir ein Diagramm gezeichnet. Auf der x-Achse die Last: Nutzer, Datenmenge, Anfragen pro Sekunde. Auf der y-Achse die Gesamtkosten, mit Lizenzen und Personal. Mit der alten Architektur wuchs die Kurve irgendwann exponentiell. Unser Designziel war, daraus eine Gerade zu machen. Ich habe ausdrücklich gesagt: Da sind wir noch nicht, das ist das Ideal, auf das wir hinarbeiten.
+Braucht es noch eine Dateicloud? Vor etwa sechs Jahren, beim Start des Projekts, haben wir ein Diagramm gezeichnet. Auf der x-Achse die Last: Nutzer, Datenmenge, Anfragen pro Sekunde. Auf der y-Achse die Gesamtkosten, mit Lizenzen und Personal. Mit der alten Architektur wuchs die Kurve irgendwann exponentiell. Unser Designziel war, daraus eine Gerade zu machen. Da sind wir noch nicht, das ist das Ideal, auf das wir hinarbeiten.
 
-Geholfen hat uns ein Grundsatz der UNIX-Philosophie von 1978: jedes Programm soll eine Sache gut machen, und für eine neue Aufgabe baut man lieber neu, statt alte Programme mit Features zu überladen. Wir haben uns daran orientiert. OpenCloud macht eine Sache sehr gut, und das ist Dateimanagement, keine eierlegende Wollmilchsau. Den Rest des Vortrags habe ich aus zwei Blickwinkeln erzählt: für Endnutzer und für Admins.
+Geholfen hat uns ein Grundsatz der UNIX-Philosophie von 1978: jedes Programm soll eine Sache gut machen, und für eine neue Aufgabe baut man lieber neu, statt alte Programme mit Features zu überladen. Wir haben uns daran orientiert. OpenCloud macht eine Sache sehr gut, und das ist Dateimanagement, keine eierlegende Wollmilchsau. Was das bedeutet, sieht man aus zwei Blickwinkeln: dem der Endnutzer und dem der Admins.
 
 ## Rollen und Passwortregeln
 
@@ -56,7 +56,7 @@ In Spaces liegen gemeinsame Projektdateien nicht mehr im persönlichen Ordner, s
 
 ## Metadaten auf dem Storage
 
-Für Admins habe ich die Zuverlässigkeit mit dem Bild meiner Katze erklärt. Lädt man „My-cat.jpg“ in eine klassische Dateicloud hoch, werden Metadaten und Datei getrennt: die Metadaten in eine schnelle Datenbank, die Datei auf günstigen Storage. Das ist naheliegend. Laufen Datenbank und Storage aber auseinander, gibt es Inkonsistenzen und im schlimmsten Fall Datenverlust, ein klassisches Split-Brain-Problem mit zwei Single Points of Failure.
+Für Admins zählt vor allem Zuverlässigkeit. Ein Beispiel mit dem Bild meiner Katze: Lädt man „My-cat.jpg“ in eine klassische Dateicloud hoch, werden Metadaten und Datei getrennt: die Metadaten in eine schnelle Datenbank, die Datei auf günstigen Storage. Das ist naheliegend. Laufen Datenbank und Storage aber auseinander, gibt es Inkonsistenzen und im schlimmsten Fall Datenverlust, ein klassisches Split-Brain-Problem mit zwei Single Points of Failure.
 
 OpenCloud speichert die Metadaten direkt auf dem Storage statt in einer relationalen Datenbank. Das System wird sehr robust, es braucht keinen Datenbankexperten, skaliert mit dem Storage ohne zusätzliche Datenbank-Cluster wie Galera, und es gibt eine einzige Quelle der Wahrheit.
 
@@ -66,17 +66,17 @@ Es gibt zwei Release-Typen. Das Production Release erscheint alle 6 Monate, hat 
 
 ## Support, Services, Migration
 
-Kommerziell bieten wir Support per Mail und Telefon und LTS über 2 Jahre. Dazu kommen Services: Branding, frühe Sicherheitshinweise vor dem Patch, Kubernetes-Charts, Integration in Storage-Cluster mit CephFS und GPFS (IBM Spectrum Scale) und Migration. Weil so viele danach gefragt hatten, gab es dazu eine eigene Folie: Migrationen machen wir mit dem Spezialisten audriga, in 8 Schritten, aus SharePoint, Dropbox, OneDrive, Google Drive, ownCloud oder Nextcloud. audriga hat dafür automatisierte Werkzeuge, große Migrationen brauchen trotzdem Handarbeit.
+Kommerziell bieten wir Support per Mail und Telefon und LTS über 2 Jahre. Dazu kommen Services: Branding, frühe Sicherheitshinweise vor dem Patch, Kubernetes-Charts, Integration in Storage-Cluster mit CephFS und GPFS (IBM Spectrum Scale) und Migration. Danach fragen besonders viele. Migrationen machen wir mit dem Spezialisten audriga, in 8 Schritten, aus SharePoint, Dropbox, OneDrive, Google Drive, ownCloud oder Nextcloud. audriga hat dafür automatisierte Werkzeuge, große Migrationen brauchen trotzdem Handarbeit.
 
 ## Einstieg und Pläne
 
 Am schnellsten geht es mit demo.opencloud.eu, die Zugangsdaten stehen auf der Anmeldeseite. Selbst ausprobieren lässt es sich mit einem curl-Befehl auf Bare Metal oder drei Befehlen für Docker Compose. Die Doku liegt unter docs.opencloud.eu, der Chat unter #opencloud:matrix.org, und die öffentliche Roadmap unter opencloud.eu/roadmap.
 
-## Aus der Fragerunde
+## POSIX und Changelogs
 
-Werden die Dateien auf einem POSIX-Dateisystem eins zu eins abgebildet, sodass man sie auch sieht, wenn man den Storage anders einhängt? Ja, mit dem neuen POSIX-Treiber, den ein Kollege am Vortag vorgestellt hatte.
+Auf einem POSIX-Dateisystem bildet der neue POSIX-Treiber die Dateien eins zu eins ab. Wer den Storage anders einhängt, sieht sie also auch dort. Ein Kollege hat den Treiber am Vortag auf der CS3 vorgestellt.
 
-Ein Zuhörer aus der Storage-Welt merkte an, dass verteilte Dateisysteme Journale oder Changelogs haben, die Änderungen schnell liefern, auch bei Milliarden Dateien. Unsere Antwort: Die Architektur ist darauf vorbereitet, solche Funktionen des Dateisystems zu nutzen, für CephFS tun wir das bereits.
+Verteilte Dateisysteme haben Journale oder Changelogs, die Änderungen schnell liefern, auch bei Milliarden Dateien. Die Architektur von OpenCloud ist darauf vorbereitet, solche Funktionen des Dateisystems zu nutzen. Für CephFS tun wir das bereits.
 
 Diesen Vortrag habe ich auch gehalten: auf den [Grazer Linuxtagen](/opencloud-linuxtage-graz/) und auf der [SLAC in Berlin](/opencloud-slac-berlin/), beide Male mit Klaas Freitag, beim [Open Source Day der IHK Nürnberg](/opencloud-ihk-nuernberg/) und auf der [Open Source Experience in Paris](/opencloud-osxp-paris/).
 

@@ -12,13 +12,13 @@ slug: opencloud-ihk-nuernberg
 > **Vortrag:** „OpenCloud: Exzellentes Dateimanagement – Ein Use Case aus Unternehmenssicht“, Nürnberg Digital Festival, Open Source Day der IHK Nürnberg für Mittelfranken, Nürnberg, 2. Juli 2025, 30 Minuten mit Fragerunde, Deutsch. [Programm](https://nuernberg.digital/de/events/2025/open-source-digitale-souveraenitaet-tag)
 {.vortrag}
 
-Nach 20 Minuten sollte das Publikum drei Dinge wissen: was OpenCloud ist, was das Besondere daran ist und wie man es ausprobieren kann. Danach war Zeit für Fragen. Eine Aufzeichnung gibt es nicht, dieser Text folgt den Folien.
+Drei Fragen stehen im Mittelpunkt: Was ist OpenCloud, was ist das Besondere daran, und wie kann man es ausprobieren? Eine Aufzeichnung gibt es nicht, dieser Text folgt den Folien.
 
-Begonnen habe ich mit einer Frage: Wer ist der reichste fiktive Charakter? Smaug aus dem Hobbit, geschätzt auf 62 Milliarden Dollar. Der reichste reale Mensch besitzt 320 Milliarden. Die Zentralisierung der echten Welt übertrifft die Fiktion, und jede Form davon bedroht das freie Internet mit seiner Dezentralisierung, seinen offenen Formaten und seinem geteilten Wissen. Ausführlicher steht das im [Post zur SFSCON](/open-source-fehler/). OpenCloud sehen wir als einen Baustein dieses freien Internets: 100 Prozent freie Software unter Apache 2 und AGPLv3, entwickelt von einer Firma mit Gewinnabsicht, die mit Support und Services Geld verdient. Beiträge aus der Community sind willkommen.
+Wer ist der reichste fiktive Charakter? Smaug aus dem Hobbit, geschätzt auf 62 Milliarden Dollar. Der reichste reale Mensch besitzt 320 Milliarden. Die Zentralisierung der echten Welt übertrifft die Fiktion, und jede Form davon bedroht das freie Internet mit seiner Dezentralisierung, seinen offenen Formaten und seinem geteilten Wissen. Ausführlicher steht das im [Post zur SFSCON](/open-source-fehler/). OpenCloud sehen wir als einen Baustein dieses freien Internets: 100 Prozent freie Software unter Apache 2 und AGPLv3, entwickelt von einer Firma mit Gewinnabsicht, die mit Support und Services Geld verdient. Beiträge aus der Community sind willkommen.
 
 ## Dateien teilen mit OpenCloud
 
-OpenCloud ist eine Dateicloud. Auf der Folie standen vier Versprechen:
+OpenCloud ist eine Dateicloud mit vier Versprechen:
 
 - Überall verfügbar: Zugriff auf die eigenen Dateien im Büro, unterwegs oder im Homeoffice.
 - Echtzeit-Bearbeitung: Dokumente teilen und gemeinsam direkt im Browser bearbeiten.
@@ -29,11 +29,11 @@ Gemacht ist OpenCloud für alle, die digital selbstbestimmt sein wollen: freie S
 
 ## Die Codebasis
 
-Ganz neu ist der Code nicht. Die Dateiclouds kommen aus zwei Linien: PHP und monolithisch mit ownCloud seit 2010 und Nextcloud seit 2016, Go und modular mit Infinite Scale seit 2019 und OpenCloud seit 2025. Auf der Folie stand dazu ein Großprojekt mit 2 Millionen Nutzern.
+Ganz neu ist der Code nicht. Die Dateiclouds kommen aus zwei Linien: PHP und monolithisch mit ownCloud seit 2010 und Nextcloud seit 2016, Go und modular mit Infinite Scale seit 2019 und OpenCloud seit 2025. Dazu gehört ein Großprojekt mit 2 Millionen Nutzern.
 
 ## Vom Mieter zum Eigentümer
 
-Braucht es noch eine Dateicloud? Ja, weil die Betriebskosten der alten Architektur mit der Last nicht linear, sondern immer steiler wachsen. Die Frage war, wie aus der Kurve eine Gerade wird. Die Antwort: Komplexität reduzieren. Das Designziel von OpenCloud ist, den Eigenbetrieb einer Cloud so einfach wie möglich zu machen, nach dem Motto „Simple Scales, Complex Fails“. Der Weg vom Mieter zum Eigentümer ist einfacher, als es uns Big Tech glauben macht.
+Braucht es noch eine Dateicloud? Ja, weil die Betriebskosten der alten Architektur mit der Last nicht linear, sondern immer steiler wachsen. Wie wird aus der Kurve eine Gerade? Die Antwort: Komplexität reduzieren. Das Designziel von OpenCloud ist, den Eigenbetrieb einer Cloud so einfach wie möglich zu machen, nach dem Motto „Simple Scales, Complex Fails“. Der Weg vom Mieter zum Eigentümer ist einfacher, als es uns Big Tech glauben macht.
 
 Einfachheit hat zwei Seiten: Für Nutzer heißt sie einfach zu bedienen, für Admins einfach zu betreiben.
 

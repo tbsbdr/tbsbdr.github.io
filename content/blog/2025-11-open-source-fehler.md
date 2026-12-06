@@ -14,11 +14,11 @@ slug: open-source-fehler
 
 OpenCloud ist eine Dateicloud wie OneDrive, zum Selbstbetreiben, vollständig Open Source unter Apache 2 und AGPLv3. Entwickelt wird sie von einer Firma, die nicht die Software verkauft, sondern Support und Service. Beiträge aus der Community sind willkommen.
 
-Das Projekt ist knapp 5 Jahre alt. Bis Anfang 2025 hieß es Infinite Scale, dann haben wir unser eigenes Projekt geforkt. Wie es dazu kam, wäre ein eigener Vortrag. Hier geht es um eine Zahl: OpenCloud hat auf GitHub in 6 Monaten so viele Sterne bekommen wie Infinite Scale in den 5 Jahren davor. Die Frage ist also: Was haben wir vorher falsch gemacht?
+Das Projekt ist knapp 5 Jahre alt. Bis Anfang 2025 hieß es Infinite Scale, dann haben wir unser eigenes Projekt geforkt. Wie es dazu kam, ist eine eigene Geschichte. Hier zählt eine Zahl: OpenCloud hat auf GitHub in 6 Monaten so viele Sterne bekommen wie Infinite Scale in den 5 Jahren davor. Die Frage ist also: Was haben wir vorher falsch gemacht?
 
 ## Smaug und das freie Internet
 
-Vorher eine Quizfrage: Wer ist die reichste erfundene Figur? Aus dem Saal kamen Bruce Wayne und Donald Duck. Laut der Forbes-Liste der reichsten fiktiven Figuren von 2013 ist es Smaug, der Drache aus dem „Hobbit“, mit 62 Milliarden Dollar. Der reichste echte Mensch stand auf meiner Folie mit 320 Milliarden Dollar, gut das Fünffache.
+Wer ist die reichste erfundene Figur? Laut der Forbes-Liste der reichsten fiktiven Figuren von 2013 ist es Smaug, der Drache aus dem „Hobbit“, mit 62 Milliarden Dollar. Der reichste echte Mensch kam damals auf 320 Milliarden Dollar, gut das Fünffache.
 
 Normalerweise übertreibt die Fiktion die Wirklichkeit. Hier ist es umgekehrt. Ich halte jede Form von Zentralisierung für eine Gefahr für das freie Internet, das von Dezentralisierung, offenem Zugang, offenen Formaten und Netzneutralität lebt. OpenCloud soll einer seiner Bausteine sein.
 
@@ -48,7 +48,7 @@ Zum Glück hat Atlassian die Server-Lizenzen für Jira eingestellt. Wir mussten 
 - die Roadmap mit unseren Plänen,
 - die Architecture Decision Records (ADRs): kurze Notizen zu wichtigen technischen Entscheidungen und ihren Gründen. Sie verhindern, dass wir uns in ein paar Jahren fragen, warum wir etwas so gebaut haben.
 
-Hinter den Kulissen passiert nichts mehr. Das hat auch die Zusammenarbeit verändert, wie eine Frage aus dem Publikum zeigte: Bringt die offene Roadmap nur Transparenz oder auch Ideen von außen? Beides. An der Roadmap bekommen wir Gegenwind und Zustimmung, und Leute schreiben: Genau darauf warte ich, bitte denkt auch an dies und das.
+Hinter den Kulissen passiert nichts mehr. Das hat auch die Zusammenarbeit verändert. Die offene Roadmap bringt Transparenz und Ideen von außen: Wir bekommen dort Gegenwind und Zustimmung, und Leute schreiben: Genau darauf warte ich, bitte denkt auch an dies und das.
 
 ## Die Datenbank als Störquelle
 
@@ -65,7 +65,7 @@ Unsere Lösung: OpenCloud speichert die Metadaten nicht mehr dauerhaft in einer 
 - Skalierung mit dem Storage: Wer mit 500 Nutzern anfängt und bei 50.000 ankommt, hängt vereinfacht gesagt weitere Platten an.
 - Eine einzige Wahrheit: Admins kümmern sich um ein System statt um zwei, die zueinanderpassen müssen.
 
-Was das kostet, wollte jemand im Publikum wissen, eine Datenbank sei doch schnell. OpenCloud nutzt weiterhin einen schnellen Zwischenspeicher, NATS, ähnlich wie Redis. Der dient aber nur als Cache. Dauerhaft gespeichert wird dort nichts.
+Und die Geschwindigkeit? Eine Datenbank ist schließlich schnell. OpenCloud nutzt weiterhin einen schnellen Zwischenspeicher, NATS, ähnlich wie Redis. Der dient aber nur als Cache. Dauerhaft gespeichert wird dort nichts.
 
 ## 3 Lehren
 

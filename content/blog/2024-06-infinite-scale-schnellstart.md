@@ -12,7 +12,7 @@ slug: infinite-scale-schnellstart
 > **Vortrag:** „Quick Start with ownCloud Infinite Scale“, openSUSE Conference 2024, Nürnberg, 29. Juni 2024, 20 Minuten, Englisch. [Video bei media.ccc.de](https://media.ccc.de/v/4662-quick-start-with-owncloud-infinite-scale) · [Video auf YouTube](https://www.youtube.com/watch?v=sbi0ZQ94tas)
 {.vortrag}
 
-Damals war ich bei ownCloud Produktmanager für Infinite Scale. Infinite Scale ist eine Dateicloud zum Selbsthosten und der Nachfolger des PHP-basierten ownCloud, das sich eine Vorgeschichte mit Nextcloud teilt. Es ist komplett in Go neu geschrieben, mit einer Microservice-Architektur, unter der Apache-2-Lizenz. Auf der openSUSE Conference habe ich erklärt, was es anders macht und wie man startet.
+Damals war ich bei ownCloud Produktmanager für Infinite Scale. Infinite Scale ist eine Dateicloud zum Selbsthosten und der Nachfolger des PHP-basierten ownCloud, das sich eine Vorgeschichte mit Nextcloud teilt. Es ist komplett in Go neu geschrieben, mit einer Microservice-Architektur, unter der Apache-2-Lizenz. Hier geht es darum, was Infinite Scale anders macht und wie man startet.
 
 ## Der Preis des Selbsthostens
 
@@ -20,7 +20,7 @@ Ich betreibe zu Hause ein Homelab, vor allem aus Spaß. Selbsthosten bringt aber
 
 Das hat einen Preis. Wenn ich meiner Familie meine eigene Cloud einrichte, sagt niemand danke für die neue Oberfläche. Es heißt: Warum sieht das nicht aus wie OneDrive oder Google Drive? Admins pflegen den ganzen LAMP-Stack und sind zu 100 Prozent verantwortlich, wenn etwas nicht läuft. Auf einen SaaS-Anbieter zeigen kann man dann nicht.
 
-Unser Ideal war deshalb, den Komfort von SaaS auf den eigenen Server zu bringen. Der Weg dahin heißt Einfachheit, und auf der Folie stand ein Satz aus der Unix-Philosophie von 1978: „Make each program do one thing well.“ Für uns hieß das Dateien teilen, und zwar gut, ohne Chat- oder Videofunktion.
+Unser Ideal war deshalb, den Komfort von SaaS auf den eigenen Server zu bringen. Der Weg dahin heißt Einfachheit, ganz im Sinne der Unix-Philosophie von 1978: „Make each program do one thing well.“ Für uns hieß das Dateien teilen, und zwar gut, ohne Chat- oder Videofunktion.
 
 ## Bedienung wie auf dem Desktop
 
@@ -28,7 +28,7 @@ Die Weboberfläche haben wir komplett neu geschrieben, mit Fokus auf Barrierefre
 
 Die Oberfläche ist API-getrieben und vom Server entkoppelt, nur ein weiterer Client wie die Desktop- und Mobil-Apps. Man könnte also auch einen eigenen schreiben, und ich kenne einen Fall, in dem das passiert ist.
 
-Sie folgt vertrauten Mustern. Wer die Web-UI zum ersten Mal öffnet, probiert Drag and Drop und Tastenkürzel wie Kopieren und Einfügen. Im Video habe ich gezeigt: Mehrfachauswahl mit Shift und Cmd, Auswahl per Tastatur, Strg+A, Drag and Drop auf die Brotkrümelnavigation, Kontextmenü mit der rechten Maustaste. Das sind Grundlagen, aber sie machen den Unterschied.
+Sie folgt vertrauten Mustern. Wer die Web-UI zum ersten Mal öffnet, probiert Drag and Drop und Tastenkürzel wie Kopieren und Einfügen. Dazu gehören Mehrfachauswahl mit Shift und Cmd, Auswahl per Tastatur, Strg+A, Drag and Drop auf die Brotkrümelnavigation und das Kontextmenü mit der rechten Maustaste. Das sind Grundlagen, aber sie machen den Unterschied.
 
 ## Rollen statt Häkchen
 
@@ -38,7 +38,7 @@ Für Links gilt dasselbe. Ihre Passwortregeln lassen sich an die Vorgaben der ei
 
 ## Änderungen ohne Neuladen
 
-Am meisten freut mich, dass Änderungen sofort ankommen. In ownCloud 10 dauerte es etwa 10 Sekunden, bis Änderungen anderer erschienen, oder man musste neu laden, was normale Nutzer nie tun. In der Demo lädt Albert eine Datei hoch und benennt sie um, und bei Marie ist alles sofort da. Marie legt eine Markdown-Datei an, und als sie speichert, aktualisiert sich bei Albert die Dateigröße.
+Am meisten freut mich, dass Änderungen sofort ankommen. In ownCloud 10 dauerte es etwa 10 Sekunden, bis Änderungen anderer erschienen, oder man musste neu laden, was normale Nutzer nie tun. Lädt Albert eine Datei hoch und benennt sie um, ist bei Marie alles sofort da. Legt Marie eine Markdown-Datei an und speichert sie, aktualisiert sich bei Albert die Dateigröße.
 
 Auch die Suche reagiert mit jedem Tastendruck und zeigt eine Vorschau der Treffer. Ab Werk durchsucht sie auch Inhalte und hebt den Suchbegriff darin hervor. Filter grenzen ein: nur im Dateinamen, nur gestern geändert, nur Dokumente, nur im aktuellen Ordner oder in allen Dateien.
 
@@ -52,7 +52,7 @@ Bei Hunderten von Spaces will man irgendwann aufräumen. Dafür gibt es die Roll
 
 ## Metadaten am Speicher
 
-Im Backend ist die Herausforderung das Datenwachstum, weltweit wachsen Daten exponentiell. Mit dem alten ownCloud stießen wir an die Grenzen der Datenbank und brauchten eine zweite Datenbank oder einen Galera-Cluster, dann Leute, die ihn betreiben können. Hat man sie nicht im Haus, muss man sie einstellen. Auf meiner Folie stiegen die Gesamtkosten mit der Last steil an, wobei Last die Zahl der Nutzer, Dateien oder Anfragen sein kann oder die Größe des Speichers. Infinite Scale sollte diese Kurve abflachen.
+Im Backend ist die Herausforderung das Datenwachstum, weltweit wachsen Daten exponentiell. Mit dem alten ownCloud stießen wir an die Grenzen der Datenbank und brauchten eine zweite Datenbank oder einen Galera-Cluster, dann Leute, die ihn betreiben können. Hat man sie nicht im Haus, muss man sie einstellen. Die Gesamtkosten steigen dabei mit der Last steil an, wobei Last die Zahl der Nutzer, Dateien oder Anfragen sein kann oder die Größe des Speichers. Infinite Scale sollte diese Kurve abflachen.
 
 Der erste Schritt: keine SQL-Datenbank. Die Metadaten, etwa mit wem eine Datei geteilt ist, lagen früher in der Datenbank. Jetzt liegen sie direkt am Speicher. Man skaliert also mit dem Speicher, und wer wachsen will, hängt neue Platten an. Außerhalb des Speichers gibt es keinen Zustand, was die Architektur fit für Cloud-Umgebungen macht.
 
@@ -62,11 +62,11 @@ Dazu kommt ein konsequent API-getriebenes Design: WebDAV, gRPC zwischen den Dien
 
 ## 1,6 Millionen Schüler
 
-Als großes Beispiel habe ich die bayerische Schulcloud gezeigt. Zum Zeitpunkt des Vortrags waren dort 1,6 Millionen Schülerinnen und Schüler an 6.200 Schulen aktiv. Jede Klasse bekommt Spaces wie „Physik 8a“ oder „Sport 8a“. Zum neuen Schuljahr übernimmt die neue Lehrkraft einfach den Space. Viel genutzt werden die iPad-App und Web Office. Für das Projekt entstanden Integrationen mit dem Messenger Matrix, mit Moodle und GeoGebra. Sie arbeiten als Dateiauswahl, sodass man Dateien direkt aus der Cloud holt und dort ablegt, ohne sie herunterzuladen.
+Ein großes Beispiel ist die bayerische Schulcloud. Zum Zeitpunkt des Vortrags waren dort 1,6 Millionen Schülerinnen und Schüler an 6.200 Schulen aktiv. Jede Klasse bekommt Spaces wie „Physik 8a“ oder „Sport 8a“. Zum neuen Schuljahr übernimmt die neue Lehrkraft einfach den Space. Viel genutzt werden die iPad-App und Web Office. Für das Projekt entstanden Integrationen mit dem Messenger Matrix, mit Moodle und GeoGebra. Sie arbeiten als Dateiauswahl, sodass man Dateien direkt aus der Cloud holt und dort ablegt, ohne sie herunterzuladen.
 
 ## Start mit Docker Compose
 
-Zum Ausprobieren haben Kollegen aus der Entwicklung, die im Publikum saßen, ein Docker-Compose-Setup vorbereitet. Repository klonen, in der `.env` die eigene Domain eintragen, starten. Wer mit den Standardwerten zufrieden ist, muss sonst nichts ändern. Man bekommt Infinite Scale, Volltextsuche, Collabora als Web Office und ein Let's-Encrypt-Zertifikat, in wenigen Minuten. Wer es lokal ausprobiert, muss die Domain in `/etc/hosts` eintragen und die Zertifikatswarnung bestätigen.
+Zum Ausprobieren haben Kollegen aus der Entwicklung ein Docker-Compose-Setup vorbereitet. Repository klonen, in der `.env` die eigene Domain eintragen, starten. Wer mit den Standardwerten zufrieden ist, muss sonst nichts ändern. Man bekommt Infinite Scale, Volltextsuche, Collabora als Web Office und ein Let's-Encrypt-Zertifikat, in wenigen Minuten. Wer es lokal ausprobiert, muss die Domain in `/etc/hosts` eintragen und die Zertifikatswarnung bestätigen.
 
 Diesen Vortrag habe ich auch gehalten, ein Jahr zuvor in ähnlicher Form als ownCloud Expert Talk zu Version 3.0: [Spaces statt verwaister Dateien: ownCloud Infinite Scale 3.0](/infinite-scale-3/).
 

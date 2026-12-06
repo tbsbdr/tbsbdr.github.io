@@ -12,7 +12,7 @@ slug: file-cloud-lessons
 > **Talk:** “OpenCloud: Learnings für eine einfache, stabile Filecloud” (Lessons for a simple, stable file cloud), Chemnitzer Linux-Tage 2026, Chemnitz, Germany, March 28, 2026, with Klaas Freitag, about 65 minutes including Q&A, in German. [Video on media.ccc.de](https://media.ccc.de/v/clt26-356-opencloud-learnings-fur-eine-einfache-stabile-filecloud) · [Video on YouTube](https://www.youtube.com/watch?v=XUo7Z7JNvWc) · [Short paper (PDF, German)](https://chemnitzer.linux-tage.de/2026/media/programm/shortpaper/356.pdf)
 {.vortrag}
 
-Klaas is CTO of OpenCloud GmbH and worked on ownCloud back in the day; I'm the product manager. I wrote up the opening, with Smaug as the richest fictional character and why centralization threatens the free internet, in my [SFSCON post](/en/open-source-mistakes/). In short: we see OpenCloud as a building block of the free internet, which is why it is entirely free software.
+Klaas is CTO of OpenCloud GmbH and worked on ownCloud back in the day; I'm the product manager. Why centralization threatens the free internet, and what Smaug, the richest fictional character, has to do with it, is in my [SFSCON post](/en/open-source-mistakes/). In short: we see OpenCloud as a building block of the free internet, which is why it is entirely free software.
 
 When friends ask, I describe OpenCloud as “something like OneDrive, minus the snooping.” More formally, it is a file cloud for syncing and sharing files, written in Go as microservices. The feedback we hear most is that the interface feels very fast.
 
@@ -44,7 +44,7 @@ Search is something people use every day. Results update with every keystroke, t
 
 A lesson from a school class: F5 doesn't exist. The teacher hands out worksheets through the cloud, and the first hand goes up: “I didn't get anything.” Nobody reloads. That's why OpenCloud pushes changes to every open browser via server-sent events.
 
-And when people say file cloud, they usually mean web office. In the talk, Alan dragged in a document, Mary edited it at the same time, and both saw the changes live. Collabora is integrated for this and works out of the box.
+And when people say file cloud, they usually mean web office. If Alan drags in a document and Mary edits it at the same time, both see the changes live. Collabora is integrated for this and works out of the box.
 
 ## Accessibility for everyone
 
@@ -62,43 +62,43 @@ Classic sharing is broken, and that was one of the main reasons for starting ove
 
 Our answer is spaces. The personal area still exists, but shared work lives in spaces, and spaces belong to the organization. Each space has its own quota and can have several space managers instead of a single owner. When someone leaves, others are still there and handle it themselves, no ticket needed.
 
-Someone in the audience pointed out that personal data has to stay separate for legal reasons. That's what the personal space is for: whatever lives there, we treat as personal data.
+Personal data has to stay separate for legal reasons. That's what the personal space is for: whatever lives there, we treat as personal data.
 
 ## Metadata on disk
 
 Self-hosting has to be as easy as SaaS, or everyone moves to SaaS. The component that causes the most trouble in operations is the database. Why, and why we therefore store metadata directly on the storage, is covered in detail in the [SFSCON post](/en/open-source-mistakes/).
 
-Klaas added what often gets lost here. You use a database less for storing things than for finding them, and that problem doesn't go away. So OpenCloud builds dynamic caches in a NATS cluster. Other components bring their own databases, such as Keycloak with Postgres. Metadata originally lived only in extended file attributes, whose size is limited depending on the file system. That's why OpenCloud also writes a MessagePack file per file, a kind of binary JSON. For admins this means backups, file-system snapshots and migrations, for example with rclone, without having to keep a database and storage in sync.
+What often gets lost here: you use a database less for storing things than for finding them, and that problem doesn't go away. So OpenCloud builds dynamic caches in a NATS cluster. Other components bring their own databases, such as Keycloak with Postgres. Metadata originally lived only in extended file attributes, whose size is limited depending on the file system. That's why OpenCloud also writes a MessagePack file per file, a kind of binary JSON. For admins this means backups, file-system snapshots and migrations, for example with rclone, without having to keep a database and storage in sync.
 
 ## Microservices with fixed APIs
 
-In the PHP architecture, Klaas explained, every code path could reach into every other area, and plugins ran in the same context. One outdated app could take down the whole system. OpenCloud consists of many small services with clearly separated jobs that only talk to each other through defined, versioned APIs, the CS3 APIs. If one service fails, the rest keeps running. It also allows asynchronous, long-running processes, which are hard to do in PHP.
+In the PHP architecture, every code path could reach into every other area, and plugins ran in the same context. One outdated app could take down the whole system. OpenCloud consists of many small services with clearly separated jobs that only talk to each other through defined, versioned APIs, the CS3 APIs. If one service fails, the rest keeps running. It also allows asynchronous, long-running processes, which are hard to do in PHP.
 
 ## Readable file tree, direct access
 
-Klaas's favorite topic. OpenCloud used to store files in DecomposedFS: folders built from file IDs, such as `nodes/8c/9f/…`. Efficient for the machine, an imposition for admins: where is my photo? The feedback was always the same: everything's great, but we don't want your proprietary format. Today OpenCloud writes a human-readable file tree with PosixFS. If a file is missing, you copy it back. A separate index resolves IDs to paths.
+OpenCloud used to store files in DecomposedFS: folders built from file IDs, such as `nodes/8c/9f/…`. Efficient for the machine, an imposition for admins: where is my photo? The feedback was always the same: everything's great, but we don't want your proprietary format. Today OpenCloud writes a human-readable file tree with PosixFS. If a file is missing, you copy it back. A separate index resolves IDs to paths.
 
 This also means that, under controlled conditions, a device can write to the storage without going through OpenCloud, a microscope for example. OpenCloud notices the new files and shows them right away in the web UI and the clients. On local file systems, inotify reports the changes; with GPFS and CephFS, the events come through Kafka; and our partner Leil has integrated SaunaFS. We don't support this on NFS, because the protocol barely allows notifications.
 
 ## Compose, Helm and a curl command
 
-Next, Klaas walked through the installation options. The most interesting one for most of the room is the open `opencloud-compose` repository: files, calendar, web office, search, OCR and Let's Encrypt, preconfigured, switched on and off through a `.env` file. Clone it, start it, done. That fits a single VM without high availability, and since OpenCloud needs far fewer resources than a comparable PHP platform, a current Raspberry Pi will do. For large installations, customers get a Helm chart for Kubernetes that lets you scale individual services, such as CPU-heavy thumbnail generation at a media company. To try it out, `curl -L https://opencloud.eu/install | /bin/bash` starts a local instance without sudo.
+For most people, the most interesting installation option is the open `opencloud-compose` repository: files, calendar, web office, search, OCR and Let's Encrypt, preconfigured, switched on and off through a `.env` file. Clone it, start it, done. That fits a single VM without high availability, and since OpenCloud needs far fewer resources than a comparable PHP platform, a current Raspberry Pi will do. For large installations, customers get a Helm chart for Kubernetes that lets you scale individual services, such as CPU-heavy thumbnail generation at a media company. To try it out, `curl -L https://opencloud.eu/install | /bin/bash` starts a local instance without sudo.
 
 ## Extensions and release cycle
 
 OpenCloud is extended mainly in the web UI, either as a separate app or as a section of the interface. The community has built a NES emulator, draw.io, a DICOM viewer for X-rays and Pastebin, among others.
 
-Finally, the two release types. After every three-week sprint there is a rolling release with the new features. About every six months there is a production release that we support commercially and maintain for longer. Small instances and community installations do well with rolling.
+OpenCloud has two release types. After every three-week sprint there is a rolling release with the new features. About every six months there is a production release that we support commercially and maintain for longer. Small instances and community installations do well with rolling.
 
 ## Essentials, teams, reliability
 
-Klaas summed up the talk in three points:
+In short:
 
 1. Strip the interface down to what matters.
 2. Design sharing for teams, not individuals.
 3. Keep things simple and reliable instead of over-engineering them endlessly.
 
-## From the Q&A
+## Common questions
 
 You can't remove the last manager of a space without appointing a new one first. Without a database, OpenCloud stays fast as long as the file system delivers enough IOPS; key-value caches in NATS do the rest, and they are never persisted. Encryption at rest happens in the layer below, and Klaas has set it up with gocryptfs, for example.
 

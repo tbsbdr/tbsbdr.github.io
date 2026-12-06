@@ -12,7 +12,7 @@ slug: opencloud-osxp-paris
 > **Vortrag:** „OpenCloud: Introduction to Simple, Reliable File Sharing“, Open Source Experience 2025, Paris, Dezember 2025, 20 Minuten, Englisch. [Video auf YouTube](https://www.youtube.com/watch?v=Cg48rFNY0R4)
 {.vortrag}
 
-Bevor es losging, habe ich gefragt, wer der reichste fiktive Charakter ist: Dagobert Duck, Smaug, Montgomery Burns oder Batman? Es ist Smaug aus dem Hobbit, sein Schatz wird auf 62 Milliarden Dollar geschätzt. Und trotzdem ist er arm, denn der reichste reale Mensch besitzt fünfmal so viel. Die Zentralisierung der echten Welt hat die Fiktion überholt, sonst ist es meist umgekehrt. Jede Zentralisierung bedroht das freie Internet, wie wir es uns vor Jahrzehnten vorgestellt haben, mit Dezentralisierung, geteiltem Wissen und Netzneutralität. Mehr dazu im [Post zur SFSCON](/open-source-fehler/).
+Wer ist der reichste fiktive Charakter: Dagobert Duck, Smaug, Montgomery Burns oder Batman? Es ist Smaug aus dem Hobbit, sein Schatz wird auf 62 Milliarden Dollar geschätzt. Und trotzdem ist er arm, denn der reichste reale Mensch besitzt fünfmal so viel. Die Zentralisierung der echten Welt hat die Fiktion überholt, sonst ist es meist umgekehrt. Jede Zentralisierung bedroht das freie Internet, wie wir es uns vor Jahrzehnten vorgestellt haben, mit Dezentralisierung, geteiltem Wissen und Netzneutralität. Mehr dazu im [Post zur SFSCON](/open-source-fehler/).
 
 Für mich ist OpenCloud ein Baustein dieses freien Internets. Deshalb ist es zu 100 Prozent freie Software, unter Apache 2 und AGPLv3. Die Entwicklung treibt unsere Firma mit Gewinnabsicht voran, man kann es zu Hause ausprobieren, und Beiträge aus der Community sind willkommen, Issues und Kommentare auf GitHub inklusive.
 
@@ -36,7 +36,7 @@ Deshalb gibt es in OpenCloud einen eigenen Bereich, die Spaces. Die Grundidee: D
 
 ## Self-Hosting so einfach wie SaaS
 
-Die dritte Lehre: Self-Hosting muss so einfach und zuverlässig sein wie SaaS. Dafür haben wir gefragt, welche Komponente die meisten Störungen verursacht. Nach 15 Jahren mit PHP-Clouds war die Antwort klar: die Datenbank.
+Die dritte Lehre: Self-Hosting muss so einfach und zuverlässig sein wie SaaS. Nach 15 Jahren mit PHP-Clouds wissen wir, welche Komponente die meisten Störungen verursacht: die Datenbank.
 
 Lädt man ein Bild in eine klassische Dateicloud hoch, wird es geteilt. Die eigentliche Datei landet im Storage, die Metadaten wie Name und Größe im Büro, also in der Datenbank. Das ist folgerichtig, denn der Storage ist langsam und groß, die Datenbank klein und schnell. Damit entsteht aber ein Split-Brain-Problem: Hat die Datenbank ein Problem, existiert die Datei im Storage für die Nutzer nicht mehr. Zwei Single Points of Failure sind nicht zuverlässig.
 
@@ -46,19 +46,19 @@ Am wichtigsten ist für mich die eine Quelle der Wahrheit. Legt man eine Datei d
 
 ## Ausprobieren
 
-Zusammengefasst: Wir haben die Oberfläche sehr einfach gemacht, Freigaben für Teams statt für Einzelne gebaut, und das System so gestaltet, dass Admins es lieben. Installieren lässt sich OpenCloud mit einem einzigen Befehl auf Bare Metal, einem Bash-Skript, das man sich vorher ansehen kann, oder mit drei Befehlen für Docker. Ohne Shell geht es auf demo.opencloud.eu.
+OpenCloud hat also eine sehr einfache Oberfläche, Freigaben für Teams statt für Einzelne und ein System, das Admins lieben sollen. Installieren lässt sich OpenCloud mit einem einzigen Befehl auf Bare Metal, einem Bash-Skript, das man sich vorher ansehen kann, oder mit drei Befehlen für Docker. Ohne Shell geht es auf demo.opencloud.eu.
 
-## Aus der Fragerunde
+## Häufige Fragen
 
-Gibt es Grenzen beim Storage? Wir unterstützen S3, CephFS und IBM Spectrum Scale (GPFS). Das Projekt kommt aus dem Umfeld des CERN, praktische Grenzen sehe ich da nicht.
+Beim Storage unterstützen wir S3, CephFS und IBM Spectrum Scale (GPFS). Das Projekt kommt aus dem Umfeld des CERN, praktische Grenzen sehe ich da nicht.
 
-Ist OpenCloud ein Fork eines CERN-Projekts? Genauer: Das CERN hat Infinite Scale angestoßen und an ownCloud übergeben. Nachdem ownCloud von einer US-Firma übernommen wurde, haben wir die ownCloud-Software geforkt. Mit dem CERN arbeiten wir auf verschiedenen Ebenen zusammen, etwa bei Standards.
+Nur indirekt ist OpenCloud ein Fork eines CERN-Projekts. Das CERN hat Infinite Scale angestoßen und an ownCloud übergeben. Nachdem ownCloud von einer US-Firma übernommen wurde, haben wir die ownCloud-Software geforkt. Mit dem CERN arbeiten wir auf verschiedenen Ebenen zusammen, etwa bei Standards.
 
-Wie greifen mehrere Nutzer gleichzeitig auf ein Dokument im Web-Office zu? Über WOPI, einen Standard von Microsoft, den auch Office 365 nutzt. Wir halten uns an bestehende Standards und erfinden nichts neu.
+Im Web-Office greifen mehrere Nutzer über WOPI gleichzeitig auf ein Dokument zu, einen Standard von Microsoft, den auch Office 365 nutzt. Wir halten uns an bestehende Standards und erfinden nichts neu.
 
-Wo genau liegen die Metadaten? In den erweiterten Attributen jeder Datei, unter Linux mit dem Befehl `xattr` sichtbar, wie ein Rucksack an jeder Datei. Mit EXIF-Daten hat das nichts zu tun. Das Dateisystem muss erweiterte Attribute unterstützen.
+In den erweiterten Attributen jeder Datei liegen die Metadaten, unter Linux mit dem Befehl `xattr` sichtbar, wie ein Rucksack an jeder Datei. Mit EXIF-Daten hat das nichts zu tun. Voraussetzung ist ein Dateisystem, das erweiterte Attribute unterstützt.
 
-Und die Suche? Bis etwa 50.000 Nutzer reichen Bleve und Tika. Darüber lässt sich OpenSearch anschließen, und dort ist eine Datenbank sinnvoll.
+Für die Suche reichen Bleve und Tika bis etwa 50.000 Nutzer. Darüber lässt sich OpenSearch anschließen, und dort ist eine Datenbank sinnvoll.
 
 Diesen Vortrag habe ich auch gehalten: auf der [CS3 in München](/opencloud-cs3-muenchen/), auf den [Grazer Linuxtagen](/opencloud-linuxtage-graz/) und auf der [SLAC in Berlin](/opencloud-slac-berlin/), beide Male mit Klaas Freitag, und beim [Open Source Day der IHK Nürnberg](/opencloud-ihk-nuernberg/).
 

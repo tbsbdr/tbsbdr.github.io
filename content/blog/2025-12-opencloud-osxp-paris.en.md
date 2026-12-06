@@ -12,7 +12,7 @@ slug: opencloud-at-osxp
 > **Talk:** “OpenCloud: Introduction to Simple, Reliable File Sharing”, Open Source Experience 2025, Paris, December 2025, 20 minutes, in English. [Video on YouTube](https://www.youtube.com/watch?v=Cg48rFNY0R4)
 {.vortrag}
 
-Before we started, I asked who the richest fictional character is: Scrooge McDuck, Smaug, Montgomery Burns or Batman? It's Smaug from The Hobbit, whose hoard is estimated at 62 billion dollars. And yet he's poor, because the richest real person owns five times as much. Real-world centralization has overtaken fiction, when it's usually the other way around. Any centralization threatens the free internet as we imagined it decades ago, with decentralization, shared knowledge and net neutrality. More on that in my [post on SFSCON](/en/open-source-mistakes/).
+Who's the richest fictional character: Scrooge McDuck, Smaug, Montgomery Burns or Batman? It's Smaug from The Hobbit, whose hoard is estimated at 62 billion dollars. And yet he's poor, because the richest real person owns five times as much. Real-world centralization has overtaken fiction, when it's usually the other way around. Any centralization threatens the free internet as we imagined it decades ago, with decentralization, shared knowledge and net neutrality. More on that in my [post on SFSCON](/en/open-source-mistakes/).
 
 To me, OpenCloud is a building block of that free internet. That's why it's 100 percent free software, under Apache 2 and AGPLv3. Development is driven by our for-profit company, you can try it at home, and community contributions are welcome, including issues and comments on GitHub.
 
@@ -36,7 +36,7 @@ That's why OpenCloud has a separate area called Spaces. The basic idea: files yo
 
 ## Self-hosting as simple as SaaS
 
-The third lesson: self-hosting has to be as simple and reliable as SaaS. So we asked which component causes the most incidents. After 15 years with PHP clouds, the answer was clear: the database.
+The third lesson: self-hosting has to be as simple and reliable as SaaS. After 15 years with PHP clouds, we know which component causes the most incidents: the database.
 
 When you upload an image to a classic file cloud, it gets split. The actual file goes to the storage, the metadata like name and size to the office, so to speak: the database. That makes sense, because storage is slow but big, and the database is small but fast. But it creates a split-brain problem: if the database has a problem, the file on the storage no longer exists for users. Two single points of failure aren't reliable.
 
@@ -46,19 +46,19 @@ Most important to me is the single source of truth. Put a file directly on the d
 
 ## Try it
 
-To sum up: we made the UI really simple, built sharing for teams instead of individuals, and designed the system for admins to love. You can install OpenCloud with a single command on bare metal, a bash script you can read first, or with three commands for Docker. Without a shell, head over to demo.opencloud.eu.
+So OpenCloud has a really simple UI, sharing built for teams instead of individuals, and a system designed for admins to love. You can install OpenCloud with a single command on bare metal, a bash script you can read first, or with three commands for Docker. Without a shell, head over to demo.opencloud.eu.
 
-## From the Q&A
+## Common questions
 
-Are there storage limits? We support S3, CephFS and IBM Spectrum Scale (GPFS). The project comes out of CERN's orbit, and I don't see practical limits there.
+On storage, we support S3, CephFS and IBM Spectrum Scale (GPFS). The project comes out of CERN's orbit, and I don't see practical limits there.
 
-Is OpenCloud a fork of a CERN project? To be precise: CERN kicked off Infinite Scale and handed it over to ownCloud. After ownCloud was acquired by a US company, we forked the ownCloud software. We work with CERN on several levels, for example on standards.
+OpenCloud is only indirectly a fork of a CERN project. CERN kicked off Infinite Scale and handed it over to ownCloud. After ownCloud was acquired by a US company, we forked the ownCloud software. We work with CERN on several levels, for example on standards.
 
-How do several users access one document in the web office? Via WOPI, a Microsoft standard that Office 365 uses too. We stick to existing standards and don't reinvent anything.
+In the web office, several users access one document at the same time via WOPI, a Microsoft standard that Office 365 uses too. We stick to existing standards and don't reinvent anything.
 
-Where exactly is the metadata stored? In the extended attributes of each file, visible on Linux with the `xattr` command, like a backpack on every file. It has nothing to do with EXIF data. The file system has to support extended attributes.
+The metadata lives in the extended attributes of each file, visible on Linux with the `xattr` command, like a backpack on every file. It has nothing to do with EXIF data. The file system has to support extended attributes.
 
-And search? Up to about 50,000 users, Bleve and Tika are enough. Beyond that, you can plug in OpenSearch, and there a database makes sense.
+For search, Bleve and Tika are enough up to about 50,000 users. Beyond that, you can plug in OpenSearch, and there a database makes sense.
 
 I also gave this talk at [CS3 in Munich](/en/opencloud-at-cs3/), at [Grazer Linuxtage](/en/opencloud-at-grazer-linuxtage/) and [SLAC in Berlin](/en/opencloud-at-slac/), both times with Klaas Freitag, and at the [IHK Open Source Day in Nuremberg](/en/opencloud-at-ihk-nuremberg/).
 

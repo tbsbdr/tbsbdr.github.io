@@ -2,7 +2,7 @@
 date: 2026-08-31
 title: "OpenCloud as the File Layer for GovStack's File Management Building Block"
 kicker: "Talk · GovStack Meetup 2026"
-description: "GovStack describes building blocks for digital government, one of them is file management. At the working group's public meetup, I showed what OpenCloud already runs in production: spaces owned by the organization, versions, federation between agencies, metadata stored with the file instead of in a database. And where we deliberately say no, as with automatic deletion rules, or don't have an answer yet. My thesis: the building block is the file layer, not document management."
+description: "GovStack describes building blocks for digital government, one of them is file management. What OpenCloud already runs in production: spaces owned by the organization, versions, federation between agencies, metadata stored with the file instead of in a database. And where we deliberately say no, as with automatic deletion rules, or don't have an answer yet. My thesis: the building block is the file layer, not document management."
 teaser: "Versions, federation between agencies, metadata stored with the file, no auto-deletion: OpenCloud as the file layer for GovStack file management."
 themen: [Talk, Sovereignty, Tech]
 image: images/posts/dateilebenszyklus.svg
@@ -12,7 +12,7 @@ slug: file-lifecycle
 > **Talk:** “The file lifecycle and OpenCloud's experience”, GovStack Public Meetup, online, August 31, 2026, in English. [Announcement by GovStack](https://govstack.global/?p=9910). No public recording.
 {.vortrag}
 
-GovStack collects building blocks that countries can combine into digital government services. The working group on the File Management Building Block (FMS) holds public meetups on it. I was invited to share what we learned building a self-hosted open source file cloud, and to put a question to the group: should the building block manage a file's whole lifecycle, or plug into existing tools?
+GovStack collects building blocks that countries can combine into digital government services. For the File Management Building Block (FMS), one question is still open: should the building block manage a file's whole lifecycle, or plug into existing tools? What we learned building a self-hosted open source file cloud helps answer it.
 
 ## Three problems after ten years
 
@@ -30,13 +30,13 @@ Our lesson: if people leave, files must stay. That's why there are spaces. They 
 
 The component that caused the most incidents in the PHP world's file clouds is the database. After upload, the metadata sits in the database and the file itself in storage. The two have to stay in sync, or data gets lost. So OpenCloud stores metadata on the storage, right with the file. NATS is only a cache for speed, nothing is stored there permanently.
 
-For government, this has a consequence that matters even more than reliability: the file system becomes the interface. Any program can read and write files directly, with no API and no sync. Workflow engines, scanners and legacy systems integrate by touching files. OpenCloud is an interface to your files, not their gatekeeper. Switch it off, and every file and its metadata is still there. As my slide put it: brownfield integration stops being a project. It becomes a mount point.
+For government, this has a consequence that matters even more than reliability: the file system becomes the interface. Any program can read and write files directly, with no API and no sync. Workflow engines, scanners and legacy systems integrate by touching files. OpenCloud is an interface to your files, not their gatekeeper. Switch it off, and every file and its metadata is still there. Brownfield integration stops being a project. It becomes a mount point.
 
 ## Where does the document live?
 
-Then on to the actual question. Where does a government document actually live? Today, nowhere in particular. Citizens upload evidence and receive decisions back, built on external services or an application's folder structure. There's no lifecycle, officials can't update what they issued, and only the admins of each service can reach the files.
+Where does a government document actually live? Today, nowhere in particular. Citizens upload evidence and receive decisions back, built on external services or an application's folder structure. There's no lifecycle, officials can't update what they issued, and only the admins of each service can reach the files.
 
-My starting thesis, explicitly as thinking aloud for the group: one source of truth that every application writes to, with one shared access management on top. Whether that's possible depends on where you draw the boundary of the FMS.
+My starting thesis, explicitly as thinking aloud: one source of truth that every application writes to, with one shared access management on top. Whether that's possible depends on where you draw the boundary of the FMS.
 
 ## A tool, not a platform
 

@@ -12,7 +12,7 @@ slug: filecloud-learnings
 > **Vortrag:** „OpenCloud: Learnings für eine einfache, stabile Filecloud“, Chemnitzer Linux-Tage 2026, Chemnitz, 28. März 2026, mit Klaas Freitag, etwa 65 Minuten mit Fragerunde, Deutsch. [Video auf media.ccc.de](https://media.ccc.de/v/clt26-356-opencloud-learnings-fur-eine-einfache-stabile-filecloud) · [Video auf YouTube](https://www.youtube.com/watch?v=XUo7Z7JNvWc) · [Short Paper (PDF)](https://chemnitzer.linux-tage.de/2026/media/programm/shortpaper/356.pdf)
 {.vortrag}
 
-Klaas ist CTO der OpenCloud GmbH und hat schon ownCloud mitentwickelt, ich bin Produktmanager. Den Einstieg mit Smaug, dem reichsten fiktiven Charakter, und der Frage, warum Zentralisierung das freie Internet bedroht, habe ich im [Post zur SFSCON](/open-source-fehler/) aufgeschrieben. Kurz: Wir sehen OpenCloud als einen Baustein des freien Internets, deshalb ist sie vollständig freie Software.
+Klaas ist CTO der OpenCloud GmbH und hat schon ownCloud mitentwickelt, ich bin Produktmanager. Warum Zentralisierung das freie Internet bedroht und was Smaug, der reichste fiktive Charakter, damit zu tun hat, steht im [Post zur SFSCON](/open-source-fehler/). Kurz: Wir sehen OpenCloud als einen Baustein des freien Internets, deshalb ist sie vollständig freie Software.
 
 Privat erkläre ich OpenCloud so: „Sowas wie OneDrive, nur ohne Schnüffeleien.“ Etwas förmlicher ist es eine Filecloud zum Synchronisieren und Teilen von Dateien, geschrieben in Go mit Microservices. Am häufigsten hören wir, dass die Oberfläche sehr schnell reagiert.
 
@@ -44,7 +44,7 @@ Auch die Suche braucht man jeden Tag. Sie liefert Ergebnisse bei jedem Tastendru
 
 Eine Lehre aus einer Schulklasse: F5 gibt es nicht. Die Lehrerin verteilt Arbeitsblätter über die Cloud, und die erste Hand geht hoch: „Ich hab nichts gekriegt.“ Niemand lädt neu. Deshalb schickt OpenCloud Änderungen per Server-Sent Events an alle offenen Browser.
 
-Und wer Filecloud sagt, meint meist Web Office. Im Vortrag zog Alan ein Dokument hinein, Mary bearbeitete es gleichzeitig, beide sahen die Änderungen live. Dafür ist Collabora integriert, und das funktioniert ohne Zusatzarbeit.
+Und wer Filecloud sagt, meint meist Web Office. Zieht Alan ein Dokument hinein und bearbeitet Mary es gleichzeitig, sehen beide die Änderungen live. Dafür ist Collabora integriert, und das funktioniert ohne Zusatzarbeit.
 
 ## Barrierefreiheit für alle
 
@@ -62,43 +62,43 @@ Klassisches Teilen ist kaputt, und das war einer der Hauptgründe für den Neuan
 
 Unsere Antwort sind Spaces. Den persönlichen Bereich gibt es weiterhin, die gemeinsame Arbeit liegt in Spaces, und die gehören der Organisation. Jeder Space hat ein eigenes Speicherkontingent und kann mehrere Space-Manager haben statt eines einzigen Besitzers. Geht jemand, sind andere noch da und regeln das selbst, ohne Ticket.
 
-Aus dem Publikum kam der Hinweis, dass persönliche Daten aus rechtlichen Gründen getrennt bleiben müssen. Dafür gibt es den persönlichen Space: Was dort liegt, behandeln wir als persönliche Daten.
+Persönliche Daten müssen aus rechtlichen Gründen getrennt bleiben. Dafür gibt es den persönlichen Space: Was dort liegt, behandeln wir als persönliche Daten.
 
 ## Metadaten auf der Festplatte
 
 Self-Hosting muss so einfach sein wie SaaS, sonst wandern alle zu SaaS. Die Komponente, die im Betrieb die meisten Probleme macht, ist die Datenbank. Warum, und warum wir die Metadaten deshalb direkt auf dem Storage speichern, steht ausführlich im [SFSCON-Post](/open-source-fehler/).
 
-Klaas ergänzte, was dabei oft untergeht. Eine Datenbank hat man weniger zum Speichern als zum Finden, und dieses Problem verschwindet nicht. OpenCloud baut deshalb dynamische Caches in einem NATS-Cluster auf. Andere Komponenten bringen ihre eigenen Datenbanken mit, etwa Keycloak mit Postgres. Die Metadaten lagen anfangs nur in erweiterten Dateiattributen, deren Größe je nach Dateisystem begrenzt ist. Deshalb schreibt OpenCloud zusätzlich pro Datei eine MessagePack-Datei, eine Art binäres JSON. Für Admins heißt das: Backups, Snapshots auf Dateisystemebene und Migrationen etwa per rclone, ohne Datenbank und Storage synchron halten zu müssen.
+Was dabei oft untergeht: Eine Datenbank hat man weniger zum Speichern als zum Finden, und dieses Problem verschwindet nicht. OpenCloud baut deshalb dynamische Caches in einem NATS-Cluster auf. Andere Komponenten bringen ihre eigenen Datenbanken mit, etwa Keycloak mit Postgres. Die Metadaten lagen anfangs nur in erweiterten Dateiattributen, deren Größe je nach Dateisystem begrenzt ist. Deshalb schreibt OpenCloud zusätzlich pro Datei eine MessagePack-Datei, eine Art binäres JSON. Für Admins heißt das: Backups, Snapshots auf Dateisystemebene und Migrationen etwa per rclone, ohne Datenbank und Storage synchron halten zu müssen.
 
 ## Microservices mit festen APIs
 
-In der PHP-Architektur, erklärte Klaas, konnte jeder Codepfad auf alle anderen Bereiche zugreifen, und Plugins liefen im selben Kontext. Eine veraltete App konnte das ganze System lahmlegen. OpenCloud besteht aus vielen kleinen Diensten mit klar abgegrenzten Aufgaben, die nur über definierte, versionierte APIs miteinander reden, die CS3 APIs. Fällt ein Dienst aus, bleibt der Rest stehen. Außerdem sind asynchrone, lang laufende Prozesse möglich, was in PHP schwierig ist.
+In der PHP-Architektur konnte jeder Codepfad auf alle anderen Bereiche zugreifen, und Plugins liefen im selben Kontext. Eine veraltete App konnte das ganze System lahmlegen. OpenCloud besteht aus vielen kleinen Diensten mit klar abgegrenzten Aufgaben, die nur über definierte, versionierte APIs miteinander reden, die CS3 APIs. Fällt ein Dienst aus, bleibt der Rest stehen. Außerdem sind asynchrone, lang laufende Prozesse möglich, was in PHP schwierig ist.
 
 ## Lesbarer Dateibaum, direkter Zugriff
 
-Klaas' Lieblingsthema. Früher speicherte OpenCloud Dateien im DecomposedFS: Ordner, die aus Datei-IDs gebildet werden, etwa `nodes/8c/9f/…`. Für die Maschine effizient, für Admins eine Zumutung, denn wo liegt mein Foto? Das Feedback war immer dasselbe: alles super, nur das proprietäre Format wollen wir nicht. Heute schreibt OpenCloud mit PosixFS einen menschenlesbaren Dateibaum. Fehlt eine Datei, kopiert man sie zurück. Die Auflösung von IDs zu Pfaden übernimmt ein eigener Index.
+Früher speicherte OpenCloud Dateien im DecomposedFS: Ordner, die aus Datei-IDs gebildet werden, etwa `nodes/8c/9f/…`. Für die Maschine effizient, für Admins eine Zumutung, denn wo liegt mein Foto? Das Feedback war immer dasselbe: alles super, nur das proprietäre Format wollen wir nicht. Heute schreibt OpenCloud mit PosixFS einen menschenlesbaren Dateibaum. Fehlt eine Datei, kopiert man sie zurück. Die Auflösung von IDs zu Pfaden übernimmt ein eigener Index.
 
 Damit kann unter kontrollierten Bedingungen auch ein Gerät an OpenCloud vorbei auf den Storage schreiben, zum Beispiel ein Mikroskop. OpenCloud bemerkt die neuen Dateien und zeigt sie sofort in Web UI und Clients. Auf lokalen Dateisystemen meldet inotify die Änderungen, bei GPFS und CephFS kommen die Ereignisse über Kafka, und unser Partner Leil hat SaunaFS angebunden. NFS unterstützen wir dafür nicht, weil das Protokoll kaum Benachrichtigungen erlaubt.
 
 ## Compose, Helm und ein Curl-Befehl
 
-Danach stellte Klaas die Wege zur Installation vor. Für die meisten im Saal am interessantesten ist das offene Repository `opencloud-compose`: Dateien, Kalender, Web Office, Suche, OCR und Let's Encrypt, vorkonfiguriert, per `.env`-Datei ein- und ausschaltbar. Klonen, starten, läuft. Das passt für eine einzelne VM ohne Hochverfügbarkeit, und weil OpenCloud deutlich sparsamer ist als eine vergleichbare PHP-Plattform, reicht ein aktueller Raspberry Pi. Für große Installationen bekommen Kunden ein Helm-Chart für Kubernetes, mit dem sich einzelne Dienste nachskalieren lassen, etwa die rechenintensive Vorschaubilderzeugung bei einer Medienfirma. Zum Ausprobieren startet `curl -L https://opencloud.eu/install | /bin/bash` ohne sudo eine lokale Instanz.
+Für die meisten am interessantesten ist das offene Repository `opencloud-compose`: Dateien, Kalender, Web Office, Suche, OCR und Let's Encrypt, vorkonfiguriert, per `.env`-Datei ein- und ausschaltbar. Klonen, starten, läuft. Das passt für eine einzelne VM ohne Hochverfügbarkeit, und weil OpenCloud deutlich sparsamer ist als eine vergleichbare PHP-Plattform, reicht ein aktueller Raspberry Pi. Für große Installationen bekommen Kunden ein Helm-Chart für Kubernetes, mit dem sich einzelne Dienste nachskalieren lassen, etwa die rechenintensive Vorschaubilderzeugung bei einer Medienfirma. Zum Ausprobieren startet `curl -L https://opencloud.eu/install | /bin/bash` ohne sudo eine lokale Instanz.
 
 ## Erweiterungen und Release-Zyklus
 
 Erweitern lässt sich OpenCloud vor allem im Web, als eigene App in der Web UI oder als Bereich in der Oberfläche. Aus der Community gibt es unter anderem einen NES-Emulator, Draw.io, einen DICOM-Viewer für Röntgenbilder und Pastebin.
 
-Zum Schluss die zwei Release-Typen. Nach jedem dreiwöchigen Sprint erscheint ein Rolling Release mit den Neuerungen. Etwa alle sechs Monate kommt ein Production Release, das wir kommerziell unterstützen und länger pflegen. Kleine Instanzen und Community-Installationen fahren gut mit Rolling.
+OpenCloud kennt zwei Release-Typen. Nach jedem dreiwöchigen Sprint erscheint ein Rolling Release mit den Neuerungen. Etwa alle sechs Monate kommt ein Production Release, das wir kommerziell unterstützen und länger pflegen. Kleine Instanzen und Community-Installationen fahren gut mit Rolling.
 
 ## Wesentliches, Teams, Zuverlässigkeit
 
-Klaas fasste den Vortrag in drei Punkten zusammen:
+Zusammengefasst:
 
 1. Die Oberfläche auf das Wesentliche reduzieren.
 2. Teilen für Teams denken, nicht für Einzelpersonen.
 3. Dinge einfach und zuverlässig halten, statt sie ins Endlose zu verkünsteln.
 
-## Aus der Fragerunde
+## Häufige Fragen
 
 Den letzten Verwalter eines Space kann man nicht entfernen, ohne vorher einen neuen einzusetzen. Ohne Datenbank bleibt OpenCloud schnell, wenn das Dateisystem genug IOPS liefert; den Rest erledigen Key-Value-Caches in NATS, die nicht dauerhaft gespeichert werden. Verschlüsselung auf dem Storage geschieht in der Schicht darunter, Klaas hat das etwa mit gocryptfs aufgesetzt.
 

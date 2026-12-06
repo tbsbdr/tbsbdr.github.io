@@ -12,7 +12,7 @@ slug: barrierefreiheit-screenreader
 > **Vortrag:** „ownCloud Web UI: Lessons learned from implementing accessibility“, CS3 2022, online, 27. Januar 2022, 16 Minuten, Englisch. [Video bei CERN](https://videos.cern.ch/record/3008848) · [Folien (PDF)](https://indico.cern.ch/event/1075584/contributions/4659068/attachments/2379455/4065364/web%20ui%20accessibility.pdf)
 {.vortrag}
 
-Damals bei ownCloud haben wir eine neue Weboberfläche gebaut, ownCloud Web, als Nachfolger der klassischen Oberfläche. Unser Ziel: Sie sollte für alle nutzbar sein, auch für Menschen, die schlecht oder gar nicht sehen oder Farben nicht unterscheiden. Auf der CS3 2022 habe ich in einer kurzen Fassung gezeigt, was das in der Praxis bedeutet, an zwei Beispielen: jemand ohne Maus und jemand, der nichts sieht.
+Damals bei ownCloud haben wir eine neue Weboberfläche gebaut, ownCloud Web, als Nachfolger der klassischen Oberfläche. Unser Ziel: Sie sollte für alle nutzbar sein, auch für Menschen, die schlecht oder gar nicht sehen oder Farben nicht unterscheiden. Was das in der Praxis bedeutet, zeigen zwei Beispiele: jemand ohne Maus und jemand, der nichts sieht.
 
 ## Ohne Maus durch die Dateiliste
 
@@ -20,7 +20,7 @@ Das erste Beispiel ist ein Nutzer mit motorischer Einschränkung. Er kann keine 
 
 Beim Öffnen von ownCloud Web steht der Fokus oben links. Er drückt Tab und wandert durch die Elemente der oberen Leiste, bis er beim Ordner „Documents“ ist. Enter öffnet ihn. Danach springt der Fokus wieder nach oben links, und dort erscheint ein Link „Skip to main“. Er ist nur sichtbar, wenn man mit der Tastatur arbeitet, und springt direkt zur Dateiliste. So muss er sich nicht noch einmal durch die obere Leiste und die Seitenleiste tabben. In der Liste wählt er das Dokument, fügt Marie Curie als Empfängerin hinzu, gibt ihr Bearbeitungsrechte und teilt.
 
-Daraus habe ich vier Punkte mitgenommen:
+Daraus folgen vier Punkte:
 
 - Die Bedienung mit der Tastatur ist linear. Anders als mit der Maus kommt man nicht wahlfrei an jede Stelle.
 - Die erwartete Reihenfolge geht von links nach rechts und von oben nach unten, zumindest in westlichen Kulturen, wie in einem Buch.
@@ -67,9 +67,9 @@ Mit Barrierefreiheit befassen wir uns, weil wir müssen: Die rechtlichen Vorgabe
 
 ## 0,5 gegen 25 Prozent
 
-Auf meiner Folie standen zwei Diagramme. Links der Anteil blinder Menschen weltweit, nach Zahlen der WHO etwa 0,5 Prozent. Rechts der Anteil des Aufwands, den wir in Barrierefreiheit gesteckt haben, rund 25 Prozent. Daraus entsteht oft der Satz: Das betrifft nur wenige, der Aufwand lohnt sich nicht.
+Blinde Menschen machen nach Zahlen der WHO weltweit etwa 0,5 Prozent aus. In Barrierefreiheit haben wir rund 25 Prozent unseres Aufwands gesteckt. Daraus entsteht oft der Satz: Das betrifft nur wenige, der Aufwand lohnt sich nicht.
 
-Dem widerspreche ich entschieden, das linke Diagramm stimmt so nicht. Wir alle stoßen auf digitale Barrieren, es hängt nur von der Situation ab. Wer gerade Eltern geworden ist, bedient die Oberfläche vielleicht nur mit der Tastatur, weil auf dem anderen Arm das Baby liegt. Das entspricht dem Erfolgskriterium 2.1.1 der WCAG: Alle Funktionen müssen per Tastatur bedienbar sein. Oder man ist extrem müde und dankbar für einfache, verständliche Sprache. Dafür hat das W3C eigene Empfehlungen für Menschen mit kognitiven Einschränkungen.
+Dem widerspreche ich entschieden, die 0,5 Prozent führen in die Irre. Wir alle stoßen auf digitale Barrieren, es hängt nur von der Situation ab. Wer gerade Eltern geworden ist, bedient die Oberfläche vielleicht nur mit der Tastatur, weil auf dem anderen Arm das Baby liegt. Das entspricht dem Erfolgskriterium 2.1.1 der WCAG: Alle Funktionen müssen per Tastatur bedienbar sein. Oder man ist extrem müde und dankbar für einfache, verständliche Sprache. Dafür hat das W3C eigene Empfehlungen für Menschen mit kognitiven Einschränkungen.
 
 ## Checkliste statt Last
 
@@ -82,7 +82,9 @@ Für einen Schnellstart:
 3. Auf der To-do-Liste mit den Barrieren anfangen, die einen selbst betreffen.
 4. Die schweren Punkte später angehen, wenn man das Thema besser kennt.
 
-Aus dem Publikum kam die Frage, ob man nicht eigene Tastenkürzel einbauen könne, etwa um direkt ins Hauptmenü zu springen. Meine Antwort: vorsichtig sein, weil man leicht Kürzel des Betriebssystems oder des Screenreaders überschreibt. Besser an die Standards halten, also Navigation über Überschriften und die Struktur der Seite.
+## Eigene Tastenkürzel?
+
+Naheliegend wäre, eigene Tastenkürzel einzubauen, etwa um direkt ins Hauptmenü zu springen. Da ist Vorsicht angebracht, weil man leicht Kürzel des Betriebssystems oder des Screenreaders überschreibt. Besser hält man sich an die Standards, also an die Navigation über Überschriften und die Struktur der Seite.
 
 Diesen Vortrag habe ich auch gehalten, in einer längeren Fassung zusammen mit Benedikt Kulmann auf der ownCloud Conference 2021: [5 Learnings aus der Barrierefreiheit in ownCloud Web](/barrierefreiheit-lehren/).
 

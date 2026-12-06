@@ -12,13 +12,13 @@ slug: opencloud-at-ihk-nuremberg
 > **Talk:** “OpenCloud: Exzellentes Dateimanagement – Ein Use Case aus Unternehmenssicht” (Excellent file management, a use case from a business perspective), Nürnberg Digital Festival, Open Source Day of the Nuremberg Chamber of Commerce (IHK Nürnberg für Mittelfranken), Nuremberg, July 2, 2025, 30 minutes including Q&A, in German. [Program](https://nuernberg.digital/de/events/2025/open-source-digitale-souveraenitaet-tag)
 {.vortrag}
 
-After 20 minutes, the audience should know three things: what OpenCloud is, what makes it special, and how to try it. Then there was time for questions. There's no recording, so this write-up follows the slides.
+Three questions are at the center: what is OpenCloud, what makes it special, and how can you try it? There's no recording, so this write-up follows the slides.
 
-I opened with a question: who is the richest fictional character? Smaug from The Hobbit, estimated at 62 billion dollars. The richest real person owns 320 billion. Real-world centralization surpasses fiction, and every form of it threatens the free internet with its decentralization, open formats and shared knowledge. I wrote more about that in my [post on SFSCON](/en/open-source-mistakes/). We see OpenCloud as a building block of that free internet: 100 percent free software under Apache 2 and AGPLv3, developed by a for-profit company that makes money with support and services. Community contributions are welcome.
+Who is the richest fictional character? Smaug from The Hobbit, estimated at 62 billion dollars. The richest real person owns 320 billion. Real-world centralization surpasses fiction, and every form of it threatens the free internet with its decentralization, open formats and shared knowledge. I wrote more about that in my [post on SFSCON](/en/open-source-mistakes/). We see OpenCloud as a building block of that free internet: 100 percent free software under Apache 2 and AGPLv3, developed by a for-profit company that makes money with support and services. Community contributions are welcome.
 
 ## File sharing with OpenCloud
 
-OpenCloud is a file cloud. The slide made four promises:
+OpenCloud is a file cloud with four promises:
 
 - Available everywhere: access your files at the office, on the road or working from home.
 - Real-time editing: share documents and edit them together right in the browser.
@@ -29,11 +29,11 @@ OpenCloud is made for everyone who wants to be digitally self-determined: free s
 
 ## The codebase
 
-The code isn't brand new. File clouds come from two lineages: PHP and monolithic with ownCloud since 2010 and Nextcloud since 2016, Go and modular with Infinite Scale since 2019 and OpenCloud since 2025. The slide also mentioned a large deployment with 2 million users.
+The code isn't brand new. File clouds come from two lineages: PHP and monolithic with ownCloud since 2010 and Nextcloud since 2016, Go and modular with Infinite Scale since 2019 and OpenCloud since 2025. That includes a large deployment with 2 million users.
 
 ## From tenant to owner
 
-Do we need another file cloud? Yes, because the operating costs of the old architecture don't grow linearly with load, they get steeper and steeper. The question was how to turn the curve into a straight line. The answer: reduce complexity. OpenCloud's design goal is to make running your own cloud as simple as possible, following the motto “Simple Scales, Complex Fails.” Going from tenant to owner is easier than Big Tech makes us believe.
+Do we need another file cloud? Yes, because the operating costs of the old architecture don't grow linearly with load, they get steeper and steeper. How do you turn the curve into a straight line? The answer: reduce complexity. OpenCloud's design goal is to make running your own cloud as simple as possible, following the motto “Simple Scales, Complex Fails.” Going from tenant to owner is easier than Big Tech makes us believe.
 
 Simplicity has two sides: for users it means easy to use, for admins easy to run.
 

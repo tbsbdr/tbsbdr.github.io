@@ -2,7 +2,7 @@
 date: 2026-08-31
 title: "OpenCloud als Dateischicht für den GovStack-Baustein File Management"
 kicker: "Vortrag · GovStack Meetup 2026"
-description: "GovStack beschreibt Bausteine für digitale Verwaltung, einer davon ist das File Management. Im öffentlichen Meetup der Arbeitsgruppe habe ich gezeigt, was OpenCloud davon im Betrieb hat: Spaces, die der Organisation gehören, Versionen, Federation zwischen Behörden, Metadaten an der Datei statt in einer Datenbank. Und wo wir bewusst Nein sagen, etwa bei automatischen Löschregeln, oder noch keine Antwort haben. Meine These: Der Baustein ist die Dateischicht, nicht das Dokumentenmanagement."
+description: "GovStack beschreibt Bausteine für digitale Verwaltung, einer davon ist das File Management. Was OpenCloud davon schon im Betrieb hat: Spaces, die der Organisation gehören, Versionen, Federation zwischen Behörden, Metadaten an der Datei statt in einer Datenbank. Und wo wir bewusst Nein sagen, etwa bei automatischen Löschregeln, oder noch keine Antwort haben. Meine These: Der Baustein ist die Dateischicht, nicht das Dokumentenmanagement."
 teaser: "Versionen, Federation zwischen Behörden, Metadaten an der Datei, keine Löschautomatik: OpenCloud als Dateischicht für GovStack File Management."
 themen: [Vortrag, Souveränität, Tech]
 image: images/posts/dateilebenszyklus.svg
@@ -12,7 +12,7 @@ slug: dateilebenszyklus
 > **Vortrag:** „The file lifecycle and OpenCloud's experience“, GovStack Public Meetup, online, 31. August 2026, Englisch. [Ankündigung bei GovStack](https://govstack.global/?p=9910). Keine öffentliche Aufzeichnung.
 {.vortrag}
 
-GovStack sammelt Bausteine, sogenannte Building Blocks, aus denen Staaten digitale Verwaltungsdienste zusammensetzen können. Die Arbeitsgruppe zum File Management Building Block (FMS) lädt dazu öffentliche Meetups ein. Ich war eingeladen, um zu erzählen, was wir beim Bau einer selbst gehosteten Open-Source-Dateicloud gelernt haben, und um eine Frage in die Runde zu bringen: Soll der Baustein den ganzen Lebenszyklus einer Datei verwalten oder sich an vorhandene Werkzeuge andocken?
+GovStack sammelt Bausteine, sogenannte Building Blocks, aus denen Staaten digitale Verwaltungsdienste zusammensetzen können. Für den File Management Building Block (FMS) ist eine Frage offen: Soll der Baustein den ganzen Lebenszyklus einer Datei verwalten oder sich an vorhandene Werkzeuge andocken? Was wir beim Bau einer selbst gehosteten Open-Source-Dateicloud gelernt haben, hilft bei der Antwort.
 
 ## Drei Probleme nach zehn Jahren
 
@@ -30,13 +30,13 @@ Unsere Lehre daraus: Wenn Menschen gehen, müssen Dateien bleiben. Deshalb gibt 
 
 Die Komponente, die in den Dateiclouds der PHP-Welt die meisten Störungen verursacht hat, ist die Datenbank. Nach dem Upload liegen Metadaten in der Datenbank und die Datei selbst im Storage. Beide müssen synchron bleiben, sonst gehen Daten verloren. OpenCloud speichert die Metadaten deshalb am Storage, direkt bei der Datei. NATS dient nur als Cache für die Geschwindigkeit, dauerhaft gespeichert wird dort nichts.
 
-Für eine Verwaltung hat das eine Folge, die wichtiger ist als die Zuverlässigkeit: Das Dateisystem wird zur Schnittstelle. Jedes Programm kann Dateien direkt lesen und schreiben, ohne API und ohne Synchronisation. Workflow-Engines, Scanner und Altsysteme integrieren sich, indem sie Dateien anfassen. OpenCloud ist eine Oberfläche für die Dateien, kein Türsteher davor. Schaltet man es ab, liegen alle Dateien mit ihren Metadaten noch da. Auf meiner Folie stand: Brownfield-Integration ist dann kein Projekt mehr, sondern ein Mount Point.
+Für eine Verwaltung hat das eine Folge, die wichtiger ist als die Zuverlässigkeit: Das Dateisystem wird zur Schnittstelle. Jedes Programm kann Dateien direkt lesen und schreiben, ohne API und ohne Synchronisation. Workflow-Engines, Scanner und Altsysteme integrieren sich, indem sie Dateien anfassen. OpenCloud ist eine Oberfläche für die Dateien, kein Türsteher davor. Schaltet man es ab, liegen alle Dateien mit ihren Metadaten noch da. Brownfield-Integration ist dann kein Projekt mehr, sondern ein Mount Point.
 
 ## Wo liegt das Dokument?
 
-Dann zur eigentlichen Frage. Wo liegt ein Dokument der Verwaltung eigentlich? Heute nirgends richtig. Bürgerinnen und Bürger laden Nachweise hoch und bekommen Bescheide zurück, gebaut auf externen Diensten oder der Ordnerstruktur einer Anwendung. Es gibt keinen Lebenszyklus, Sachbearbeiter können nicht aktualisieren, was sie ausgestellt haben, und an die Dateien kommen nur die Admins des jeweiligen Dienstes.
+Wo liegt ein Dokument der Verwaltung eigentlich? Heute nirgends richtig. Bürgerinnen und Bürger laden Nachweise hoch und bekommen Bescheide zurück, gebaut auf externen Diensten oder der Ordnerstruktur einer Anwendung. Es gibt keinen Lebenszyklus, Sachbearbeiter können nicht aktualisieren, was sie ausgestellt haben, und an die Dateien kommen nur die Admins des jeweiligen Dienstes.
 
-Meine Ausgangsthese, ausdrücklich als lautes Nachdenken für die Gruppe: eine einzige Quelle der Wahrheit, in die jede Anwendung schreibt, und darüber ein gemeinsames Rechtemanagement. Ob das geht, entscheidet die Grenze, die man dem FMS zieht.
+Meine Ausgangsthese, ausdrücklich als lautes Nachdenken: eine einzige Quelle der Wahrheit, in die jede Anwendung schreibt, und darüber ein gemeinsames Rechtemanagement. Ob das geht, entscheidet die Grenze, die man dem FMS zieht.
 
 ## Werkzeug statt Plattform
 

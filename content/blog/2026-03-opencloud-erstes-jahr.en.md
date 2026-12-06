@@ -12,7 +12,7 @@ slug: opencloud-first-year
 > **Talk:** “OpenCloud Rising: Wins and Fails of the last 12 Month”, CS3 2026, University of Oslo, March 18, 2026, 16 minutes, in English. [Video on CERN Videos](https://videos.cern.ch/record/3025435) · [Slides (PDF)](https://indico.cern.ch/event/1560960/contributions/6903879/attachments/3240846/5780674/OpenCloud%20Rising_%20Wins%20and%20Fails%20of%20the%20last%2012%20Month%20-%20Slidev.pdf) · [Indico](https://indico.cern.ch/event/1560960/contributions/6903879/). Same day: panel on Open Cloud Mesh with Björn Schießle, David Walter, Diogo Castro, Giuseppe Lo Presti and Łukasz Opioła. [Video on CERN Videos](https://videos.cern.ch/record/3025507) · [Indico](https://indico.cern.ch/event/1560960/contributions/6915703/)
 {.vortrag}
 
-Before getting into the content, I said thank you. Twelve months earlier we were at CS3 in Munich, and things looked different. Many of us had just quit our jobs to start OpenCloud, with zero customers, zero revenue and a lot of uncertainty. The conversations there made us feel the project mattered and was needed. Without this community, we probably wouldn't have kept going. Today we are part of the Heinlein Group and have found a new home there.
+Twelve months before Oslo, we were at CS3 in Munich, and things looked different. Many of us had just quit our jobs to start OpenCloud, with zero customers, zero revenue and a lot of uncertainty. The conversations there made us feel the project mattered and was needed. Without this community, we probably wouldn't have kept going, and we're grateful for that. Today we are part of the Heinlein Group and have found a new home there.
 
 OpenCloud is a file sync and share cloud written in Go. The focus is reliability and linear scaling: as users or requests grow, total cost should grow along with them instead of exploding at some point, the way we know it from classic file clouds. OpenCloud is a fork of ownCloud Infinite Scale, whose first commit came from Hugo González Labrador at CERN in 2019.
 
@@ -42,23 +42,21 @@ The third lesson is an ideal we're working toward: self-hosting has to be as sim
 
 What this unlocks: migration with rclone, backups and snapshots at the file-system level, and direct access via POSIX. Microscopes or copiers can write straight to the storage, and the changes show up in every client. A year ago, files still lived in DecomposedFS, a hash tree without readable file names. Admins asked us to change that, and we did. PosixFS lays out a readable file tree. OpenCloud steps back, no longer stands between admins and their files, and just watches them and serves them to the clients.
 
-That takes good storage, such as GPFS or CephFS. SaunaFS from Leil Storage turned out to be a natural fit, a distributed POSIX file system that is robust and fast. The team presented it in two talks of their own the next day.
+That takes good storage, such as GPFS or CephFS. SaunaFS from Leil Storage turned out to be a natural fit, a distributed POSIX file system that is robust and fast. The team presented it in two talks of their own at CS3 2026.
 
 ## OCM as a communication problem
 
-Between the lessons, I talked about tech narcissism. If email were invented today, Gmail could only talk to Gmail. That's how big tech treats communication today, as a gated community, like WhatsApp. Email being federated took hard work. That's why we support Open Cloud Mesh (OCM), the open standard for sharing across different clouds. OCM matters more than most people think. Without a central gatekeeper there is no lock-in, and that builds resilience against authoritarian regimes, concentrated platform power and tech oligarchs.
+Behind this is a problem I call tech narcissism. If email were invented today, Gmail could only talk to Gmail. That's how big tech treats communication today, as a gated community, like WhatsApp. Email being federated took hard work. That's why we support Open Cloud Mesh (OCM), the open standard for sharing across different clouds. OCM matters more than most people think. Without a central gatekeeper there is no lock-in, and that builds resilience against authoritarian regimes, concentrated platform power and tech oligarchs.
 
-In the OCM panel the same day, I summed up our view in three points:
+Our view on OCM in three points:
 
 1. Standardization is no longer the bottleneck. Thanks to Giuseppe Lo Presti at CERN and all contributors, OCM is ready for the IETF. What's left is work, not a hard problem.
 2. The challenge is communication. OCM needs to move beyond the research community to the public sector and to end users. Even sovereignty is hard to explain to customers, and big tech is very good at lobbying. Ask decision-makers and they want faster horses, not cars. We need to explain why they want OCM.
 3. A seamless experience is non-negotiable. Sharing across clouds has to be as simple as within one platform. Microsoft and Google get there through a shared user base. Our goal is the same, just without a single platform.
 
-At the end, the moderator asked about the commercial incentive for federation. My answer: customers don't ask for OCM because they don't know it and don't see its benefits. They want faster horses. To give OCM a firm place on the roadmap anyway, it takes funding.
+That leaves the commercial incentive for federation. Customers don't ask for OCM because they don't know it and don't see its benefits. They want faster horses. To give OCM a firm place on the roadmap anyway, it takes funding.
 
 ## 3 lessons
-
-The talk ended with three lessons:
 
 1. Strip the interface down to what matters.
 2. Build sharing for teams, not individuals.

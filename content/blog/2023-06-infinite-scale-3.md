@@ -12,17 +12,17 @@ slug: infinite-scale-3
 > **Vortrag:** „Introducing ownCloud Infinite Scale 3.0“, ownCloud Expert Talk, online, veröffentlicht am 28. Juni 2023, 21 Minuten, Englisch. [Video auf YouTube](https://www.youtube.com/watch?v=FUXss9VUUsM)
 {.vortrag}
 
-Damals war ich bei ownCloud Produktmanager für Infinite Scale, die in Go neu geschriebene Dateicloud zum Selbsthosten. In diesem Expert Talk habe ich die Neuerungen von Version 3.0 vorgestellt und erklärt, was Infinite Scale vom PHP-basierten ownCloud unterscheidet.
+Damals war ich bei ownCloud Produktmanager für Infinite Scale, die in Go neu geschriebene Dateicloud zum Selbsthosten. In diesem Expert Talk ging es um die Neuerungen von Version 3.0 und darum, was Infinite Scale vom PHP-basierten ownCloud unterscheidet.
 
 ## Netzlaufwerk, FTP-Server, VPN
 
 ownCloud soll die Arbeit mit Dateien einfacher machen: von überall darauf zugreifen, sie teilen und gemeinsam bearbeiten. Unsere Nutzer ersetzen damit zum Beispiel ein Windows-Netzlaufwerk oder einen alten FTP-Server, über den sie Dateien austauschen. Viele wollen den VPN-Client loswerden, den sie bisher brauchten, um an die Dateien der Organisation zu kommen. Und viele freuen sich, dass sie Office-Dokumente im Browser bearbeiten können, ohne Desktop-App.
 
-Eine kurze Umfrage zu Beginn ergab, dass fast alle im Publikum schon eine solche Plattform nutzten. Die Frage war also: Was macht Infinite Scale anders?
+Was macht Infinite Scale also anders als andere solche Plattformen?
 
 ## Apache 2 gegen Lock-in
 
-Zuerst die Lizenz. Wer proprietäre Software einsetzt, riskiert einen Lock-in, also die Abhängigkeit von Produkten, Diensten und Systemen eines Anbieters. Der Code von Infinite Scale steht unter der Apache-2-Lizenz. Das macht unabhängig von einem einzelnen Anbieter. Open-Source-Software hängt nicht an der Finanzlage oder den strategischen Entscheidungen einer Firma: Hört der ursprüngliche Hersteller auf, kann die Community weiterentwickeln. Man kann den Code an die eigenen Bedürfnisse anpassen, und jeder kann ihn auf Sicherheitslücken prüfen und verstehen, wie die Software funktioniert.
+Der erste Unterschied ist die Lizenz. Wer proprietäre Software einsetzt, riskiert einen Lock-in, also die Abhängigkeit von Produkten, Diensten und Systemen eines Anbieters. Der Code von Infinite Scale steht unter der Apache-2-Lizenz. Das macht unabhängig von einem einzelnen Anbieter. Open-Source-Software hängt nicht an der Finanzlage oder den strategischen Entscheidungen einer Firma: Hört der ursprüngliche Hersteller auf, kann die Community weiterentwickeln. Man kann den Code an die eigenen Bedürfnisse anpassen, und jeder kann ihn auf Sicherheitslücken prüfen und verstehen, wie die Software funktioniert.
 
 Damit geht oft Datensouveränität einher. Man betreibt das System auf eigener Infrastruktur, als Managed Service oder in der Cloud seiner Wahl und behält die Kontrolle über seine Daten.
 
@@ -34,13 +34,13 @@ In Infinite Scale sind Vorschaubilder, Suche und Virenscan eigene Dienste. Fäll
 
 ## Büro und Lager
 
-Die zweite große Änderung: Infinite Scale läuft ohne Datenbank. Lädt man in einer Dateicloud mit Datenbank eine Datei hoch, wird sie zweimal erfasst. Ich vergleiche das mit einem Büro, das den Papierkram für ein Lager erledigt. Das Büro, die Datenbank, verwaltet die Metadaten, im Lager, dem Speicher, liegt der eigentliche Inhalt. Will jemand eine Datei herunterladen, prüft das Büro, ob es sie gibt, und lässt sie aus dem Lager holen. Fällt eines von beiden aus, steht alles.
+Die zweite große Änderung: Infinite Scale läuft ohne Datenbank. Lädt man in einer Dateicloud mit Datenbank eine Datei hoch, wird sie zweimal erfasst. Man kann sich das wie ein Büro vorstellen, das den Papierkram für ein Lager erledigt. Das Büro, die Datenbank, verwaltet die Metadaten, im Lager, dem Speicher, liegt der eigentliche Inhalt. Will jemand eine Datei herunterladen, prüft das Büro, ob es sie gibt, und lässt sie aus dem Lager holen. Fällt eines von beiden aus, steht alles.
 
 Mit mehr Daten braucht man mehr Datenbanken. Ab einer gewissen Größe wird das System komplex, fehleranfällig und teuer, weil man viel Wartung und gute Leute dafür braucht. In Infinite Scale liegen die Metadaten deshalb direkt neben den Daten auf dem Speicher, als einzige Quelle der Wahrheit. Wer wachsen will, erweitert den Speicher und muss sich um keinen Datenbank-Cluster kümmern.
 
 ## Spaces mit mehreren Managern
 
-Dann die Sicht der Nutzer. Wenn Albert bisher Dateien mit Kollegen teilte, sahen sie nur die Dateien, ohne die Ordner drumherum. Unter „Shared with me“ wurde es schnell chaotisch. Zwei Dateien mit demselben Namen ließen sich nur über den Pfad unterscheiden, und der war dort nicht zu sehen. Verlässt Albert die Organisation ohne saubere Übergabe, verwaisen seine Dateien. Die Leute gehen mit ihren Projekten und nehmen die Dateien mit.
+Wenn Albert bisher Dateien mit Kollegen teilte, sahen sie nur die Dateien, ohne die Ordner drumherum. Unter „Shared with me“ wurde es schnell chaotisch. Zwei Dateien mit demselben Namen ließen sich nur über den Pfad unterscheiden, und der war dort nicht zu sehen. Verlässt Albert die Organisation ohne saubere Übergabe, verwaisen seine Dateien. Die Leute gehen mit ihren Projekten und nehmen die Dateien mit.
 
 Die Antwort sind Spaces. Sie sind vom persönlichen Bereich getrennt und der Ort für Projekte oder die Dateien einer Abteilung. Ein Space kann eine eigene Quota haben, damit man den Speicherverbrauch im Griff behält. Das Wichtigste: Ein Space hat einen oder mehrere Manager. Sie entscheiden, wer als Mitglied Zugriff bekommt und wer ebenfalls Manager wird. Mit mehreren Managern lässt sich ein Projekt einfach übergeben, wenn jemand geht. Das verhindert persönliche Datensilos, und die Nutzer verwalten ihre Spaces selbst. Genau das war unser Ziel: den Admins Arbeit abnehmen.
 
@@ -62,11 +62,11 @@ Besonders am Herzen lag mir die Usability. Drag and Drop und die gängigen Taste
 
 ## Space-Vorlagen
 
-Als Bonus habe ich Space-Vorlagen gezeigt. Ich hatte einmal von Hand einen Ordner „Project Template“ mit der gewünschten Ordnerstruktur angelegt. Ein Klick auf „Create Space from selection“ fragt nach einem Namen, legt den Space an und kopiert alle Dateien und Ordner aus der Vorlage hinein, in der Demo in den neuen Space „Project Moonshot“. So entstehen in Sekunden viele Spaces mit einheitlicher Struktur in der ganzen Organisation.
+Als Vorlage dient ein normaler Ordner, etwa „Project Template“, einmal von Hand mit der gewünschten Ordnerstruktur angelegt. Ein Klick auf „Create Space from selection“ fragt nach einem Namen, legt den Space an, etwa „Project Moonshot“, und kopiert alle Dateien und Ordner aus der Vorlage hinein. So entstehen in Sekunden viele Spaces mit einheitlicher Struktur in der ganzen Organisation.
 
 ## Firewall, Virenscan, WCAG
 
-Zu Sicherheit und Compliance habe ich zwei Neuerungen aus dem aktuellen Release hervorgehoben, die File Firewall und den Virenscan. Stolz war ich außerdem darauf, dass Infinite Scale die Barrierefreiheitsrichtlinien der WCAG erfüllt und damit Menschen mit Einschränkungen guten Zugang bietet.
+Für Sicherheit und Compliance bringt das Release zwei Neuerungen: die File Firewall und den Virenscan. Stolz war ich außerdem darauf, dass Infinite Scale die Barrierefreiheitsrichtlinien der WCAG erfüllt und damit Menschen mit Einschränkungen guten Zugang bietet.
 
 Zusammengefasst stehen hinter Infinite Scale vier Ziele: sicher und regelkonform, Cloud-nativ, kosteneffizient und einfach zu bedienen.
 

@@ -14,11 +14,11 @@ slug: open-source-mistakes
 
 OpenCloud is a file cloud like OneDrive that you host yourself. It is fully open source under Apache 2 and AGPLv3. It is developed by a company that doesn't sell the software, it sells support and services. Community contributions are welcome.
 
-The project is almost 5 years old. Until early 2025 it was called Infinite Scale, then we forked our own project. How that happened would be a talk of its own. This one is about a number: on GitHub, OpenCloud got as many stars in 6 months as Infinite Scale got in the 5 years before. So the question is: what did we do wrong before?
+The project is almost 5 years old. Until early 2025 it was called Infinite Scale, then we forked our own project. How that happened is a story of its own. What matters here is a number: on GitHub, OpenCloud got as many stars in 6 months as Infinite Scale got in the 5 years before. So the question is: what did we do wrong before?
 
 ## Smaug and the free internet
 
-First, a quiz: who is the richest fictional character? The audience suggested Bruce Wayne and Donald Duck. According to Forbes’ 2013 list of the richest fictional characters, it is Smaug, the dragon from “The Hobbit”, worth 62 billion dollars. On my slide, the richest real person stood at 320 billion dollars, more than five times as much.
+Who is the richest fictional character? According to Forbes’ 2013 list of the richest fictional characters, it is Smaug, the dragon from “The Hobbit”, worth 62 billion dollars. The richest real person stood at 320 billion dollars at the time, more than five times as much.
 
 Usually fiction exaggerates reality. Here it’s the other way around. I see every form of centralization as a threat to the free internet, which depends on decentralization, open access, open formats and net neutrality. OpenCloud is meant to be one of its building blocks.
 
@@ -48,7 +48,7 @@ Now public:
 - the roadmap with our plans,
 - the Architecture Decision Records (ADRs): short notes on important technical decisions and the reasons behind them. They keep us from wondering in a few years why we built something the way we did.
 
-Nothing happens behind the scenes anymore. That also changed how we work with others, as a question from the audience showed: does the open roadmap only bring transparency, or ideas from outside too? Both. On the roadmap we get pushback and thumbs-up, and people write: that’s exactly what I’m waiting for, please also think of this and that.
+Nothing happens behind the scenes anymore. That also changed how we work with others. The open roadmap brings transparency and ideas from outside: we get pushback and thumbs-up, and people write: that’s exactly what I’m waiting for, please also think of this and that.
 
 ## The database as the main source of incidents
 
@@ -65,7 +65,7 @@ Our solution: OpenCloud no longer keeps metadata permanently in a database. It s
 - Scaling with storage: if you start with 500 users and grow to 50,000, you add more disks, to put it simply.
 - A single source of truth: admins look after one system instead of two that have to stay in sync.
 
-Someone in the audience asked what this costs, since databases are fast. OpenCloud still uses a fast in-memory store, NATS, similar to Redis. It only serves as a cache. Nothing is stored there permanently.
+What about speed? Databases are fast, after all. OpenCloud still uses a fast in-memory store, NATS, similar to Redis. It only serves as a cache. Nothing is stored there permanently.
 
 ## 3 lessons
 

@@ -12,11 +12,11 @@ slug: opencloud-self-hosting
 > **Talk:** “Weg von Dropbox & Co.: Einstieg in OpenCloud Selfhosting” (Leaving Dropbox and co.: getting started with self-hosting OpenCloud), FrOSCon 2026, Bonn-Rhein-Sieg University of Applied Sciences, Sankt Augustin, August 15, 2026, 60 minutes, in German, with Jannik Stehle. [Video on media.ccc.de](https://media.ccc.de/v/froscon2026-3605-weg_von_dropbox_co_einstieg_in_opencloud_selfhosting) · [Video on YouTube](https://www.youtube.com/watch?v=FA5cD0JGXTs)
 {.vortrag}
 
-This talk was explicitly for beginners: if you've done a few things on the shell, used SSH and started Docker, you can follow along. Kubernetes and high availability were off the table. Jannik, who works on the OpenCloud web interface, rode shotgun for the technical questions.
+This guide is for beginners: if you've done a few things on the shell, used SSH and started Docker, you can follow along. Kubernetes and high availability are out of scope.
 
 ## Free writing tools
 
-We started with the quiz question I had asked a year earlier: according to Forbes, who is the richest fictional character? Smaug, the dragon from “The Hobbit”, at 62 billion dollars. The richest real person stood at around 800 billion dollars in August 2026, up from 300 billion a year before. Reality has overtaken fiction.
+According to Forbes, who is the richest fictional character? Smaug, the dragon from “The Hobbit”, at 62 billion dollars. The richest real person stood at around 800 billion dollars in August 2026, up from 300 billion a year before. Reality has overtaken fiction.
 
 Every form of centralization threatens the free internet with its open standards, decentralization and net neutrality. Nietzsche wrote: “Our writing tools are also working on our thoughts.” Today the internet is the writing tool a society thinks with. The big platforms decide what gets traction: short, fast, emotional, shareable content is rewarded, slow and complex content is held back. There is no free society without free writing tools. OpenCloud is one of them.
 
@@ -81,7 +81,7 @@ docker compose up -d
 
 Two variables in `.env` control which version you get. `OC_DOCKER_IMAGE` is the release channel: `opencloudeu/opencloud-rolling` for new features, which we on the team also use privately, or the stable release that comes out twice a year and is meant more for commercial use. `OC_DOCKER_TAG` sets the version. Left empty, you get the version pinned in `docker-compose.yml`.
 
-OpenCloud uses semantic versioning, and that's often misunderstood. A change in the last digit is a bug fix, the middle one brings new features and stays compatible. When the first digit jumps, say from 7 to 8, it's a breaking change and you need to read the release notes. Marketing versions like Windows 10 and 11 work the other way around. So my recommendation was `OC_DOCKER_TAG=7`, the current major version in August 2026: all updates within 7, but never an automatic jump to 8.
+OpenCloud uses semantic versioning, and that's often misunderstood. A change in the last digit is a bug fix, the middle one brings new features and stays compatible. When the first digit jumps, say from 7 to 8, it's a breaking change and you need to read the release notes. Marketing versions like Windows 10 and 11 work the other way around. So I recommend `OC_DOCKER_TAG=7`, the current major version in August 2026: all updates within 7, but never an automatic jump to 8.
 
 ## Turning off the password requirement
 
@@ -99,23 +99,27 @@ TRAEFIK_ACME_CASERVER=https://acme-staging-v02.api.letsencrypt.org/directory
 
 If the certificate in the browser says “Fake LE Intermediate X1”, the chain works. Then stop the cloud, delete the test certificates with `rm -r certs`, which trips up a lot of people, comment the line out again and restart. You'll get a green padlock: your own file cloud under your own domain, easy to back up, easy to update, with the data at your place.
 
-As a bonus I showed web extensions such as Draw.io, Cast for streaming to a Chromecast, and Arcade, which lets you play legally purchased Super Nintendo games in the browser. To install an extension, unzip the file from the App Store into `config/opencloud/apps` and restart OpenCloud.
+On top of that there are web extensions such as Draw.io, Cast for streaming to a Chromecast, and Arcade, which lets you play legally purchased Super Nintendo games in the browser. To install an extension, unzip the file from the App Store into `config/opencloud/apps` and restart OpenCloud.
 
-## Questions from the audience
+## Common questions
 
 Is a virtual machine enough? Yes, one core and 4 GB of RAM are fine for a simple setup. The load comes more from the containers around it, such as Tika with lots of files.
 
 Does OpenCloud really need no database? Not for the metadata. To keep it fast, we use NATS as a cache, but not as permanent storage. Keycloak and Traefik have their own data stores, they are services around the core. Because there's no split brain, devices or programs can write files straight into the folders and OpenCloud shows them. Research computing centers use exactly that.
 
-What about Keycloak's data? The answer from the team: by default, the Keycloak database and LDAP live in named Docker volumes. They belong in the backup, and their paths can also be set in `.env`.
+What about Keycloak's data? By default, the Keycloak database and LDAP live in named Docker volumes. They belong in the backup, and their paths can also be set in `.env`.
 
 Do users from Keycloak show up in OpenCloud automatically? Yes, the compose repository comes fully wired. Users are created in OpenCloud on their first login, and Entra ID can be connected through Keycloak.
 
-And the family's phone photos? The iOS and Android apps sync in the background. If you only want to back up photos, I also recommended Immich.
+And the family's phone photos? The iOS and Android apps sync in the background. If you only want to back up photos, Immich is a good choice too.
 
-How do people around 60 cope with the interface? I told the story of tests with teachers. The task was to open a document in the web office, the menu said “Open in Collabora”, and someone thinking aloud said: “I don't know Collabora, I'm not clicking that.” Since then we know a word like web office has to be there, not a brand name.
+How do people around 60 cope with the interface? One example from tests with teachers: the task was to open a document in the web office, the menu said “Open in Collabora”, and someone thinking aloud said: “I don't know Collabora, I'm not clicking that.” Since then we know a word like web office has to be there, not a brand name.
 
-Are files stored encrypted? Not by default. On S3 we use encryption at rest. End-to-end encryption was announced for one of the next releases at the time of the talk, with the usual limits: no search, harder collaboration. Someone in the audience added that it's compatible with rclone crypt and shared a tip for dynamic DNS trouble: turn off Wi-Fi on your phone and test over mobile data. Podman isn't supported by the compose repository yet.
+Are files stored encrypted? Not by default. On S3 we use encryption at rest. As of August 2026, end-to-end encryption was announced for one of the next releases, with the usual limits: no search, harder collaboration. According to someone in the audience, it's compatible with rclone crypt.
+
+Does Podman work? The compose repository doesn't support it yet.
+
+And if dynamic DNS doesn't work? Turn off Wi-Fi on your phone and test over mobile data.
 
 ## Sources
 

@@ -12,7 +12,7 @@ slug: opencloud-erstes-jahr
 > **Vortrag:** „OpenCloud Rising: Wins and Fails of the last 12 Month“, CS3 2026, Universität Oslo, 18. März 2026, 16 Minuten, Englisch. [Video auf CERN Videos](https://videos.cern.ch/record/3025435) · [Folien (PDF)](https://indico.cern.ch/event/1560960/contributions/6903879/attachments/3240846/5780674/OpenCloud%20Rising_%20Wins%20and%20Fails%20of%20the%20last%2012%20Month%20-%20Slidev.pdf) · [Indico](https://indico.cern.ch/event/1560960/contributions/6903879/). Am selben Tag: Panel zu Open Cloud Mesh mit Björn Schießle, David Walter, Diogo Castro, Giuseppe Lo Presti und Łukasz Opioła. [Video auf CERN Videos](https://videos.cern.ch/record/3025507) · [Indico](https://indico.cern.ch/event/1560960/contributions/6915703/)
 {.vortrag}
 
-Bevor es um Inhalte ging, habe ich mich bedankt. Zwölf Monate vorher waren wir auf der CS3 in München, und die Lage war eine andere. Viele von uns hatten gerade ihre Jobs gekündigt, um OpenCloud zu starten, mit null Kunden, null Umsatz und viel Unsicherheit. Die Gespräche dort haben uns das Gefühl gegeben, dass das Projekt gebraucht wird. Ohne diese Community hätten wir wahrscheinlich nicht weitergemacht. Inzwischen sind wir Teil der Heinlein Gruppe und haben dort ein neues Zuhause gefunden.
+Zwölf Monate vor Oslo waren wir auf der CS3 in München, und die Lage war eine andere. Viele von uns hatten gerade ihre Jobs gekündigt, um OpenCloud zu starten, mit null Kunden, null Umsatz und viel Unsicherheit. Die Gespräche dort haben uns das Gefühl gegeben, dass das Projekt gebraucht wird. Ohne diese Community hätten wir wahrscheinlich nicht weitergemacht, dafür sind wir dankbar. Inzwischen sind wir Teil der Heinlein Gruppe und haben dort ein neues Zuhause gefunden.
 
 OpenCloud ist eine Filecloud für Sync and Share, geschrieben in Go. Der Fokus liegt auf Zuverlässigkeit und linearer Skalierung: Wächst die Zahl der Nutzer oder Anfragen, sollen die Gesamtkosten mitwachsen und nicht irgendwann explodieren, wie wir es von klassischen Fileclouds kennen. OpenCloud ist ein Fork von ownCloud Infinite Scale, dessen erster Commit 2019 von Hugo González Labrador am CERN stammt.
 
@@ -42,23 +42,21 @@ Die dritte Lehre ist ein Ideal, auf das wir hinarbeiten: Self-Hosting muss so ei
 
 Was das freischaltet: Migration per rclone, Backups und Snapshots auf Dateisystemebene und direkter Zugriff über POSIX. Mikroskope oder Kopierer können direkt auf den Storage schreiben, und die Änderungen erscheinen in allen Clients. Vor einem Jahr lagen die Dateien noch im DecomposedFS, einem Hash-Baum ohne lesbare Dateinamen. Auf Wunsch der Admins haben wir das geändert. PosixFS legt einen lesbaren Dateibaum an. OpenCloud tritt einen Schritt zurück, steht nicht mehr zwischen den Admins und ihren Dateien, beobachtet sie nur und stellt sie den Clients bereit.
 
-Dafür braucht es guten Storage wie GPFS oder CephFS. Als besonders passend hat sich SaunaFS von Leil Storage erwiesen, ein verteiltes POSIX-Dateisystem, robust und schnell. Das Team stellte es am Tag darauf in zwei eigenen Vorträgen vor.
+Dafür braucht es guten Storage wie GPFS oder CephFS. Als besonders passend hat sich SaunaFS von Leil Storage erwiesen, ein verteiltes POSIX-Dateisystem, robust und schnell. Das Team hat es auf der CS3 2026 in zwei eigenen Vorträgen vorgestellt.
 
 ## OCM als Kommunikationsaufgabe
 
-Zwischen den Lehren ging es um Tech-Narzissmus. Würde man E-Mail heute erfinden, könnte Gmail nur mit Gmail reden. So behandelt Big Tech Kommunikation heute, als geschlossene Gesellschaft, wie bei WhatsApp. Dass E-Mail föderiert ist, war harte Arbeit. Deshalb unterstützen wir Open Cloud Mesh (OCM), den offenen Standard für Freigaben zwischen verschiedenen Clouds. OCM ist wichtiger, als die meisten denken. Ohne zentralen Torwächter gibt es auch keinen Lock-in, und das macht widerstandsfähiger gegen autoritäre Regime, konzentrierte Plattformmacht und Tech-Oligarchen.
+Dahinter steckt ein Problem, das ich Tech-Narzissmus nenne. Würde man E-Mail heute erfinden, könnte Gmail nur mit Gmail reden. So behandelt Big Tech Kommunikation heute, als geschlossene Gesellschaft, wie bei WhatsApp. Dass E-Mail föderiert ist, war harte Arbeit. Deshalb unterstützen wir Open Cloud Mesh (OCM), den offenen Standard für Freigaben zwischen verschiedenen Clouds. OCM ist wichtiger, als die meisten denken. Ohne zentralen Torwächter gibt es auch keinen Lock-in, und das macht widerstandsfähiger gegen autoritäre Regime, konzentrierte Plattformmacht und Tech-Oligarchen.
 
-Im OCM-Panel am selben Tag habe ich unsere Sicht in drei Punkten zusammengefasst:
+Unsere Sicht auf OCM in drei Punkten:
 
 1. Die Standardisierung ist nicht mehr der Engpass. Dank Giuseppe Lo Presti vom CERN und allen Beteiligten ist OCM bereit für die IETF. Der Rest ist Arbeit, kein schwieriges Problem mehr.
 2. Die Herausforderung ist Kommunikation. OCM muss aus der Wissenschaft in den öffentlichen Sektor und zu den Endnutzern. Schon Souveränität ist Kunden schwer zu erklären, und Big Tech betreibt sehr gutes Lobbying. Fragt man Entscheider, wollen sie schnellere Pferde statt Autos. Wir müssen ihnen erklären, warum sie OCM wollen.
 3. Eine nahtlose Erfahrung ist nicht verhandelbar. Teilen über Cloud-Grenzen muss so einfach sein wie innerhalb einer Plattform. Microsoft und Google schaffen das über eine gemeinsame Nutzerbasis. Unser Ziel ist dasselbe, nur ohne eine einzige Plattform.
 
-Zum Schluss fragte die Moderation nach dem kommerziellen Anreiz für Föderation. Meine Antwort: Kunden fragen OCM nicht nach, weil sie es nicht kennen und seine Vorteile nicht sehen. Sie wollen schnellere Pferde. Damit OCM trotzdem einen festen Platz auf der Roadmap bekommt, braucht es Fördergeld.
+Bleibt der kommerzielle Anreiz für Föderation. Kunden fragen OCM nicht nach, weil sie es nicht kennen und seine Vorteile nicht sehen. Sie wollen schnellere Pferde. Damit OCM trotzdem einen festen Platz auf der Roadmap bekommt, braucht es Fördergeld.
 
 ## 3 Lehren
-
-Am Ende standen drei Lehren:
 
 1. Die Oberfläche auf das reduzieren, was zählt.
 2. Teilen für Teams bauen, nicht für Einzelne.

@@ -12,21 +12,21 @@ slug: opencloud-at-cs3
 > **Talk:** “Introduction to OpenCloud: Team, Key Features and Plans”, CS3 2025, Munich, March 20, 2025, 21 minutes, in English. [Video on CERN CDS](https://cds.cern.ch/record/2933632) · [Video on videos.cern.ch](https://videos.cern.ch/record/3021392) · [Slides (PDF)](https://indico.cern.ch/event/1467643/contributions/6317021/attachments/3035372/5361189/2025-03-20%20Introduction%20to%20OpenCloud%20Team%20Key%20Features%20Future%20Plans%20-%20cs3.pdf) · [Program](https://indico.cern.ch/event/1467643/contributions/6317021/)
 {.vortrag}
 
-Before we got to software, I asked who the richest fictional character is. It's Smaug, the dragon from The Hobbit, estimated at 62 billion dollars. And yet he's poor: he owns only a fifth of what the richest real person has. To me that's a sign we're heading toward centralization, and any kind of centralization threatens the free internet as we know it. Openness and decentralization are among its pillars. I wrote more about that in my [post on SFSCON](/en/open-source-mistakes/).
+The richest fictional character is Smaug, the dragon from The Hobbit, estimated at 62 billion dollars. And yet he's poor: he owns only a fifth of what the richest real person has. To me that's a sign we're heading toward centralization, and any kind of centralization threatens the free internet as we know it. Openness and decentralization are among its pillars. I wrote more about that in my [post on SFSCON](/en/open-source-mistakes/).
 
 That's why I'm glad to talk about OpenCloud as free software, free as in freedom, under the Apache 2 license.
 
 ## Team and mission
 
-The Heinlein Group founded OpenCloud, and work started in January 2025. At the time of the talk, three months in, two releases were already out, with version 1.1.0 public. We started with about 20 people in development, support, product management and sales. The foundation is exclusively a fork of the open source code of ownCloud Infinite Scale on GitHub. The attention surprised me: by my count back then, we collected as many GitHub stars in three months as the upstream project did in three years.
+The Heinlein Group founded OpenCloud, and work started in January 2025. Three months in, two releases were already out, with version 1.1.0 public. We started with about 20 people in development, support, product management and sales. The foundation is exclusively a fork of the open source code of ownCloud Infinite Scale on GitHub. The attention surprised me: by my count back then, we collected as many GitHub stars in three months as the upstream project did in three years.
 
 For the CS3 community, the core team had plenty of familiar faces. OpenCloud is a for-profit company, and commercial services and support were due by the end of Q1 2025. OpenCloud is made for everyone who needs digital sovereignty, open source software, scalability and data security.
 
 ## Do one thing well
 
-Do we really need another file cloud? About six years ago, when the project started, we drew a chart. The x-axis shows load: users, amount of data, requests per second. The y-axis shows total cost of ownership, including licenses and staff. With the old architecture, the curve eventually grew exponentially. Our design goal was to turn it into a straight line. I said it plainly: we're not there yet, it's the ideal we're working toward.
+Do we really need another file cloud? About six years ago, when the project started, we drew a chart. The x-axis shows load: users, amount of data, requests per second. The y-axis shows total cost of ownership, including licenses and staff. With the old architecture, the curve eventually grew exponentially. Our design goal was to turn it into a straight line. We're not there yet. It's the ideal we're working toward.
 
-A principle from the 1978 UNIX philosophy helped: make each program do one thing well, and to do a new job, build afresh rather than complicate old programs with new features. We took that as our guide. OpenCloud does one thing really well, and that's file management. It's no jack of all trades. I told the rest of the talk from two angles: for end users and for admins.
+A principle from the 1978 UNIX philosophy helped: make each program do one thing well, and to do a new job, build afresh rather than complicate old programs with new features. We took that as our guide. OpenCloud does one thing really well, and that's file management. It's no jack of all trades. What that means looks different from two angles: end users and admins.
 
 ## Roles and password policies
 
@@ -56,7 +56,7 @@ With Spaces, shared project files no longer live in someone's personal folder bu
 
 ## Metadata on the storage
 
-For admins, I explained reliability with a picture of my cat. When you upload “My-cat.jpg” to a classic file cloud, metadata and file are split: metadata goes to a fast database, the file to cheap storage. That makes sense. But if database and storage drift apart, you get inconsistencies and in the worst case data loss, a classic split-brain problem with two single points of failure.
+For admins, reliability comes first. Take a picture of my cat: when you upload “My-cat.jpg” to a classic file cloud, metadata and file are split: metadata goes to a fast database, the file to cheap storage. That makes sense. But if database and storage drift apart, you get inconsistencies and in the worst case data loss, a classic split-brain problem with two single points of failure.
 
 OpenCloud stores the metadata right on the storage instead of in a relational database. The system becomes very robust, needs no database expert, scales with the storage without extra database clusters like Galera, and has a single source of truth.
 
@@ -66,17 +66,17 @@ There are two release types. The production release comes out every 6 months, ha
 
 ## Support, services, migration
 
-Commercially, we offer support by email and phone and LTS for 2 years. Then there are services: branding, early security advisories before the patch, Kubernetes charts, integration with storage clusters running CephFS and GPFS (IBM Spectrum Scale), and migration. Since so many people had asked, migration got its own slide: we migrate with the specialist audriga, in 8 steps, from SharePoint, Dropbox, OneDrive, Google Drive, ownCloud or Nextcloud. audriga has automated tooling for this, but large migrations still involve manual work.
+Commercially, we offer support by email and phone and LTS for 2 years. Then there are services: branding, early security advisories before the patch, Kubernetes charts, integration with storage clusters running CephFS and GPFS (IBM Spectrum Scale), and migration. Lots of people ask about it. We migrate with the specialist audriga, in 8 steps, from SharePoint, Dropbox, OneDrive, Google Drive, ownCloud or Nextcloud. audriga has automated tooling for this, but large migrations still involve manual work.
 
 ## Getting started and plans
 
 The quickest way in is demo.opencloud.eu; the credentials are on the login page. To try it yourself, there's one curl command for bare metal or three commands for Docker Compose. The docs are at docs.opencloud.eu, the chat at #opencloud:matrix.org, and the public roadmap at opencloud.eu/roadmap.
 
-## From the Q&A
+## POSIX and changelogs
 
-On a POSIX file system, are files mapped one to one, so you'd see them if you mounted the storage differently? Yes, with the new POSIX driver a colleague had presented the day before.
+On a POSIX file system, the new POSIX driver maps files one to one, so you'll see them even if you mount the storage differently. A colleague presented the driver at CS3 the day before.
 
-Someone from the storage world pointed out that distributed file systems have journals or changelogs that deliver changes fast, even for billions of files. Our answer: the architecture is prepared to use such file system features, and we already do so for CephFS.
+Distributed file systems have journals or changelogs that deliver changes fast, even for billions of files. OpenCloud's architecture is prepared to use such file system features, and we already do so for CephFS.
 
 I also gave this talk at [Grazer Linuxtage](/en/opencloud-at-grazer-linuxtage/) and [SLAC in Berlin](/en/opencloud-at-slac/), both times with Klaas Freitag, at the [IHK Open Source Day in Nuremberg](/en/opencloud-at-ihk-nuremberg/) and at [Open Source Experience in Paris](/en/opencloud-at-osxp/).
 
