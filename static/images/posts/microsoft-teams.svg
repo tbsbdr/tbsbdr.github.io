@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Links ein Chatfenster, in einer Sprechblase steht nur ein Kettenglied als Link; eine gestrichelte Linie führt nach rechts zu einem Haus mit Dateistapel und Schloss, in dem die Dateien bleiben"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#8a93a3"]{stroke:#4f586a}[stroke="#c27510"]{stroke:#f2b56b}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+  <!-- Chatfenster -->
+  <rect x="120" y="60" width="420" height="280" rx="16" stroke="#8a93a3"/>
+  <path d="M190 60 L190 340" stroke="#8a93a3"/>
+  <circle cx="155" cy="100" r="14" stroke="#8a93a3"/>
+  <circle cx="155" cy="150" r="14" stroke="#8a93a3"/>
+  <circle cx="155" cy="200" r="14" stroke="#8a93a3"/>
+  <!-- Sprechblasen -->
+  <path d="M220 90 L400 90 Q412 90 412 102 L412 128 Q412 140 400 140 L238 140 L222 154 L224 138 Q220 136 220 128 Z" stroke="#8a93a3"/>
+  <path d="M245 115 L380 115" stroke="#8a93a3" stroke-width="10"/>
+  <path d="M302 180 L500 180 Q512 180 512 192 L512 262 Q512 274 500 274 L310 274 L294 290 L296 272 Q290 270 290 262 L290 192 Q290 180 302 180" stroke="#0a8a76"/>
+  <!-- Kettenglied -->
+  <rect x="345" y="210" width="70" height="34" rx="17" stroke="#0a8a76"/>
+  <rect x="390" y="210" width="70" height="34" rx="17" stroke="#0a8a76"/>
+  <!-- Linie -->
+  <path d="M560 227 L740 227" stroke="#c27510" stroke-dasharray="14 14"/>
+  <!-- Haus -->
+  <path d="M770 170 L920 60 L1070 170" stroke="#c27510"/>
+  <path d="M800 150 L800 340 L1040 340 L1040 150" stroke="#c27510"/>
+  <!-- Dateistapel -->
+  <path d="M860 200 L940 200 L960 220 L960 310 L860 310 Z" stroke="#8a93a3"/>
+  <path d="M845 215 L845 325 L945 325" stroke="#8a93a3"/>
+  <path d="M880 240 L935 240 M880 265 L935 265 M880 290 L915 290" stroke="#8a93a3" stroke-width="10"/>
+  <!-- Schloss -->
+  <rect x="975" y="250" width="44" height="40" rx="6" stroke="#0a8a76"/>
+  <path d="M984 250 L984 238 Q997 218 1010 238 L1010 250" stroke="#0a8a76"/>
+</g>
+</svg>

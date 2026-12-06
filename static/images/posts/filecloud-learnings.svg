@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Links ein verknotetes Liniengewirr, aus dem eine gerade Linie nach rechts führt, zu einer Datei, an der ein Etikett mit den Metadaten hängt"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#2e8a2e"]{stroke:#7fd67f}[stroke="#8a93a3"]{stroke:#4f586a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+  <!-- Gewirr -->
+  <path d="M150 200 C170 110 280 100 300 170 C320 240 220 290 190 240 C160 190 260 120 330 150 C400 180 360 290 290 280 C220 270 230 170 300 140 C370 110 420 210 380 250 C340 290 270 220 320 180 C360 150 420 170 440 200" stroke="#8a93a3"/>
+  <path d="M200 150 C240 210 330 230 350 200 C370 170 300 120 250 160" stroke="#8a93a3"/>
+  <!-- gerade Linie -->
+  <path d="M440 200 L760 200" stroke="#0a8a76"/>
+  <path d="M732 176 L760 200 L732 224" stroke="#0a8a76"/>
+  <!-- Datei -->
+  <path d="M820 90 L940 90 L990 140 L990 310 L820 310 Z" stroke="#0a8a76"/>
+  <path d="M940 90 L940 140 L990 140" stroke="#0a8a76"/>
+  <path d="M850 180 L950 180 M850 220 L950 220 M850 260 L915 260" stroke="#8a93a3" stroke-width="10"/>
+  <!-- Etikett mit Metadaten -->
+  <path d="M990 230 C1012 230 1022 240 1030 255" stroke="#2e8a2e"/>
+  <path d="M1030 235 L1110 235 L1140 275 L1110 315 L1030 315 Z" stroke="#2e8a2e"/>
+  <circle cx="1056" cy="275" r="9" stroke="#2e8a2e"/>
+</g>
+</svg>

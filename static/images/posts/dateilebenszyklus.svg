@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Zwei Behördengebäude mit Säulen, zwischen ihnen ein Dokument auf einer gestrichelten Verbindung, unter jedem Gebäude ein eigener Dateispeicher"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#2f63d0"]{stroke:#5b8def}[stroke="#8a93a3"]{stroke:#4f586a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+  <!-- Gebäude links -->
+  <path d="M150 140 L270 75 L390 140 Z" stroke="#2f63d0"/>
+  <path d="M165 155 L375 155 M190 170 L190 265 M240 170 L240 265 M300 170 L300 265 M350 170 L350 265 M155 280 L385 280" stroke="#2f63d0"/>
+  <!-- Gebäude rechts -->
+  <path d="M810 140 L930 75 L1050 140 Z" stroke="#2f63d0"/>
+  <path d="M825 155 L1035 155 M850 170 L850 265 M900 170 L900 265 M960 170 L960 265 M1010 170 L1010 265 M815 280 L1045 280" stroke="#2f63d0"/>
+  <!-- Austausch -->
+  <path d="M420 210 L540 210 M660 210 L780 210" stroke="#8a93a3" stroke-dasharray="4 18"/>
+  <path d="M560 140 L620 140 L645 165 L645 275 L560 275 Z M620 140 L620 165 L645 165" stroke="#0a8a76"/>
+  <path d="M580 200 L625 200 M580 230 L615 230" stroke="#8a93a3" stroke-width="10"/>
+  <!-- Dateischicht -->
+  <path d="M270 285 L270 315 M930 285 L930 315" stroke="#8a93a3"/>
+  <rect x="160" y="315" width="220" height="34" rx="10" stroke="#0a8a76"/>
+  <rect x="820" y="315" width="220" height="34" rx="10" stroke="#0a8a76"/>
+</g>
+</svg>

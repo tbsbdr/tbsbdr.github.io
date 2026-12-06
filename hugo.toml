@@ -31,6 +31,11 @@ enableRobotsTXT = true
       pageRef = '/'
       weight = 1
     [[languages.de.menus.main]]
+      identifier = 'vortraege'
+      name = 'Vorträge'
+      pageRef = '/vortraege'
+      weight = 2
+    [[languages.de.menus.main]]
       identifier = 'ueber-mich'
       name = 'Über mich'
       pageRef = '/ueber-mich'
@@ -47,6 +52,11 @@ enableRobotsTXT = true
       name = 'Blog'
       pageRef = '/'
       weight = 1
+    [[languages.en.menus.main]]
+      identifier = 'vortraege'
+      name = 'Talks'
+      pageRef = '/vortraege'
+      weight = 2
     [[languages.en.menus.main]]
       identifier = 'ueber-mich'
       name = 'About'

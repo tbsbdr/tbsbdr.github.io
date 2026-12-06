@@ -160,6 +160,11 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .prose blockquote p + p { margin-top: 0.75em; }
 /* Beispieltexte (z. B. E-Mails) im Zitatkasten: Fließtextgröße statt Pull-Quote */
 .prose blockquote.mail p { font-size: inherit; font-weight: inherit; line-height: inherit; }
+/* Infokasten zu Vorträgen (Veranstaltung, Video, Folien): kompakt in UI-Größe */
+.prose blockquote.vortrag { padding: 20px 24px; }
+.prose blockquote.vortrag p { font-size: var(--fs-ui); font-weight: var(--fw-text); line-height: 1.55; color: var(--text-soft); }
+.prose blockquote.vortrag ul { margin: 0.5em 0 0; font-size: var(--fs-ui); color: var(--text-soft); }
+.prose blockquote.vortrag li { margin-bottom: 0.25em; }
 .prose blockquote cite { display: block; margin-top: 12px; font-size: var(--fs-meta); font-style: normal; color: var(--text-muted); }
 
 /* Code: Systemschrift in Monospace (keine Fremdschrift) */

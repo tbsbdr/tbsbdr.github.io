@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Links ein Diagramm: Eine graue Kostenkurve steigt mit der Last steil an, eine türkise Linie bleibt flach; rechts ein Stapel Festplatten, an jeder hängt ein Etikett mit den Metadaten, eine weitere Platte wird unten angesetzt"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#8a93a3"]{stroke:#4f586a}[stroke="#c43c3c"]{stroke:#f08a8a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+  <!-- Achsen -->
+  <path d="M140 60 L140 330 L600 330" stroke="#8a93a3"/>
+  <path d="M128 76 L140 60 L152 76 M584 318 L600 330 L584 342" stroke="#8a93a3"/>
+  <!-- steile Kurve -->
+  <path d="M160 310 C 330 300, 450 250, 540 80" stroke="#8a93a3" stroke-dasharray="14 12"/>
+  <!-- flache Linie -->
+  <path d="M160 300 L560 230" stroke="#0a8a76"/>
+  <!-- Plattenstapel -->
+  <g stroke="#c43c3c">
+    <rect x="760" y="70" width="230" height="56" rx="10"/>
+    <rect x="760" y="142" width="230" height="56" rx="10"/>
+    <rect x="760" y="214" width="230" height="56" rx="10"/>
+  </g>
+  <rect x="760" y="300" width="230" height="56" rx="10" stroke="#c43c3c" stroke-dasharray="14 12"/>
+  <circle cx="955" cy="98" r="7" stroke="#c43c3c"/>
+  <circle cx="955" cy="170" r="7" stroke="#c43c3c"/>
+  <circle cx="955" cy="242" r="7" stroke="#c43c3c"/>
+  <!-- Etiketten -->
+  <g stroke="#0a8a76">
+    <path d="M990 98 L1030 98"/><rect x="1030" y="80" width="70" height="36" rx="6"/>
+    <path d="M990 170 L1030 170"/><rect x="1030" y="152" width="70" height="36" rx="6"/>
+    <path d="M990 242 L1030 242"/><rect x="1030" y="224" width="70" height="36" rx="6"/>
+  </g>
+  <path d="M790 98 L880 98 M790 170 L860 170 M790 242 L890 242" stroke="#8a93a3" stroke-width="10"/>
+  <!-- Plus -->
+  <path d="M700 328 L730 328 M715 313 L715 343" stroke="#c43c3c"/>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Links eine Datenbank-Walze und eine Datei, verbunden durch eine unterbrochene Linie; ein Pfeil führt nach rechts zu drei nebeneinanderliegenden Bereichen, in jedem eine Datei mit angeheftetem Etikett"><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#2f63d0"]{stroke:#5b8def}[stroke="#8a93a3"]{stroke:#4f586a}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+  <!-- Datenbank -->
+  <ellipse cx="170" cy="120" rx="60" ry="20" stroke="#8a93a3"/>
+  <path d="M110 120 L110 220 Q170 250 230 220 L230 120" stroke="#8a93a3"/>
+  <path d="M110 170 Q170 195 230 170" stroke="#8a93a3"/>
+  <!-- unterbrochene Linie -->
+  <path d="M170 250 L170 268 M170 290 L170 300 M170 318 L190 318 M215 318 L240 318" stroke="#8a93a3"/>
+  <!-- Datei links -->
+  <path d="M260 270 L320 270 L345 295 L345 360 L260 360 Z" stroke="#8a93a3"/>
+  <path d="M320 270 L320 295 L345 295" stroke="#8a93a3"/>
+  <!-- Pfeil -->
+  <path d="M410 220 L520 220" stroke="#0a8a76"/>
+  <path d="M494 196 L520 220 L494 244" stroke="#0a8a76"/>
+  <!-- drei Spaces -->
+  <g stroke="#2f63d0">
+    <rect x="570" y="90" width="170" height="230" rx="18"/>
+    <rect x="770" y="90" width="170" height="230" rx="18"/>
+    <rect x="970" y="90" width="170" height="230" rx="18"/>
+  </g>
+  <g stroke="#8a93a3">
+    <path d="M610 150 L665 150 L690 175 L690 260 L610 260 Z"/>
+    <path d="M810 150 L865 150 L890 175 L890 260 L810 260 Z"/>
+    <path d="M1010 150 L1065 150 L1090 175 L1090 260 L1010 260 Z"/>
+  </g>
+  <g stroke="#0a8a76">
+    <path d="M690 215 L705 215"/><rect x="705" y="200" width="22" height="30" rx="4"/>
+    <path d="M890 215 L905 215"/><rect x="905" y="200" width="22" height="30" rx="4"/>
+    <path d="M1090 215 L1105 215"/><rect x="1105" y="200" width="22" height="30" rx="4"/>
+  </g>
+</g>
+</svg>
