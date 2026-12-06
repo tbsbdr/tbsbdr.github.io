@@ -3,6 +3,7 @@ date: 2026-12-03
 title: "Quick create, link details and more: 10 improvements"
 kicker: "OpenCloud · Files and editor"
 description: "OpenCloud should be usable without a manual. Version 9.3.0 adds buttons for creating files directly, favorites for spaces and shared folders, deleting by dragging into the trash, duplicating and infinite scrolling. The interface also shows more of what it knows: who created a link, new metadata without reloading, and an unobtrusive save status in the editor."
+teaser: "Create files in 1 click, favorite spaces, delete by dragging, and 7 more improvements in OpenCloud 9.3.0."
 themen: [OpenCloud, UX]
 image: images/posts/files-und-editor.svg
 slug: files-and-editor

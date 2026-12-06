@@ -3,6 +3,7 @@ date: 2026-11-17
 title: "Audit log for SIEM and certifications"
 kicker: "OpenCloud · Audit log"
 description: "If you run OpenCloud yourself, certifications and incident investigations require you to prove who did what. The new audit log in 9.3.0 records the actor, address, login method and outcome of every action, including failed and denied ones. It uses field names from OpenTelemetry and OCSF, so it arrives in your SIEM without a custom parser. It never writes passwords, tokens or file contents."
+teaser: "Who did what? The audit log in OpenCloud 9.3.0 gives you evidence for certifications and lands in your SIEM without a custom parser."
 themen: [OpenCloud, Tech, Sovereignty]
 image: images/posts/audit-log.svg
 slug: audit-log

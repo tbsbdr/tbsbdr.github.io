@@ -3,6 +3,7 @@ date: 2026-10-06
 title: "Schlanker Kern, viele Apps: Erweiterungen in OpenCloud"
 kicker: "OpenCloud · Erweiterungen"
 description: "Seit OpenCloud 6.0.0 gibt es 2 kleine Erweiterungen: einen Rechner in der Suchleiste und ein Pastebin zum Teilen von Textschnipseln per Link. Beide sind nicht im Kern, sondern werden über den App Store heruntergeladen und vom Admin installiert. Bis 8.1.0 hat sich das Fundament dafür geändert: Erweiterungen laden jetzt als ES-Module, alte AMD-Builds laufen seit 6.2.0 nicht mehr und Admins sehen in den Einstellungen, welche Apps in welcher Version aktiv sind."
+teaser: "Rechner in der Suchleiste, Pastebin per Link und ein App Store: Warum OpenCloud Funktionen als Erweiterungen ausliefert statt im Kern."
 themen: [OpenCloud, Tech]
 image: images/posts/erweiterungen.svg
 slug: erweiterungen

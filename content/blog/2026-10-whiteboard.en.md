@@ -3,6 +3,7 @@ date: 2026-10-28
 title: "Excalidraw whiteboard integration"
 kicker: "OpenCloud · Whiteboard"
 description: "Sketches get made together at a whiteboard, but afterwards they are often just a phone photo or sit with some outside online service. Since OpenCloud 8.1.0, Excalidraw is available as an extension: in the “New” menu you create a whiteboard that is stored as an `.excalidraw` file next to your other files. Several people draw on it at the same time, see each other's cursors and can follow one person across the canvas. Operators install the extension from the App Store; drawing together also requires the Yjs server."
+teaser: "In OpenCloud 8.1.0, you sketch together in Excalidraw and keep the drawing as a file next to your documents."
 themen: [OpenCloud, UX]
 image: images/posts/whiteboard.svg
 slug: whiteboard

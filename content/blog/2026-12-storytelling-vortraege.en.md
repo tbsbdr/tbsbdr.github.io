@@ -3,6 +3,7 @@ date: 2026-12-05T14:00:00+01:00
 title: "The secret structure of great talks"
 kicker: "Presenting"
 description: "Most work presentations are made of claims, buzzwords, and adjectives. Little of it sticks. Three techniques make almost any talk more interesting: show instead of claiming, sense instead of describing, count instead of guessing. With examples of what sounds vague and what feels vivid."
+teaser: "Audiences forget claims but remember pictures and numbers. 3 techniques that make almost any work presentation better."
 themen: [Org]
 image: images/posts/storytelling-vortraege.svg
 slug: storytelling-presentations

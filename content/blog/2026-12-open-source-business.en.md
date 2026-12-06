@@ -3,6 +3,7 @@ date: 2026-12-06T11:00:00+01:00
 title: "Open source business models"
 kicker: "Open Source"
 description: "How do you sell software anyone can download for free, and why does business-critical software always need a company behind it? Peter Levine of Andreessen Horowitz gives a good introduction, which I summarize here. He shows how developers and users turn into paying customers and where open source companies often go wrong."
+teaser: "How do you make money with software anyone can get for free? Levine's path from project to company, and why business-critical software needs a company."
 themen: [Org, Tech]
 image: images/posts/open-source-business.svg
 slug: open-source-business

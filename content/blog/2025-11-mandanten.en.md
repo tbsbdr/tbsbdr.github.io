@@ -3,6 +3,7 @@ date: 2025-11-20
 title: "Multi-tenancy: many organizations, one OpenCloud"
 kicker: "OpenCloud · Multi-tenancy"
 description: "A hosting provider serving file storage to a hundred schools, clubs or law firms doesn't want to maintain a hundred instances to do it. Between OpenCloud 3.3.0 and 3.7.0, the foundation for tenants on a shared instance took shape: users carry a tenant ID, see only their own tenant and can only share within it. Multi-tenancy is off by default and not yet documented. On top of that, admins with an external user directory get a login toggle they can hide and a soft delete that first deactivates accounts."
+teaser: "100 organizations on 1 instance instead of 100 instances. What multi-tenancy in OpenCloud can already do and what's still missing."
 themen: [OpenCloud, Tech]
 image: images/posts/mandanten.svg
 slug: multi-tenancy

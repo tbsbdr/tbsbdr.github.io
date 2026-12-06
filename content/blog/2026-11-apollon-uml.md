@@ -3,6 +3,7 @@ date: 2026-11-03
 title: "UML und BPMN mit Apollon in OpenCloud"
 kicker: "OpenCloud · Apollon"
 description: "Klassendiagramme, Abläufe und Geschäftsprozesse entstehen selten allein, liegen aber oft in einem eigenen Werkzeug mit eigenem Konto, getrennt von den Dokumenten, zu denen sie gehören. Mit OpenCloud 9.0.0 wurde Apollon vorgestellt, lauffähig ist es schon ab 8.1.0: ein Editor für 13 Diagrammtypen von UML bis BPMN, der an der TU München entsteht. Die Diagramme liegen als Dateien in OpenCloud, mehrere Personen bearbeiten sie gleichzeitig und sehen dabei die Cursor der anderen. Apollon ist eine Erweiterung, die Betreiber im App Store herunterladen und installieren."
+teaser: "UML und BPMN direkt neben den Dokumenten: Apollon zeichnet 13 Diagrammtypen in OpenCloud, gemeinsam und in Echtzeit."
 themen: [OpenCloud, UX]
 image: images/posts/apollon-uml.svg
 slug: apollon-uml

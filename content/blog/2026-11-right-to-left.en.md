@@ -3,6 +3,7 @@ date: 2026-11-30
 title: "RTL support for Arabic and Hebrew"
 kicker: "OpenCloud · Right-to-left"
 description: "Arabic, Persian, Hebrew and Uyghur could be selected in OpenCloud, but the interface still ran left to right. Starting with 9.3.0, the whole layout mirrors in these languages, while file names, sizes and passwords keep their reading direction. The implementation is based on logical CSS properties, which extension developers should use as well."
+teaser: "From OpenCloud 9.3.0, the whole interface mirrors for Arabic and Hebrew. What extension developers need to keep in mind."
 themen: [OpenCloud, a11y, UX]
 image: images/posts/right-to-left.svg
 slug: right-to-left

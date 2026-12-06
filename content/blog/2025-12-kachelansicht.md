@@ -3,6 +3,7 @@ date: 2025-12-16
 title: "Kacheln statt Tabelle"
 kicker: "OpenCloud · Kachelansicht"
 description: "Die Weboberfläche von OpenCloud zeigte Dateien je nach Seite mal als Kacheln, mal als Tabelle und merkte sich die Wahl für jede Seite einzeln. Seit 3.5.0 ist die Kachelansicht Standard, seit 3.6.0 gilt die gewählte Ansicht auf allen Seiten der Dateiverwaltung und Freigaben und Papierkorb haben Kacheln bekommen. Mit 3.7.0 kommen die Suchergebnisse dazu. Wer lieber mit Tabellen arbeitet, stellt das einmal um und behält es überall."
+teaser: "Einmal Kacheln oder Tabelle wählen und überall dieselbe Ansicht haben. Seit OpenCloud 3.6.0 merkt sich die Weboberfläche deine Wahl auf allen Seiten."
 themen: [OpenCloud, UX]
 image: images/posts/kachelansicht.svg
 slug: kachelansicht

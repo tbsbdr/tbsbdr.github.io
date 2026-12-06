@@ -3,6 +3,7 @@ date: 2025-07-02
 title: "Profilbilder und Space-Bilder zuschneiden"
 kicker: "OpenCloud · Profilbilder"
 description: "In einer Dateiablage sieht man oft nur Namen, Kürzel und graue Kreise. Seit OpenCloud 3.0.0 kann jede Person ein Profilbild hochladen, das danach überall erscheint, wo die Oberfläche Menschen zeigt: in der Kopfleiste, beim Teilen, in den Aktivitäten, in der Benutzerverwaltung. Space-Manager wählen beim Hochladen eines Space-Bildes den sichtbaren Ausschnitt im Format 16:9, mit Maus oder Tastatur. Mit 3.1.0 lässt sich ein Space-Bild auch wieder entfernen."
+teaser: "Gesichter statt grauer Kreise: Seit OpenCloud 3.0.0 lädt jede Person ein Profilbild hoch, Space-Bilder schneidet man im Format 16:9 zu."
 themen: [OpenCloud, UX]
 image: images/posts/profilbilder.svg
 slug: profilbilder

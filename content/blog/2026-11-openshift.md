@@ -3,6 +3,7 @@ date: 2026-11-05
 title: "OpenCloud auf OpenShift unter restricted-v2"
 kicker: "OpenCloud · OpenShift"
 description: "Wer OpenShift betreibt, lässt neue Anwendungen nur unter der Standardregel `restricted-v2` laufen oder muss eine Ausnahme begründen. Der Helm-Chart von OpenCloud kommt seit 9.0.0 mit dieser Regel aus: Benutzer- und Gruppen-IDs vergibt die Plattform, eine zusätzliche Security Context Constraint ist nicht nötig. Eine Testumgebung bildet die Regeln von OpenShift nach und prüft bei jeder Änderung am Chart, dass OpenCloud zugelassen wird und Verstöße abgelehnt werden."
+teaser: "Der Helm-Chart von OpenCloud läuft unter restricted-v2. Das Plattform-Team muss keine Ausnahme mehr genehmigen."
 themen: [OpenCloud, Tech]
 image: images/posts/openshift.svg
 slug: openshift

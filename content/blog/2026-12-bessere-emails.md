@@ -1,8 +1,9 @@
 ---
 date: 2026-12-05T12:00:00+01:00
-title: "Liebe Kolleginnen, eure E-Mails sind furchtbar, nutzt das hier"
+title: "Hört auf, E-Mails wie Aufsätze zu schreiben. So werdet ihr verstanden"
 kicker: "Schreiben"
 description: "Viele Mails erzählen der Reihe nach und bringen die Bitte erst im letzten Absatz. Gelesen werden sie aber im Vorbeigehen: Im Schnitt kommen 117 Mails am Tag, die meisten bekommen weniger als eine Minute. 3 Regeln helfen: Betreff mit Handlung, im ersten Satz die Antwort oder Bitte, kurz bleiben. Wer eine fertige Mail umbauen will, findet unten meinen Claude-Skill „minto-umbau“."
+teaser: "117 Mails am Tag, weniger als 1 Minute pro Mail: 3 Regeln, damit deine Bitte trotzdem ankommt. Mit Claude-Skill zum Umbauen."
 themen: [Org]
 image: images/posts/bessere-emails.svg
 slug: bessere-emails

@@ -3,6 +3,7 @@ date: 2026-12-03
 title: "Schnellanlage, Link-Details und mehr: 10 Verbesserungen"
 kicker: "OpenCloud · Files und Editor"
 description: "OpenCloud soll sich ohne Handbuch bedienen lassen. Version 9.3.0 bringt dafür Schaltflächen zum direkten Anlegen von Dateien, Favoriten für Spaces und geteilte Ordner, Löschen per Ziehen in den Papierkorb, Duplizieren und fortlaufendes Scrollen. Dazu zeigt die Oberfläche mehr von dem, was sie weiß: wer einen Link erstellt hat, neue Metadaten ohne Neuladen und im Editor einen unauffälligen Speicherstatus."
+teaser: "Dateien mit 1 Klick anlegen, Spaces als Favoriten, per Ziehen löschen und 7 weitere Verbesserungen in OpenCloud 9.3.0."
 themen: [OpenCloud, UX]
 image: images/posts/files-und-editor.svg
 slug: files-und-editor

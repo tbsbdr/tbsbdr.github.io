@@ -3,6 +3,7 @@ date: 2026-11-05
 title: "OpenCloud on OpenShift under restricted-v2"
 kicker: "OpenCloud · OpenShift"
 description: "If you run OpenShift, new applications either run under the default `restricted-v2` constraint or need a justified exception. Since 9.0.0, the OpenCloud Helm chart works within this constraint: the platform assigns user and group IDs, and no additional Security Context Constraint is needed. A test environment replicates OpenShift's rules and checks on every chart change that OpenCloud is admitted and that violations are rejected."
+teaser: "The OpenCloud Helm chart runs under restricted-v2, so the platform team no longer has to approve an exception."
 themen: [OpenCloud, Tech]
 image: images/posts/openshift.svg
 slug: openshift

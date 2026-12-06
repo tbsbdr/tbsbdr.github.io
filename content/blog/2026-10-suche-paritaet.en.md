@@ -3,6 +3,7 @@ date: 2026-10-09
 title: "High-performance file search with Bleve and OpenSearch"
 kicker: "OpenCloud · Search"
 description: "OpenCloud ships Bleve as a built-in search index and supports OpenSearch for large installations. Up to 7.x, the two often returned different results for the same query. Since 8.0.0, every search query runs against both engines in more than 300 test cases, over 50 bugs are fixed, and a public report in the code shows what search can do. On top of that, a fix cuts Bleve's memory use from 1.2 GB to 133 MB when deleting or moving a folder with 100,000 files."
+teaser: "More than 300 test cases and over 50 fixed bugs. Since OpenCloud 8.0.0, Bleve and OpenSearch return the same results for the same query."
 themen: [OpenCloud, Tech]
 image: images/posts/suche-paritaet.svg
 slug: search-parity

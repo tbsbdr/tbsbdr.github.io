@@ -3,6 +3,7 @@ date: 2026-12-05T00:00:00+01:00
 title: "Spaces - der Standard für Cloud Files"
 kicker: "OpenCloud · Spaces"
 description: "Viele Teams arbeiten in einem Ordner, den eine Person aus ihrem eigenen Bereich freigegeben hat. Das geht gut, bis diese Person das Unternehmen verlässt: Wird ihr Konto gelöscht, verschwinden in OpenCloud ihre Dateien und mit ihnen alle Freigaben. Project Spaces gehören dagegen der Organisation, haben eigene Mitglieder und eine eigene Quota. Google Shared Drives und SharePoint folgen demselben Prinzip."
+teaser: "Wenn die Kollegin geht, ist der Teamordner weg. Warum Project Spaces in OpenCloud der Organisation gehören statt einer Person."
 themen: [OpenCloud, Org, UX]
 image: images/posts/spaces-freigaben.svg
 slug: spaces-freigaben

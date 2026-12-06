@@ -3,6 +3,7 @@ date: 2026-11-30
 title: "RTL-Support für Arabisch und Hebräisch"
 kicker: "OpenCloud · Right-to-Left"
 description: "Arabisch, Persisch, Hebräisch und Uigurisch ließen sich in OpenCloud wählen, die Oberfläche blieb aber linksläufig. Ab 9.3.0 spiegelt sich in diesen Sprachen das ganze Layout, während Dateinamen, Größen und Passwörter ihre Leserichtung behalten. Die Umsetzung beruht auf logischen CSS-Angaben, die auch Entwickler von Erweiterungen nutzen sollten."
+teaser: "Ab OpenCloud 9.3.0 spiegelt sich die ganze Oberfläche für Arabisch und Hebräisch. Was Entwickler von Erweiterungen dabei beachten sollten."
 themen: [OpenCloud, a11y, UX]
 image: images/posts/right-to-left.svg
 slug: right-to-left

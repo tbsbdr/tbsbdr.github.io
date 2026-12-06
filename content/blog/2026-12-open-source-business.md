@@ -3,6 +3,7 @@ date: 2026-12-06T11:00:00+01:00
 title: "Open-Source-Geschäftsmodelle"
 kicker: "Open Source"
 description: "Wie verkauft man Software, die jeder kostenlos herunterladen kann, und warum braucht geschäftskritische Software immer eine Firma, die dahintersteht? Peter Levine von Andreessen Horowitz gibt einen guten Einstieg, den ich hier wiedergebe. Er zeigt, wie aus Entwicklern und Nutzern zahlende Kunden werden und woran Open-Source-Firmen oft scheitern."
+teaser: "Wie verdient man Geld mit Software, die jeder kostenlos bekommt? Levines Weg vom Projekt zur Firma und warum geschäftskritische Software eine Firma braucht."
 themen: [Org, Tech]
 image: images/posts/open-source-business.svg
 slug: open-source-business

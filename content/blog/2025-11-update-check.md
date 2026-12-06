@@ -3,6 +3,7 @@ date: 2025-11-18
 title: "In-App-Hinweis für Updates"
 kicker: "OpenCloud · Update-Check"
 description: "Bei einem Cloud-Dienst zum Mieten kümmert sich der Anbieter um Updates, wer selbst betreibt, muss sie bemerken. Seit OpenCloud 3.6.0 fragt die Weboberfläche beim Laden ab, ob es eine neuere Version gibt, und zeigt das Ergebnis unauffällig unter der Versionsnummer an. Übertragen werden Versionsnummer, Release-Kanal und ein SHA-256-Hash der Server-URL. Der Check ist standardmäßig eingeschaltet und lässt sich mit `FRONTEND_CHECK_FOR_UPDATES=false` abschalten."
+teaser: "Wer selbst betreibt, verpasst leicht ein Update. Seit 3.6.0 zeigt OpenCloud neue Versionen an. Was dabei übertragen wird und wie man es abschaltet."
 themen: [OpenCloud, Tech]
 image: images/posts/update-check.svg
 slug: update-check

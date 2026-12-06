@@ -3,6 +3,7 @@ date: 2026-05-12
 title: "Schneller ans Ziel: Aufgeräumte Wege durch die OpenCloud Web UI"
 kicker: "OpenCloud · Navigation"
 description: "Zwischen 5.2.0 und 6.2.0 hat OpenCloud die Wege durch die Weboberfläche aufgeräumt. Alles, was man neu anlegt oder hochlädt, sitzt jetzt hinter einem einzigen Button an immer derselben Stelle. Häufig gebrauchte Dateien und Ordner lassen sich als Favoriten markieren, die der Server speichert. Die Brotkrumen führen auch in tiefen Ordnern einen Schritt zurück und die Suche erreicht man mit `s` oder `/`, ohne zur Maus zu greifen."
+teaser: "1 Button für alles Neue, Favoriten vom Server, Suche per Taste: So kommst du in OpenCloud mit weniger Klicks an deine Dateien."
 themen: [OpenCloud, UX]
 image: images/posts/navigation.svg
 slug: navigation

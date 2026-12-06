@@ -3,6 +3,7 @@ date: 2026-12-05T00:00:00+01:00
 title: "Spaces: the standard for cloud files"
 kicker: "OpenCloud · Spaces"
 description: "Many teams work in a folder that one person shared from their own personal space. That works fine until the person leaves the company: in OpenCloud, deleting their account deletes their files, and every share goes with them. Project spaces belong to the organization instead, with their own members and their own quota. Google shared drives and SharePoint follow the same principle."
+teaser: "When your colleague leaves, the team folder is gone. Why project spaces in OpenCloud belong to the organization, not to one person."
 themen: [OpenCloud, Org, UX]
 image: images/posts/spaces-freigaben.svg
 slug: spaces-vs-shares

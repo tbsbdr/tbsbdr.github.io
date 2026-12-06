@@ -3,6 +3,7 @@ date: 2025-11-06
 title: "Collabora: Save As und Export als PDF"
 kicker: "OpenCloud · Collabora"
 description: "Wer in OpenCloud mit Collabora arbeitet, musste für eine Kopie oder ein PDF bisher zurück in die Dateiliste oder den Umweg über den Download nehmen. Seit 3.1.0 funktionieren „Save As“ und „Export As“ direkt im Editor, die neue Datei landet im selben Ordner. Das Kontextmenü hat einen Eintrag „Open“ für die Standard-App und darunter „Open with...“ für alle anderen und seit 3.0.0 gibt es im Editor nur noch einen Schließen-Button. Bilder aus OpenCloud einfügen kann man in 3.7.0 noch nicht."
+teaser: "Seit OpenCloud 3.1.0 speicherst du in Collabora eine Kopie oder ein PDF direkt aus dem Editor, ohne Umweg über die Dateiliste."
 themen: [OpenCloud, UX]
 image: images/posts/collabora.svg
 slug: collabora

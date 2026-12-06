@@ -3,6 +3,7 @@ date: 2026-10-15
 title: "WebUI performance from 1.5 to 0.9 seconds"
 kicker: "OpenCloud · Performance"
 description: "Between rolling releases 5.1.0 and 8.1.0, the OpenCloud web team made the web interface faster in many places without removing any features. Thumbnails load at the size they are displayed, a selection only redraws the affected rows, and on startup the browser loads only the font and the language it needs. According to the release notes, the first content now appears 40 percent sooner, after 0.9 instead of 1.5 seconds. The gain is largest on slow devices and weak connections."
+teaser: "First content after 0.9 instead of 1.5 seconds. The changes that made the OpenCloud web UI faster without dropping features."
 themen: [OpenCloud, Tech]
 image: images/posts/performance.svg
 slug: performance

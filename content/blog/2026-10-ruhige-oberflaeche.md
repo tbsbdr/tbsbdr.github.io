@@ -3,6 +3,7 @@ date: 2026-10-20
 title: "Hell, ruhig, aufgeräumt: Das neue Gesicht der OpenCloud Web UI"
 kicker: "OpenCloud · Web UI"
 description: "In OpenCloud war die Kopfleiste bisher dunkel und Rahmen und Abstände umgaben den eigentlichen Inhalt. Den wichtigsten Knopf, „New“, übersahen manche. Zwischen 7.3.0 und 8.1.0 ist die Weboberfläche deshalb ruhiger geworden: helle Kopfleiste, ein deutlich sichtbarer Neu-Knopf, Stapelaktionen an einer festen Stelle, ein deutlich flacherer Space-Kopf und neue Seiten für alle, die über einen öffentlichen Link kommen. In 8.1.0 lässt sich ein Space mit Bild, Beschreibung, Quota und Mitgliedern in einem einzigen Dialog anlegen."
+teaser: "Helle Kopfleiste, ein Neu-Knopf, den man nicht übersieht, Spaces in 1 Dialog: So sieht die neue Weboberfläche von OpenCloud aus."
 themen: [OpenCloud, UX, a11y]
 image: images/posts/ruhige-oberflaeche.svg
 slug: ruhige-oberflaeche

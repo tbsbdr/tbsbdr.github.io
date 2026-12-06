@@ -3,6 +3,7 @@ date: 2025-10-30
 title: "Calendar and contacts in OpenCloud with CalDAV and CardDAV"
 kicker: "OpenCloud · Calendar"
 description: "If you move your files away from the big providers, your appointments and addresses often stay behind with them. Since 2.3.0, OpenCloud can run the free CalDAV and CardDAV server Radicale behind its own login, so every user gets a personal calendar and address book. Since 3.0.0, the account page shows the credentials for Thunderbird, Apple Calendar and other programs, and since 3.6.0 a dedicated entry in the app switcher leads there. OpenCloud does not include a calendar view in the browser, and the operator has to turn Radicale on explicitly."
+teaser: "Your calendar and contacts belong next to your files. How OpenCloud runs CalDAV and CardDAV with Radicale, and how to connect Thunderbird or Apple Calendar."
 themen: [OpenCloud, Sovereignty, Tech]
 image: images/posts/kalender.svg
 slug: calendar

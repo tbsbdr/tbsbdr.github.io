@@ -3,6 +3,7 @@ date: 2026-11-14
 title: "Version Cleanup: alte Versionen automatisch ausdünnen"
 kicker: "OpenCloud · Versionen aufräumen"
 description: "OpenCloud hebt jede Fassung einer Datei auf, damit sich jeder Fehler zurücknehmen lässt, bisher allerdings ohne Grenze. Ab Version 9.3.0 dünnt eine Strategie alte Versionen aus: In der letzten Stunde bleibt eine pro Minute, später eine pro Stunde, Tag und Woche, auf Wunsch kombiniert mit festen Altersgrenzen. Ein Probelauf zeigt vorab, was gelöscht würde und wie viel Speicher frei wird."
+teaser: "Alle Versionen behalten, ohne dass der Speicher volläuft: OpenCloud 9.3.0 dünnt alte Versionen nach Regeln aus. Ein Probelauf zeigt vorher, was wegfällt."
 themen: [OpenCloud, Tech, Souveränität]
 image: images/posts/versionen-aufraeumen.svg
 slug: versionen-aufraeumen

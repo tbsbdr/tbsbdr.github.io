@@ -1,8 +1,9 @@
 ---
 date: 2026-12-05T14:00:00+01:00
-title: "The secret structure of great talks"
+title: "Die geheime Struktur guter Vorträge"
 kicker: "Präsentieren"
 description: "Die meisten Vorträge im Job bestehen aus Behauptungen, Schlagworten und Adjektiven. Hängen bleibt davon wenig. 3 Handgriffe machen fast jeden Vortrag interessanter: Zeigen statt behaupten, Spüren statt beschreiben, Zählen statt schätzen. Mit Beispielen, was vage klingt und was greifbar ist."
+teaser: "Behauptungen vergisst das Publikum, Bilder und Zahlen behält es. 3 Handgriffe, mit denen fast jeder Vortrag im Job besser wird."
 themen: [Org]
 image: images/posts/storytelling-vortraege.svg
 slug: storytelling-vortraege

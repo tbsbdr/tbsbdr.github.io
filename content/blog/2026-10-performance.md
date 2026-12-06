@@ -3,6 +3,7 @@ date: 2026-10-15
 title: "WebUI Performance von 1,5 auf 0,9 Sekunden!"
 kicker: "OpenCloud · Performance"
 description: "Zwischen den Rolling Releases 5.1.0 und 8.1.0 hat das Web-Team von OpenCloud die Weboberfläche an vielen Stellen schneller gemacht, ohne Funktionen zu streichen. Vorschaubilder werden in der Größe geladen, in der sie angezeigt werden, eine Auswahl zeichnet nur noch die betroffenen Zeilen neu und beim Start lädt der Browser nur die Schrift und die Sprache, die er braucht. Laut Release Notes erscheint der erste Inhalt dadurch 40 Prozent früher, nach 0,9 statt 1,5 Sekunden. Am meisten bringt das auf langsamen Geräten und über schwache Leitungen."
+teaser: "Der erste Inhalt erscheint nach 0,9 statt 1,5 Sekunden. Mit diesen Handgriffen hat das Web-Team OpenCloud schneller gemacht."
 themen: [OpenCloud, Tech]
 image: images/posts/performance.svg
 slug: performance

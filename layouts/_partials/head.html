@@ -1,5 +1,7 @@
-{{- $desc := .Description | default site.Params.description -}}
+{{- /* teaser: kurzer Text für Karten, Suchergebnisse und Vorschau beim Teilen; description bleibt der Vorspann im Artikel. */ -}}
+{{- $desc := .Params.teaser | default .Description | default site.Params.description -}}
 {{- $img := site.Params.image | absURL -}}
+{{- with .Params.image }}{{ $og := printf "images/og/%s.png" (path.BaseName .) }}{{ if fileExists (printf "static/%s" $og) }}{{ $img = $og | absURL }}{{ $.Scratch.Set "ogsize" true }}{{ end }}{{ end -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -8,6 +10,7 @@
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
+{{- if .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
 {{- if .IsTranslated }}
 {{- range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}
 {{- range .AllTranslations }}{{ if eq .Language.Lang "de" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
@@ -42,6 +45,7 @@ document.addEventListener("click",function(e){if(!e.target.closest(".theme-toggl
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:image" content="{{ $img }}">
+{{- if .Scratch.Get "ogsize" }}<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{{ end }}
 <meta name="twitter:card" content="summary_large_image">
 {{- if and .IsPage (eq .Section "blog") }}
 <meta property="og:type" content="article">

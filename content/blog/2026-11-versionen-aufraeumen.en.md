@@ -3,6 +3,7 @@ date: 2026-11-14
 title: "Version Cleanup: automatically thinning out old versions"
 kicker: "OpenCloud · Version cleanup"
 description: "OpenCloud keeps every version of a file so that any mistake can be undone, but until now without any limit. Starting with 9.3.0, a strategy thins out old versions: within the last hour one per minute remains, later one per hour, day and week, optionally combined with fixed age limits. A dry run shows in advance what would be deleted and how much storage would be freed."
+teaser: "Keep every version without filling up your storage. OpenCloud 9.3.0 thins out old versions by rule, and a dry run shows what would go."
 themen: [OpenCloud, Tech, Sovereignty]
 image: images/posts/versionen-aufraeumen.en.svg
 slug: version-cleanup

@@ -1,8 +1,9 @@
 ---
 date: 2026-12-05T12:00:00+01:00
-title: "Dear colleagues, your emails are terrible, use this"
+title: "Stop writing emails like essays. Here’s how to be understood"
 kicker: "Writing"
 description: "Many emails tell their story in order and save the actual request for the last paragraph. But people read email on the fly: the average worker gets 117 a day, and most get less than a minute. Three rules help: a subject line that says what to do, the answer or request in the first sentence, and keeping it short. If you want to restructure an email you've already written, you'll find my Claude skill “minto-umbau” below."
+teaser: "117 emails a day, less than 1 minute each. 3 rules so your request still gets through, plus a Claude skill to rework a draft."
 themen: [Org]
 image: images/posts/bessere-emails.svg
 slug: better-emails

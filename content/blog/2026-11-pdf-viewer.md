@@ -3,6 +3,7 @@ date: 2026-11-20
 title: "PDF-Viewer: Formulare ausfüllen und unterschreiben"
 kicker: "OpenCloud · PDF-Viewer"
 description: "Unterschreiben hieß bisher oft drucken, unterschreiben und einscannen oder das Dokument bei einem fremden Online-Dienst hochladen. Der neue PDF-Viewer in OpenCloud 9.3.0 baut auf PDF.js auf und erlaubt Unterschreiben, Ausfüllen, Kommentieren und Seiten umsortieren direkt dort, wo das PDF liegt. Er führt keine Skripte aus PDFs aus und speichert nur auf Wunsch, damit Formularvorlagen nicht überschrieben werden."
+teaser: "Der PDF-Viewer in OpenCloud 9.3.0 füllt Formulare aus und unterschreibt direkt am Speicherort, ohne Drucker und ohne fremden Dienst."
 themen: [OpenCloud, UX]
 image: images/posts/pdf-viewer.svg
 slug: pdf-viewer

@@ -3,6 +3,7 @@ date: 2026-10-07
 title: "Exit-first E2EE vaults in OpenCloud with rclone crypt"
 kicker: "OpenCloud · Vaults"
 description: "If you store files on a server, you also expose their contents to the operator, the administrator and anyone who gets hold of the backups. Since OpenCloud 7.5.0, you can create folders and entire spaces as vaults whose contents and file names the browser encrypts before uploading. The format is rclone crypt, an open standard that lets you open a vault and mount it as a drive without OpenCloud. The price: the server can no longer do anything with the files, so thumbnails, search and Collabora are gone. If you lose the passphrase, you lose the files."
+teaser: "Files not even the admin can read. OpenCloud vaults encrypt in the browser with rclone crypt. What it costs you and who needs it."
 themen: [OpenCloud, Sovereignty, Tech]
 image: images/posts/tresore.svg
 slug: vaults

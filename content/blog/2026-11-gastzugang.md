@@ -3,6 +3,7 @@ date: 2026-11-22
 title: "Gäste ohne Konto: Zugang per E-Mail-Link"
 kicker: "OpenCloud · Gastzugang"
 description: "Bisher blieb bei der Zusammenarbeit mit Externen die Wahl zwischen einem anonymen öffentlichen Link und einem vollen Konto. OpenCloud 9.0.0 bringt den Gastzugang: Man gibt im Teilen-Dialog eine E-Mail-Adresse ein, der Gast bekommt einen persönlichen Link, der 30 Minuten gilt und nur einmal funktioniert, und arbeitet danach 24 Stunden im Browser, ohne Passwort. Jeder Zugriff ist einer E-Mail-Adresse zugeordnet und lässt sich jederzeit widerrufen. Die Funktion ist standardmäßig ausgeschaltet und wird mit `OC_ENABLE_GUEST_LINKS=true` aktiviert."
+teaser: "Externe brauchen kein Konto und kein Passwort mehr. In OpenCloud 9.0.0 reicht eine E-Mail-Adresse, um Dateien zu teilen. So funktioniert der Gastzugang."
 themen: [OpenCloud, UX, Souveränität]
 image: images/posts/gastzugang.svg
 slug: gastzugang

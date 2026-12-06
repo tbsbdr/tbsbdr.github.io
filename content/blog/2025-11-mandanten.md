@@ -3,6 +3,7 @@ date: 2025-11-20
 title: "Mandantenfähigkeit: Viele Organisationen, eine OpenCloud"
 kicker: "OpenCloud · Mandanten"
 description: "Ein Hoster, der 100 Schulen, Vereine oder Kanzleien mit Dateiablage versorgt, will dafür nicht 100 Instanzen warten. Zwischen OpenCloud 3.3.0 und 3.7.0 ist das Grundgerüst für Mandanten auf einer gemeinsamen Instanz entstanden: Benutzer tragen eine Mandanten-ID, sehen nur noch ihren eigenen Mandanten und können nur innerhalb davon teilen. Die Mandantenfähigkeit ist standardmäßig aus und noch nicht dokumentiert; dazu kommen für Admins mit externem Benutzerverzeichnis eine ausblendbare Login-Freigabe und ein Soft-Delete, das Konten erst stilllegt."
+teaser: "100 Organisationen auf 1 Instanz statt 100 Instanzen: Was die Mandantenfähigkeit in OpenCloud schon kann und was noch fehlt."
 themen: [OpenCloud, Tech]
 image: images/posts/mandanten.svg
 slug: mandanten

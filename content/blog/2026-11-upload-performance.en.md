@@ -3,6 +3,7 @@ date: 2026-11-26
 title: "Uploads with 10,000 files: from 11 seconds to milliseconds"
 kicker: "OpenCloud · Upload performance"
 description: "During uploads of ten thousand files, the OpenCloud web interface froze for seconds because several places in the browser did a quadratic amount of work. Batch calls instead of single steps, name lookups instead of nested loops and throttled re-rendering bring individual steps from over eleven seconds down to a few milliseconds. The patterns behind this show up in many single-page apps."
+teaser: "Upload 10,000 files without freezing the browser. 3 patterns that took single steps in OpenCloud from 11 seconds to milliseconds."
 themen: [OpenCloud, Tech]
 image: images/posts/upload-performance.svg
 slug: upload-performance

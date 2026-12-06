@@ -3,6 +3,7 @@ date: 2025-11-25
 title: "Barrierefreiheitstests automatisiert"
 kicker: "OpenCloud · Barrierefreiheit"
 description: "Barrieren stecken meist in Kleinigkeiten wie einem Knopf ohne Namen oder einem Dialog, der nur mit der Maus geht. Zwischen OpenCloud 2.3.0 und 3.6.0 sind Pflichtfelder einheitlich markiert, Bildausschnitte und das neue „Open“-Menü per Tastatur bedienbar und Betreiber können einen Link zu ihrer Erklärung zur Barrierefreiheit ins Benutzermenü setzen. Seit 3.6.0 lässt die Testumgebung der Weboberfläche keine Änderung mehr durch, bei der das Prüfwerkzeug axe einen Verstoß gegen WCAG 2.1 A/AA findet."
+teaser: "Seit 3.6.0 kommt keine Änderung an der Weboberfläche mehr durch, bei der axe einen WCAG-Verstoß findet. Was sich für Tastatur und Screenreader geändert hat."
 themen: [OpenCloud, a11y]
 image: images/posts/barrierefreiheit.svg
 slug: barrierefreiheit

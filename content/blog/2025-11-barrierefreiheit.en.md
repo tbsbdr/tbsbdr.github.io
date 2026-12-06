@@ -3,6 +3,7 @@ date: 2025-11-25
 title: "Automated accessibility tests"
 kicker: "OpenCloud · Accessibility"
 description: "Barriers usually hide in small things like a button without a name or a dialog that only works with a mouse. Between OpenCloud 2.3.0 and 3.6.0, required fields got consistent markers, image cropping and the new “Open” menu became keyboard-operable, and operators can put a link to their accessibility statement in the user menu. Since 3.6.0, the web UI's test setup rejects any change in which the axe testing tool finds a WCAG 2.1 A/AA violation."
+teaser: "Since 3.6.0, no change to the web UI gets merged if axe finds a WCAG violation. What changed for keyboard and screen reader users."
 themen: [OpenCloud, a11y]
 image: images/posts/barrierefreiheit.svg
 slug: accessibility

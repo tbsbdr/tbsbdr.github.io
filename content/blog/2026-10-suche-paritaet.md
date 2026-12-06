@@ -3,6 +3,7 @@ date: 2026-10-09
 title: "Ultraperformante Dateisuche mit Bleve und OpenSearch"
 kicker: "OpenCloud · Suche"
 description: "OpenCloud bringt mit Bleve einen eingebauten Suchindex mit und unterstützt für große Installationen OpenSearch. Bis 7.x lieferten beide für dieselbe Anfrage oft unterschiedliche Treffer. Seit 8.0.0 läuft jede Suchanfrage in über 300 Testfällen gegen beide Engines, mehr als 50 Fehler sind behoben und ein offener Bericht im Code zeigt, was die Suche kann. Dazu kommt eine Korrektur, die beim Löschen oder Verschieben eines Ordners mit 100.000 Dateien den Speicherbedarf von Bleve von 1,2 GB auf 133 MB senkt."
+teaser: "Über 300 Testfälle, mehr als 50 behobene Fehler: Seit OpenCloud 8.0.0 liefern Bleve und OpenSearch für dieselbe Anfrage dieselben Treffer."
 themen: [OpenCloud, Tech]
 image: images/posts/suche-paritaet.svg
 slug: suche-paritaet

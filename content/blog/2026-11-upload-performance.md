@@ -3,6 +3,7 @@ date: 2026-11-26
 title: "Uploads mit 10.000 Dateien: von 11 Sekunden auf Millisekunden"
 kicker: "OpenCloud · Upload-Performance"
 description: "Bei Uploads mit 10.000 Dateien fror die Weboberfläche von OpenCloud sekundenlang ein, weil mehrere Stellen im Browser quadratisch viel Arbeit erzeugten. Sammelaufrufe statt Einzelschritten, Namensverzeichnisse statt verschachtelter Schleifen und ein gedrosseltes Neuzeichnen bringen einzelne Schritte von über 11 Sekunden auf wenige Millisekunden. Die Muster dahinter finden sich in vielen Single-Page-Apps."
+teaser: "10.000 Dateien hochladen, ohne dass der Browser einfriert: 3 Muster, mit denen OpenCloud einzelne Schritte von 11 Sekunden auf Millisekunden brachte."
 themen: [OpenCloud, Tech]
 image: images/posts/upload-performance.svg
 slug: upload-performance

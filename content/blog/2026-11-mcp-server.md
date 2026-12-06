@@ -3,6 +3,7 @@ date: 2026-11-24
 title: "KI-Assistenten mit OpenCloud verbinden: der MCP Server"
 kicker: "OpenCloud · MCP-Server"
 description: "In Dateien steckt viel Wissen, das niemand findet, weil man dafür wissen muss, wo es liegt. Der OpenCloud MCP Server verbindet einen KI-Assistenten mit OpenCloud, der dann sucht, liest, zusammenfasst und auf Wunsch Dateien ablegt oder teilt. Er arbeitet immer mit den Rechten der fragenden Person, legt keine Kopie der Daten an und funktioniert auch mit lokal betriebenen Modellen."
+teaser: "Frag deine Dateien, statt sie zu suchen. Der OpenCloud MCP Server verbindet KI-Assistenten mit OpenCloud, mit deinen Rechten und ohne Datenkopie."
 themen: [OpenCloud, KI, Souveränität]
 image: images/posts/mcp-server.svg
 slug: mcp-server

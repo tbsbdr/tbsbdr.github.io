@@ -3,6 +3,7 @@ date: 2025-09-04
 title: "Bleve für alle, OpenSearch für die Großen"
 kicker: "OpenCloud · Skalierung"
 description: "Wer große Datenmengen in OpenCloud kopiert oder Spaces mit Hunderten Mitgliedern betreibt, stieß im Frühjahr 2025 auf Dauerlast und lange Ladezeiten. Zwischen 2.3.0 und 3.4.0 wurde an diesen Stellen gearbeitet: Das activitylog puffert seine Schreibzugriffe und lässt sich mit mehreren Instanzen betreiben, Space-Listen laden die Mitglieder nicht mehr mit, Suche und Postprocessing liefern Metriken und die Suche indexiert in Batches. Seit 3.4.0 lässt sich zudem ein externes OpenSearch anbinden; Bleve bleibt der Standard."
+teaser: "Spaces mit Hunderten Mitgliedern und riesige Imports bremsten OpenCloud. Wie 3.4.0 die Dauerlast abbaut und wann sich OpenSearch lohnt."
 themen: [OpenCloud, Tech]
 image: images/posts/skalierung.svg
 slug: skalierung

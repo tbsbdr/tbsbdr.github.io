@@ -3,6 +3,7 @@ date: 2025-09-04
 title: "Bleve for everyone, OpenSearch for large installations"
 kicker: "OpenCloud · Scaling"
 description: "If you copied large amounts of data into OpenCloud or ran spaces with hundreds of members, in spring 2025 you ran into sustained load and long loading times. Between 2.3.0 and 3.4.0 these spots got attention: the activitylog buffers its writes and can run with multiple instances, space lists no longer load their members, search and postprocessing expose metrics, and search indexes in batches. Since 3.4.0 you can also connect an external OpenSearch; Bleve remains the default."
+teaser: "Spaces with hundreds of members and huge imports slowed OpenCloud down. How 3.4.0 cuts the load and when external OpenSearch pays off."
 themen: [OpenCloud, Tech]
 image: images/posts/skalierung.svg
 slug: scaling

@@ -3,6 +3,7 @@ date: 2026-10-07
 title: "E2EE Vaults in OpenCloud mit rclone crypt nach Exit-first-Paradigma"
 kicker: "OpenCloud · Tresore"
 description: "Wer Dateien auf einem Server ablegt, gibt ihren Inhalt auch dem Betreiber, der Administratorin und jedem, der an die Backups kommt. Seit OpenCloud 7.5.0 lassen sich Ordner und ganze Spaces als Tresor anlegen, deren Inhalte und Dateinamen der Browser verschlüsselt, bevor sie hochgeladen werden. Das Format ist rclone crypt, ein offener Standard, mit dem sich ein Tresor auch ohne OpenCloud öffnen und als Laufwerk einbinden lässt. Der Preis: Der Server kann mit den Dateien nichts mehr anfangen, Vorschaubilder, Suche und Collabora fallen weg. Wer die Passphrase verliert, verliert die Dateien."
+teaser: "Dateien, die nicht einmal der Admin lesen kann: Tresore in OpenCloud verschlüsseln im Browser mit rclone crypt. Was das kostet und wer es braucht."
 themen: [OpenCloud, Souveränität, Tech]
 image: images/posts/tresore.svg
 slug: tresore

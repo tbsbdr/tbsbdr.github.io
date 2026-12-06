@@ -3,6 +3,7 @@ date: 2026-11-22
 title: "Guests without an account: access by email link"
 kicker: "OpenCloud · Guest access"
 description: "Until now, working with external people meant choosing between an anonymous public link and a full account. OpenCloud 9.0.0 adds guest access: you enter an email address in the share dialog, the guest receives a personal link that is valid for 30 minutes and works only once, and then works in the browser for 24 hours without a password. Every access is tied to an email address and can be revoked at any time. The feature is off by default and is enabled with `OC_ENABLE_GUEST_LINKS=true`."
+teaser: "External people no longer need an account or a password. In OpenCloud 9.0.0, an email address is enough to share files. Here's how guest access works."
 themen: [OpenCloud, UX, Sovereignty]
 image: images/posts/gastzugang.svg
 slug: guest-access

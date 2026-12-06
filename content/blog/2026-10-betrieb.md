@@ -3,6 +3,7 @@ date: 2026-10-22
 title: "Updates ohne Changelog-Studium: Betrieb von OpenCloud"
 kicker: "OpenCloud · Betrieb"
 description: "Zwischen 6.2.0 und 8.1.0 hat OpenCloud mehrere Umbauten bekommen, die Daten auf dem Server umstellen. Die Migrationen laufen beim ersten Start selbst und melden ihren Fortschritt im Log. Neu sind Werkzeuge, mit denen sich PosixFS-Speicher und Suchindex prüfen und neu aufbauen lassen, ein Banner für Ankündigungen an alle Nutzer und Prometheus-Metriken für die Graph-API. Wer den Helm-Chart nutzt, bekommt Theming und eine automatische Migration des Suchindex dazu."
+teaser: "Migrationen, die selbst laufen, Werkzeuge zum Prüfen von Speicher und Suchindex: So werden OpenCloud-Updates zwischen 6.2.0 und 8.1.0 planbar."
 themen: [OpenCloud, Tech]
 image: images/posts/betrieb.svg
 slug: betrieb

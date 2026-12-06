@@ -3,6 +3,7 @@ date: 2025-12-18
 title: "Texteditor für 36 Formate"
 kicker: "OpenCloud · Texteditor"
 description: "Viele Dateien in einer Ablage sind schlichter Text: Notizen, Protokolle, Anleitungen, Konfigurationen. OpenCloud bringt dafür einen Editor mit, der Markdown mit Vorschau und Werkzeugleiste bearbeitet und andere Textdateien als reinen Text. Zwischen 1.1.0 und 4.1.0 kamen Rückgängig und Wiederherstellen für alle Textdateien hinzu, 27 weitere Dateiendungen, Zeilennummern und eine README.md, die über der Dateiliste eines Ordners erscheint. Der Editor gehört zum Open-Source-Kern und braucht keine Subscription."
+teaser: "Markdown mit Vorschau, YAML mit Zeilennummern, README über der Dateiliste: Der Texteditor in OpenCloud kennt jetzt 36 Formate."
 themen: [OpenCloud, UX]
 image: images/posts/texteditor.svg
 slug: texteditor

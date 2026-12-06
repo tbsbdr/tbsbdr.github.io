@@ -3,6 +3,7 @@ date: 2026-10-22
 title: "Running OpenCloud: updates without poring over changelogs"
 kicker: "OpenCloud · Operations"
 description: "Between 6.2.0 and 8.1.0, OpenCloud went through several changes that convert data on the server. The migrations run by themselves on first start and report their progress in the log. New tools let you check and rebuild PosixFS storage and the search index, a banner carries announcements to all users, and the Graph API exposes Prometheus metrics. If you use the Helm chart, you also get theming and an automatic search index migration."
+teaser: "Migrations that run on their own and tools to check storage and the search index make OpenCloud updates from 6.2.0 to 8.1.0 predictable."
 themen: [OpenCloud, Tech]
 image: images/posts/betrieb.svg
 slug: operations

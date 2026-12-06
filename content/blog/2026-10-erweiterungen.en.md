@@ -3,6 +3,7 @@ date: 2026-10-06
 title: "Extensions in OpenCloud: lean core, many apps"
 kicker: "OpenCloud · Extensions"
 description: "Since OpenCloud 6.0.0, there are two small extensions: a calculator in the search bar and a pastebin for sharing text snippets by link. Neither is part of the core; they are downloaded from the App Store and installed by the admin. By 8.1.0 the foundation underneath had changed: extensions now load as ES modules, old AMD builds stopped working with 6.2.0, and admins can see in the settings which apps are active in which version."
+teaser: "A calculator in the search bar, a pastebin with share links, and an app store. Why OpenCloud ships features as extensions instead of in the core."
 themen: [OpenCloud, Tech]
 image: images/posts/erweiterungen.svg
 slug: extensions
