@@ -5,7 +5,7 @@ kicker: "Talk · CS3 2025"
 description: "Three months after we started, I introduced OpenCloud at CS3 2025 in Munich: who's behind it, why we follow the UNIX philosophy and stick to file management, and what that means for users and admins. Plus one link for internal and external users, Spaces with their own quota, metadata without a database, two release types and the services we make money with. The talk, written up."
 teaser: "One link for internal and external users, Spaces with their own quota, metadata without a database: OpenCloud at CS3, three months in."
 themen: [Talk, OpenCloud, Tech]
-image: images/posts/opencloud-cs3-muenchen.svg
+image: images/posts/opencloud-cs3-muenchen/opencloud-cs3-muenchen-titel.jpg
 slug: opencloud-at-cs3
 ---
 
@@ -22,9 +22,13 @@ The Heinlein Group founded OpenCloud, and work started in January 2025. Three mo
 
 For the CS3 community, the core team had plenty of familiar faces. OpenCloud is a for-profit company, and commercial services and support were due by the end of Q1 2025. OpenCloud is made for everyone who needs digital sovereignty, open source software, scalability and data security.
 
+{{< figure src="/images/posts/opencloud-cs3-muenchen/video-1-buehne.jpg" width="800" alt="Tobias Baader in an OpenCloud T-shirt at the lectern of CS3 2025 in Munich, in front of a green blackboard." caption="At CS3 2025 in Munich (screenshot from the recording, CERN)" >}}
+
 ## Do one thing well
 
 Do we really need another file cloud? About six years ago, when the project started, we drew a chart. The x-axis shows load: users, amount of data, requests per second. The y-axis shows total cost of ownership, including licenses and staff. With the old architecture, the curve eventually grew exponentially. Our design goal was to turn it into a straight line. We're not there yet. It's the ideal we're working toward.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-1-kostenkurve.en.svg" alt="Slide: Chart with total cost of ownership on the y axis and load on the x axis. The curve of the old architecture rises exponentially as load grows. The OpenCloud line rises only gently and straight." >}}Slide from the talk: turning the curve into a straight line{{< /diagramm >}}
 
 A principle from the 1978 UNIX philosophy helped: make each program do one thing well, and to do a new job, build afresh rather than complicate old programs with new features. We took that as our guide. OpenCloud does one thing really well, and that's file management. It's no jack of all trades. What that means looks different from two angles: end users and admins.
 
@@ -38,7 +42,11 @@ You can have multiple public links per file, with a password and an expiration d
 
 There used to be two kinds of links. Public links need no login, but you only get the link's permissions, you don't know where the file sits in the tree, and you need a bookmark or the old email. Private links require a login, but give you your account's permissions and show the location in the tree.
 
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-2-links-vorher.en.svg" alt="Slide: Before. Public Link: plus no login required, minus restricted permissions according to the link, minus location in filetree is unknown, minus requires a bookmark. Private Link: minus requires login, plus account based permissions, plus location in filetree is revealed, plus no bookmark required." >}}Slide from the talk: public and private links before{{< /diagramm >}}
+
 In OpenCloud, logging in is optional for public links. If you log in, you get everything a private link used to offer: your account's permissions, the location in the file tree, all actions. So one link works for internal and external users. Private links are still there.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-3-links-jetzt.en.svg" alt="Slide: Now. Public Link: plus login is optional, plus account based permissions, plus location in filetree is revealed, plus no bookmark required. One link to rule them all: One link brings the best of two worlds to both internal users and external users." >}}Slide from the talk: one link for internal and external users{{< /diagramm >}}
 
 ## Live updates, search, Collabora
 
@@ -48,9 +56,13 @@ If you install with Docker Compose, you get the advanced search out of the box. 
 
 Collabora is connected through our collaboration service, which speaks WOPI. We rewrote that service.
 
+{{< figure src="/images/posts/opencloud-cs3-muenchen/video-2-collabora.jpg" width="800" alt="Slide “Web Office: Real-Time Collaboration”: Collabora in the browser in OpenCloud, the document reads “Hello World! Hello Alan!”, with a second cursor of another person visible. On the left the list Writer, Impress, Calc, Draw and API: WOPI. On the right, Tobias Baader at the lectern." caption="Writing together in Collabora (screenshot from the recording, CERN)" >}}
+
 ## Spaces instead of spaghetti shares
 
 Alan shares the folder “Project” with Mary. Then Alan leaves the organization, his files are deleted, and Mary loses access. In the best case, that means a support ticket to transfer ownership; in the worst, data loss. On top of that, the project eats into Alan's personal quota. Do this with several people and you get spaghetti shares and chaos in “Shared with me” and “Shared with others.”
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-4-teilen-problem.en.svg" alt="Slide: The problem of classic sharing. Can lead to dataloss. Quota: personal quota is drained by the project. Creates support tickets to transfer the ownership (occ files:transfer-ownership). Spaghetti shares: chaos in “Shared with me” and “Shared with others”. Next to it two sketches: at the top Alan shares a folder with Mary, the share works. At the bottom Alan is gone, his folder deleted, and Mary's share is crossed out." >}}Slide from the talk: when Alan leaves, the share is gone{{< /diagramm >}}
 
 With Spaces, shared project files no longer live in someone's personal folder but in a place that belongs to the organization. A Space can have several managers. When Alan leaves, the next ones are already in place, and nothing is orphaned. And every Space has its own quota instead of counting against one user's quota as before.
 
@@ -58,11 +70,15 @@ With Spaces, shared project files no longer live in someone's personal folder bu
 
 For admins, reliability comes first. Take a picture of my cat: when you upload “My-cat.jpg” to a classic file cloud, metadata and file are split: metadata goes to a fast database, the file to cheap storage. That makes sense. But if database and storage drift apart, you get inconsistencies and in the worst case data loss, a classic split-brain problem with two single points of failure.
 
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-5-split-brain.en.svg" alt="Slide: Reliability, the split-brain problem. Previous solutions always use two systems to persist data: database (metadata catalog) and storage (the actual file). The consequence: If either one fails, users can no longer access their files, leading to data inconsistencies and data loss. “Single Point of Failure”. On the left a sketch of storage and database, linked by a dashed line." >}}Slide from the talk: two systems, two single points of failure{{< /diagramm >}}
+
 OpenCloud stores the metadata right on the storage instead of in a relational database. The system becomes very robust, needs no database expert, scales with the storage without extra database clusters like Galera, and has a single source of truth.
 
 ## Production every 6 months, rolling every 3 weeks
 
 There are two release types. The production release comes out every 6 months, has passed the full quality assurance, is commercially supported and has optional LTS: we backport security and stability fixes for up to 2 years. The rolling release comes out every 3 weeks with the newest features. It's “only” automatically tested, according to my colleague Michael back then with test coverage of around 90 percent, but without commercial support. If you want the latest at home, take rolling.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-6-release-typen.en.svg" alt="Slide: 2 Release Types. Production Release: every 6 months, all features from the previous rolling releases, has passed the comprehensive quality assurance process, commercially supported, LTS available. Rolling Release: every 3 weeks, latest greatest features, good stability, “only” automated tested, no commercial support or services." >}}Slide from the talk: production and rolling release compared{{< /diagramm >}}
 
 ## Support, services, migration
 

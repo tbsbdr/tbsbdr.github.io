@@ -5,7 +5,7 @@ kicker: "Vortrag · CS3 2025"
 description: "Drei Monate nach dem Start habe ich OpenCloud auf der CS3 2025 in München vorgestellt: wer dahintersteht, warum wir uns nach der UNIX-Philosophie auf Dateimanagement beschränken, und was das für Nutzer und Admins bedeutet. Dazu ein Link für interne und externe Nutzer, Spaces mit eigener Quota, Metadaten ohne Datenbank, zwei Release-Typen und die Services, mit denen wir Geld verdienen. Der Vortrag zum Nachlesen."
 teaser: "Ein Link für interne und externe Nutzer, Spaces mit eigener Quota, Metadaten ohne Datenbank: OpenCloud drei Monate nach dem Start auf der CS3."
 themen: [Vortrag, OpenCloud, Tech]
-image: images/posts/opencloud-cs3-muenchen.svg
+image: images/posts/opencloud-cs3-muenchen/opencloud-cs3-muenchen-titel.jpg
 slug: opencloud-cs3-muenchen
 ---
 
@@ -22,9 +22,13 @@ Die Heinlein-Gruppe hat OpenCloud gegründet, die Arbeit begann im Januar 2025. 
 
 Im Kernteam saßen für die CS3-Community viele bekannte Gesichter. OpenCloud ist eine Firma mit Gewinnabsicht, kommerzielle Services und Support sollten bis Ende des ersten Quartals 2025 verfügbar sein. Gemacht ist OpenCloud für alle, die digitale Souveränität, Open-Source-Software, Skalierbarkeit und Datensicherheit brauchen.
 
+{{< figure src="/images/posts/opencloud-cs3-muenchen/video-1-buehne.jpg" width="800" alt="Tobias Baader im OpenCloud-T-Shirt am Rednerpult der CS3 2025 in München, vor einer grünen Tafel." caption="Auf der CS3 2025 in München (Screenshot aus der Aufzeichnung, CERN)" >}}
+
 ## Eine Sache gut machen
 
 Braucht es noch eine Dateicloud? Vor etwa sechs Jahren, beim Start des Projekts, haben wir ein Diagramm gezeichnet. Auf der x-Achse die Last: Nutzer, Datenmenge, Anfragen pro Sekunde. Auf der y-Achse die Gesamtkosten, mit Lizenzen und Personal. Mit der alten Architektur wuchs die Kurve irgendwann exponentiell. Unser Designziel war, daraus eine Gerade zu machen. Da sind wir noch nicht, das ist das Ideal, auf das wir hinarbeiten.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-1-kostenkurve.svg" alt="Folie: Diagramm, auf der y-Achse die Gesamtkosten (Total Cost of Ownership), auf der x-Achse die Last. Die Kurve der alten Architektur steigt mit wachsender Last exponentiell an. Die Linie von OpenCloud steigt nur flach und gerade." >}}Folie aus dem Vortrag: Aus der Kurve eine Gerade machen{{< /diagramm >}}
 
 Geholfen hat uns ein Grundsatz der UNIX-Philosophie von 1978: jedes Programm soll eine Sache gut machen, und für eine neue Aufgabe baut man lieber neu, statt alte Programme mit Features zu überladen. Wir haben uns daran orientiert. OpenCloud macht eine Sache sehr gut, und das ist Dateimanagement, keine eierlegende Wollmilchsau. Was das bedeutet, sieht man aus zwei Blickwinkeln: dem der Endnutzer und dem der Admins.
 
@@ -38,7 +42,11 @@ Pro Datei sind mehrere öffentliche Links möglich, mit Passwort und Ablaufdatum
 
 Bisher gab es zwei Arten von Links. Öffentliche Links brauchen keine Anmeldung, aber man bekommt nur die Rechte des Links, weiß nicht, wo die Datei im Baum liegt, und braucht ein Lesezeichen oder die alte Mail. Private Links verlangen eine Anmeldung, bringen dafür die Rechte des eigenen Kontos und zeigen den Ort im Baum.
 
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-2-links-vorher.svg" alt="Folie: Vorher. Öffentlicher Link: plus keine Anmeldung nötig, minus eingeschränkte Rechte je nach Link, minus Ort im Dateibaum unbekannt, minus Lesezeichen nötig. Privater Link: minus Anmeldung nötig, plus Rechte des eigenen Kontos, plus Ort im Dateibaum wird angezeigt, plus kein Lesezeichen nötig." >}}Folie aus dem Vortrag: Öffentliche und private Links bisher{{< /diagramm >}}
+
 In OpenCloud ist die Anmeldung bei öffentlichen Links optional. Wer sich anmeldet, bekommt alles, was sonst nur der private Link bot: die Rechte des Kontos, den Ort im Dateibaum, alle Aktionen. Ein Link funktioniert damit für interne und externe Nutzer. Private Links gibt es weiterhin.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-3-links-jetzt.svg" alt="Folie: Jetzt. Öffentlicher Link: plus Anmeldung optional, plus Rechte des eigenen Kontos, plus Ort im Dateibaum wird angezeigt, plus kein Lesezeichen nötig. Ein Link für alle: Ein Link bringt beiden das Beste aus zwei Welten, internen und externen Nutzern." >}}Folie aus dem Vortrag: Ein Link für interne und externe Nutzer{{< /diagramm >}}
 
 ## Live-Updates, Suche, Collabora
 
@@ -48,9 +56,13 @@ Wer per Docker Compose installiert, bekommt die erweiterte Suche gleich mit. Apa
 
 Collabora ist über unseren Collaboration Service angebunden, der WOPI spricht. Diesen Dienst haben wir neu geschrieben.
 
+{{< figure src="/images/posts/opencloud-cs3-muenchen/video-2-collabora.jpg" width="800" alt="Folie „Web Office: Real-Time Collaboration“: Collabora im Browser in OpenCloud, im Dokument steht „Hello World! Hello Alan!“, ein zweiter Cursor einer anderen Person ist zu sehen. Links die Liste Writer, Impress, Calc, Draw und API: WOPI. Rechts Tobias Baader am Pult." caption="Gemeinsam in Collabora schreiben (Screenshot aus der Aufzeichnung, CERN)" >}}
+
 ## Spaces statt Spaghetti-Shares
 
 Alan teilt den Ordner „Project“ mit Mary. Dann verlässt Alan die Organisation, seine Dateien werden gelöscht, und Mary hat keinen Zugriff mehr. Im besten Fall entsteht ein Support-Ticket für die Übertragung des Besitzes, im schlimmsten Datenverlust. Dazu zehrt das Projekt an Alans persönlicher Quota. Macht man das mit mehreren Leuten, entstehen Spaghetti-Shares, und in „Shared with me“ und „Shared with others“ herrscht Chaos.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-4-teilen-problem.svg" alt="Folie: Das Problem des klassischen Teilens. Es kann zu Datenverlust führen. Quota: Das persönliche Kontingent wird vom Projekt aufgebraucht. Es erzeugt Support-Tickets, um den Besitz zu übertragen (occ files:transfer-ownership). Spaghetti-Shares: Chaos in „Shared with me“ und „Shared with others“. Daneben zwei Skizzen: Oben teilt Alan einen Ordner mit Mary, die Freigabe klappt. Unten ist Alan weg, sein Ordner gelöscht, und Marys Freigabe ist durchgestrichen." >}}Folie aus dem Vortrag: Wenn Alan geht, ist die Freigabe weg{{< /diagramm >}}
 
 In Spaces liegen gemeinsame Projektdateien nicht mehr im persönlichen Ordner, sondern an einem Ort, der der Organisation gehört. Ein Space kann mehrere Verwalter haben. Geht Alan, sind die nächsten schon da, und nichts bleibt verwaist. Und jeder Space hat eine eigene Quota, statt wie früher das Kontingent eines einzelnen Nutzers zu belasten.
 
@@ -58,11 +70,15 @@ In Spaces liegen gemeinsame Projektdateien nicht mehr im persönlichen Ordner, s
 
 Für Admins zählt vor allem Zuverlässigkeit. Ein Beispiel mit dem Bild meiner Katze: Lädt man „My-cat.jpg“ in eine klassische Dateicloud hoch, werden Metadaten und Datei getrennt: die Metadaten in eine schnelle Datenbank, die Datei auf günstigen Storage. Das ist naheliegend. Laufen Datenbank und Storage aber auseinander, gibt es Inkonsistenzen und im schlimmsten Fall Datenverlust, ein klassisches Split-Brain-Problem mit zwei Single Points of Failure.
 
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-5-split-brain.svg" alt="Folie: Zuverlässigkeit, das Split-Brain-Problem. Bisherige Lösungen speichern Daten immer in zwei Systemen: Datenbank (Metadatenkatalog) und Storage (die eigentliche Datei). Die Folge: Fällt eines von beiden aus, kommen Nutzer nicht mehr an ihre Dateien, es drohen Inkonsistenzen und Datenverlust. „Single Point of Failure“. Links eine Skizze von Storage und Datenbank, verbunden durch eine gestrichelte Linie." >}}Folie aus dem Vortrag: Zwei Systeme, zwei Single Points of Failure{{< /diagramm >}}
+
 OpenCloud speichert die Metadaten direkt auf dem Storage statt in einer relationalen Datenbank. Das System wird sehr robust, es braucht keinen Datenbankexperten, skaliert mit dem Storage ohne zusätzliche Datenbank-Cluster wie Galera, und es gibt eine einzige Quelle der Wahrheit.
 
 ## Production alle 6 Monate, Rolling alle 3 Wochen
 
 Es gibt zwei Release-Typen. Das Production Release erscheint alle 6 Monate, hat die volle Qualitätssicherung durchlaufen, wird kommerziell unterstützt und hat optional LTS: Wir portieren Sicherheits- und Stabilitätskorrekturen bis zu 2 Jahre zurück. Das Rolling Release erscheint alle 3 Wochen mit den neuesten Funktionen. Es ist „nur“ automatisch getestet, laut meinem Kollegen Michael damals mit einer Testabdeckung um die 90 Prozent, aber ohne kommerziellen Support. Wer zu Hause den neuesten Stand will, nimmt Rolling.
+
+{{< diagramm src="/images/posts/opencloud-cs3-muenchen/folie-6-release-typen.svg" alt="Folie: 2 Release-Typen. Production Release: alle 6 Monate, alle Funktionen der vorherigen Rolling Releases, hat die umfassende Qualitätssicherung durchlaufen, kommerziell unterstützt, LTS verfügbar. Rolling Release: alle 3 Wochen, neueste Funktionen, gute Stabilität, „nur“ automatisch getestet, kein kommerzieller Support und keine Services." >}}Folie aus dem Vortrag: Production und Rolling Release im Vergleich{{< /diagramm >}}
 
 ## Support, Services, Migration
 

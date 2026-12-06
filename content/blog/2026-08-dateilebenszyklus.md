@@ -24,6 +24,8 @@ Warum noch eine Dateicloud? Nach zehn Jahren Dateiclouds sehen wir immer dieselb
 
 Klassisches Teilen ist kaputt. Alan teilt den Ordner „Project“ mit Mary. Dann verlässt Alan die Organisation, seine Dateien werden gelöscht, und Mary kommt nicht mehr an das Projekt. Für Nutzer heißt das Datenverlust, für Admins ein Support-Ticket.
 
+{{< diagramm src="/images/posts/dateilebenszyklus/folie-1-teilen.svg" alt="Folie: Klassisches Teilen ist kaputt. Alan teilt den Ordner „Project“ mit Mary. Alan verlässt die Organisation. Seine Dateien werden gelöscht. Mary kommt nicht mehr an das Projekt. Sicht von Nutzern und Admins: Datenverlust, Support-Ticket." >}}Folie aus dem Vortrag (übersetzt): Klassisches Teilen ist kaputt{{< /diagramm >}}
+
 Unsere Lehre daraus: Wenn Menschen gehen, müssen Dateien bleiben. Deshalb gibt es Spaces. Sie gehören der Organisation, können von mehreren Personen verwaltet werden und haben eine eigene Quota.
 
 ## Das Dateisystem als Schnittstelle
@@ -31,6 +33,8 @@ Unsere Lehre daraus: Wenn Menschen gehen, müssen Dateien bleiben. Deshalb gibt 
 Die Komponente, die in den Dateiclouds der PHP-Welt die meisten Störungen verursacht hat, ist die Datenbank. Nach dem Upload liegen Metadaten in der Datenbank und die Datei selbst im Storage. Beide müssen synchron bleiben, sonst gehen Daten verloren. OpenCloud speichert die Metadaten deshalb am Storage, direkt bei der Datei. NATS dient nur als Cache für die Geschwindigkeit, dauerhaft gespeichert wird dort nichts.
 
 Für eine Verwaltung hat das eine Folge, die wichtiger ist als die Zuverlässigkeit: Das Dateisystem wird zur Schnittstelle. Jedes Programm kann Dateien direkt lesen und schreiben, ohne API und ohne Synchronisation. Workflow-Engines, Scanner und Altsysteme integrieren sich, indem sie Dateien anfassen. OpenCloud ist eine Oberfläche für die Dateien, kein Türsteher davor. Schaltet man es ab, liegen alle Dateien mit ihren Metadaten noch da. Brownfield-Integration ist dann kein Projekt mehr, sondern ein Mount Point.
+
+{{< diagramm src="/images/posts/dateilebenszyklus/folie-2-dateisystem.svg" alt="Folie: Was das möglich macht. Das Dateisystem ist die API. Jedes Programm liest und schreibt die Dateien direkt, ohne API, ohne Synchronisation. Workflow-Engines, Scanner und Altsysteme integrieren sich, indem sie Dateien anfassen. OpenCloud ist eine Oberfläche für deine Dateien, nicht ihr Türsteher. Abschalten: Jede Datei und ihre Metadaten sind noch da. Brownfield-Integration ist kein Projekt mehr. Sie wird ein Mount Point." >}}Folie aus dem Vortrag (übersetzt): Das Dateisystem ist die API{{< /diagramm >}}
 
 ## Wo liegt das Dokument?
 
@@ -44,6 +48,8 @@ Ich sehe den Baustein als Werkzeug, nicht als Plattform. Er ist nur die Dateisch
 
 Das zweite Prinzip heißt „Exit first“: vom Ende her denken. Die Daten müssen sich vollständig herausholen lassen, in einer lesbaren Struktur auf Standard-Storage, mit den Metadaten an der Datei. Dass man den Umstieg rückgängig machen kann, macht ihn erst beschaffbar.
 
+{{< diagramm src="/images/posts/dateilebenszyklus/folie-3-werkzeug.svg" alt="Folie Der Baustein: Werkzeug oder Plattform? Ein Werkzeug: Nur die Dateischicht: Aktenführung, Workflow und Signatur liegen woanders. Brownfield, nie Greenfield: Wir docken an Vorhandenes an. Zustandslose Microservices, in Containern, horizontal skalierbar. Keine Datenbank, jede Instanz ist in sich geschlossen. Exit first: Vom Ende her denken: Daten müssen vollständig herauslösbar bleiben. Dateien in lesbarer Struktur auf Standard-Storage. Metadaten reisen mit der Datei, nicht in einer Datenbank. Umkehrbare Einführung: Das macht sie beschaffbar." >}}Folie aus dem Vortrag (übersetzt): Werkzeug oder Plattform?{{< /diagramm >}}
+
 ## Versionen, Metadaten, Formate
 
 Zwischen Upload und Archiv passiert in OpenCloud Folgendes:
@@ -51,6 +57,8 @@ Zwischen Upload und Archiv passiert in OpenCloud Folgendes:
 - **Versionen:** Jede Änderung wird zur Version, jede Version lässt sich jederzeit wiederherstellen. Ein Aktivitätsprotokoll zeigt, wer wann was geändert hat. Derselbe Mechanismus hilft gegen Ransomware und versehentliches Überschreiben.
 - **Metadaten:** einfache Schlüssel-Wert-Paare plus Tags, durchsuchbar mit KQL neben der Volltextsuche, gespeichert an der Datei. Ein Schema geben wir nicht vor, Dublin Core gehört eine Ebene höher.
 - **Formate:** Der Storage behandelt jedes Format gleich. Über WOPI lassen sich Collabora, Euro Office und Microsoft Office Online anbinden, der Sync-Client öffnet exotische Formate in der lokalen Anwendung, und gemeinsames Bearbeiten erzeugt Versionen statt Konfliktkopien.
+
+{{< diagramm src="/images/posts/dateilebenszyklus/folie-4-lebenszyklus.svg" alt="Folie Dokument-Lebenszyklus: Was passiert zwischen Upload und Archiv? Versionen: Jede Änderung wird zur Version, keine Änderung ohne. Jede Version jederzeit wiederherstellbar. Aktivitätsprotokoll: wer hat was wann geändert. Derselbe Mechanismus hilft gegen Ransomware und Überschreiben. Metadaten: Einfache Schlüssel-Wert- Paare plus Tags. Durchsuchbar per KQL, neben Volltext. An der Datei gespeichert, nicht in einer Datenbank. Kein Schema vorgegeben: Dublin Core gehört über uns. Jedes Format, jeder Editor: Der Storage ist formatneutral, kein Dateityp ist besonders. WOPI: Collabora, Euro Office, Microsoft Office Online. Sync-Client öffnet exotische Formate in der lokalen App. Gemeinsames Bearbeiten erzeugt Versionen, keine Konfliktkopien." >}}Folie aus dem Vortrag (übersetzt): Was zwischen Upload und Archiv passiert{{< /diagramm >}}
 
 ## Vom Bürger ins Amt
 
@@ -66,6 +74,8 @@ Gespeichert wird auf POSIX-Dateisystemen wie ext4, XFS, ZFS, CephFS, GPFS oder N
 
 Beim Löschen sind wir bewusst zurückhaltend. Behalten ist der Standard, alte Dateien kann man jederzeit auf günstigeren Speicher verschieben. Von automatischen Löschregeln sind wir wieder abgerückt. Versionen ausdünnen ja, aber „nach 24 Monaten löschen“ ist ein Workflow und gehört in den Prozess, der das Dokument erzeugt hat. Datenverlust ist der Fehler, gegen den wir optimieren.
 
+{{< diagramm src="/images/posts/dateilebenszyklus/folie-5-speicher.svg" alt="Folie Speicher und Lebensende: Was wird behalten, und wer entscheidet, was geht? Speicher und Backup: POSIX (ext4, XFS, ZFS, CephFS, GPFS, NFS) oder S3. Keine Datenbank, also ist ein Snapshot ein vollständiges Backup. Wiederherstellen sind nur Dateien, bei Bedarf pro Space. Kein Limit bei Dateigröße oder Dateianzahl. Löschen: Behalten ist der Standard, alles ist eine Datei. Alte Dateien jederzeit auf Cold Storage verschieben. Von automatischen Löschregeln sind wir abgerückt. Versionen ausdünnen ja; „nach 24 Monaten löschen“ ist ein Workflow. Datenverlust ist der Fehler, gegen den wir optimieren." >}}Folie aus dem Vortrag (übersetzt): Speicher, Backup und Löschen{{< /diagramm >}}
+
 ## Offene Punkte
 
 Zur Integration bietet OpenCloud WebDAV mit fortsetzbaren Uploads, die Graph-API, OCS und OCM, dazu WOPI für Editoren, Server-Sent Events, KQL für die Suche und ICAP für Virenscans. Hinter jeder Aktion in der Oberfläche steht eine API. Andere Bausteine können Dateien direkt auf die Platte schreiben, die Anmeldung läuft über den IAM-Baustein. Mit n8n gibt es einen Proof of Concept für Workflows, an der EUDI-Wallet arbeiten wir mit esatus.
@@ -77,6 +87,8 @@ Offen sind:
 - Zugriff nach Dokumentklasse (ABAC) gibt es nicht.
 - Ein Adapter für CMIS ist denkbar, angeschaut haben wir ihn noch nicht.
 - Aufbewahrungsfristen, Legal Hold und OAIS sind bewusst nicht Aufgabe der Dateischicht.
+
+{{< diagramm src="/images/posts/dateilebenszyklus/folie-6-offene-punkte.svg" alt="Folie Offene Punkte: Wo haben wir noch keine Antwort? Lücken: Consent BB: Freigaben sind nicht an die Einwilligung von Bürgern gebunden. Zeitgesteuertes Veröffentlichen und automatisches Entfernen: CMS BB. Zugriff nach Dokumentklasse (ABAC) gibt es nicht. CMIS und OASIS: Ein Adapter ist denkbar, angeschaut haben wir es nicht. Aufbewahrungsfristen, Legal Hold, OAIS: bewusst nicht Aufgabe der Dateischicht." >}}Folie aus dem Vortrag (übersetzt): Wo wir noch keine Antwort haben{{< /diagramm >}}
 
 Was wir der Gruppe anbieten: eine laufende Implementierung, gegen die sie die Abschnitte 6 bis 9 der Spezifikation testen kann, unsere APIs als Input für die Service-APIs, Größenangaben für 10, 1.000 und 500.000 Nutzer bei linearer Skalierung und ein Argument für den Zuschnitt: Das FMS ist die Dateischicht, nicht das Dokumentenmanagement. Die statischen Teile wie Versionen, Metadaten, Rechte, Protokoll und Löschmechanik liefert die Dateischicht. Welche Regel für welches Dokument wie lange gilt, muss aus dem Prozess kommen, der das Dokument erzeugt hat.
 

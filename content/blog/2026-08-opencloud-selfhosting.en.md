@@ -5,7 +5,7 @@ kicker: "Talk · FrOSCon 2026"
 description: "A used thin client for 50 euros, Docker and a Git repository are all you need for your own file cloud with web office, full-text search, calendar and two-factor login. At FrOSCon 2026, Jannik Stehle and I showed it step by step: move the data to a fixed place, back it up, update it and put it on the internet with Let's Encrypt. Because OpenCloud doesn't need a database for metadata, the backup is a copy command."
 teaser: "A 50-euro thin client, Docker, Git: set up your own file cloud, back it up with cp -a, update with three commands and go online with Let's Encrypt."
 themen: [Talk, OpenCloud, Tech]
-image: images/posts/opencloud-selfhosting.svg
+image: images/posts/opencloud-selfhosting/opencloud-selfhosting-titel.jpg
 slug: opencloud-self-hosting
 ---
 
@@ -13,6 +13,8 @@ slug: opencloud-self-hosting
 {.vortrag}
 
 This guide is for beginners: if you've done a few things on the shell, used SSH and started Docker, you can follow along. Kubernetes and high availability are out of scope.
+
+{{< figure src="/images/posts/opencloud-selfhosting/video-1-buehne.jpg" width="800" alt="Lecture hall with a blackboard and a FrOSCon banner: one speaker with a headset stands at the lectern and explains, the second sits next to him." caption="Jannik Stehle and Tobias Baader at FrOSCon 2026 (screenshot from the recording, media.ccc.de, CC BY 4.0)" >}}
 
 ## Free writing tools
 
@@ -26,7 +28,11 @@ In private, I describe OpenCloud like this: like OneDrive, minus the snooping. M
 
 My home server is a used Dell Wyse 5070 with 8 GB of RAM and a nine-year-old quad-core CPU, bought for 50 euros without the SSD. It's massive overkill for OpenCloud, and a Raspberry Pi works too. It runs Ubuntu Server LTS. At idle the system draws about 6 watts, which at 33 cents per kilowatt hour comes to around 17 euros a year.
 
+{{< diagramm src="/images/posts/opencloud-selfhosting/folie-1-homeserver.en.svg" alt="Slide What do we need? Requirements. Home server, e.g.: Dell Wyse 5070, 8 GB RAM, 2 TB SSD 9-year-old quad-core Celeron 1.5 GHz used, €50 (without SSD). Linux, e.g.: Ubuntu Server LTS Install afterwards: docker, git. Power cost example: 6 watts at idle approx. €17 / year (€0.33 per kWh)." >}}Slide from the talk (translated): what the home server needs{{< /diagramm >}}
+
 The OpenCloud core covers files, sharing, spaces and WebDAV. Bigger services run as separate containers next to it. For our example we picked Traefik as a reverse proxy with Let's Encrypt, Collabora as the web office, Apache Tika for full-text search, Keycloak with OpenLDAP for user management and MFA, and Radicale for calendar and contacts.
+
+{{< diagramm src="/images/posts/opencloud-selfhosting/folie-2-dienste.en.svg" alt="Slide What should our cloud be able to do? OpenCloud consists of the core and the services built into it. The large services are not part of the core, they run as separate containers. Table with function, service and whether it was chosen for our example: Files, sharing, spaces, WebDAV: OpenCloud (core) (chosen); Reverse proxy, TLS via Let's Encrypt: Traefik (chosen); Web office: Collabora (chosen); Web office, alternative: Euro Office; Full-text search in files, OCR: Apache Tika (chosen); Search index for large instances: OpenSearch; User directory: OpenLDAP (chosen); Access management, MFA, SSO: Keycloak (chosen); Login via external IdP: Entra ID, Authelia; Calendar and contacts: Radicale (chosen); Virus scanning: ClamAV; Object storage instead of file system: S3, e.g. MinIO; Metrics: Prometheus endpoint." >}}Slide from the talk (translated): core and services, with our choices{{< /diagramm >}}
 
 ## Four lines in /etc/hosts
 
@@ -43,6 +49,8 @@ cp .env.example .env
 
 From here on, `.env` is the central configuration file. Under “Keycloak Shared User Directory” it contains a commented-out `COMPOSE_FILE=…` line that defines which building blocks start. We remove the `#`, start with `docker compose up -d`, accept the self-signed certificates in the browser, Keycloak's first, and log in with `admin`/`admin`. Now the file cloud, web office, MFA, calendar and full-text search are running.
 
+{{< figure src="/images/posts/opencloud-selfhosting/video-3-demo.jpg" width="800" alt="OpenCloud web interface in the personal space with four files, on the right the “Share with people” dialog with Mary Kenneth Keller and the roles “Can view”, “Can view (secure)” and “Can edit”." caption="Live demo: sharing in the OpenCloud web interface (screenshot from the recording, media.ccc.de, CC BY 4.0)" >}}
+
 ## Getting data out of the Docker volume
 
 For now, the files live in an internal Docker volume. One `docker compose down -v` or `docker volume prune`, and everything is gone. We want a regular directory:
@@ -56,9 +64,13 @@ chmod -R 0700 /srv/apps/opencloud-config /srv/apps/opencloud-data
 
 In `.env` we set the paths in `OC_CONFIG_DIR` and `OC_DATA_DIR`. From now on, every uploaded file ends up in that folder on the server.
 
+{{< figure src="/images/posts/opencloud-selfhosting/video-2-datenordner.jpg" width="800" alt="Stage view with the slide “Wie legen wir einen langlebigen Ort für Files fest?” (how do we set up a long-lived place for files) and the commands mkdir, chown and chmod, the speaker at the lectern on the left." caption="A fixed place for the data (screenshot from the recording, media.ccc.de, CC BY 4.0)" >}}
+
 ## Backup without a database
 
 Why are backups so complicated? When we rebuilt OpenCloud, back then as Infinite Scale, we asked ourselves which component caused the most trouble in the PHP clouds. The clear winner was the database. On upload, a file gets split: the metadata, like name and permissions, goes to the office, the database, and the file itself goes to the warehouse on disk. Both have to stay in sync. We call that the split-brain problem. When one side has problems, the file can't be reached anymore, and that's data loss.
+
+{{< diagramm src="/images/posts/opencloud-selfhosting/folie-3-metadaten.en.svg" alt="Slide Metadata on the disk. No DB for long-term persistence of data. Metadata simply lives on the disk. Advantages: Massive gain in reliability. No database maintenance for admins. Scales with your storage. Single source of truth. Next to it a sketch of a warehouse with shelves full of boxes." >}}Slide from the talk (translated): metadata on disk{{< /diagramm >}}
 
 OpenCloud stores the metadata in the file system's extended attributes (xattrs), right on the file. We stapled the paperwork from the office to the boxes in the warehouse. So the backup only needs `opencloud-data`, `opencloud-config` and the `.env`. OpenCloud rebuilds the search index when needed. The simplest way:
 
@@ -71,6 +83,8 @@ docker compose start
 
 The `-a` matters, otherwise the xattrs and with them the metadata are missing. `rsync -aAXH` is better because it only transfers changes. restic is better still: incremental, deduplicated, encrypted, and therefore fine for an off-site target. On ZFS or btrfs you can take a snapshot first, which takes seconds, and the cloud keeps running. But a snapshot sits on the same disk and doesn't replace a backup. Whatever method you use: you back up OpenCloud at the file level.
 
+{{< diagramm src="/images/posts/opencloud-selfhosting/folie-4-backup.en.svg" alt="Slide What needs to go into the backup? /srv/apps/opencloud-data: Files and metadata, the most important part. /srv/apps/opencloud-config: opencloud.yaml with all generated secrets. /srv/apps/opencloud-compose/.env: Our configuration. The search index may be missing, OpenCloud rebuilds it." >}}Slide from the talk (translated): what goes into the backup{{< /diagramm >}}
+
 ## Updates in three commands
 
 ```bash
@@ -82,6 +96,10 @@ docker compose up -d
 Two variables in `.env` control which version you get. `OC_DOCKER_IMAGE` is the release channel: `opencloudeu/opencloud-rolling` for new features, which we on the team also use privately, or the stable release that comes out twice a year and is meant more for commercial use. `OC_DOCKER_TAG` sets the version. Left empty, you get the version pinned in `docker-compose.yml`.
 
 OpenCloud uses semantic versioning, and that's often misunderstood. A change in the last digit is a bug fix, the middle one brings new features and stays compatible. When the first digit jumps, say from 7 to 8, it's a breaking change and you need to read the release notes. Marketing versions like Windows 10 and 11 work the other way around. So I recommend `OC_DOCKER_TAG=7`, the current major version in August 2026: all updates within 7, but never an automatic jump to 8.
+
+{{< diagramm src="/images/posts/opencloud-selfhosting/folie-5-semver.en.svg" alt="Slide OpenCloud uses semantic versioning, example 7.4.1. 7 MAJOR: Incompatible change. Not backward compatible. The configuration has to be touched. 4 MINOR: New features. Backward compatible. Something is added, all existing things keep working. 1 PATCH: Bug fixes. Backward compatible patch for a bug, no new features. Major upgrade: check the release notes to see whether action is needed. Counter-intuitive: with marketing versioning, the first digit usually signals new features." >}}Slide from the talk (translated): semantic versioning{{< /diagramm >}}
+
+{{< diagramm src="/images/posts/opencloud-selfhosting/folie-6-version.en.svg" alt="Slide Recommended: pin to the major version, e.g. “7”. In /srv/apps/opencloud-compose/.env: OC_DOCKER_IMAGE=opencloudeu/opencloud-rolling and OC_DOCKER_TAG=7. Table of OC_DOCKER_TAG and what we get: 7: all 7.x.x, never a jump to 8; 7.4: only patches within 7.4; 7.4.0: exactly this version, nothing moves; empty: the version from docker-compose.yml, changes with git pull; latest: also jumps across major boundaries. Unsuitable for production." >}}Slide from the talk (translated): pinning to the major version{{< /diagramm >}}
 
 ## Turning off the password requirement
 

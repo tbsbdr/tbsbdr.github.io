@@ -5,7 +5,7 @@ kicker: "Vortrag · CS3 2022"
 description: "Wie bedient jemand ohne Maus eine Dateicloud, und was hört jemand, der nichts sieht? An ownCloud Web zeige ich, warum ein sichtbarer Fokus, ein Link „Skip to main“, Landmarks, Überschriften und echte HTML-Elemente den Unterschied machen. Barrierefreiheit betrifft nicht nur wenige, denn digitale Barrieren entstehen oft aus der Situation. Mein Vortrag auf der CS3 2022 zum Nachlesen."
 teaser: "Sichtbarer Fokus, „Skip to main“, Landmarks und echte HTML-Listen: wie Menschen ohne Maus oder ohne Sehvermögen ownCloud Web bedienen."
 themen: [Vortrag, a11y, UX]
-image: images/posts/barrierefreiheit-screenreader.svg
+image: images/posts/barrierefreiheit-screenreader/barrierefreiheit-screenreader-titel.jpg
 slug: barrierefreiheit-screenreader
 ---
 
@@ -20,12 +20,16 @@ Das erste Beispiel ist ein Nutzer mit motorischer Einschränkung. Er kann keine 
 
 Beim Öffnen von ownCloud Web steht der Fokus oben links. Er drückt Tab und wandert durch die Elemente der oberen Leiste, bis er beim Ordner „Documents“ ist. Enter öffnet ihn. Danach springt der Fokus wieder nach oben links, und dort erscheint ein Link „Skip to main“. Er ist nur sichtbar, wenn man mit der Tastatur arbeitet, und springt direkt zur Dateiliste. So muss er sich nicht noch einmal durch die obere Leiste und die Seitenleiste tabben. In der Liste wählt er das Dokument, fügt Marie Curie als Empfängerin hinzu, gibt ihr Bearbeitungsrechte und teilt.
 
+{{< figure src="/images/posts/barrierefreiheit-screenreader/video-1-skip-to-main.jpg" width="800" alt="Folie mit Stephen Hawking und dem Hinweis „No mouse“, daneben ownCloud Web im dunklen Modus. Oben links ist der Link „Skip to main“ eingeblendet, darunter die Taste „tab“." caption="Mit Tab erscheint oben links „Skip to main“ (Screenshot aus der Aufzeichnung, CERN)" >}}
+
 Daraus folgen vier Punkte:
 
 - Die Bedienung mit der Tastatur ist linear. Anders als mit der Maus kommt man nicht wahlfrei an jede Stelle.
 - Die erwartete Reihenfolge geht von links nach rechts und von oben nach unten, zumindest in westlichen Kulturen, wie in einem Buch.
 - Der Fokus muss immer gut sichtbar sein. Ohne ihn verliert man komplett die Orientierung.
 - Gute Tastaturbedienung verbessert die Usability für alle. Ein Formular, in dem Tab nicht zum nächsten Feld führt, oder ein Dialog, der sich nicht mit Escape schließen lässt, macht jeden Power-User verrückt.
+
+{{< diagramm src="/images/posts/barrierefreiheit-screenreader/folie-1-tastatur.svg" alt="Folie „Learnings: Tastaturbedienung“. Linear: Die Bedienung nur mit der Tastatur ist linear. Reihenfolge: links nach rechts, oben nach unten, in westlichen Kulturen. Fokus: Wer mit der Tastatur arbeitet, braucht einen gut sichtbaren Fokus. UX-Gewinn: Tastaturbedienung verbessert auch die allgemeine UX enorm." >}}Folie aus dem Vortrag: was für die Tastaturbedienung zählt.{{< /diagramm >}}
 
 ## Lesebrille und Sonne
 
@@ -43,9 +47,13 @@ Die Ansage im Einzelnen:
 - „Main navigation“ ist der Name der Navigation.
 - „navigation“ kommt vom HTML-Element `nav`, einer sogenannten Landmark.
 
+{{< diagramm src="/images/posts/barrierefreiheit-screenreader/folie-2-ansage-menue.svg" alt="Folie „Beispiel: blinder Nutzer“. Der Screenreader sagt beim App-Switcher: „Application Switcher, collapsed, button, Main navigation, navigation“. Erklärung der Teile: Application Switcher kommt aus einem aria-label, einem zusätzlichen Text, der das Icon beschreibt. collapsed ist der aktuelle Zustand. button ist die Rolle des Elements button. Main navigation ist der Name der Navigation, ebenfalls ein aria-label. navigation kommt vom Element nav, das als Landmark erkannt wird." >}}Folie aus dem Vortrag: was der Screenreader beim App-Switcher sagt und woher jeder Teil kommt.{{< /diagramm >}}
+
 ## Landmarks und Überschriften
 
 Landmarks wie `header`, `nav`, `main`, `aside` und `footer` gliedern die Oberfläche in ihre Hauptbereiche. Screenreader-Nutzer können direkt zu einer Landmark springen, statt sich vom Anfang durch alles hindurchzutabben. In VoiceOver auf dem Mac öffnet Ctrl + Option + U den Rotor, dort gibt es eine Liste aller Landmarks der Seite.
+
+{{< diagramm src="/images/posts/barrierefreiheit-screenreader/folie-3-landmarks.svg" alt="Folie „Struktur: Landmarks“. Schema der Oberfläche von ownCloud Web: oben header mit einer nav darin, darunter links nav, in der Mitte main, rechts aside, unten footer." >}}Folie aus dem Vortrag: die Landmarks von ownCloud Web.{{< /diagramm >}}
 
 Dasselbe gilt für Überschriften. In ownCloud Web gibt es eine H1 „All files“ und darin eine H2 „Details“. Die Zahlen davor in der Rotor-Liste stehen für die Ebene der Überschrift. Das funktioniert nur, wenn Überschriften und ihre Hierarchie sauber umgesetzt sind. Ein gutes Beispiel ist Wikipedia: Dort springt man als Screenreader-Nutzer über die Überschriftenliste direkt zum gesuchten Abschnitt.
 
@@ -54,6 +62,8 @@ Dasselbe gilt für Überschriften. In ownCloud Web gibt es eine H1 „All files�
 Weiter links in der Navigation hört der Nutzer: „current page, visited, link, All files, list 6 items“. Dass dieser Eintrag die aktuelle Seite ist, sehen Sehende an der blauen Hinterlegung. Blinde erfahren es über das Attribut `aria-current`. „visited“ heißt, dass der Link schon einmal angeklickt wurde, „link“ ist die Rolle, „All files“ der Linktext.
 
 Der letzte Teil ist für Blinde besonders nützlich: Die Liste hat 6 Einträge. Das sagt der Screenreader nur, weil die Navigation eine echte ungeordnete Liste mit `ul` ist. Aus einer Ansammlung von `span`s oder `div`s könnte er die Anzahl nicht ablesen.
+
+{{< diagramm src="/images/posts/barrierefreiheit-screenreader/folie-4-ansage-liste.svg" alt="Folie „Beispiel: blinder Nutzer“. Links die Navigation von ownCloud Web mit 6 Einträgen: All files (aktiv), Shared with me, Shared with others, Shared via link, Spaces, Deleted files. Der Screenreader sagt: „current page, visited, link, All files, list 6 items“. current page kommt von aria-current und zeigt das aktuelle Element. visited kommt von a:visited, der Link wurde schon angeklickt. link ist die Rolle des Elements a. All files ist der Linktext. list 6 items ist die Anzahl der Einträge der ungeordneten Liste ul." >}}Folie aus dem Vortrag: die Ansage in der Navigation, Teil für Teil.{{< /diagramm >}}
 
 Meine Punkte für Screenreader:
 
@@ -69,11 +79,15 @@ Mit Barrierefreiheit befassen wir uns, weil wir müssen: Die rechtlichen Vorgabe
 
 Blinde Menschen machen nach Zahlen der WHO weltweit etwa 0,5 Prozent aus. In Barrierefreiheit haben wir rund 25 Prozent unseres Aufwands gesteckt. Daraus entsteht oft der Satz: Das betrifft nur wenige, der Aufwand lohnt sich nicht.
 
+{{< diagramm src="/images/posts/barrierefreiheit-screenreader/folie-5-aufwand.svg" alt="Folie „Aufwand und Wirtschaftlichkeit“ mit 2 Tortendiagrammen. Links der Anteil blinder Menschen weltweit nach WHO: 0,5 Prozent Blinde, 99,5 Prozent Sehende. Rechts der Aufwand für die Umsetzung der Barrierefreiheit in ownCloud Web: 25 Prozent Barrierefreiheit, 75 Prozent übriger Aufwand." >}}Folie aus dem Vortrag: 0,5 Prozent Blinde, 25 Prozent Aufwand.{{< /diagramm >}}
+
 Dem widerspreche ich entschieden, die 0,5 Prozent führen in die Irre. Wir alle stoßen auf digitale Barrieren, es hängt nur von der Situation ab. Wer gerade Eltern geworden ist, bedient die Oberfläche vielleicht nur mit der Tastatur, weil auf dem anderen Arm das Baby liegt. Das entspricht dem Erfolgskriterium 2.1.1 der WCAG: Alle Funktionen müssen per Tastatur bedienbar sein. Oder man ist extrem müde und dankbar für einfache, verständliche Sprache. Dafür hat das W3C eigene Empfehlungen für Menschen mit kognitiven Einschränkungen.
 
 ## Checkliste statt Last
 
 Was ich mir wünsche: Barrierefreiheit nicht als Last fürchten, sondern als gute Checkliste sehen, um die Usability für alle zu verbessern. Barrierefreiheit und Usability haben eine große Schnittmenge. Aus den Web Content Accessibility Guidelines (WCAG 2.1) kann man sich Punkte herauspicken, die allen helfen: Kontraste, Schriftgrößen, Tastaturbedienung, einheitliche Navigation, ausreichend große Klickflächen und Formulare. Die konzeptionelle Arbeit ist damit erledigt, für diesen ersten Schritt braucht man keine Usability-Tests.
+
+{{< diagramm src="/images/posts/barrierefreiheit-screenreader/folie-6-schnittmenge.svg" alt="Folie „Gemeinsame Schnittmenge“: Venn-Diagramm aus Barrierefreiheit und Usability mit großer Überschneidung. Daneben: Barrierefreiheit umsetzen, um die Usability zu verbessern! Aus den WCAG 2.1 herauspicken, zum Beispiel Kontraste, Schriftgrößen, Tastaturbedienung, einheitliche Navigation, Zielflächen für Zeigereingaben, Formulare und so weiter." >}}Folie aus dem Vortrag: Barrierefreiheit und Usability überschneiden sich stark.{{< /diagramm >}}
 
 Für einen Schnellstart:
 
@@ -85,6 +99,8 @@ Für einen Schnellstart:
 ## Eigene Tastenkürzel?
 
 Naheliegend wäre, eigene Tastenkürzel einzubauen, etwa um direkt ins Hauptmenü zu springen. Da ist Vorsicht angebracht, weil man leicht Kürzel des Betriebssystems oder des Screenreaders überschreibt. Besser hält man sich an die Standards, also an die Navigation über Überschriften und die Struktur der Seite.
+
+{{< figure src="/images/posts/barrierefreiheit-screenreader/video-2-tobias.jpg" width="800" alt="Tobias Baader mit Headset und ownCloud-Pullover in der Fragerunde per Videokonferenz." caption="In der Fragerunde (Screenshot aus der Aufzeichnung, CERN)" >}}
 
 Diesen Vortrag habe ich auch gehalten, in einer längeren Fassung zusammen mit Benedikt Kulmann auf der ownCloud Conference 2021: [5 Learnings aus der Barrierefreiheit in ownCloud Web](/barrierefreiheit-lehren/).
 

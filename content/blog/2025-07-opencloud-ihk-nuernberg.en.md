@@ -25,6 +25,8 @@ OpenCloud is a file cloud with four promises:
 - One truth: one current version, without duplicates or version chaos.
 - Protection against loss: the copy in the cloud protects you when your computer fails.
 
+{{< diagramm src="/images/posts/opencloud-ihk-nuernberg/folie-1-filesharing.en.svg" alt="File sharing with OpenCloud. Available everywhere: Access your files, whether in the office, on the road or working from home. Real-time editing: Easily share documents and edit them in real time, right in the browser. One truth: One current source of truth, without duplicates or version chaos. Protection against loss: Backup in the cloud protects against loss and failure of your computer." >}}Slide from the talk: The four promises of a file cloud{{< /diagramm >}}
+
 OpenCloud is made for everyone who wants to be digitally self-determined: free software, service and support from OpenCloud GmbH and partners, simple for users and admins, fast, written in Go, scalable, cloud-native and secure by design.
 
 ## The codebase
@@ -37,6 +39,8 @@ Do we need another file cloud? Yes, because the operating costs of the old archi
 
 Simplicity has two sides: for users it means easy to use, for admins easy to run.
 
+{{< diagramm src="/images/posts/opencloud-ihk-nuernberg/folie-2-komplexitaet.en.svg" alt="Reduce complexity! OpenCloud's design goal is to make running your own cloud as simple as possible, true to the motto “Simple Scales, Complex Fails”. The road from tenant to owner is easier than Big Tech wants us to believe. The key: reduce complexity! Two perspectives, one goal: simplicity: For users: “Easy to use”; For admins: “Easy to run”." >}}Slide from the talk: Reduce complexity, for users and admins{{< /diagramm >}}
+
 ## Shares, links and search
 
 Roles like “Editor” or “Viewer” bundle permissions for sharing, and every organization can adapt them to its needs. Shares can expire, say after 2 weeks. Each file can have several public links with a password and an expiration date. Admins set password rules, a generator creates matching passwords, and a configurable list blocks passwords like “Password123!”.
@@ -47,11 +51,15 @@ The web interface updates itself via server-sent events: when someone renames a 
 
 With classic shares, Alan shares the folder “Project” with Mary. When Alan leaves the organization, his files are deleted and Mary loses access to the project. That can mean data loss, it drains Alan's personal quota and creates support tickets to transfer ownership. With more people, you get spaghetti shares.
 
+{{< diagramm src="/images/posts/opencloud-ihk-nuernberg/folie-3-klassische-freigaben.en.svg" alt="The problem of classic sharing. Alan shares the folder “Project” with Mary. Alan is leaving the organization, his files will be deleted. Mary can no longer access the project. Can lead to data loss; Quota: personal quota is drained by the project; Creates support tickets to transfer the ownership (occ files:transfer-ownership); Spaghetti shares: chaos in “Shared with me” and “Shared with others”." >}}Slide from the talk: The problem of classic sharing{{< /diagramm >}}
+
 Spaces turn this around. They belong to the organization, can be managed by several people and have their own quota.
 
 ## Metadata without a database
 
 From 10 years of experience with PHP file clouds, we knew which component causes the most support cases: file storage with a database. On upload, metadata like name, path, shares, modification time and size go into the database, and the actual content onto the storage. The two always have to match, otherwise you risk data loss. That's the split-brain problem.
+
+{{< diagramm src="/images/posts/opencloud-ihk-nuernberg/folie-4-getrennte-speicherung.en.svg" alt="Unreliable: file storage with databases. Problem: separate storage: After the upload, metadata and the file blob are stored separately. Metadata → Database, Blob → Storage. Split-Brain-Problem: Database and storage must always be consistent, otherwise there is a risk of data loss! File Metadata: Filename Mountains.jpg, Path /photos/, Shared with Alan, Mary, mtime 179430, size 30424. Sketch: database and storage with a question mark between them." >}}Slide from the talk: Metadata and file stored apart, the split-brain problem{{< /diagramm >}}
 
 OpenCloud stores the metadata on the storage. The system becomes much more reliable, nobody needs database knowledge anymore, it scales with the storage, and there's a single source of truth.
 
@@ -59,9 +67,13 @@ OpenCloud stores the metadata on the storage. The system becomes much more relia
 
 With the file observer, OpenCloud watches the file system for changes in real time, via inotify, a Linux kernel system call. That's efficient because it reacts to events instead of polling the file system regularly. For businesses, this opens up many use cases: migration, file-native backup and snapshots, a network drive, business applications, automation, and direct access from scanners, microscopes or copiers.
 
+{{< diagramm src="/images/posts/opencloud-ihk-nuernberg/folie-5-file-observer.en.svg" alt="A single source of truth with the File Observer. File Observer: monitoring the file system: OpenCloud monitors the file system for changes in real time. Implemented via inotify, a kernel system call Very efficient because it is event-based, unlike periodic polling, which would have to query the file system regularly One source of truth – many use cases: Migration, File-native backup / snapshots, Network drive, Apps / line-of-business applications, Automation, Device access from scanners, microscopes, copiers etc.." >}}Slide from the talk: File observer and use cases{{< /diagramm >}}
+
 ## Releases and getting started
 
 There are two release types. The production release comes out every 6 months, includes all features of the previous rolling releases, has passed full quality assurance, is commercially supported and can get long-term support. The rolling release comes out every 3 weeks with the newest features, is automatically tested and has no commercial support.
+
+{{< diagramm src="/images/posts/opencloud-ihk-nuernberg/folie-6-releases.en.svg" alt="2 release types. Production Release: Every 6 months; All features from the previous rolling releases; Has passed the comprehensive quality assurance process; Commercially supported; LTS available. Rolling Release: Every 3 weeks; Latest greatest features; Good stability, “only” automated tested; No commercial support or services." >}}Slide from the talk: Production release and rolling release{{< /diagramm >}}
 
 You can try OpenCloud at demo.opencloud.eu, with one curl command on bare metal or with Docker Compose. Docs, Helm charts, chat and roadmap are public.
 

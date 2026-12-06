@@ -35,9 +35,13 @@ Was die neue Architektur unterscheidet:
 - Einfachheit: keine Datenbank statt relationaler Datenbanken.
 - Ausfallsicherheit: eine Quelle der Wahrheit statt Split-Brain.
 
+{{< diagramm src="/images/posts/opencloud-slac-berlin/folie-1-architektur.svg" alt="Merkmale der neuen Architektur bei OpenCloud. Vergleich PHP und monolithisch / Neu: Go und modular: Zugriffskontrolle: Einzelrechte / Rollen; Sicherheit: Gemeinsamer Prozess / Multi-Prozess-Architektur; Stabilität: Monolithisch / Microservices; Performance: Interpretierte Sprache, z. B. PHP / Kompilierte Sprache: Go; KISS: Relationale Datenbanken / Keine Datenbank; Ausfallsicherheit: Split-Brain / Eine Quelle der Wahrheit." >}}Folie aus dem Vortrag: PHP und monolithisch gegen Go und modular{{< /diagramm >}}
+
 ## Simple Scales, Complex Fails
 
 Noch eine Dateicloud? Ja, weil die Betriebskosten der alten Architektur mit der Last nicht linear wachsen, sondern immer steiler. Wie wird aus der Kurve eine Gerade? Mit „Simple Scales, Complex Fails“: Das Designziel von OpenCloud ist, den souveränen Betrieb so einfach wie möglich zu machen. Für Nutzer soll es einfach funktionieren, für Admins einfach zu betreiben sein.
+
+{{< diagramm src="/images/posts/opencloud-slac-berlin/folie-2-betriebskosten.svg" alt="Noch eine Dateicloud? Ja! Weil … Diagramm: Gesamtbetriebskosten über der Last. Bei der alten Architektur steigen die Kosten mit der Last immer steiler, bei OpenCloud fast gerade. Architekturprinzip: Wie wird aus der Kurve eine Gerade?" >}}Folie aus dem Vortrag: Betriebskosten über der Last, alte Architektur gegen OpenCloud{{< /diagramm >}}
 
 ## Rollen, Links, Suche, Web-Office
 
@@ -49,13 +53,21 @@ Die Oberfläche aktualisiert sich per Server-Sent Events von selbst, wenn andere
 
 Alan teilt den Ordner „Project“ mit Mary und verlässt dann die Organisation. Seine Dateien werden gelöscht, Mary kommt nicht mehr an das Projekt. Das kann Datenverlust bedeuten, das Projekt zehrt an Alans persönlicher Quota, und die Übertragung des Besitzes wird zum Support-Ticket. Mit mehr Leuten entstehen Spaghetti-Shares und Chaos in „Shared with me“.
 
+{{< diagramm src="/images/posts/opencloud-slac-berlin/folie-3-klassische-freigaben.svg" alt="Das Problem klassischer Freigaben. Alan teilt den Ordner „Project“ mit Mary. Alan verlässt die Organisation, seine Dateien werden gelöscht. Mary kommt nicht mehr an das Projekt. Kann zu Datenverlust führen; Quota: Das Projekt zehrt an der persönlichen Quota; Erzeugt Support-Tickets, um den Besitz zu übertragen (occ files:transfer-ownership); Spaghetti-Shares: Chaos in „Mit mir geteilt“ und „Mit anderen geteilt“." >}}Folie aus dem Vortrag: das Problem klassischer Freigaben{{< /diagramm >}}
+
 Spaces gehören der Organisation, können von mehreren Leuten verwaltet werden und haben eine eigene Quota.
+
+{{< diagramm src="/images/posts/opencloud-slac-berlin/folie-4-spaces.svg" alt="Dateiverwaltung, richtig gemacht: Spaces. 1. Spaces gehören der Organisation. 2. Ein Space kann von mehreren Leuten verwaltet werden. 3. Spaces haben eine eigene Quota. Skizze: persönliche Ordner durchgestrichen, daneben Spaces mit vier Projektordnern, jeder mit einer oder mehreren Personen, Kronen markieren die Verwalter." >}}Folie aus dem Vortrag: Spaces statt persönlicher Ordner{{< /diagramm >}}
 
 ## Metadaten auf dem Storage
 
 Aus 10 Jahren Erfahrung mit PHP-Dateiclouds wussten wir, welche Komponente die meisten Supportfälle verursacht: Dateispeicher mit Datenbank. Beim Upload werden die Metadaten in der Datenbank und der Datei-Blob im Storage getrennt abgelegt. Beides muss immer übereinstimmen, sonst droht Datenverlust, das Split-Brain-Problem.
 
+{{< diagramm src="/images/posts/opencloud-slac-berlin/folie-5-split-brain.svg" alt="Unzuverlässig: File-Storage mit Datenbanken. Problem: Getrennte Speicherung: Beim Upload werden Metadaten und der File-Blob getrennt gespeichert. Metadaten → Datenbank, Blob → Storage. Split-Brain-Problem: Datenbank und Storage müssen immer konsistent sein, da sonst Datenverlust droht! Datei-Metadaten: Dateiname Mountains.jpg, Pfad /photos/, Geteilt mit Alan, Mary, mtime 179430, Größe 30424. Skizze: Datenbank und Storage, dazwischen ein Fragezeichen." >}}Folie aus dem Vortrag: Metadaten und Datei getrennt, das Split-Brain-Problem{{< /diagramm >}}
+
 Unsere Lösung: Die Metadaten liegen auf dem Storage. Das System gewinnt massiv an Zuverlässigkeit, niemand braucht mehr Datenbankwissen, es skaliert mit dem Storage, und es gibt eine Quelle der Wahrheit.
+
+{{< diagramm src="/images/posts/opencloud-slac-berlin/folie-6-metadaten-storage.svg" alt="Lösung: Metadaten auf dem Storage speichern. System gewinnt massiv an Zuverlässigkeit; Kein Datenbankwissen mehr notwendig; System skaliert mit dem Storage; Eine Quelle der Wahrheit. Skizze: Kisten im Lager, an jede ist ein Zettel mit den Metadaten geheftet." >}}Folie aus dem Vortrag: die Metadaten liegen auf dem Storage{{< /diagramm >}}
 
 ## File Observer und Erweiterungen
 

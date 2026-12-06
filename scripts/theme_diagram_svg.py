@@ -28,8 +28,10 @@ COLOR_MAP = {
     "#5b8def": "#1f4fb5",  # Blau
     "#f2b56b": "#8a4f00",  # Orange
     "#f08a8a": "#a32626",  # Rot
+    "#7fd67f": "#2b6e2b",  # Grün
+    "#9b8cff": "#5a42c8",  # Violett
 }
-TEXT_COLORS = ["#4c5566", "#1f2733", "#05584a", "#1f4fb5", "#8a4f00", "#a32626"]
+TEXT_COLORS = ["#4c5566", "#1f2733", "#05584a", "#1f4fb5", "#8a4f00", "#a32626", "#2b6e2b", "#5a42c8"]
 HEX = re.compile(r"#[0-9a-fA-F]{6}\b")
 ATTR = re.compile(r'\b(fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"')
 

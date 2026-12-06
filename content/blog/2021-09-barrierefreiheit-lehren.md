@@ -9,7 +9,7 @@ image: images/posts/barrierefreiheit-lehren.svg
 slug: barrierefreiheit-lehren
 ---
 
-> **Vortrag:** „4 Lessons learned from implementing accessibility“, ownCloud Conference 2021, online, 27. September 2021, 40 Minuten, Englisch, mit Benedikt Kulmann. [Video auf YouTube](https://www.youtube.com/watch?v=fv2fN2GBpm4)
+> **Vortrag:** „4 Lessons learned from implementing accessibility“, ownCloud Conference 2021, online, 27. September 2021, 40 Minuten, Englisch, mit Benedikt Kulmann. [Video auf YouTube](https://www.youtube.com/watch?v=fv2fN2GBpm4) · [Folien](https://cloud.owncloud.com/s/Z4jM6raDcc3Rdxs)
 {.vortrag}
 
 Damals bei ownCloud haben wir eine neue Weboberfläche gebaut, ownCloud Web, als Nachfolger der klassischen Oberfläche. Sie sollte für alle nutzbar sein, auch für Menschen, die schlecht oder gar nicht sehen oder keine Maus bedienen können. Unsere Erfahrungen damit haben Benedikt Kulmann und ich, beide im Web-Team, auf der ownCloud Conference 2021 vorgestellt: warum wir uns mit Barrierefreiheit befassen und was wir konkret geändert haben.
@@ -26,11 +26,15 @@ Bei der Umsetzung trafen wir auf zwei Lager, die man auch in jedem Chatroom zum 
 
 Die Einwände, die ich am häufigsten gehört habe: Es rechne sich nicht, weil es viel Aufwand für wenige Menschen sei. Es mache das Design hässlich. Und motiviert sei niemand, weil es nur das Gesetz vorschreibe.
 
+{{< diagramm src="/images/posts/barrierefreiheit-lehren/folie-1-einwaende.svg" alt="Folie: Einwände gegen Barrierefreiheit. Unwirtschaftlich: schlechtes Kosten-Nutzen-Verhältnis, hoher Entwicklungsaufwand, wenig Umsatz, betrifft nur wenige. Hässlich: macht das Design hässlich, Kontraste, keine kleinen Schriften, keine schönen Farben. Keine Motivation: vom Gesetz verordnet, „Ich will Raumschiffe bauen, keine Rollstuhlrampen“." >}}Folie aus dem Vortrag: die häufigsten Einwände gegen Barrierefreiheit.{{< /diagramm >}}
+
 Andere Pflichten lösten weniger Widerstand aus. Um 2010 kamen die mobilen Websites, plötzlich brauchte man ein zweites Frontend. Ab etwa 2018 wurde HTTPS zum Standard, getrieben von DSGVO, Google und den Browsern. Beides war Mehraufwand, ebenso jedes Software-Update, und kaum jemand hat sich innerlich dagegen gewehrt. Meine Vermutung: Bei Behinderung denken die meisten an das Rollstuhl-Piktogramm, an einen persönlichen Gesundheitszustand. Daraus folgt: Das betrifft mich nicht.
 
 ## Behinderung als Situation
 
 Dem widerspreche ich. Im Sinne der Barrierefreiheit hängt Behinderung von der Situation ab, in der man gerade digitale Medien nutzt. Wer gerade Eltern geworden ist, ist oft extrem müde und bedient den Laptop mit einer Hand, weil auf dem anderen Arm das Baby liegt. Das passt genau zu den Anforderungen der Barrierefreiheit. Andere Beispiele sind eine Fahrt im Auto oder Sonne, die aufs Display scheint, sodass schwache Kontraste nicht mehr lesbar sind.
+
+{{< diagramm src="/images/posts/barrierefreiheit-lehren/folie-2-behinderung.svg" alt="Folie mit 2 Kreisen: Behinderung ist ungleich persönlicher Gesundheitszustand. Behinderung ist gleich deine jeweilige Situation." >}}Folie aus dem Vortrag: Behinderung hängt von der Situation ab.{{< /diagramm >}}
 
 Mein Vorschlag für einen Schnellstart:
 
@@ -45,11 +49,15 @@ Anfang 2021 setzten wir uns das Ziel, die Web Content Accessibility Guidelines (
 
 Im Bericht standen 89 Prozent der Kriterien als erfüllt. Für ein Zertifikat braucht man 100 Prozent. Der zweite Versuch stand zum Zeitpunkt des Vortrags noch aus, weil andere Prioritäten dazwischenkamen. Unser Rat daraus: Nicht alles auf einmal versuchen, sondern mit den leichten Punkten anfangen und das Thema dabei kennenlernen. Die folgenden Punkte zeigen jeweils den Stand vom Jahresanfang und den vom September 2021.
 
+{{< diagramm src="/images/posts/barrierefreiheit-lehren/folie-3-vorgehen.svg" alt="Folie „Was wir gemacht haben“ mit 10 Schritten: 1. Ziel WCAG 2.1 AA / BITV 2.0. 2. Beratung durch einen Accessibility-Experten, daraus GitHub-Issues. 3. Viele Issues behoben. 4. Agentur für die Zertifizierung (BITV-2.0-Test) kontaktiert. 5. Arbeitssitzung mit der Agentur, To-do-Liste. 6. Viele Issues behoben. 7. Zweite Arbeitssitzung, nächste To-do-Liste. 8. Issues aus 5 und 7 behoben. 9. Zertifizierungsversuch: 89 Prozent erfüllt, GitHub-Issues mit den restlichen Verstößen. 10. Zweiter Versuch steht noch aus." >}}Folie aus dem Vortrag: unser Weg zur Zertifizierung in 10 Schritten.{{< /diagramm >}}
+
 ## Eindeutige Seitentitel
 
 In einer Testversion von Januar 2021 trugen alle Tabs von ownCloud Web denselben Titel. Wer den Ordner „Marketing“, den Papierkorb und die mit ihm geteilten Dateien in drei Tabs öffnete, konnte sie nicht unterscheiden. Das trifft nicht nur Menschen mit Screenreader, sondern alle, die viele Tabs offen haben, und manche haben 40.
 
 Die Lösung war ein festes Schema: aktives Element, Seite, Marke, also etwa „Marketing - All files - ownCloud“. Die Marke kommt aus dem Theming. Technisch war das einfach, weil jede App im Erweiterungssystem einen Titel für die H1 angeben muss. Ein Watcher auf die Route setzt bei jedem Wechsel den Dokumenttitel, geschätzt 30 bis 40 Zeilen Code.
+
+{{< diagramm src="/images/posts/barrierefreiheit-lehren/folie-4-seitentitel.svg" alt="Folie „Eindeutige Seitentitel“. Lösung: Seitentitel eindeutig machen, ein Format festlegen und konsequent einhalten: aktives Element, Seite, Marke. Darunter eine Browser-Tableiste mit „Marketing - All files - ownCloud“, „Deleted files - ownCloud“, zwei Google-Suchen und „Files shared with me - ownCloud“. Dazu Vue-Code: ein Watcher auf $route ruft bei jedem Wechsel announceRouteChange auf und setzt document.title = this.extractPageTitleFromRoute(to)." >}}Folie aus dem Vortrag: Schema für Seitentitel und der Watcher, der sie setzt.{{< /diagramm >}}
 
 ## Hinweise unter dem Formularfeld
 
@@ -69,11 +77,15 @@ Eigentlich sollte sich die ganze Anwendung nur mit der Tastatur bedienen lassen.
 
 Die Regeln sind überschaubar. Mit Tab erreicht man jedes bedienbare Element, ohne Ausnahme. Der Fokus ist immer gut sichtbar, bei uns als blaue Umrandung, die das Designsystem für alle Komponenten mitbringt. Wer eine Erweiterung für ownCloud Web schreibt, muss sich darum nicht kümmern. Escape bricht ab, Enter und Leertaste lösen aus, Pfeiltasten in Listen sind ein Bonus.
 
+{{< diagramm src="/images/posts/barrierefreiheit-lehren/folie-5-tastatur.svg" alt="Folie „Bessere Tastaturbedienung“. Sicherstellen: Tab für den Fokus-Durchlauf, jedes interaktive Element erreichbar; einheitlicher Fokus-Stil; Escape zum Abbrechen; Enter und Leertaste zum Auslösen; Pfeiltasten in Listen. Daneben Beispiele: ein Button „primary“ mit deutlich umrandetem Fokus und ein fokussierter Icon-Button mit Tooltip „Open sidebar to view details“." >}}Folie aus dem Vortrag: was die Tastaturbedienung können muss.{{< /diagramm >}}
+
 Auch hier hilft HTML. Am als Button gestalteten `span` funktioniert oft nur der Klick-Handler, fokussierbar wird er erst mit einem `tabindex`. Ein echter `button` bringt Tastatur und Fokus von selbst mit.
 
 ## Kontrast 4,5 zu 1
 
 Schwerer umzusetzen als die anderen vier ist der fünfte Punkt. Das Kontrastverhältnis vergleicht die Helligkeit von Vorder- und Hintergrund, von 1:1 bei gleichen Farben bis 21:1 bei Schwarz auf Weiß. Ein Grün auf Blau etwa sieht unterscheidbar aus, erreicht aber nur 1,12:1 und ist kaum lesbar. Die WCAG verlangen mindestens 4,5:1 für Text und 3:1 für Bedienelemente gegenüber ihrem Hintergrund. Die Primärfarbe unseres Designsystems kam auf 4,68:1 gegen Weiß.
+
+{{< diagramm src="/images/posts/barrierefreiheit-lehren/folie-6-kontrast.svg" alt="Folie „Farbkontraste“. Anforderungen: mindestens 3 zu 1 zwischen bedienbaren oder Nicht-Text-Elementen, mindestens 4,5 zu 1 für Text gegenüber dem Hintergrund. Beispiel aus dem WebAIM-Kontrastprüfer: Kontrastverhältnis 4,68 zu 1. Normaler Text: WCAG AA bestanden, AAA nicht bestanden. Großer Text: AA und AAA bestanden. Daneben zwei Buttons „primary“ in der Primärfarbe, umrandet und gefüllt." >}}Folie aus dem Vortrag: Mindestkontraste nach WCAG, geprüft an unserer Primärfarbe.{{< /diagramm >}}
 
 Schlechte Kontraste treffen Menschen, die bestimmte Farben schlecht sehen, aber auch alle mit dem Laptop auf dem Schoß in der Sonne. Selbst im ruhigen Büro schonen gute Kontraste die Augen.
 
