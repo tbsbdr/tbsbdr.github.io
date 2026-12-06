@@ -32,7 +32,7 @@ enableRobotsTXT = true
       weight = 1
     [[languages.de.menus.main]]
       identifier = 'vortraege'
-      name = 'Vorträge'
+      name = 'Talks'
       pageRef = '/vortraege'
       weight = 2
     [[languages.de.menus.main]]
