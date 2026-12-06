@@ -1,3 +1,16 @@
+// Schwebender Nach-oben-Link: sichtbar ab etwa einer Bildschirmhöhe unter dem Header,
+// weg, sobald der Footer im Bild ist (dort steht „Nach oben“ schon).
+(() => {
+  const b = document.querySelector(".to-top"), h = document.querySelector(".site-header"), f = document.querySelector(".site-footer");
+  if (!b || !h || !f || !("IntersectionObserver" in window)) return;
+  const s = {};
+  const o = new IntersectionObserver((es) => {
+    es.forEach((e) => { s[e.target === h ? "h" : "f"] = e.isIntersecting; });
+    b.hidden = !!(s.h || s.f);
+  }, { rootMargin: "100% 0px 0px 0px" });
+  o.observe(h); o.observe(f);
+})();
+
 // Kompakte Navigation: dieselbe Navigation wie im Header, nur verdichtet. Scrollgekoppelt (keine eigene Animation):
 // Elemente, die bleiben (Name, Menü, Suche), rutschen von ihrer Stelle im Header an ihre Stelle in der Leiste,
 // alles andere blendet aus bzw. ein. In Artikeln mit Inhaltsliste, aktuellem Abschnitt und Lesefortschritt.

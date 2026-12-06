@@ -343,3 +343,14 @@ html { scroll-padding-top: 72px; } /* Sprungziele und Fokus landen nicht unter d
   .card:hover .card__image { opacity: .85; }
   html { scroll-behavior: smooth; }
 }
+
+/* Schwebender Nach-oben-Link */
+.to-top {
+  position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 5;
+  width: 48px; height: 48px; display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border-strong); border-radius: 50%; background: var(--surface); color: var(--text-strong);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+}
+.to-top:hover { background: var(--surface-hover); color: var(--text-strong); }
+.to-top[hidden] { display: none; }
+html { scroll-padding-bottom: 80px; } /* Fokus per Tastatur landet nicht unter dem Link (WCAG 2.4.11) */

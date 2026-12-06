@@ -42,7 +42,6 @@
     {{- end }}
     <div class="cbar__actions">
       {{- with site.GetPage "/suche" }}<a class="cbar__btn" href="{{ .RelPermalink }}" aria-label="{{ i18n "search" }}" title="{{ i18n "search" }}">{{ partial "icon.html" "magnifying-glass" }}</a>{{ end }}
-      <a class="cbar__btn" href="#top" aria-label="{{ i18n "toTop" }}" title="{{ i18n "toTop" }}">{{ partial "icon.html" "arrow-up" }}</a>
     </div>
   </div>
   {{- if ge $h2 3 }}<div class="cbar__progress" aria-hidden="true"></div>{{ end }}

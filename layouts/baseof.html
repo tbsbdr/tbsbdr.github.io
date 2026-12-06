@@ -10,6 +10,8 @@
   {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
+  {{- /* Schwebender Nach-oben-Link (assets/js/compact-nav.js blendet ihn ein). Ohne JavaScript versteckt, der Footer hat denselben Link. */}}
+  <a class="to-top" href="#top" aria-label="{{ i18n "toTop" }}" title="{{ i18n "toTop" }}" hidden>{{ partial "icon.html" (dict "name" "arrow-up" "size" 24) }}</a>
 </div>
 </body>
 </html>
