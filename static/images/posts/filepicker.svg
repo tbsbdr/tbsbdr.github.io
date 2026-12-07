@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Drei App-Fenster nebeneinander, ein Chat, ein Dokument und ein Aufgabenboard. In jedem steckt derselbe türkise Dateiauswahl-Dialog mit einer ausgewählten Datei."><style>.tb-dot{fill:#c3cad4}@media (prefers-color-scheme: dark){.tb-dot{fill:#343d50}[stroke="#0a8a76"]{stroke:#5fd0bc}[stroke="#8a93a3"]{stroke:#4f586a}[stroke="#c27510"]{stroke:#f2b56b}}</style><defs><pattern id="tb-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="tb-dot" cx="2" cy="2" r="1.6"/></pattern></defs><rect x="0" y="0" width="100%" height="100%" fill="url(#tb-dots)"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="90" y="60" width="300" height="280" rx="18" stroke="#8a93a3" stroke-width="6"/>
+<path d="M90 104H390" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="116" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="138" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="160" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<path d="M120 140H240" stroke="#c27510" stroke-width="10"/><path d="M240 168H360" stroke="#c27510" stroke-width="10"/>
+<rect x="120" y="192" width="240" height="124" rx="12" stroke="#0a8a76" stroke-width="6"/>
+<rect x="134" y="210" width="20" height="20" rx="4" stroke="#8a93a3" stroke-width="5"/>
+<path d="M170 220H280" stroke="#8a93a3" stroke-width="10"/>
+<rect x="134" y="244" width="20" height="20" rx="4" stroke="#0a8a76" stroke-width="5"/><path d="M139 254l4 4 7-8" stroke="#0a8a76" stroke-width="5"/>
+<path d="M170 254H310" stroke="#0a8a76" stroke-width="10"/>
+<rect x="134" y="278" width="20" height="20" rx="4" stroke="#8a93a3" stroke-width="5"/>
+<path d="M170 288H240" stroke="#8a93a3" stroke-width="10"/>
+<rect x="450" y="60" width="300" height="280" rx="18" stroke="#8a93a3" stroke-width="6"/>
+<path d="M450 104H750" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="476" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="498" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="520" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<path d="M480 136H720M480 160H670" stroke="#c27510" stroke-width="10"/>
+<rect x="480" y="192" width="240" height="124" rx="12" stroke="#0a8a76" stroke-width="6"/>
+<rect x="494" y="210" width="20" height="20" rx="4" stroke="#8a93a3" stroke-width="5"/>
+<path d="M530 220H640" stroke="#8a93a3" stroke-width="10"/>
+<rect x="494" y="244" width="20" height="20" rx="4" stroke="#0a8a76" stroke-width="5"/><path d="M499 254l4 4 7-8" stroke="#0a8a76" stroke-width="5"/>
+<path d="M530 254H670" stroke="#0a8a76" stroke-width="10"/>
+<rect x="494" y="278" width="20" height="20" rx="4" stroke="#8a93a3" stroke-width="5"/>
+<path d="M530 288H600" stroke="#8a93a3" stroke-width="10"/>
+<rect x="810" y="60" width="300" height="280" rx="18" stroke="#8a93a3" stroke-width="6"/>
+<path d="M810 104H1110" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="836" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="858" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<circle cx="880" cy="82" r="5" stroke="#8a93a3" stroke-width="5"/>
+<rect x="840" y="126" width="72" height="44" rx="8" stroke="#c27510" stroke-width="5"/>
+<rect x="924" y="126" width="72" height="44" rx="8" stroke="#c27510" stroke-width="5"/>
+<rect x="1008" y="126" width="72" height="44" rx="8" stroke="#c27510" stroke-width="5"/>
+<rect x="840" y="192" width="240" height="124" rx="12" stroke="#0a8a76" stroke-width="6"/>
+<rect x="854" y="210" width="20" height="20" rx="4" stroke="#8a93a3" stroke-width="5"/>
+<path d="M890 220H1000" stroke="#8a93a3" stroke-width="10"/>
+<rect x="854" y="244" width="20" height="20" rx="4" stroke="#0a8a76" stroke-width="5"/><path d="M859 254l4 4 7-8" stroke="#0a8a76" stroke-width="5"/>
+<path d="M890 254H1030" stroke="#0a8a76" stroke-width="10"/>
+<rect x="854" y="278" width="20" height="20" rx="4" stroke="#8a93a3" stroke-width="5"/>
+<path d="M890 288H960" stroke="#8a93a3" stroke-width="10"/>
+</g></svg>
