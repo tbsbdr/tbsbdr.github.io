@@ -31,12 +31,18 @@ function dark(){return d.dataset.theme?d.dataset.theme==="dark":m.matches}
 function sync(){var on=dark();document.querySelectorAll(".theme-toggle").forEach(function(b){b.hidden=false;b.setAttribute("aria-pressed",on)});document.querySelectorAll("meta[name=theme-color]").forEach(function(x){x.content=on?"#0d1117":"#ffffff"})}
 document.addEventListener("DOMContentLoaded",sync);m.addEventListener("change",sync);
 document.addEventListener("click",function(e){if(!e.target.closest(".theme-toggle"))return;var next=dark()?"light":"dark";try{if((next==="dark")===m.matches){delete d.dataset.theme;localStorage.removeItem("theme")}else{d.dataset.theme=next;localStorage.setItem("theme",next)}}catch(x){d.dataset.theme=next}sync()})})()</script>
-<link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
+{{- /* Favicon 64 px (scharf im Tab auch auf Retina), favicon.ico für Programme, die nur /favicon.ico abfragen,
+   Apple-Icon 180 px auf Weiß, weil iOS Transparenz schwarz füllt. Quelle: das 512-px-Foto aus der Git-Historie. */}}
+<link rel="icon" type="image/png" sizes="64x64" href="{{ "favicon.png" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="preload" href="{{ "fonts/atkinson-next-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 {{ with resources.Get "js/compact-nav.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
+{{- /* Fährt man über einen internen Link oder tippt ihn an, holt der Browser die Seite schon vorab (nur HTML laden, kein Vorab-Ausführen,
+   damit die Sprachweiche oben nichts in localStorage schreibt, bevor wirklich navigiert wird). Browser ohne Support ignorieren das. */}}
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"selector_matches":"[download], [target=_blank]"}}]},"eagerness":"moderate"}]}</script>
 {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="tbaader.de">{{ end }}
 
 <meta property="og:site_name" content="{{ site.Title }}">

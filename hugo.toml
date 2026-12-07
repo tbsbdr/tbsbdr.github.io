@@ -8,7 +8,6 @@ enableRobotsTXT = true
   author = 'Tobias Baader'
   image = 'images/og-image.png'
   mainSections = ['blog']
-  homePosts = 10
 
   # Kontakt. Leere Werte werden nicht angezeigt.
   github = 'https://github.com/tbsbdr'
@@ -108,3 +107,13 @@ enableRobotsTXT = true
 # Syntax-Highlighting per CSS-Klassen, Farben in static/css/anpassungen.css
 [markup.highlight]
   noClasses = false
+
+# static/images zusätzlich als Assets, damit Hugo aus den Titelfotos WebP in mehreren Breiten rechnen kann
+# (post-teaser.html). Wer eine Mount für assets setzt, muss den Standard-Ordner assets mit angeben.
+[module]
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'static/images'
+    target = 'assets/images'

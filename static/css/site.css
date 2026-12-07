@@ -121,7 +121,6 @@ button.icon-link { padding: 0; border: 0; background: none; font: inherit; curso
 .btn:hover { background: var(--surface-hover); color: var(--text-strong); }
 .btn--primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn--primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
-.more { padding-top: 40px; }
 
 /* Artikel */
 .article { padding-top: 64px; }
