@@ -17,7 +17,9 @@ Der übliche Weg ist eine API-Integration. Die Fachanwendung spricht WebDAV oder
 
 Der Filepicker geht den umgekehrten Weg. Statt OpenCloud in der Fachanwendung nachzubauen, öffnet die Anwendung OpenCloud Web in einem iFrame, etwa in einem Dialog hinter dem Button „Attach from OpenCloud“. Ein Parameter in der Adresse schaltet die Web UI in eine schlanke Fassung: ohne App-Menü, Benachrichtigungen und Papierkorb, dafür unten mit den Buttons „Cancel“, „Share link(s)“ und „Attach as copy“. Was die Person dort auswählt, schickt OpenCloud per `postMessage` an die Anwendung zurück, als Liste von Dateien oder als Liste von Links.
 
-{{< video src="/images/posts/filepicker/messenger.mp4" poster="/images/posts/filepicker/messenger-poster.jpg" >}}Eine Chat-App mit Filepicker: Datei in einem Project Space auswählen, Link mit Passwort anlegen, der Link landet im Raum (Demo-App und Demo-Daten).{{< /video >}}
+{{< video src="/images/posts/filepicker/messenger.mp4" poster="/images/posts/filepicker/messenger-poster.jpg" >}}Eine Chat-App mit Filepicker: dieselbe Datei einmal als Kopie und einmal als Link mit Passwort. Nach einer Änderung in OpenCloud zeigt die Kopie den alten Stand, der Link die aktuelle Version (Demo-App und Demo-Daten).{{< /video >}}
+
+Die beiden Buttons verhalten sich verschieden, sobald sich die Datei ändert. „Attach as copy“ legt eine Kopie in die Anwendung, und die bleibt auf dem Stand vom Moment des Anhängens. Ändert jemand die Datei danach in OpenCloud, arbeitet der Chat mit der alten Fassung weiter, ohne dass es jemand merkt. „Share link(s)“ verweist auf die Datei selbst. Wer den Link öffnet, sieht immer die aktuelle Version, und die Datei behält ihren Versionsverlauf und die Rechte aus OpenCloud. Für alles, woran noch gearbeitet wird, ist der Link deshalb die bessere Wahl, die Kopie für Dinge, die abgeschlossen sind, etwa eine unterschriebene Fassung.
 
 Im Picker funktioniert fast alles, was die Web UI kann:
 

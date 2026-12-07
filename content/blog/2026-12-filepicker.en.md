@@ -4,7 +4,7 @@ title: "Integrate OpenCloud into any app"
 kicker: "OpenCloud · File picker"
 description: "When you connect OpenCloud to another application, the identity provider comes first, so people can log in at all. Next comes the question of how files get into that application and back out. That is what the file picker is for: OpenCloud Web in an iframe, with spaces, search, upload and share links, which it hands back to the application via postMessage. Collabora uses it today, integrations for Element, EuroOffice and OpenProject follow the same pattern, and a messenger needs one button, one iframe and two server settings."
 themen: [OpenCloud, Tech]
-image: images/posts/filepicker.svg
+image: images/posts/filepicker.en.svg
 slug: filepicker
 teaser: "After login, the integration that matters most: the file picker brings spaces, shares and links into chat, office and tickets. With a messenger how-to."
 ---
@@ -17,7 +17,9 @@ The usual route is an API integration. The application speaks WebDAV or Microsof
 
 The file picker turns this around. Instead of rebuilding OpenCloud inside the application, the application opens OpenCloud Web in an iframe, for example in a dialog behind an "Attach from OpenCloud" button. A parameter in the URL switches the web UI into a slimmed-down mode: no app menu, notifications or trash bin, but with "Cancel", "Share link(s)" and "Attach as copy" buttons at the bottom. Whatever the user picks there, OpenCloud sends back to the application via `postMessage`, either as a list of files or as a list of links.
 
-{{< video src="/images/posts/filepicker/messenger.mp4" poster="/images/posts/filepicker/messenger-poster.jpg" >}}A chat app with the file picker: choose a file in a project space, create a password-protected link, and the link lands in the room (demo app and demo data).{{< /video >}}
+{{< video src="/images/posts/filepicker/messenger.en.mp4" poster="/images/posts/filepicker/messenger-poster.en.jpg" >}}A chat app with the file picker: the same file once as a copy and once as a password-protected link. After a change in OpenCloud, the copy shows the old version and the link the current one (demo app and demo data).{{< /video >}}
+
+The two buttons behave differently once the file changes. "Attach as copy" puts a copy into the application, frozen at the moment it was attached. If someone changes the file in OpenCloud afterwards, the chat keeps working with the old version and nobody notices. "Share link(s)" points to the file itself. Whoever opens the link always sees the current version, and the file keeps its version history and its OpenCloud permissions. For anything still in progress, the link is the better choice. The copy is for things that are done, like a signed final version.
 
 Almost everything the web UI can do works in the picker:
 

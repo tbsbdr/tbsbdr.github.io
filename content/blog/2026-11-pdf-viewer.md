@@ -2,17 +2,17 @@
 date: 2026-11-20
 title: "PDF-Viewer: Formulare ausfüllen und unterschreiben"
 kicker: "OpenCloud Feature Drop · PDF-Viewer"
-description: "Unterschreiben hieß bisher oft drucken, unterschreiben und einscannen oder das Dokument bei einem fremden Online-Dienst hochladen. Der neue PDF-Viewer in OpenCloud 9.3.0 baut auf PDF.js auf und erlaubt Unterschreiben, Ausfüllen, Kommentieren und Seiten umsortieren direkt dort, wo das PDF liegt. Er führt keine Skripte aus PDFs aus und speichert nur auf Wunsch, damit Formularvorlagen nicht überschrieben werden."
-teaser: "Der PDF-Viewer in OpenCloud 9.3.0 füllt Formulare aus und unterschreibt direkt am Speicherort, ohne Drucker und ohne fremden Dienst."
+description: "Unterschreiben hieß bisher oft drucken, unterschreiben und einscannen oder das Dokument bei einem fremden Online-Dienst hochladen. Der neue PDF-Viewer in OpenCloud baut auf PDF.js auf und erlaubt Unterschreiben, Ausfüllen, Kommentieren und Seiten umsortieren direkt dort, wo das PDF liegt. Skripte aus PDFs führt er nicht aus."
+teaser: "Der PDF-Viewer in OpenCloud füllt Formulare aus und unterschreibt direkt am Speicherort, ohne Drucker und ohne fremden Dienst."
 themen: [OpenCloud, UX]
 image: images/posts/pdf-viewer.svg
 slug: pdf-viewer
 aliases: [/2026/11/pdf-viewer/]
 ---
 
-{{< video src="/images/posts/pdf-viewer/unterschreiben.mp4" poster="/images/posts/pdf-viewer/unterschreiben-poster.jpg" >}}Unterschreiben mit dem Touchpad direkt im PDF statt Drucken und Einscannen (OpenCloud 9.3.0, Demo-Daten).{{< /video >}}
+{{< video src="/images/posts/pdf-viewer/unterschreiben.mp4" poster="/images/posts/pdf-viewer/unterschreiben-poster.jpg" >}}PDFs mit dem Touchpad unterschreiben, ohne sie einzuscannen (Demo-Daten).{{< /video >}}
 
-Im neuen PDF-Viewer unterschreibt man direkt im Dokument, mit dem Finger auf dem Touchpad oder Touchscreen, alternativ mit der Maus. Die Unterschrift landet als gezeichnete Linie im PDF, das Formular darum bleibt Text, den man durchsuchen und kopieren kann.
+In OpenCloud unterschreibt man PDFs mit dem Touchpad direkt im Dokument, Einscannen ist dafür nicht mehr nötig. Touchscreen und Maus funktionieren genauso. Die Unterschrift landet als gezeichnete Linie im PDF, das Formular darum bleibt Text, den man durchsuchen und kopieren kann.
 
 Ein großer Teil der digitalen Büroarbeit ahmt bis heute das Papier nach, das sie ersetzen sollte. Verträge, Anträge, Reisekostenabrechnungen und Protokolle entstehen als Seiten im Format DIN A4, mit Rändern, Seitenzahlen und einem Feld für die Unterschrift unten rechts. Das PDF ist das Format, das dieses Blatt am treuesten konserviert. Ein Formular auf dem Bildschirm bräuchte keine Seiten und eine Zustimmung keine gemalte Linie. Behörden, Personalabteilungen und Geschäftspartner arbeiten trotzdem so. Daran wird sich so bald nichts ändern.
 
@@ -20,9 +20,9 @@ Ein PDF, das unterschrieben zurückgehen soll, wird deshalb bis heute oft ausged
 
 ## Formulare ausfüllen und unterschreiben
 
-Mit OpenCloud 9.3.0 entfallen diese Umwege, weil sich PDFs dort bearbeiten lassen, wo sie liegen. Bisher zeigte OpenCloud Dokumente mit dem eingebauten Viewer des Browsers an, der das Lesen erlaubte, aber keine Änderung, die in der Cloud ankam. Der neue Viewer baut auf PDF.js auf, der PDF-Engine, die Mozilla für Firefox entwickelt. Er bietet die Werkzeuge, für die bisher Drucker und Scanner herhalten mussten: eine Unterschrift zeichnen, tippen oder als Bild einfügen, Formulare ausfüllen, Text hervorheben, Anmerkungen und Kommentare setzen, Bilder einfügen, Seiten löschen oder umsortieren. Das Speichern schreibt das Dokument zurück an seinen Ort in OpenCloud, mit Versionierung und mit den Freigaben, die dort bereits gelten, sodass die Kollegin, die auf die unterschriebene Fassung wartet, sie in dem Ordner findet, in dem sie die leere abgelegt hat.
+Mit dem neuen PDF-Viewer in OpenCloud entfallen diese Umwege, weil sich PDFs dort bearbeiten lassen, wo sie liegen. Bisher zeigte OpenCloud Dokumente mit dem eingebauten Viewer des Browsers an, der das Lesen erlaubte, aber keine Änderung, die in der Cloud ankam. Der neue Viewer baut auf PDF.js auf, der PDF-Engine, die Mozilla für Firefox entwickelt. Er bietet die Werkzeuge, für die bisher Drucker und Scanner herhalten mussten: eine Unterschrift zeichnen, tippen oder als Bild einfügen, Formulare ausfüllen, Text hervorheben, Anmerkungen und Kommentare setzen, Bilder einfügen, Seiten löschen oder umsortieren. Das Speichern schreibt das Dokument zurück an seinen Ort in OpenCloud, mit Versionierung und mit den Freigaben, die dort bereits gelten, sodass die Kollegin, die auf die unterschriebene Fassung wartet, sie in dem Ordner findet, in dem sie die leere abgelegt hat.
 
-{{< video src="/images/posts/pdf-viewer/rundgang.mp4" poster="/images/posts/pdf-viewer/rundgang-poster.jpg" >}}Rundgang in einer Minute: Formular ausfüllen, unterschreiben, speichern, eine Vertragsstelle hervorheben und kommentieren, eine Seite verschieben (OpenCloud 9.3.0, Demo-Daten).{{< /video >}}
+{{< video src="/images/posts/pdf-viewer/rundgang.mp4" poster="/images/posts/pdf-viewer/rundgang-poster.jpg" >}}Rundgang in einer Minute: Formular ausfüllen, unterschreiben, speichern, eine Vertragsstelle hervorheben und kommentieren, eine Seite verschieben (Demo-Daten).{{< /video >}}
 
 {{< figure src="/images/posts/pdf-viewer/formular-unterschrift.jpg" width="800" alt="Der PDF-Viewer in OpenCloud mit dem Formular „Travel Expense Claim“. Name, Abteilung, Reiseziel, Reisedaten, Zweck und Ausgaben sind ausgefüllt, das Kästchen für die Belege ist angehakt. Auf der Unterschriftslinie steht die Unterschrift „Ellen Ripley“, daneben das Datum. Oben die Werkzeugleiste mit Unterschrift, Hervorheben, Text, Zeichnen, Bild und Kommentar." caption="Ein ausgefülltes und unterschriebenes Formular im PDF-Viewer" >}}
 
@@ -32,15 +32,13 @@ Heraus kommt ein gewöhnliches PDF, das in jedem anderen Programm mit demselben 
 
 {{< figure src="/images/posts/pdf-viewer/seiten-umsortieren.jpg" width="800" alt="Seitenleiste „Pages“ mit 3 Vorschaubildern. Am Vorschaubild der dritten Seite ist ein Menü geöffnet mit „Move page up“, „Move page down“ (ausgegraut) und „Delete page“." caption="Seiten verschieben oder löschen über die Seitenleiste" >}}
 
-## Kein Autosave, keine gespeicherten Signaturen
+## Leserechte und Unterschriften
 
-Sonst speichern die Editoren in OpenCloud alle 120 Sekunden automatisch, der PDF-Viewer nicht. Der Grund liegt im Papiervorbild. Viele Formulare sind Blankovordrucke, die im Team-Space liegen und von jedem ausgefüllt werden, der eine Dienstreise abrechnen oder Urlaub beantragen will. Ein automatisches Speichern würde diese Vorlage mit den Angaben der ersten Person überschreiben, sodass die nächste ein fremdes, ausgefülltes Formular vorfände. Gespeichert wird daher nur mit dem Button oder mit Strg+S. Wer den Viewer mit ungespeicherten Änderungen schließt, wird gefragt. Personen mit reinen Leserechten sehen keine Bearbeitungswerkzeuge, können ein Formular aber ausfüllen und drucken, ohne dass etwas gespeichert wird.
-
-{{< figure src="/images/posts/pdf-viewer/ungespeicherte-aenderungen.jpg" width="800" alt="Über dem Vertrag liegt der Dialog „Unsaved changes“ mit dem Text „Your changes were not saved. Do you want to save them?“ und den Schaltflächen Cancel, Don’t Save und Save. Im Hintergrund ist der Titel „Refit Agreement“ hervorgehoben." caption="Wer mit ungespeicherten Änderungen schließt, wird gefragt" >}}
+Personen mit reinen Leserechten sehen keine Bearbeitungswerkzeuge, können ein Formular aber ausfüllen und drucken, ohne dass etwas gespeichert wird. Anders als die übrigen Editoren in OpenCloud speichert der PDF-Viewer übrigens nicht automatisch, sondern erst mit dem Button oder Strg+S, damit die Angaben einer Person nicht in einer gemeinsamen Formularvorlage landen.
 
 {{< figure src="/images/posts/pdf-viewer/nur-lesen.jpg" width="800" alt="Alan Turing hat das Formular „Travel Expense Claim“ nur mit Leserechten geöffnet. Die Werkzeugleiste zeigt nur Seitenleiste, Suche, Seitenwahl, Zoom, Drucken und weitere Aktionen, keine Bearbeitungswerkzeuge und keinen Speichern-Button. Name, Abteilung, Reiseziel, Reisedaten und Zweck sind trotzdem ausgefüllt." caption="Mit Leserechten: ausfüllen und drucken, aber kein Speichern" >}}
 
-Auch beim Umgang mit Unterschriften weicht der Viewer von Firefox ab. Firefox legt gespeicherte Signaturen im lokalen Speicher des Browsers ab, wo auf einem geteilten Rechner am Empfang oder im Schichtbetrieb die nächste Person die Unterschrift der vorherigen vorfände. OpenCloud behält Signaturen deshalb nur, solange der Viewer geöffnet ist. Wer die eigene Unterschrift regelmäßig braucht, legt sie als Bild in einem persönlichen Ordner ab und fügt sie von dort ein; ein Dienst für Benutzereinstellungen, in dem Signaturen sicher gespeichert werden können, ist in Arbeit.
+Beim Umgang mit Unterschriften weicht der Viewer bewusst von Firefox ab. Firefox legt gespeicherte Signaturen im lokalen Speicher des Browsers ab, wo auf einem geteilten Rechner am Empfang oder im Schichtbetrieb die nächste Person die Unterschrift der vorherigen vorfände. OpenCloud behält Signaturen deshalb nur, solange der Viewer geöffnet ist. Wer die eigene Unterschrift regelmäßig braucht, legt sie als Bild in einem persönlichen Ordner ab und fügt sie von dort ein; ein Dienst für Benutzereinstellungen, in dem Signaturen sicher gespeichert werden können, ist in Arbeit.
 
 {{< figure src="/images/posts/pdf-viewer/unterschrift-zeichnen.jpg" width="800" alt="Dialog „Add signature“ mit den Reitern Type, Draw und Image. Im Reiter Draw ist eine handgezeichnete Unterschrift zu sehen, darunter ein Regler für die Strichstärke, das Feld „Description (alt text)“ mit „Signature of Ellen Ripley“, der Schalter „Save signature“ und die Schaltfläche Add." caption="Eine Unterschrift zeichnen, tippen oder als Bild einfügen" >}}
 
