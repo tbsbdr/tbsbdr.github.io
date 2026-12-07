@@ -8,7 +8,7 @@ enableRobotsTXT = true
   author = 'Tobias Baader'
   image = 'images/og-image.png'
   mainSections = ['blog']
-  homePosts = 5
+  homePosts = 10
 
   # Kontakt. Leere Werte werden nicht angezeigt.
   github = 'https://github.com/tbsbdr'
