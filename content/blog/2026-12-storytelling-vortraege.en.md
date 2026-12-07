@@ -76,10 +76,6 @@ In "Resonate," Nancy Duarte describes a related principle: good talks move back 
 
 My post on [better emails](/en/better-emails/) says: bottom line first. The two fit together. An email gets skimmed, so the request has to be at the top. A talk is heard from start to finish, so the audience needs a reason to stay with you. If you're speaking to decision-makers, put the result up front in one sentence, then tell how you got there.
 
-## Limitations
-
-Show, sense, and count make a talk vivid, not more true. Don't embellish scenes or guess numbers, or your credibility collapses at the first follow-up question. And not every topic needs a scene: a status report with ten metrics stays a status report.
-
 ## Sources
 
 - Chip Heath, Dan Heath: Made to Stick. Why Some Ideas Survive and Others Die, Random House

@@ -46,7 +46,7 @@ Wählt man „Save As“, öffnet OpenCloud ein eigenes Fenster mit der Übersch
 
 {{< /klickstrecke >}}
 
-2 Grenzen gibt es. Collabora nimmt nur einen Dateinamen entgegen, keinen Pfad. Kopie und Export landen deshalb immer im Ordner des Originals; wer sie woanders haben will, verschiebt sie danach in der Dateiliste. Und in der geschützten Ansicht, in der ein Dokument nur angesehen und nicht heruntergeladen werden darf, bleibt der Export abgeschaltet, ebenso wie Kopieren und Drucken. Eine Freigabe mit dieser Rolle lässt sich also nicht über den Export umgehen.
+Kopie und Export landen im Ordner des Originals. In der geschützten Ansicht, in der ein Dokument nur angesehen und nicht heruntergeladen werden darf, bleibt der Export abgeschaltet, ebenso wie Kopieren und Drucken. Eine Freigabe mit dieser Rolle lässt sich also nicht über den Export umgehen.
 
 {{< figure src="/images/posts/collabora/geschuetzte-ansicht-datei.png" width="720" alt="Collabora in der geschützten Ansicht für die Demo-Nutzerin Mary: Wasserzeichen mit Name und Mail-Adresse über dem Dokument, Menü „File“ geöffnet, darin nur „Digital Signatures...“." caption="Geschützte Ansicht: Im Menü „File“ bleibt nur „Digital Signatures...“, Export, Download und Drucken fehlen (OpenCloud 3.7.0, Freigabe mit der Rolle „Secure View“)." >}}
 
@@ -67,16 +67,6 @@ Eine Kleinigkeit für alle, die OpenCloud auf Englisch nutzen: Collabora überni
 {{< figure src="/images/posts/collabora/einheiten-3.0.png" width="465" alt="Seitenleiste „Paragraph“ in Collabora unter OpenCloud 3.0.0: Abstände und Einzüge in Zoll, etwa „0,17 ″“." caption="Bis 3.0.0: Abstände und Einzüge in Zoll (OpenCloud 3.0.0)." >}}
 
 {{< figure src="/images/posts/collabora/einheiten-3.7.png" width="465" alt="Dieselbe Seitenleiste unter OpenCloud 3.7.0: Abstände und Einzüge in Zentimetern, etwa „0,42 cm“." caption="Seit 3.1.0: Zentimeter (OpenCloud 3.7.0)." >}}
-
-## Grenzen
-
-Wer in einen Bericht ein Diagramm oder ein Foto einfügen will, das bereits in OpenCloud liegt, muss es bisher zuerst auf den eigenen Rechner herunterladen und dann über „Insert“ und „Image“ von dort hochladen. Collabora kennt für diesen Fall eine zweite Quelle neben dem eigenen Gerät: Die Anwendung, in die der Editor eingebettet ist, darf eine Dateiauswahl anbieten und das gewählte Bild zurückgeben.
-
-Der Web-Client von OpenCloud 3.7.0 bringt diese Auswahl mit. Fragt Collabora nach einem Bild, öffnet sich ein Fenster „Insert image“, in dem man durch den eigenen Bereich, die mit einem geteilten Dateien und die Projekt-Spaces navigiert. Angeboten werden PNG, GIF, JPEG und SVG. Das Bild landet als Kopie an der Cursorposition im Dokument, ein Link auf die Datei entsteht dabei nicht.
-
-Benutzen lässt sich das in 3.7.0 allerdings noch nicht. Collabora zeigt die Quelle „aus der Cloud“ nur an, wenn der Server sie beim Öffnen des Dokuments ausdrücklich freigibt, und das tut der Collaboration-Dienst in 3.7.0 nicht. In der Praxis bleibt es deshalb vorerst beim Einfügen vom eigenen Gerät. Für Administratoren kommt hinzu, dass Collabora das Bild selbst vom OpenCloud-Server lädt. Der Hostname von OpenCloud muss dafür in der Collabora-Konfiguration unter `lok_allow` stehen und in den Tests funktionierte der Abruf nur mit gültigen TLS-Zertifikaten, nicht mit selbst signierten.
-
-{{< figure src="/images/posts/collabora/einfuegen-bild.png" width="700" alt="Collabora-Registerkarte „Insert“ mit der hervorgehobenen Schaltfläche „Image“ ohne Auswahlpfeil." caption="In 3.7.0 öffnet „Insert“ → „Image“ direkt die Dateiauswahl des eigenen Geräts, eine Quelle in der Cloud wird nicht angeboten." >}}
 
 ## Quellen
 

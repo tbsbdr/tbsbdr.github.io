@@ -34,14 +34,6 @@ Die Release Notes nennen Rückmeldungen von Kunden als Anlass. Damit die Kompati
 
 Geprüft wird in beide Richtungen. Alle Pods müssen mit der zugeteilten UID laufen und das Kommando `id` in den Containern muss sie bestätigen. Anschließend laufen die End-to-End-Tests der Weboberfläche gegen die Installation. Ein Testpod, der alle Regeln einhält, muss zugelassen werden. 4 weitere müssen abgelehnt werden, und zwar aus dem erwarteten Grund: einer mit fremder UID auf Pod-Ebene, einer mit fremder UID im Container, einer mit fremder `fsGroup` und einer, der die Ausweitung von Rechten nicht abschaltet. Der zugelassene Pod stellt sicher, dass die Ablehnungen nicht von einer Regel stammen, die alles verweigert. Migrations-Jobs, den Theme-Container und den Testpod von `helm test`, die bei einer Neuinstallation nicht entstehen, schickt ein serverseitiger Probelauf durch dieselbe Prüfung.
 
-## Grenzen
-
-Die Nachbildung ist kein OpenShift. Die Auswahl und Priorität mehrerer SCCs, SELinux-Labels und Routes bildet sie nicht ab. Der Chart legt Ingress-Objekte an, aus denen OpenShift selbst Routes erzeugt. Nach der Installation sollte man prüfen, ob Route und TLS-Terminierung so aussehen wie erwartet.
-
-Angepasst ist OpenCloud selbst. Dienste, die OpenCloud braucht, etwa Keycloak, PostgreSQL, NATS oder OpenSearch, betreibt man auf OpenShift mit den Operatoren und Charts, die die Plattform dafür vorsieht. Der experimentelle LeilFS-Mount braucht einen privilegierten Container und gehört nicht auf OpenShift.
-
-Laut der Funktionsübersicht in der Dokumentation gehört der Betrieb auf Kubernetes, OpenShift eingeschlossen, zum Umfang der Professional- und der Premium-Subscription.
-
 ## Quellen
 
 - [Release 9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub

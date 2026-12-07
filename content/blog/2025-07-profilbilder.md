@@ -84,14 +84,6 @@ Unter dem Bild steht ein kurzer Hinweis auf diese Tasten, damit niemand sie in d
 
 {{< video src="/images/posts/profilbilder/zuschnitt-tastatur.mp4" poster="/images/posts/profilbilder/zuschnitt-tastatur-poster.png" >}}Zuschnitt nur mit der Tastatur: `+` und `-` zoomen, die Pfeiltasten verschieben den Ausschnitt. Die eingeblendeten Tasten sind für die Aufnahme ergänzt (OpenCloud 3.1.0).{{< /video >}}
 
-## Grenzen
-
-Das Profilbild kommt nur auf einem Weg in OpenCloud: Man lädt es selbst in der Weboberfläche hoch. Wer sich über einen externen Identity Provider per OpenID Connect anmeldet und dort schon ein Bild hinterlegt hat, muss es in OpenCloud ein zweites Mal hochladen; OpenCloud übernimmt es nicht aus dem Login. Ebenso wenig liest es Bilder aus einem LDAP-Verzeichnis. Admins können Profilbilder anderer Personen nicht setzen oder entfernen und es gibt keine Einstellung, mit der sich die Funktion abschalten ließe.
-
-Die Grenze von 10 MB und die Formate JPG und PNG prüft die Weboberfläche. Der Server selbst verlangt nur, dass die hochgeladenen Daten ein Bild sind, rechnet sie aber nicht um. Wer die API direkt anspricht, kann also auch größere Bilder ablegen. Über die Weboberfläche ist das ausgeschlossen, weil sie immer den zugeschnittenen Ausschnitt mit 256 × 256 Pixeln sendet.
-
-Eine Subscription ist für keine der Funktionen nötig. Alles steckt in den Rolling Releases 3.0.0 vom 10. Juni und 3.1.0 vom 30. Juni 2025.
-
 ## Quellen
 
 - [Release v3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub

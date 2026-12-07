@@ -44,10 +44,6 @@ Apollon wird an der TU München entwickelt und steht unter der MIT-Lizenz. An de
 
 Dass Apollon eine Erweiterung ist und nicht Teil des Kerns, folgt dem Grundsatz, den OpenCloud in seinem Scope festhält: Wo es sinnvoll ist, spezialisierte Anwendungen einzubinden, geschieht das über Erweiterungen, damit der Kern stabil und überschaubar bleibt. Nach einem Update ist Apollon deshalb nicht automatisch da und wer keine Diagramme braucht, installiert nichts. Betreiber laden die App im App Store von OpenCloud herunter, entpacken sie in das Verzeichnis für Web-Apps (standardmäßig `$OC_DATA_DIR/web/assets/apps`, im Setup mit opencloud-compose `config/opencloud/apps`) und starten OpenCloud neu. Für die gemeinsame Bearbeitung muss der Yjs-Server laufen und `WEB_OPTION_YJS_SERVER_URL` auf ihn zeigen. Im opencloud-compose-Setup genügt es, `yjs/yjs.yml` an `COMPOSE_FILE` anzuhängen. Ohne Yjs-Server funktioniert Apollon auch, jede Person bearbeitet das Diagramm dann allein.
 
-## Grenzen
-
-Ändern 2 Personen im selben Moment dasselbe Element, gilt die letzte Änderung, Änderungen an verschiedenen Elementen werden zusammengeführt. Die Beschriftungen im Editor selbst sind nur auf Englisch, auch wenn die Oberfläche von OpenCloud auf Deutsch eingestellt ist. Ein Export als SVG, PNG oder PDF fehlt in der OpenCloud-App bisher, obwohl der Apollon-Editor ihn grundsätzlich kann. Wer ein Diagramm in eine Präsentation oder ein Dokument übernehmen will, braucht vorerst einen Umweg. Für BPMN gibt es außerdem eine eigene Erweiterung auf Basis von bpmn-js, die das Standardformat `.bpmn` liest und schreibt und als SVG exportiert. Apollon speichert BPMN-Diagramme dagegen in seinem eigenen Format.
-
 ## Quellen
 
 - [OpenCloud 9.0.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub

@@ -28,7 +28,7 @@ The “New” menu in the file list offers a plain text file and a Markdown file
 
 {{< /klickstrecke >}}
 
-The editor has two limitations. Images you insert through the toolbar end up as Base64 data inside the Markdown file, not as separate files in the folder. That keeps everything in one file but makes it large quickly. From 2 MB on, OpenCloud warns before opening that the file exceeds the recommended size for editing. You can continue anyway. Also, the editor is a tool for one person at a time: there is no real-time co-editing like in Collabora.
+Images you insert through the toolbar end up as Base64 data inside the Markdown file, not as separate files in the folder. That keeps everything in one file but makes it large quickly. From 2 MB on, OpenCloud warns before opening that the file exceeds the recommended size for editing. You can continue anyway.
 
 ## 36 formats
 

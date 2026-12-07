@@ -52,14 +52,6 @@ Für das gemeinsame Zeichnen muss der Yjs-Server laufen und `WEB_OPTION_YJS_SERV
 
 Dass ein Whiteboard als Erweiterung kommt, folgt dem Grundsatz, den OpenCloud in seinem Scope festhält: Spezialisierte Anwendungen werden über Erweiterungen eingebunden, damit der Kern stabil und überschaubar bleibt. Wer keine Whiteboards braucht, installiert nichts. Im Herbst kam auf demselben Weg der UML-Editor Apollon dazu. Er nutzt denselben Yjs-Dienst, ist aber für Diagramme gedacht, die den Regeln einer Notation folgen müssen. Excalidraw bleibt die freie Fläche für Ideen und erste Entwürfe.
 
-## Grenzen
-
-Der Yjs-Server hält keine Daten dauerhaft und schreibt nie selbst in die Datei. Das tun die geöffneten Browser. Schließen alle Beteiligten das Whiteboard zwischen 2 automatischen Speicherungen, sind die Änderungen seit der letzten Speicherung verloren. Der Server hält die Dokumente nur im Speicher, deshalb läuft er als einzelne Instanz.
-
-Die Oberfläche von Excalidraw ist in dieser Erweiterung nur auf Englisch, auch wenn OpenCloud auf Deutsch eingestellt ist. Eingefügte Bilder landen eingebettet in der `.excalidraw`-Datei, die dadurch schnell groß werden kann.
-
-Die erste Version 1.0.0 lud die Schriften von Excalidraw von einem externen Server, was die Content Security Policy von OpenCloud blockiert. Text erschien dann in einer Ersatzschrift. Version 1.1.0 der Erweiterung behebt das. Sie läuft ebenfalls mit 8.1.0 und ist für diese Version die richtige Wahl. Die aktuelle Version 1.2.0 setzt OpenCloud 9.0.0 voraus.
-
 ## Quellen
 
 - [OpenCloud 8.1.0 Release Notes](https://github.com/opencloud-eu/opencloud/releases/tag/v8.1.0), GitHub

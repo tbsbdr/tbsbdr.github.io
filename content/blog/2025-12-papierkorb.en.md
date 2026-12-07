@@ -44,7 +44,7 @@ After deleting, OpenCloud reports that, say, “Vacation-017.jpg” was moved to
 
 {{< video src="/images/posts/papierkorb/mehrere-cmd-z.mp4" poster="/images/posts/papierkorb/mehrere-cmd-z-poster.png" >}}Delete three photos, then press ⌘+Z while the notification “3 items were moved to trash bin” is visible: all three are back (OpenCloud 4.1.0).{{< /video >}}
 
-The feature has limits. It is available in your personal space and in project spaces, but not in folders others have shared with you. It is also missing on servers without a trash bin. Once the notification is gone, the files are still in their space's trash bin and can be brought back through “Deleted files” and “Restore”.
+The feature is available in your personal space and in project spaces. Once the notification is gone, the files are still in their space's trash bin and can be brought back through “Deleted files” and “Restore”.
 
 ## Overview of all trash bins
 

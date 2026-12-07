@@ -84,14 +84,6 @@ A short note below the image mentions these keys, so nobody has to look them up 
 
 {{< video src="/images/posts/profilbilder/zuschnitt-tastatur.mp4" poster="/images/posts/profilbilder/zuschnitt-tastatur-poster.png" >}}Cropping with the keyboard only: `+` and `-` zoom, the arrow keys move the crop. The key overlays were added for the recording (OpenCloud 3.1.0).{{< /video >}}
 
-## Limitations
-
-There is only one way for a profile picture to get into OpenCloud: you upload it yourself in the web interface. If you log in through an external identity provider via OpenID Connect and already have a picture there, you have to upload it to OpenCloud a second time; OpenCloud doesn't take it from the login. Nor does it read pictures from an LDAP directory. Admins cannot set or remove other people's profile pictures, and there is no setting to turn the feature off.
-
-The web interface checks the 10 MB limit and the JPG and PNG formats. The server itself only requires the uploaded data to be an image, but doesn't convert it. If you call the API directly, you can store larger images. Through the web interface that can't happen, because it always sends the 256 × 256 pixel crop.
-
-None of these features requires a subscription. Everything is in the rolling releases 3.0.0 from June 10 and 3.1.0 from June 30, 2025.
-
 ## Sources
 
 - [Release v3.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v3.0.0), GitHub

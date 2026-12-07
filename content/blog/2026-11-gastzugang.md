@@ -93,11 +93,11 @@ Gäste einladen dürfen in der Standardkonfiguration die Rollen Admin, Space Adm
 
 Für Datenschutzverantwortliche zählt, dass der Gastzugang mit einem einzigen personenbezogenen Datum auskommt. Nach Projektende muss niemand ein Profil oder einen Verzeichniseintrag aufräumen. Was OpenCloud über den Gast speichert, hängt an der Freigabe und verschwindet mit ihr.
 
-## Einschalten und Grenzen
+## Einschalten
 
 Der Gastzugang ist in 9.0.0 standardmäßig ausgeschaltet. Eingeschaltet wird er mit `OC_ENABLE_GUEST_LINKS=true`. Voraussetzung ist ein funktionierender Mailversand, also eine SMTP-Konfiguration und ein laufender `notifications`-Dienst, denn ohne Mail erreicht den Gast weder Link noch PIN. Wer von 8.x aktualisiert, muss vorher die Konfiguration migrieren, damit `opencloud.yaml` die Einstellungen `auth_guest.service_account` enthält; sonst startet der Dienst `auth-guest` nicht und der Container startet immer wieder neu. Die Sitzungen sind mit einem Schlüssel signiert, der per HKDF aus `OC_JWT_SECRET` abgeleitet wird. Wer dieses Geheimnis wechselt, beendet damit alle Gastsitzungen.
 
-Einige Grenzen sollte man kennen. Gäste arbeiten nur im Browser, Desktop- und Mobil-Clients bleiben ihnen verschlossen. Teilen lassen sich Dateien und Ordner, Spaces nicht. Ein Ablaufdatum ist möglich, aber nicht vorgeschrieben; ein voreingestelltes Höchstalter für Gastfreigaben ist noch offen. Das Abmelden, seit 9.1.0 vorhanden, löscht das Cookie im Browser, die signierte Sitzung selbst bleibt aber bis zu ihrem Ablauf gültig, weil der Server sie nicht speichert. Wer den Zugang sofort beenden will, entfernt die Freigabe.
+Das Abmelden, seit 9.1.0 vorhanden, löscht das Cookie im Browser, die signierte Sitzung selbst bleibt aber bis zu ihrem Ablauf gültig, weil der Server sie nicht speichert. Wer den Zugang sofort beenden will, entfernt die Freigabe.
 
 Und 9.0.0 ist ein Rolling Release. Die Dokumentation rät davon ab, solche Versionen produktiv zu betreiben. 9.1.0 und 9.2.0 haben bereits eine Reihe von Fehlern behoben, etwa beim Zusammenspiel der Gastsitzung mit Tresoren und Versionen oder bei der Schreibweise von E-Mail-Adressen. Wer den Gastzugang ausprobieren will, nimmt am besten die neueste Version.
 

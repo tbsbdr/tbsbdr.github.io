@@ -76,10 +76,6 @@ Nancy Duarte beschreibt in „Resonate“ ein verwandtes Prinzip: Gute Vorträge
 
 In meinem Post über [bessere E-Mails](/bessere-emails/) steht: Kernaussage zuerst. Das passt zusammen. Eine Mail wird überflogen, also muss die Bitte oben stehen. Einen Vortrag hört das Publikum von vorn bis hinten, also braucht es einen Grund, dranzubleiben. Wer vor Entscheidern spricht, stellt das Ergebnis in einem Satz an den Anfang und erzählt danach, wie es dazu kam.
 
-## Grenzen
-
-Zeigen, Spüren und Zählen machen einen Vortrag greifbar, nicht wahrer. Szenen dürfen nicht ausgeschmückt und Zahlen nicht geschätzt werden, sonst kippt die Glaubwürdigkeit beim ersten Nachfragen. Und nicht jeder Inhalt braucht eine Szene: Ein Statusbericht mit 10 Kennzahlen bleibt ein Statusbericht.
-
 ## Quellen
 
 - Chip Heath, Dan Heath: Made to Stick. Why Some Ideas Survive and Others Die, Random House

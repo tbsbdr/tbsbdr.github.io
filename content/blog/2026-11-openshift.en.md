@@ -34,14 +34,6 @@ The release notes cite customer feedback as the reason for the change. To keep c
 
 The checks run in both directions. All pods must run with the assigned UID, and the `id` command inside the containers must confirm it. Then the web interface's end-to-end tests run against the installation. A test pod that follows all rules must be admitted. Four others must be rejected, and for the expected reason: one with a foreign UID at pod level, one with a foreign UID in the container, one with a foreign `fsGroup`, and one that doesn't disable privilege escalation. The admitted pod makes sure the rejections don't come from a rule that denies everything. Migration jobs, the theme container and the `helm test` pod, which a fresh install doesn't create, go through the same check in a server-side dry run.
 
-## Limitations
-
-The replica is not OpenShift. It doesn't cover the selection and priority of multiple SCCs, SELinux labels or Routes. The chart creates Ingress objects, from which OpenShift generates Routes itself. After installation, check that the Route and TLS termination look as expected.
-
-What has been adapted is OpenCloud itself. Services OpenCloud depends on, such as Keycloak, PostgreSQL, NATS or OpenSearch, you run on OpenShift with the operators and charts the platform provides for them. The experimental LeilFS mount needs a privileged container and doesn't belong on OpenShift.
-
-According to the feature overview in the documentation, running on Kubernetes, OpenShift included, is part of the Professional and Premium subscriptions.
-
 ## Sources
 
 - [Release 9.0.0](https://github.com/opencloud-eu/opencloud/releases/tag/v9.0.0), GitHub

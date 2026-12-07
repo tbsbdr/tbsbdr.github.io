@@ -154,12 +154,6 @@ frame.src = `${OPENCLOUD}/?embed=true&embed-target=location` +
 
 `opencloud-embed:select` liefert dann `{ resources, fileName }`: den gewählten Ordner und den Dateinamen. Der Messenger lädt die Datei per WebDAV dorthin hoch.
 
-## Grenzen
-
-- `WEB_OPTION_EMBED_MESSAGES_ORIGIN` kennt nur eine Herkunft. Wer mehrere Anwendungen anbindet, braucht `*` (nicht empfohlen) oder je Anwendung eine eigene Web-Instanz.
-- Ohne delegierte Anmeldung meldet sich die Person im iFrame selbst an. Manche Identity Provider verbieten ihre Login-Seite in fremden Frames, dann führt kein Weg an `embed-delegate-authentication` vorbei.
-- Für „Attach as copy“ und das Speichern braucht der Messenger selbst Zugriff per WebDAV. Für Links reicht der Picker allein.
-
 ## Quellen
 
 - [Embed Mode](https://docs.opencloud.eu/docs/dev/web/embed-mode/), OpenCloud Doku

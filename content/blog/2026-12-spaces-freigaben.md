@@ -90,10 +90,6 @@ Auch sonst sind die Rechte verteilt. Mitglieder mit „Can manage“ verwalten M
 
 {{< figure src="/images/posts/spaces-freigaben/admin-spaces.png" width="1213" alt="Verwaltung „Spaces“ als Tabelle mit den Spalten „Manager“, „Members“, „Total quota“, „Used quota“, „Remaining quota“ und „Status“." caption="In der Verwaltung sieht man für jeden Space die Verantwortlichen, die Zahl der Mitglieder und die Quota." >}}
 
-## Grenzen
-
-Spaces lassen sich nicht verschachteln, jeder steht für sich. Einzelne Unterordner eines Space können Mitglieder mit „Can manage“ an weitere Personen freigeben, Mitglieder mit „Can edit“ nicht. Einen ganzen persönlichen Bereich kann man nicht freigeben, nur Ordner und Dateien darin. Beim Duplizieren eines Space werden Dateien, Beschreibung und Quota übernommen, die Mitglieder nicht. Und für das Ausscheiden einer Person fehlt bisher eine Übergabe ihrer Dateien an andere, wie Google, Dropbox und Box sie anbieten. Bis dahin hilft nur, gemeinsame Arbeit von Anfang an in Spaces zu legen.
-
 ## Quellen
 
 - [Why Spaces?](https://docs.opencloud.eu/docs/user/spaces/why-spaces/), OpenCloud Docs

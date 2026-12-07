@@ -46,7 +46,7 @@ If you choose “Save As”, OpenCloud opens its own window titled “Save »Off
 
 {{< /klickstrecke >}}
 
-There are two limits. Collabora accepts only a file name, not a path. Copies and exports therefore always land in the original's folder; if you want them elsewhere, move them in the file list afterwards. And in the secure view, where a document may only be viewed and not downloaded, export stays disabled, as do copying and printing. So a share with this role can't be bypassed via export.
+Copies and exports land in the original's folder. In the secure view, where a document may only be viewed and not downloaded, export stays disabled, as do copying and printing. So a share with this role can't be bypassed via export.
 
 {{< figure src="/images/posts/collabora/geschuetzte-ansicht-datei.png" width="720" alt="Collabora in secure view for the demo user Mary: watermark with name and email address over the document, “File” menu open, containing only “Digital Signatures...”." caption="Secure view: the “File” menu only contains “Digital Signatures...”; export, download and printing are missing (OpenCloud 3.7.0, share with the “Secure View” role)." >}}
 
@@ -67,16 +67,6 @@ A small detail for everyone who uses OpenCloud in English: Collabora takes the l
 {{< figure src="/images/posts/collabora/einheiten-3.0.png" width="465" alt="“Paragraph” sidebar in Collabora under OpenCloud 3.0.0: spacing and indents in inches, for example “0,17 ″”." caption="Up to 3.0.0: spacing and indents in inches (OpenCloud 3.0.0)." >}}
 
 {{< figure src="/images/posts/collabora/einheiten-3.7.png" width="465" alt="The same sidebar under OpenCloud 3.7.0: spacing and indents in centimeters, for example “0,42 cm”." caption="Since 3.1.0: centimeters (OpenCloud 3.7.0)." >}}
-
-## Limitations
-
-If you want to insert a chart or a photo into a report that is already stored in OpenCloud, you currently have to download it to your own computer first and then upload it from there via “Insert” and “Image”. For this case, Collabora supports a second source besides your own device: the application the editor is embedded in may offer a file picker and return the selected image.
-
-The web client of OpenCloud 3.7.0 includes this picker. When Collabora asks for an image, an “Insert image” window opens in which you navigate your personal space, the files shared with you and the project spaces. PNG, GIF, JPEG and SVG are offered. The image is inserted into the document at the cursor position as a copy; no link to the file is created.
-
-You can't use it yet in 3.7.0, though. Collabora only shows the “from the cloud” source if the server explicitly enables it when the document is opened, and the collaboration service in 3.7.0 doesn't. In practice, inserting from your own device remains the only option for now. For administrators there is one more point: Collabora fetches the image from the OpenCloud server itself. OpenCloud's hostname has to be listed under `lok_allow` in the Collabora configuration for that, and in testing the fetch only worked with valid TLS certificates, not with self-signed ones.
-
-{{< figure src="/images/posts/collabora/einfuegen-bild.png" width="700" alt="Collabora “Insert” tab with the highlighted “Image” button without a dropdown arrow." caption="In 3.7.0, “Insert” → “Image” opens the file picker of your own device directly; no cloud source is offered." >}}
 
 ## Sources
 

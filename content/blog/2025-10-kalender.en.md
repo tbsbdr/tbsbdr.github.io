@@ -64,16 +64,6 @@ With 3.6.0, the account page is split into separate subpages with navigation on 
 
 {{< figure src="/images/posts/kalender/kalenderseite-ohne-radicale.png" width="690" alt="“Calendar” page in OpenCloud 3.6.0 without Radicale: the notice “The calendar is not yet configured on your system, in order to learn how to enable click”, with CalDAV URL and username still shown below." caption="Without Radicale, the page reports that the calendar isn’t set up. In 3.6.0, though, the sentence ends with “click” and no link, and the credentials are still listed below." >}}
 
-## Limitations
-
-You view and edit appointments in Thunderbird, Apple Calendar or an Android app. OpenCloud doesn't include a calendar or address book view in the browser; the page in the app switcher only shows the credentials. Radicale's web interface is disabled in the example. If you need it, for instance to import an existing calendar file, you'll find a commented-out route in the proxy configuration and have to set `type` under `[web]` to `internal` in the Radicale configuration.
-
-Calendars and address books each belong to one user and can't be shared with others. Shared team or room calendars are therefore not possible. In the `opencloud-compose` example the feature is turned off, and the operator has to turn it on.
-
-Organizations face one more restriction. According to the docs, the calendar and contacts feature is intended for non-customers until further notice. It is not part of the Business license, there is no professional support, and it is maintained on a best-effort basis without warranty.
-
-If you run your own cloud at home, in a club or in a small office, all you need is an additional container, one line in `.env` and an app token per device. After that, your appointments and contacts live on the same server as your files.
-
 ## Sources
 
 - [Calendar and Contacts Backend Integration (opencloud#206)](https://github.com/opencloud-eu/opencloud/issues/206), GitHub

@@ -28,7 +28,7 @@ Im Menü „New“ der Dateiliste stehen eine einfache Textdatei und eine Markdo
 
 {{< /klickstrecke >}}
 
-2 Grenzen hat der Editor. Bilder, die man über die Werkzeugleiste einfügt, landen als Base64-Daten direkt in der Markdown-Datei und nicht als eigene Datei im Ordner. Das hält alles in einer Datei zusammen, macht sie aber schnell groß. Ab 2 MB warnt OpenCloud vor dem Öffnen, dass die Datei die empfohlene Größe für die Bearbeitung überschreitet. Man kann trotzdem weitermachen. Außerdem ist der Editor ein Werkzeug für eine Person zur Zeit: Gemeinsames Bearbeiten in Echtzeit wie in Collabora gibt es hier nicht.
+Bilder, die man über die Werkzeugleiste einfügt, landen als Base64-Daten direkt in der Markdown-Datei und nicht als eigene Datei im Ordner. Das hält alles in einer Datei zusammen, macht sie aber schnell groß. Ab 2 MB warnt OpenCloud vor dem Öffnen, dass die Datei die empfohlene Größe für die Bearbeitung überschreitet. Man kann trotzdem weitermachen.
 
 ## 36 Formate
 

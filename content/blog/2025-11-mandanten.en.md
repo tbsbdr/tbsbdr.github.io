@@ -24,7 +24,7 @@ Since 3.3.0, OpenCloud reads this identifier. Which LDAP attribute contains it i
 
 {{< figure src="/images/posts/mandanten/start-fehler.png" width="720" alt="Terminal with two startup attempts of OpenCloud 3.7.0: with OC_MULTI_TENANT_ENABLED=true the log ends with “Multi-tenant support is enabled. Only the 'null'-driver is supported by 'groups' service.”, with GROUPS_DRIVER=null added it ends with “The identity backend must be set to 'cs3' for the 'graph' service.”; both times the container has stopped with Exited (1)." caption="Wrong combination, no start: OpenCloud aborts with a message and reports only the first missing requirement each time. Log shortened (OpenCloud 3.7.0)." >}}
 
-These two requirements show the limits of the current state. Through the `cs3` backend, OpenCloud can read users but not create, modify or delete them; in multi-tenant mode, user management in the admin settings is display-only. With the `null` driver there are no groups. For tenants with a handful of people that's acceptable, for larger organizations on the same instance less so.
+With these two requirements, OpenCloud reads users through the `cs3` backend but doesn't create, modify or delete them there; in multi-tenant mode, user management in the admin settings is display-only. With the `null` driver there are no groups.
 
 ## Provisioning via API (planned)
 

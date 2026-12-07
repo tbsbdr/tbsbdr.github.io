@@ -24,7 +24,7 @@ Mit 3.6.0 kam ein globaler Schalter dazu, der eine Instanz ausdrücklich in den 
 
 {{< figure src="/images/posts/mandanten/start-fehler.png" width="720" alt="Terminal mit 2 Startversuchen von OpenCloud 3.7.0: Mit OC_MULTI_TENANT_ENABLED=true endet das Log mit „Multi-tenant support is enabled. Only the 'null'-driver is supported by 'groups' service.“, mit zusätzlich GROUPS_DRIVER=null mit „The identity backend must be set to 'cs3' for the 'graph' service.“; beide Male ist der Container mit Exited (1) beendet." caption="Falsche Kombination, kein Start: OpenCloud bricht mit einer Meldung ab und meldet jeweils nur die erste fehlende Vorgabe. Log gekürzt (OpenCloud 3.7.0)." >}}
 
-Diese beiden Vorgaben zeigen die Grenzen des aktuellen Stands. Über das `cs3`-Backend kann OpenCloud Benutzer lesen, aber nicht anlegen, ändern oder löschen; die Benutzerverwaltung in den Admin-Einstellungen zeigt im Mandantenbetrieb nur an. Gruppen gibt es mit dem `null`-Treiber keine. Für Mandanten mit einer Handvoll Personen ist das vertretbar, für größere Organisationen auf derselben Instanz eher nicht.
+Mit diesen beiden Vorgaben liest OpenCloud Benutzer über das `cs3`-Backend, legt sie dort aber nicht an und ändert oder löscht sie nicht; die Benutzerverwaltung in den Admin-Einstellungen zeigt im Mandantenbetrieb nur an. Gruppen gibt es mit dem `null`-Treiber keine.
 
 ## Provisionierung per API (geplant)
 

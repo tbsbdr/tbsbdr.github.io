@@ -58,8 +58,6 @@ In daily use it looks like this: you mark files and folders as favorites through
 
 {{< /klickstrecke >}}
 
-There are two limitations. In 6.0.0, spaces and shared folders could not yet be marked as favorites. And favorites arrived in the web UI first. The discussion around the feature says explicitly that further steps are needed before they reach all clients.
-
 ## Breadcrumbs and search shortcuts
 
 In deep folder structures, OpenCloud shortens the breadcrumbs. The start of the path stays visible, so in a space that's the space's name, and the rest disappears behind three dots. A GitHub issue described what bothered people about this: beyond a certain depth, the breadcrumbs no longer let you go back even a single step. Since 6.1.0, the three dots are clickable and open a menu with the hidden folders in between. Every level of the path is reachable with one click again.

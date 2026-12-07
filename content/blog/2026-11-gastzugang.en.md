@@ -93,11 +93,11 @@ In the default configuration, the roles Admin, Space Admin and User may invite g
 
 What matters for data protection officers is that guest access gets by with a single piece of personal data. After the project ends, nobody has to clean up a profile or directory entry. Whatever OpenCloud stores about the guest is attached to the share and disappears with it.
 
-## Setup and limitations
+## Setup
 
 Guest access is off by default in 9.0.0. You enable it with `OC_ENABLE_GUEST_LINKS=true`. It requires working email delivery, meaning an SMTP configuration and a running `notifications` service, because without email neither the link nor the PIN reaches the guest. If you upgrade from 8.x, you first have to migrate the configuration so that `opencloud.yaml` contains the `auth_guest.service_account` settings; otherwise the `auth-guest` service won't start and the container keeps restarting. Sessions are signed with a key derived via HKDF from `OC_JWT_SECRET`. Rotating that secret ends all guest sessions.
 
-There are some limitations you should know about. Guests work only in the browser; desktop and mobile clients are not available to them. Files and folders can be shared, spaces cannot. An expiration date is possible but not required; a default maximum age for guest shares is still open. Signing out, available since 9.1.0, deletes the cookie in the browser, but the signed session itself stays valid until it expires, because the server doesn't store it. If you want to end access immediately, remove the share.
+Signing out, available since 9.1.0, deletes the cookie in the browser, but the signed session itself stays valid until it expires, because the server doesn't store it. If you want to end access immediately, remove the share.
 
 Also, 9.0.0 is a rolling release. The documentation advises against running such versions in production. 9.1.0 and 9.2.0 have already fixed a number of bugs, for example in how the guest session interacts with vaults and versions, or in the capitalization of email addresses. If you want to try guest access, use the latest version.
 

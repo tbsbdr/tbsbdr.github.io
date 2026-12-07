@@ -90,10 +90,6 @@ Other rights are split up as well. Members with “Can manage” handle members,
 
 {{< figure src="/images/posts/spaces-freigaben/admin-spaces.png" width="1213" alt="Admin settings “Spaces” as a table with the columns “Manager”, “Members”, “Total quota”, “Used quota”, “Remaining quota” and “Status”." caption="The admin settings show the managers, the number of members and the quota for each space." >}}
 
-## Limitations
-
-Spaces can't be nested; each one stands on its own. Members with “Can manage” can share individual subfolders of a space with additional people, members with “Can edit” can't. You can't share an entire personal space, only the folders and files in it. Duplicating a space carries over files, description and quota, but not members. And there is still no way to hand a departing person's files over to someone else, as Google, Dropbox and Box offer. Until then, the only remedy is to put shared work in spaces from the start.
-
 ## Sources
 
 - [Why Spaces?](https://docs.opencloud.eu/docs/user/spaces/why-spaces/), OpenCloud Docs

@@ -58,8 +58,6 @@ Im Alltag sieht das so aus: Über das Kontextmenü oder die Stapelaktionen marki
 
 {{< /klickstrecke >}}
 
-2 Grenzen gehören dazu. Spaces und geteilte Ordner ließen sich in 6.0.0 noch nicht als Favoriten markieren. Und die Favoriten kamen zuerst in der Weboberfläche an. In der Diskussion zum Feature heißt es ausdrücklich, dass weitere Schritte nötig sind, bis sie in allen Clients angekommen sind.
-
 ## Breadcrumbs und Shortcuts für die Suche
 
 In tiefen Ordnerstrukturen kürzt OpenCloud die Brotkrumen. Der Anfang des Pfads bleibt stehen, in einem Space also der Name des Spaces, der Rest verschwindet hinter 3 Punkten. In einem Issue auf GitHub wurde beschrieben, was daran stört: Ab einer bestimmten Tiefe kam man über die Brotkrumen nicht mehr einen einzigen Schritt zurück. Seit 6.1.0 sind die 3 Punkte klickbar und öffnen ein Menü mit den ausgeblendeten Ordnern dazwischen. Jede Ebene des Pfads ist damit wieder mit einem Klick erreichbar.

@@ -44,7 +44,7 @@ Nach dem Löschen meldet OpenCloud, dass etwa „Urlaub-017.jpg“ in den Papier
 
 {{< video src="/images/posts/papierkorb/mehrere-cmd-z.mp4" poster="/images/posts/papierkorb/mehrere-cmd-z-poster.png" >}}3 Fotos löschen, dann ⌘+Z drücken, solange die Meldung „3 items were moved to trash bin“ zu sehen ist: Alle 3 sind zurück (OpenCloud 4.1.0).{{< /video >}}
 
-Die Funktion hat Grenzen. Sie steht im persönlichen Bereich und in Projekt-Spaces zur Verfügung, aber nicht in Ordnern, die andere mit einem geteilt haben. Auf Servern ohne Papierkorb fehlt sie ebenfalls. Ist die Meldung verschwunden, liegen die Dateien weiter im Papierkorb ihres Spaces und lassen sich über „Deleted files“ und „Restore“ zurückholen.
+Die Funktion steht im persönlichen Bereich und in Projekt-Spaces zur Verfügung. Ist die Meldung verschwunden, liegen die Dateien weiter im Papierkorb ihres Spaces und lassen sich über „Deleted files“ und „Restore“ zurückholen.
 
 ## Übersicht aller Papierkörbe
 
