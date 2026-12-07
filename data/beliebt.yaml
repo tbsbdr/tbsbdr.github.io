@@ -1,0 +1,6 @@
+# Manuelle Auswahl für den Block „Meistgelesen“ auf der Startseite, Reihenfolge = Anzeige.
+# Pfad der Datei unter content/, ohne Sprachkürzel und ohne .md. Die englische Startseite
+# zeigt automatisch die englische Fassung; Posts ohne Übersetzung fehlen dort.
+- /blog/2026-11-pdf-viewer
+- /blog/2026-11-mcp-server
+- /blog/2026-10-whiteboard

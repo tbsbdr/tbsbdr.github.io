@@ -1,0 +1,22 @@
+{{- /* Block „Meistgelesen“ (Startseite). Auswahl und Reihenfolge: data/beliebt.yaml. Desktop: Spalte rechts neben den Posts,
+   darunter nach dem ersten Post (CSS .home-grid). Ganze Zeile klickbar wie bei den Karten, der Titel-Link ist der einzige Link. */ -}}
+{{- $pages := slice -}}
+{{- range hugo.Data.beliebt }}{{ with site.GetPage . }}{{ $pages = $pages | append . }}{{ end }}{{ end -}}
+{{- with $pages }}
+<aside class="popular" aria-labelledby="popular-title">
+  <h2 class="popular__title" id="popular-title">{{ i18n "mostRead" }}</h2>
+  <ul class="popular__list">
+    {{- range . }}
+    <li class="popular__item">
+      {{- with .Params.image }}{{ $img := partial "img-set.html" (dict "path" . "widths" (slice 200 300)) }}
+      <img class="popular__thumb" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="96px"{{ end }} alt="" width="96" height="68" loading="lazy" decoding="async">
+      {{- end }}
+      <div class="popular__text">
+        {{- with .Params.kicker }}<p class="popular__kicker">{{ . }}</p>{{ end }}
+        <h3 class="popular__item-title"><a class="popular__link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      </div>
+    </li>
+    {{- end }}
+  </ul>
+</aside>
+{{- end }}

@@ -3,7 +3,7 @@
 <head>
 {{ partial "head.html" . }}
 </head>
-<body>
+<body{{ if .IsHome }} class="home"{{ end }}>
 <div class="container">
   {{ partial "header.html" . }}
   <main id="inhalt">

@@ -1,8 +1,15 @@
 {{ define "main" }}
 {{- $posts := where site.RegularPages "Section" "in" site.Params.mainSections -}}
 <h1 class="visually-hidden">Blog</h1>
-<h2 class="visually-hidden">{{ i18n "latestPosts" }}</h2>
-<ul class="post-list">
-  {{ range $i, $p := $posts }}{{ partial "post-teaser.html" (dict "page" $p "eager" (cond (eq $i 0) "high" (lt $i 2))) }}{{ end }}
-</ul>
+{{- /* Erster Post, dann „Meistgelesen“, dann die übrigen Posts. Ab 1000 px steht „Meistgelesen“ als Spalte rechts daneben (site.css, .home-grid). */}}
+<div class="home-grid">
+  <h2 class="visually-hidden">{{ i18n "latestPosts" }}</h2>
+  <ul class="post-list home-grid__lead">
+    {{ range first 1 $posts }}{{ partial "post-teaser.html" (dict "page" . "eager" "high") }}{{ end }}
+  </ul>
+  {{ partial "beliebt.html" . }}
+  <ul class="post-list home-grid__rest">
+    {{ range $i, $p := after 1 $posts }}{{ partial "post-teaser.html" (dict "page" $p "eager" (eq $i 0)) }}{{ end }}
+  </ul>
+</div>
 {{ end }}
