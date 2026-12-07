@@ -1,0 +1,4 @@
+{{- /* Markdown-Bilder ![Alt](pfad "Titel"): gleiche Optimierung wie das figure-Shortcode, Anzeigebreite höchstens die Lesespalte (680 px). */ -}}
+{{- $img := partial "img-set.html" (dict "path" .Destination "widths" (slice 680 1020 1360)) -}}
+<img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 727px) calc(100vw - 48px), 680px"{{ end }} alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with $img.w }} width="{{ . }}" height="{{ $img.h }}"{{ end }} loading="lazy" decoding="async">
+{{- /**/ -}}

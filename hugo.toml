@@ -108,8 +108,8 @@ enableRobotsTXT = true
 [markup.highlight]
   noClasses = false
 
-# static/images zusätzlich als Assets, damit Hugo aus den Titelfotos WebP in mehreren Breiten rechnen kann
-# (post-teaser.html). Wer eine Mount für assets setzt, muss den Standard-Ordner assets mit angeben.
+# static/images und static/css zusätzlich als Assets: Hugo rechnet aus den Fotos WebP in mehreren Breiten (img-set.html)
+# und fasst die drei CSS-Dateien zu einer zusammen (head.html). Wer eine Mount für assets setzt, muss den Standard-Ordner assets mit angeben.
 [module]
   [[module.mounts]]
     source = 'assets'
@@ -117,3 +117,6 @@ enableRobotsTXT = true
   [[module.mounts]]
     source = 'static/images'
     target = 'assets/images'
+  [[module.mounts]]
+    source = 'static/css'
+    target = 'assets/css'

@@ -1,0 +1,26 @@
+{{- /* Responsive Bildquelle für JPG/PNG unter static/images (als assets/images eingebunden, siehe hugo.toml).
+   Aufruf: partial "img-set.html" (dict "path" "/images/…png" "widths" (slice 600 900 1200))
+   Gibt dict zurück: src (größte erzeugte WebP-Fassung), srcset ("… 600w, …"), w und h (Pixelmaße des Originals, 0 wenn unbekannt).
+   Breiten über dem Original fallen weg; ist das Original schmaler als die größte gewünschte Breite, kommt es selbst als letzte Stufe dazu.
+   SVG, GIF, externe URLs und nicht gefundene Dateien kommen unverändert zurück. Hugo rechnet beim Build, das Ergebnis liegt in resources/_gen. */ -}}
+{{- $path := .path -}}
+{{- $out := dict "src" ($path | relURL) "srcset" "" "w" 0 "h" 0 -}}
+{{- $ext := lower (path.Ext $path) -}}
+{{- if and (in (slice ".jpg" ".jpeg" ".png") $ext) (not (strings.Contains $path "://")) -}}
+{{- with resources.Get (strings.TrimPrefix "/" $path) -}}
+  {{- $r := . -}}{{- $set := slice -}}{{- $src := "" -}}{{- $top := 0 -}}{{- $want := 0 -}}
+  {{- range $.widths -}}
+    {{- $w := int . -}}{{- if gt $w $want }}{{ $want = $w }}{{ end -}}
+    {{- if and (le $w $r.Width) (gt $w $top) -}}
+      {{- $i := $r.Resize (printf "%dx webp q80" $w) -}}
+      {{- $set = $set | append (printf "%s %dw" $i.RelPermalink $w) -}}{{- $src = $i.RelPermalink -}}{{- $top = $w -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and (lt $top $want) (gt $r.Width $top) -}}
+    {{- $i := $r.Process "webp q80" -}}
+    {{- $set = $set | append (printf "%s %dw" $i.RelPermalink $r.Width) -}}{{- $src = $i.RelPermalink -}}
+  {{- end -}}
+  {{- $out = dict "src" $src "srcset" (delimit $set ", ") "w" $r.Width "h" $r.Height -}}
+{{- end -}}
+{{- end -}}
+{{- return $out -}}

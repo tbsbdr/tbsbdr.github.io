@@ -36,9 +36,10 @@ document.addEventListener("click",function(e){if(!e.target.closest(".theme-toggl
 <link rel="icon" type="image/png" sizes="64x64" href="{{ "favicon.png" | relURL }}">
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="preload" href="{{ "fonts/atkinson-next-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
-<link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
-<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+{{- /* Eine CSS-Datei statt drei: weniger Anfragen, bevor die Seite zeichnet. Der Hash im Namen sorgt dafür, dass nach Änderungen niemand altes CSS sieht.
+   Quellen bleiben static/css/fonts.css, tokens.css, site.css (Font-URLs darin sind absolut, das Zusammenfassen ändert sie nicht). */}}
+{{ $css := slice (resources.Get "css/fonts.css") (resources.Get "css/tokens.css") (resources.Get "css/site.css") | resources.Concat "css/bundle.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{ with resources.Get "js/compact-nav.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
 {{- /* Fährt man über einen internen Link oder tippt ihn an, holt der Browser die Seite schon vorab (nur HTML laden, kein Vorab-Ausführen,
    damit die Sprachweiche oben nichts in localStorage schreibt, bevor wirklich navigiert wird). Browser ohne Support ignorieren das. */}}

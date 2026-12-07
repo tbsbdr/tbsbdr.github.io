@@ -3,6 +3,6 @@
 <h1 class="visually-hidden">Blog</h1>
 <h2 class="visually-hidden">{{ i18n "latestPosts" }}</h2>
 <ul class="post-list">
-  {{ range $i, $p := $posts }}{{ partial "post-teaser.html" (dict "page" $p "eager" (eq $i 0)) }}{{ end }}
+  {{ range $i, $p := $posts }}{{ partial "post-teaser.html" (dict "page" $p "eager" (cond (eq $i 0) "high" (lt $i 2))) }}{{ end }}
 </ul>
 {{ end }}

@@ -7,7 +7,7 @@
     {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
     {{ if $isPost }}<div data-pagefind-meta="date:{{ .Date | time.Format ":date_long" }}">{{ partial "meta.html" . }}</div>{{ end }}
   </header>
-  {{ if $isPost }}{{ with .Params.image }}<img class="article__image" src="{{ . | relURL }}" alt="" width="1200" height="400">{{ end }}{{ end }}
+  {{ if $isPost }}{{ with .Params.image }}{{ $img := partial "img-set.html" (dict "path" . "widths" (slice 600 900 1200 1600)) }}<img class="article__image" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 639px) calc(100vw - 48px), 832px"{{ end }} alt="" width="1200" height="400" fetchpriority="high" decoding="async">{{ end }}{{ end }}
   <div class="article__body">
     {{- /* Inhaltsverzeichnis nur ab drei H2 */ -}}
     {{- $h2 := 0 -}}{{- range .Fragments.HeadingsMap }}{{ if eq .Level 2 }}{{ $h2 = add $h2 1 }}{{ end }}{{ end -}}
@@ -30,6 +30,12 @@
     </section>
     {{ end }}
   </div>
+{{- if .HasShortcode "video" }}
+  {{- /* Video-Poster weiter unten erst laden, wenn das Video in die Nähe kommt (Browser kennen kein loading=lazy für Poster). */}}
+  <script>(function(){var v=document.querySelectorAll("video[data-poster]");function set(e){e.poster=e.dataset.poster;e.removeAttribute("data-poster")}
+  if(!("IntersectionObserver"in window)){v.forEach(set);return}
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){set(e.target);o.unobserve(e.target)}})},{rootMargin:"800px 0px"});v.forEach(function(e){o.observe(e)})})()</script>
+  {{- end }}
 </article>
 {{ if $isPost }}
 {{- /* Weiterlesen: verwandte Posts nach gemeinsamen Themen, aufgefüllt mit den neuesten */ -}}

@@ -28,8 +28,16 @@ jobs:
           tar -xzf hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz hugo
           sudo mv hugo /usr/local/bin/
           hugo version
+      # Von Hugo umgerechnete Bilder (WebP in mehreren Breiten) zwischen den Läufen behalten, sonst rechnet jeder Build alle neu.
+      # Schlüssel pro Lauf, damit der Cache immer aktualisiert wird; restore-keys holt den jüngsten Stand.
+      - name: Cache Hugo resources
+        uses: actions/cache@v6
+        with:
+          path: resources/_gen
+          key: hugo-gen-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: hugo-gen-${{ runner.os }}-
       - name: Build
-        run: hugo --minify --environment production
+        run: hugo --minify --environment production --gc
       - uses: actions/setup-node@v5
         with:
           node-version: 22

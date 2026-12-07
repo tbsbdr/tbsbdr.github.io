@@ -1,1 +1,3 @@
-<li><figure><img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy"><figcaption>{{ .Inner | strings.TrimSpace | .Page.RenderString }}</figcaption></figure></li>
+{{- /* Ein Schritt der Klickstrecke. Bild als WebP in mehreren Breiten (Karte ist 85 % der Lesespalte, also höchstens ca. 580 px breit). */ -}}
+{{- $img := partial "img-set.html" (dict "path" (.Get "src") "widths" (slice 600 900 1200)) -}}
+<li><figure><img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 727px) 85vw, 580px"{{ end }} alt="{{ .Get "alt" }}"{{ with $img.w }} width="{{ . }}" height="{{ $img.h }}"{{ end }} loading="lazy" decoding="async"><figcaption>{{ .Inner | strings.TrimSpace | .Page.RenderString }}</figcaption></figure></li>

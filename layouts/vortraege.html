@@ -3,6 +3,6 @@
 {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
 {{- $talks := where site.RegularPages "Params.themen" "intersect" (slice "Vortrag" "Talk") }}
 <ul class="post-list">
-  {{ range $i, $p := $talks.ByDate.Reverse }}{{ partial "post-teaser.html" (dict "page" $p "h" 2 "id" (printf "post-%d" (add $i 1)) "eager" (eq $i 0)) }}{{ end }}
+  {{ range $i, $p := $talks.ByDate.Reverse }}{{ partial "post-teaser.html" (dict "page" $p "h" 2 "id" (printf "post-%d" (add $i 1)) "eager" (cond (eq $i 0) "high" (lt $i 2))) }}{{ end }}
 </ul>
 {{ end }}

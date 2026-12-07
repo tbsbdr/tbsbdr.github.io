@@ -1,6 +1,12 @@
-{{- /* Selbst gehostetes, stummes Video: {{< video src="…mp4" poster="…" >}}Bildunterschrift{{< /video >}} */ -}}
+{{- /* Selbst gehostetes, stummes Video: {{< video src="…mp4" poster="…" >}}Bildunterschrift{{< /video >}}
+   Das Video lädt erst beim Abspielen (preload none). Das Poster kommt als WebP (Spalte 680 px, doppelte Dichte);
+   width/height aus dem Poster halten den Platz frei. Steht das Video ganz oben (erstes Shortcode im Post), lädt das Poster sofort,
+   sonst setzt das Skript in single.html es erst kurz bevor das Video ins Bild scrollt. */ -}}
+{{- $poster := dict "src" "" "w" 0 "h" 0 -}}
+{{- with .Get "poster" }}{{ $poster = partial "img-set.html" (dict "path" . "widths" (slice 1360)) }}{{ end -}}
+{{- $lazy := gt .Ordinal 0 -}}
 <figure class="video">
-  <video controls muted playsinline preload="none"{{ with .Get "poster" }} poster="{{ . | relURL }}"{{ end }}>
+  <video controls muted playsinline preload="none"{{ with $poster.src }}{{ if $lazy }} data-poster="{{ . }}"{{ else }} poster="{{ . }}"{{ end }}{{ end }}{{ with $poster.w }} width="{{ . }}" height="{{ $poster.h }}"{{ end }}>
     <source src="{{ .Get "src" | relURL }}" type="video/mp4">
     <a href="{{ .Get "src" | relURL }}">{{ i18n "downloadVideo" }}</a>
   </video>

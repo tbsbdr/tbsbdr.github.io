@@ -1,0 +1,13 @@
+{{- /* Ersetzt Hugos eingebautes figure: {{< figure src="…" width="800" alt="…" caption="…" >}}
+   width ist die Anzeigebreite in CSS-Pixeln. Daraus entstehen WebP-Fassungen in 1x, 1,5x und 2x (nie größer als das Original),
+   dazu Höhe passend zum Seitenverhältnis, damit beim Laden nichts springt. Neue Posts werden so automatisch optimiert. */ -}}
+{{- $src := .Get "src" -}}
+{{- $img := partial "img-set.html" (dict "path" $src "widths" slice) -}}
+{{- $w := int (.Get "width" | default 0) -}}
+{{- if and (not $w) $img.w }}{{ $w = math.Min $img.w 680 | int }}{{ end -}}
+{{- if $w }}{{ $img = partial "img-set.html" (dict "path" $src "widths" (slice $w (math.Round (mul $w 1.5) | int) (mul $w 2))) }}{{ end -}}
+{{- /* angezeigt höchstens so breit wie die Lesespalte */ -}}{{- $d := math.Min $w 680 | int -}}
+<figure{{ with .Get "class" }} class="{{ . }}"{{ end }}>
+  <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: {{ add $d 48 }}px) calc(100vw - 48px), {{ $d }}px"{{ end }} alt="{{ .Get "alt" }}"{{ with $w }} width="{{ . }}"{{ end }}{{ if and $w $img.w }} height="{{ math.Round (div (mul $w $img.h) (float $img.w)) | int }}"{{ end }} loading="lazy" decoding="async">
+  {{- with .Get "caption" }}<figcaption><p>{{ . | markdownify }}</p></figcaption>{{ end -}}
+</figure>
