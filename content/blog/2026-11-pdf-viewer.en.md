@@ -18,13 +18,27 @@ So a PDF that has to go back signed is still often printed, filled in and signed
 
 OpenCloud 9.3.0 removes these detours, because PDFs can now be edited where they are stored. Until now, OpenCloud displayed documents with the browser's built-in viewer, which allowed reading but no changes that would make it back to the cloud. The new viewer is built on PDF.js, the PDF engine Mozilla develops for Firefox. It offers the tools that used to require a printer and scanner: drawing, typing or inserting a signature as an image, filling in forms, highlighting text, adding annotations and comments, inserting images, deleting or reordering pages. Saving writes the document back to its location in OpenCloud, with versioning and with the shares that already apply there, so the colleague waiting for the signed copy finds it in the folder where she put the blank one.
 
+{{< video src="/images/posts/pdf-viewer/rundgang.en.mp4" poster="/images/posts/pdf-viewer/rundgang-poster.en.jpg" >}}A one-minute tour: fill in a form, sign it, save it, highlight and comment on a clause in a contract, move a page (OpenCloud 9.3.0, demo data).{{< /video >}}
+
+{{< figure src="/images/posts/pdf-viewer/formular-unterschrift.jpg" width="800" alt="The PDF viewer in OpenCloud with the “Travel Expense Claim” form. Name, department, destination, travel dates, purpose and expenses are filled in, and the receipts checkbox is ticked. The signature “Ellen Ripley” sits on the signature line, with the date next to it. At the top, the toolbar with signature, highlight, text, drawing, image and comment." caption="A filled-in and signed form in the PDF viewer" >}}
+
+{{< figure src="/images/posts/pdf-viewer/markierung-kommentar.jpg" width="800" alt="The “Refit Agreement” contract in the PDF viewer, with the sidebar showing thumbnails of the 3 pages on the left. On page 2, a line in section “5. Liability” is highlighted in yellow, with a comment icon next to it. At the top, the comment list is open with the comment: “10 percent is too low for a reactor refit. Legal wants 25 percent, see our standard terms.”" caption="Highlighting and commenting on a passage" >}}
+
 The result is an ordinary PDF that shows the same content in any other program, in macOS Preview as well as in Firefox or a commercial reader. If you know the Firefox toolbar, you'll find your way around immediately, because the two viewers were matched feature by feature. For IT managers this also shifts a calculation: the browser now covers much of what licenses for a commercial PDF editor are used for day to day. Those licenses can be reserved for people who design documents or build complex forms.
+
+{{< figure src="/images/posts/pdf-viewer/seiten-umsortieren.jpg" width="800" alt="The “Pages” sidebar with 3 thumbnails. A menu is open on the third page’s thumbnail with “Move page up”, “Move page down” (greyed out) and “Delete page”." caption="Moving or deleting pages from the sidebar" >}}
 
 ## No autosave, no stored signatures
 
 The other editors in OpenCloud save automatically every 120 seconds; the PDF viewer doesn't. The reason lies in the paper model. Many forms are blank templates that sit in the team space and are filled in by everyone who wants to file a travel expense report or request vacation. Autosave would overwrite such a template with the first person's details, and the next person would find someone else's completed form. So saving only happens with the button or with Ctrl+S. If you close the viewer with unsaved changes, it asks. People with read-only access see no editing tools, but can fill in and print a form without anything being saved.
 
+{{< figure src="/images/posts/pdf-viewer/ungespeicherte-aenderungen.jpg" width="800" alt="On top of the contract is the “Unsaved changes” dialog with the text “Your changes were not saved. Do you want to save them?” and the buttons Cancel, Don’t Save and Save. In the background, the title “Refit Agreement” is highlighted." caption="Closing with unsaved changes asks first" >}}
+
+{{< figure src="/images/posts/pdf-viewer/nur-lesen.jpg" width="800" alt="Alan Turing has opened the “Travel Expense Claim” form with read-only permissions. The toolbar only shows sidebar, search, page selection, zoom, print and more actions, with no editing tools and no save button. Name, department, destination, travel dates and purpose are filled in anyway." caption="Read-only: fill in and print, but no saving" >}}
+
 The viewer also deliberately differs from Firefox in how it handles signatures. Firefox keeps saved signatures in the browser's local storage, where on a shared computer at a reception desk or in shift work the next person would find the previous person's signature. OpenCloud therefore keeps signatures only while the viewer is open. If you need your own signature regularly, store it as an image in a personal folder and insert it from there; a user settings service in which signatures can be stored securely is in the works.
+
+{{< figure src="/images/posts/pdf-viewer/unterschrift-zeichnen.jpg" width="800" alt="The “Add signature” dialog with the tabs Type, Draw and Image. The Draw tab shows a hand-drawn signature, below it a slider for the line thickness, the field “Description (alt text)” with “Signature of Ellen Ripley”, the “Save signature” toggle and the Add button." caption="Drawing, typing or inserting a signature as an image" >}}
 
 ## No JavaScript from PDFs
 

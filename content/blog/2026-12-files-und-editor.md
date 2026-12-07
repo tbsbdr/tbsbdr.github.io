@@ -16,15 +16,23 @@ Das Handbuch einer Dateiablage liest kaum jemand. Wer es doch öffnet, sucht mei
 
 Wer eine neue Notiz anlegen will, fand den Weg bisher über das Menü „New“, was sich herumsprechen musste. Jetzt bietet eine Zeile über der Dateiliste die häufigsten Dateitypen direkt an, Notiz, Textdokument und Präsentation. Ein Klick öffnet die neue Datei. Die Zeile erscheint nur dort, wo man Dateien anlegen darf. Auf dem Smartphone zeigt sie Symbole statt Beschriftungen. Für Entwickler ist sie zugleich ein Erweiterungspunkt, an dem sich Apps mit ihren Dateitypen eintragen können; das Whiteboard Excalidraw wird das als Nächstes tun.
 
+{{< figure src="/images/posts/files-und-editor/schnellanlage.jpg" width="800" alt="OpenCloud im Browser, Ordner „Personal“ in der Listenansicht. Über der Dateiliste stehen 3 Schaltflächen: Note („Write together“), Document („Format for print“) und Presentation („Present ideas“)." caption="Die Schnellanlage über der Dateiliste" >}}
+
 Aus dem Dateimanager des Betriebssystems ist man gewohnt, Dinge in den Papierkorb zu ziehen. In OpenCloud funktioniert das jetzt ebenso: Wer Dateien auf „Deleted files“ in der linken Seitenleiste zieht, verschiebt sie in den Papierkorb ihres Spaces, mit denselben Rechten und derselben Möglichkeit zum Rückgängigmachen wie über das Kontextmenü. Ein neuer Eintrag „Duplicate“ legt eine Kopie im selben Ordner an, was dort hilft, wo Teams mit Vorlagen für Angebote oder Protokolle arbeiten.
 
+{{< figure src="/images/posts/files-und-editor/duplizieren.jpg" width="800" alt="Im Ordner „Templates“ ist das Kontextmenü der Datei „Offer template.md“ geöffnet, der Eintrag „Duplicate“ ist hervorgehoben." caption="„Duplicate“ im Kontextmenü legt eine Kopie im selben Ordner an" >}}
+
 Favoriten waren bisher nur für Dateien und Ordner im eigenen Bereich möglich, sodass ausgerechnet die Orte, an denen Zusammenarbeit stattfindet, aus der Liste herausfielen. Wer täglich in 3 von 20 Projekt-Spaces arbeitet, kann diese jetzt als Favoriten markieren, ebenso wie Ordner, die andere mit ihm geteilt haben. Spaces erscheinen dort mit ihrem Bild, ein Klick öffnet sie.
+
+{{< figure src="/images/posts/files-und-editor/favoriten-spaces.jpg" width="800" alt="Die Ansicht „Favorites“ mit 4 Einträgen: der geteilte Ordner „Atmosphere processor specs“ (Shared with me), die Spaces „Gateway Station“ und „Nostromo Refit“ mit ihrem Titelbild sowie der eigene Ordner „Templates“." caption="Spaces und geteilte Ordner in den Favoriten" >}}
 
 In Ordnern mit Hunderten oder Tausenden Dateien lässt sich die Seitennavigation durch fortlaufendes Scrollen ersetzen, wie man es von Webseiten und Apps kennt, indem man in den Ansichtsoptionen bei „Items per page“ die Option „All“ wählt. Standard bleibt die Seitennavigation, weil Screenreader mit ihr besser zurechtkommen. Der Beitrag kam aus der Community, von @eriktews.
 
 ## Details zu Links und mehr
 
 Ein Handbuch wird auch dort nötig, wo eine Software Informationen hat, sie aber nicht zeigt. Öffentliche Links haben einen Eintrag „Details“ erhalten, der anzeigt, wann ein Link angelegt wurde, ob er ein Passwort hat, wann er abläuft und vor allem, wer ihn erstellt hat. Wer in einem Team-Space aufräumt und auf einen alten Link stößt, weiß damit, wen er fragen kann, statt den Link im Zweifel zu löschen oder aus Unsicherheit bestehen zu lassen.
+
+{{< figure src="/images/posts/files-und-editor/link-details.jpg" width="800" alt="Seitenleiste eines Ordners im Space „Nostromo Refit“. Unter „Public links“ sind die Link-Details zum Link „Hull drawings for Ferro Shipyards“ geöffnet: öffentlich, mit Passwort, gültig bis 31. März 2027, erstellt am 7. Dezember 2026 von Alan Turing." caption="Die Link-Details zeigen, wer einen Link erstellt hat" >}}
 
 Metadaten, die der Server nach einem Upload ausliest, etwa der Aufnahmeort eines Fotos, erscheinen in der Dateiliste und in der Detailansicht, sobald sie vorliegen. Bisher erschienen sie erst nach dem Neuladen der Seite. Dasselbe gilt für Tags, die eine andere Person setzt.
 
