@@ -10,9 +10,9 @@ slug: pdf-viewer
 aliases: [/2026/11/pdf-viewer/]
 ---
 
-{{< video src="/images/posts/pdf-viewer/unterschreiben.mp4" poster="/images/posts/pdf-viewer/unterschreiben-poster.jpg" >}}Unterschreiben wie an der Haustür: mit dem Touchpad direkt im PDF statt Drucken und Einscannen (OpenCloud 9.3.0, Demo-Daten).{{< /video >}}
+{{< video src="/images/posts/pdf-viewer/unterschreiben.mp4" poster="/images/posts/pdf-viewer/unterschreiben-poster.jpg" >}}Unterschreiben mit dem Touchpad direkt im PDF statt Drucken und Einscannen (OpenCloud 9.3.0, Demo-Daten).{{< /video >}}
 
-Unterschreiben funktioniert im neuen PDF-Viewer so, wie man es vom Paketboten an der Haustür kennt: mit dem Finger auf dem Touchpad oder Touchscreen, alternativ mit der Maus, direkt im Dokument. Die Unterschrift landet als gezeichnete Linie im PDF, das Formular darum bleibt Text, den man durchsuchen und kopieren kann.
+Im neuen PDF-Viewer unterschreibt man direkt im Dokument, mit dem Finger auf dem Touchpad oder Touchscreen, alternativ mit der Maus. Die Unterschrift landet als gezeichnete Linie im PDF, das Formular darum bleibt Text, den man durchsuchen und kopieren kann.
 
 Ein großer Teil der digitalen Büroarbeit ahmt bis heute das Papier nach, das sie ersetzen sollte. Verträge, Anträge, Reisekostenabrechnungen und Protokolle entstehen als Seiten im Format DIN A4, mit Rändern, Seitenzahlen und einem Feld für die Unterschrift unten rechts. Das PDF ist das Format, das dieses Blatt am treuesten konserviert. Ein Formular auf dem Bildschirm bräuchte keine Seiten und eine Zustimmung keine gemalte Linie. Behörden, Personalabteilungen und Geschäftspartner arbeiten trotzdem so. Daran wird sich so bald nichts ändern.
 

@@ -10,9 +10,9 @@ slug: pdf-viewer
 aliases: [/2026/11/pdf-viewer/]
 ---
 
-{{< video src="/images/posts/pdf-viewer/unterschreiben.en.mp4" poster="/images/posts/pdf-viewer/unterschreiben-poster.en.jpg" >}}Signing like at the front door: with the touchpad, right in the PDF, instead of printing and scanning (OpenCloud 9.3.0, demo data).{{< /video >}}
+{{< video src="/images/posts/pdf-viewer/unterschreiben.en.mp4" poster="/images/posts/pdf-viewer/unterschreiben-poster.en.jpg" >}}Signing with the touchpad right in the PDF instead of printing and scanning (OpenCloud 9.3.0, demo data).{{< /video >}}
 
-In the new PDF viewer, signing works the way you know it from the parcel courier at your front door: with your finger on the touchpad or touchscreen, or with the mouse, right in the document. The signature goes into the PDF as a drawn stroke, and the form around it stays text you can search and copy.
+In the new PDF viewer, you sign right in the document, with your finger on the touchpad or touchscreen, or with the mouse. The signature goes into the PDF as a drawn stroke, and the form around it stays text you can search and copy.
 
 A large part of digital office work still imitates the paper it was supposed to replace. Contracts, applications, travel expense reports and minutes are created as A4 pages, with margins, page numbers and a signature field at the bottom right. The PDF is the format that preserves this sheet most faithfully. A form on screen wouldn't need pages, and consent wouldn't need a drawn line. Public agencies, HR departments and business partners work this way anyway. That won't change any time soon.
 
