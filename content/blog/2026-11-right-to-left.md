@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-30
 title: "RTL-Support für Arabisch und Hebräisch"
 kicker: "OpenCloud Feature Drop · Right-to-Left"

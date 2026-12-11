@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-12-16
 title: "Tiles instead of tables"
 kicker: "OpenCloud Feature Drop · Tile view"

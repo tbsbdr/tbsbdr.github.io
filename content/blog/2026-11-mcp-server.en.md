@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-24
 title: "Connecting AI assistants to OpenCloud: the MCP server"
 kicker: "OpenCloud Feature Drop · MCP server"

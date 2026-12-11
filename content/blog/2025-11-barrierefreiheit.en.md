@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-11-25
 title: "Automated accessibility tests"
 kicker: "OpenCloud · Accessibility"

@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-11-06
 title: "Collabora: Save As and export to PDF"
 kicker: "OpenCloud Feature Drop · Collabora"

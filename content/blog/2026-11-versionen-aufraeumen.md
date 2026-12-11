@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-14
 title: "Version Cleanup: alte Versionen automatisch ausdünnen"
 kicker: "OpenCloud Feature Drop · Versionen aufräumen"

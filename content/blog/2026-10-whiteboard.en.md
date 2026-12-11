@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-10-28
 title: "Excalidraw whiteboard integration"
 kicker: "OpenCloud Feature Drop · Whiteboard"

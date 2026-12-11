@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-24
 title: "KI-Assistenten mit OpenCloud verbinden: der MCP Server"
 kicker: "OpenCloud Feature Drop · MCP-Server"

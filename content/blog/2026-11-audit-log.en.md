@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-17
 title: "Audit log for SIEM and certifications"
 kicker: "OpenCloud Feature Drop · Audit log"

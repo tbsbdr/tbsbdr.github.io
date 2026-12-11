@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-12-17
 title: "Deleting without risk"
 kicker: "OpenCloud Feature Drop · Trash bin"

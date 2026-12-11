@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-26
 title: "Uploads mit 10.000 Dateien: von 11 Sekunden auf Millisekunden"
 kicker: "OpenCloud · Upload-Performance"

@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-20
 title: "PDF viewer: filling in and signing forms"
 kicker: "OpenCloud Feature Drop · PDF viewer"

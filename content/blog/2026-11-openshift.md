@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-11-05
 title: "OpenCloud auf OpenShift unter restricted-v2"
 kicker: "OpenCloud Feature Drop · OpenShift"

@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-11-11
 title: "Dark mode"
 kicker: "OpenCloud Feature Drop · Dark mode"

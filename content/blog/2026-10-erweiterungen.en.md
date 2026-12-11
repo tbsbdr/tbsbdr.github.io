@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-10-06
 title: "Extensions in OpenCloud: lean core, many apps"
 kicker: "OpenCloud Feature Drop · Extensions"

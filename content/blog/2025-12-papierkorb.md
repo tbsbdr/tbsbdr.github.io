@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-12-17
 title: "Löschen ohne Risiko"
 kicker: "OpenCloud Feature Drop · Papierkorb"

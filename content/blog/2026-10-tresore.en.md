@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-10-07
 title: "Exit-first E2EE vaults in OpenCloud with rclone crypt"
 kicker: "OpenCloud Feature Drop · Vaults"

@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-10-06
 title: "Schlanker Kern, viele Apps: Erweiterungen in OpenCloud"
 kicker: "OpenCloud Feature Drop · Erweiterungen"

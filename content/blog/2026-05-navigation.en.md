@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-05-12
 title: "Shorter paths through the OpenCloud Web UI"
 kicker: "OpenCloud Feature Drop · Navigation"

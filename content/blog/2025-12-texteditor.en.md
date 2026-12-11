@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2025-12-18
 title: "Text editor for 36 formats"
 kicker: "OpenCloud Feature Drop · Text editor"

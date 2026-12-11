@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-10-09
 title: "High-performance file search with Bleve and OpenSearch"
 kicker: "OpenCloud Feature Drop · Search"

@@ -1,5 +1,4 @@
 ---
-draft: true # temporär ausgeblendet
 date: 2026-10-20
 title: "Hell, ruhig, aufgeräumt: Das neue Gesicht der OpenCloud Web UI"
 kicker: "OpenCloud Feature Drop · Web UI"
