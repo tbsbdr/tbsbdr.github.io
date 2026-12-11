@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-07-02
 title: "Cropping for profile pictures and space images"
 kicker: "OpenCloud Feature Drop · Profile pictures"

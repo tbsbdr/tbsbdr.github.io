@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-10-22
 title: "Running OpenCloud: updates without poring over changelogs"
 kicker: "OpenCloud · Operations"

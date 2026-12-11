@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-11-20
 title: "Multi-tenancy: many organizations, one OpenCloud"
 kicker: "OpenCloud Feature Drop · Multi-tenancy"

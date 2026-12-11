@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-11-20
 title: "Mandantenfähigkeit: Viele Organisationen, eine OpenCloud"
 kicker: "OpenCloud Feature Drop · Mandanten"

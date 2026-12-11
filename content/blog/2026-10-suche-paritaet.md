@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-10-09
 title: "Ultraperformante Dateisuche mit Bleve und OpenSearch"
 kicker: "OpenCloud Feature Drop · Suche"

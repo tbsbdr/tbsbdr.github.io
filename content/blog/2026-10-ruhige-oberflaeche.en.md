@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-10-20
 title: "A lighter, calmer OpenCloud Web UI"
 kicker: "OpenCloud Feature Drop · Web UI"

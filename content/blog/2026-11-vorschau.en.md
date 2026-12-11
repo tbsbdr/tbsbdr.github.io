@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-11-23
 title: "More preview formats: HEIC, AVIF and Motion Photos"
 kicker: "OpenCloud Feature Drop · Previews"

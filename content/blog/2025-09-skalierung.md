@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-09-04
 title: "Bleve für alle, OpenSearch für die Großen"
 kicker: "OpenCloud · Skalierung"

@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-12-07
 title: "Integrate OpenCloud into any app"
 kicker: "OpenCloud · File picker"

@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-12-05T00:00:00+01:00
 title: "Spaces: the standard for cloud files"
 kicker: "OpenCloud · Spaces"

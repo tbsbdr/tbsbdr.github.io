@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-11-03
 title: "UML und BPMN mit Apollon in OpenCloud"
 kicker: "OpenCloud Feature Drop · Apollon"

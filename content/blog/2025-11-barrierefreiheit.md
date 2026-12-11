@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-11-25
 title: "Barrierefreiheitstests automatisiert"
 kicker: "OpenCloud · Barrierefreiheit"

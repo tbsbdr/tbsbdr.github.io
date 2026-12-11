@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-07-02
 title: "Profilbilder und Space-Bilder zuschneiden"
 kicker: "OpenCloud Feature Drop · Profilbilder"

@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-12-03
 title: "Schnellanlage, Link-Details und mehr: 10 Verbesserungen"
 kicker: "OpenCloud Feature Drop · Files und Editor"

@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-10-15
 title: "WebUI Performance von 1,5 auf 0,9 Sekunden!"
 kicker: "OpenCloud · Performance"

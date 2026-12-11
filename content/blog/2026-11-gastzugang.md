@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-11-22
 title: "Gäste ohne Konto: Zugang per E-Mail-Link"
 kicker: "OpenCloud Feature Drop · Gastzugang"

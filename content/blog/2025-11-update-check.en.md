@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-11-18
 title: "In-app update notice"
 kicker: "OpenCloud Feature Drop · Update check"

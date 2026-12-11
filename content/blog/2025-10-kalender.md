@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-10-30
 title: "Kalender und Kontakte in OpenCloud mit CalDAV und CardDAV"
 kicker: "OpenCloud Feature Drop · Kalender"

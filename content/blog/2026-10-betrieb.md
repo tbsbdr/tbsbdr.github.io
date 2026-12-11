@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2026-10-22
 title: "Updates ohne Changelog-Studium: Betrieb von OpenCloud"
 kicker: "OpenCloud · Betrieb"

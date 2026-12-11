@@ -1,4 +1,5 @@
 ---
+draft: true # temporär ausgeblendet
 date: 2025-12-16
 title: "Kacheln statt Tabelle"
 kicker: "OpenCloud Feature Drop · Kachelansicht"
