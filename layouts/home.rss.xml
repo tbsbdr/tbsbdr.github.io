@@ -17,7 +17,8 @@
       <link>{{ .Permalink }}</link>
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       <guid>{{ .Permalink }}</guid>
-      <description>{{ .Description }}</description>
+      {{- /* Titelbild vorn in der Beschreibung, damit Feed-Reader und Planet OpenCloud es als Vorschaubild finden. */}}
+      <description>{{ with .Params.image }}{{ printf "<img src=%q alt=\"\">" (absURL .) }}{{ end }}{{ .Description }}</description>
     </item>
     {{- end }}
   </channel>
