@@ -68,7 +68,7 @@ enableRobotsTXT = true
   home = ['html', 'rss']
   section = ['html']
   taxonomy = []
-  term = []
+  term = ['rss']  # nur Feeds pro Thema (für Planet OpenCloud), keine Themenseiten
 
 [services.rss]
   limit = -1
